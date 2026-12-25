@@ -1,0 +1,3848 @@
+{
+  "id": "skeletal",
+  "rootId": "FMA23881",
+  "nameVi": "Hệ xương (Khung tham chiếu)",
+  "nameEn": "Skeletal system",
+  "color": "#d6d3d1",
+  "isReferenceBones": true,
+  "uniqueElementFiles": [
+    "FJ1282.obj",
+    "FJ1285.obj",
+    "FJ1286.obj",
+    "FJ1289.obj",
+    "FJ1297.obj",
+    "FJ1299.obj",
+    "FJ1305.obj",
+    "FJ1317.obj",
+    "FJ1320.obj",
+    "FJ1331.obj",
+    "FJ1336.obj",
+    "FJ1337.obj",
+    "FJ1340.obj",
+    "FJ1348.obj",
+    "FJ1350.obj",
+    "FJ1356.obj",
+    "FJ1368.obj",
+    "FJ1371.obj",
+    "FJ1382.obj",
+    "FJ2772.obj",
+    "FJ3152.obj",
+    "FJ3153.obj",
+    "FJ3154.obj",
+    "FJ3155.obj",
+    "FJ3156.obj",
+    "FJ3157.obj",
+    "FJ3158.obj",
+    "FJ3159.obj",
+    "FJ3160.obj",
+    "FJ3161.obj",
+    "FJ3162.obj",
+    "FJ3163.obj",
+    "FJ3164.obj",
+    "FJ3165.obj",
+    "FJ3166.obj",
+    "FJ3167.obj",
+    "FJ3168.obj",
+    "FJ3169.obj",
+    "FJ3170.obj",
+    "FJ3171.obj",
+    "FJ3172.obj",
+    "FJ3173.obj",
+    "FJ3174.obj",
+    "FJ3175.obj",
+    "FJ3176.obj",
+    "FJ3177.obj",
+    "FJ3178.obj",
+    "FJ3199.obj",
+    "FJ3200.obj",
+    "FJ3201.obj",
+    "FJ3202.obj",
+    "FJ3203.obj",
+    "FJ3204.obj",
+    "FJ3205.obj",
+    "FJ3206.obj",
+    "FJ3207.obj",
+    "FJ3208.obj",
+    "FJ3209.obj",
+    "FJ3210.obj",
+    "FJ3211.obj",
+    "FJ3212.obj",
+    "FJ3213.obj",
+    "FJ3214.obj",
+    "FJ3215.obj",
+    "FJ3216.obj",
+    "FJ3217.obj",
+    "FJ3218.obj",
+    "FJ3219.obj",
+    "FJ3220.obj",
+    "FJ3221.obj",
+    "FJ3222.obj",
+    "FJ3223.obj",
+    "FJ3224.obj",
+    "FJ3225.obj",
+    "FJ3226.obj",
+    "FJ3227.obj",
+    "FJ3228.obj",
+    "FJ3229.obj",
+    "FJ3230.obj",
+    "FJ3231.obj",
+    "FJ3232.obj",
+    "FJ3233.obj",
+    "FJ3234.obj",
+    "FJ3235.obj",
+    "FJ3236.obj",
+    "FJ3237.obj",
+    "FJ3239.obj",
+    "FJ3242.obj",
+    "FJ3245.obj",
+    "FJ3248.obj",
+    "FJ3251.obj",
+    "FJ3254.obj",
+    "FJ3255.obj",
+    "FJ3263.obj",
+    "FJ3265.obj",
+    "FJ3269.obj",
+    "FJ3272.obj",
+    "FJ3273.obj",
+    "FJ3274.obj",
+    "FJ3279.obj",
+    "FJ3281.obj",
+    "FJ3287.obj",
+    "FJ3288.obj",
+    "FJ3289.obj",
+    "FJ3290.obj",
+    "FJ3309.obj",
+    "FJ3330.obj",
+    "FJ3331.obj",
+    "FJ3332.obj",
+    "FJ3333.obj",
+    "FJ3334.obj",
+    "FJ3335.obj",
+    "FJ3336.obj",
+    "FJ3337.obj",
+    "FJ3338.obj",
+    "FJ3339.obj",
+    "FJ3340.obj",
+    "FJ3341.obj",
+    "FJ3342.obj",
+    "FJ3343.obj",
+    "FJ3344.obj",
+    "FJ3345.obj",
+    "FJ3346.obj",
+    "FJ3347.obj",
+    "FJ3348.obj",
+    "FJ3362.obj",
+    "FJ3369.obj",
+    "FJ3371.obj",
+    "FJ3375.obj",
+    "FJ3378.obj",
+    "FJ3379.obj",
+    "FJ3380.obj",
+    "FJ3384.obj",
+    "FJ3386.obj",
+    "FJ3392.obj",
+    "FJ3393.obj",
+    "FJ3394.obj",
+    "FJ3395.obj"
+  ],
+  "items": [
+    {
+      "id": "FMA23881",
+      "bpId": "BP9343",
+      "ta2Id": "352",
+      "nameEn": "skeletal system",
+      "nameLatin": "Systema skeletale",
+      "nameVi": null,
+      "aliases": [
+        "skeletal system",
+        "systema skeletale"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 0,
+      "parentId": null,
+      "childrenIds": [
+        "FMA23876"
+      ],
+      "elementFiles": [
+        "FJ1282.obj",
+        "FJ1285.obj",
+        "FJ1286.obj",
+        "FJ1289.obj",
+        "FJ1297.obj",
+        "FJ1299.obj",
+        "FJ1305.obj",
+        "FJ1317.obj",
+        "FJ1320.obj",
+        "FJ1331.obj",
+        "FJ1336.obj",
+        "FJ1337.obj",
+        "FJ1340.obj",
+        "FJ1348.obj",
+        "FJ1350.obj",
+        "FJ1356.obj",
+        "FJ1368.obj",
+        "FJ1371.obj",
+        "FJ1382.obj",
+        "FJ2772.obj",
+        "FJ3152.obj",
+        "FJ3153.obj",
+        "FJ3154.obj",
+        "FJ3155.obj",
+        "FJ3156.obj",
+        "FJ3157.obj",
+        "FJ3158.obj",
+        "FJ3159.obj",
+        "FJ3160.obj",
+        "FJ3161.obj",
+        "FJ3162.obj",
+        "FJ3163.obj",
+        "FJ3164.obj",
+        "FJ3165.obj",
+        "FJ3166.obj",
+        "FJ3167.obj",
+        "FJ3168.obj",
+        "FJ3169.obj",
+        "FJ3170.obj",
+        "FJ3171.obj",
+        "FJ3172.obj",
+        "FJ3173.obj",
+        "FJ3174.obj",
+        "FJ3175.obj",
+        "FJ3176.obj",
+        "FJ3177.obj",
+        "FJ3178.obj",
+        "FJ3199.obj",
+        "FJ3200.obj",
+        "FJ3201.obj",
+        "FJ3202.obj",
+        "FJ3203.obj",
+        "FJ3204.obj",
+        "FJ3205.obj",
+        "FJ3206.obj",
+        "FJ3207.obj",
+        "FJ3208.obj",
+        "FJ3209.obj",
+        "FJ3210.obj",
+        "FJ3211.obj",
+        "FJ3212.obj",
+        "FJ3213.obj",
+        "FJ3214.obj",
+        "FJ3215.obj",
+        "FJ3216.obj",
+        "FJ3217.obj",
+        "FJ3218.obj",
+        "FJ3219.obj",
+        "FJ3220.obj",
+        "FJ3221.obj",
+        "FJ3222.obj",
+        "FJ3223.obj",
+        "FJ3224.obj",
+        "FJ3225.obj",
+        "FJ3226.obj",
+        "FJ3227.obj",
+        "FJ3228.obj",
+        "FJ3229.obj",
+        "FJ3230.obj",
+        "FJ3231.obj",
+        "FJ3232.obj",
+        "FJ3233.obj",
+        "FJ3234.obj",
+        "FJ3235.obj",
+        "FJ3236.obj",
+        "FJ3237.obj",
+        "FJ3239.obj",
+        "FJ3242.obj",
+        "FJ3245.obj",
+        "FJ3248.obj",
+        "FJ3251.obj",
+        "FJ3254.obj",
+        "FJ3255.obj",
+        "FJ3263.obj",
+        "FJ3265.obj",
+        "FJ3269.obj",
+        "FJ3272.obj",
+        "FJ3273.obj",
+        "FJ3274.obj",
+        "FJ3279.obj",
+        "FJ3281.obj",
+        "FJ3287.obj",
+        "FJ3288.obj",
+        "FJ3289.obj",
+        "FJ3290.obj",
+        "FJ3309.obj",
+        "FJ3330.obj",
+        "FJ3331.obj",
+        "FJ3332.obj",
+        "FJ3333.obj",
+        "FJ3334.obj",
+        "FJ3335.obj",
+        "FJ3336.obj",
+        "FJ3337.obj",
+        "FJ3338.obj",
+        "FJ3339.obj",
+        "FJ3340.obj",
+        "FJ3341.obj",
+        "FJ3342.obj",
+        "FJ3343.obj",
+        "FJ3344.obj",
+        "FJ3345.obj",
+        "FJ3346.obj",
+        "FJ3347.obj",
+        "FJ3348.obj",
+        "FJ3362.obj",
+        "FJ3369.obj",
+        "FJ3371.obj",
+        "FJ3375.obj",
+        "FJ3378.obj",
+        "FJ3379.obj",
+        "FJ3380.obj",
+        "FJ3384.obj",
+        "FJ3386.obj",
+        "FJ3392.obj",
+        "FJ3393.obj",
+        "FJ3394.obj",
+        "FJ3395.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA23876",
+      "bpId": "BP9342",
+      "ta2Id": null,
+      "nameEn": "skeleton (in vivo)",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "skeleton (in vivo)"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 1,
+      "parentId": "FMA23881",
+      "childrenIds": [
+        "FMA7483",
+        "FMA46565"
+      ],
+      "elementFiles": [
+        "FJ1282.obj",
+        "FJ1285.obj",
+        "FJ1286.obj",
+        "FJ1289.obj",
+        "FJ1297.obj",
+        "FJ1299.obj",
+        "FJ1305.obj",
+        "FJ1317.obj",
+        "FJ1320.obj",
+        "FJ1331.obj",
+        "FJ1336.obj",
+        "FJ1337.obj",
+        "FJ1340.obj",
+        "FJ1348.obj",
+        "FJ1350.obj",
+        "FJ1356.obj",
+        "FJ1368.obj",
+        "FJ1371.obj",
+        "FJ1382.obj",
+        "FJ2772.obj",
+        "FJ3152.obj",
+        "FJ3153.obj",
+        "FJ3154.obj",
+        "FJ3155.obj",
+        "FJ3156.obj",
+        "FJ3157.obj",
+        "FJ3158.obj",
+        "FJ3159.obj",
+        "FJ3160.obj",
+        "FJ3161.obj",
+        "FJ3162.obj",
+        "FJ3163.obj",
+        "FJ3164.obj",
+        "FJ3165.obj",
+        "FJ3166.obj",
+        "FJ3167.obj",
+        "FJ3168.obj",
+        "FJ3169.obj",
+        "FJ3170.obj",
+        "FJ3171.obj",
+        "FJ3172.obj",
+        "FJ3173.obj",
+        "FJ3174.obj",
+        "FJ3175.obj",
+        "FJ3176.obj",
+        "FJ3177.obj",
+        "FJ3178.obj",
+        "FJ3199.obj",
+        "FJ3200.obj",
+        "FJ3201.obj",
+        "FJ3202.obj",
+        "FJ3203.obj",
+        "FJ3204.obj",
+        "FJ3205.obj",
+        "FJ3206.obj",
+        "FJ3207.obj",
+        "FJ3208.obj",
+        "FJ3209.obj",
+        "FJ3210.obj",
+        "FJ3211.obj",
+        "FJ3212.obj",
+        "FJ3213.obj",
+        "FJ3214.obj",
+        "FJ3215.obj",
+        "FJ3216.obj",
+        "FJ3217.obj",
+        "FJ3218.obj",
+        "FJ3219.obj",
+        "FJ3220.obj",
+        "FJ3221.obj",
+        "FJ3222.obj",
+        "FJ3223.obj",
+        "FJ3224.obj",
+        "FJ3225.obj",
+        "FJ3226.obj",
+        "FJ3227.obj",
+        "FJ3228.obj",
+        "FJ3229.obj",
+        "FJ3230.obj",
+        "FJ3231.obj",
+        "FJ3232.obj",
+        "FJ3233.obj",
+        "FJ3234.obj",
+        "FJ3235.obj",
+        "FJ3236.obj",
+        "FJ3237.obj",
+        "FJ3239.obj",
+        "FJ3242.obj",
+        "FJ3245.obj",
+        "FJ3248.obj",
+        "FJ3251.obj",
+        "FJ3254.obj",
+        "FJ3255.obj",
+        "FJ3263.obj",
+        "FJ3265.obj",
+        "FJ3269.obj",
+        "FJ3272.obj",
+        "FJ3273.obj",
+        "FJ3274.obj",
+        "FJ3279.obj",
+        "FJ3281.obj",
+        "FJ3287.obj",
+        "FJ3288.obj",
+        "FJ3289.obj",
+        "FJ3290.obj",
+        "FJ3309.obj",
+        "FJ3330.obj",
+        "FJ3331.obj",
+        "FJ3332.obj",
+        "FJ3333.obj",
+        "FJ3334.obj",
+        "FJ3335.obj",
+        "FJ3336.obj",
+        "FJ3337.obj",
+        "FJ3338.obj",
+        "FJ3339.obj",
+        "FJ3340.obj",
+        "FJ3341.obj",
+        "FJ3342.obj",
+        "FJ3343.obj",
+        "FJ3344.obj",
+        "FJ3345.obj",
+        "FJ3346.obj",
+        "FJ3347.obj",
+        "FJ3348.obj",
+        "FJ3362.obj",
+        "FJ3369.obj",
+        "FJ3371.obj",
+        "FJ3375.obj",
+        "FJ3378.obj",
+        "FJ3379.obj",
+        "FJ3380.obj",
+        "FJ3384.obj",
+        "FJ3386.obj",
+        "FJ3392.obj",
+        "FJ3393.obj",
+        "FJ3394.obj",
+        "FJ3395.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA7483",
+      "bpId": "BP9341",
+      "ta2Id": null,
+      "nameEn": "axial skeletal system",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "axial skeletal system"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": "FMA23876",
+      "childrenIds": [
+        "FMA71221"
+      ],
+      "elementFiles": [
+        "FJ3152.obj",
+        "FJ3153.obj",
+        "FJ3154.obj",
+        "FJ3155.obj",
+        "FJ3156.obj",
+        "FJ3157.obj",
+        "FJ3158.obj",
+        "FJ3159.obj",
+        "FJ3160.obj",
+        "FJ3161.obj",
+        "FJ3162.obj",
+        "FJ3163.obj",
+        "FJ3164.obj",
+        "FJ3165.obj",
+        "FJ3166.obj",
+        "FJ3167.obj",
+        "FJ3168.obj",
+        "FJ3169.obj",
+        "FJ3170.obj",
+        "FJ3171.obj",
+        "FJ3172.obj",
+        "FJ3173.obj",
+        "FJ3174.obj",
+        "FJ3175.obj",
+        "FJ3176.obj",
+        "FJ3177.obj",
+        "FJ3178.obj",
+        "FJ3202.obj",
+        "FJ3203.obj",
+        "FJ3204.obj",
+        "FJ3205.obj",
+        "FJ3206.obj",
+        "FJ3207.obj",
+        "FJ3208.obj",
+        "FJ3209.obj",
+        "FJ3210.obj",
+        "FJ3211.obj",
+        "FJ3212.obj",
+        "FJ3213.obj",
+        "FJ3214.obj",
+        "FJ3215.obj",
+        "FJ3216.obj",
+        "FJ3217.obj",
+        "FJ3218.obj",
+        "FJ3219.obj",
+        "FJ3220.obj",
+        "FJ3221.obj",
+        "FJ3222.obj",
+        "FJ3223.obj",
+        "FJ3224.obj",
+        "FJ3225.obj",
+        "FJ3226.obj",
+        "FJ3227.obj",
+        "FJ3228.obj",
+        "FJ3229.obj",
+        "FJ3230.obj",
+        "FJ3231.obj",
+        "FJ3232.obj",
+        "FJ3233.obj",
+        "FJ3234.obj",
+        "FJ3235.obj",
+        "FJ3236.obj",
+        "FJ3237.obj",
+        "FJ3239.obj",
+        "FJ3242.obj",
+        "FJ3245.obj",
+        "FJ3248.obj",
+        "FJ3251.obj",
+        "FJ3254.obj",
+        "FJ3255.obj",
+        "FJ3279.obj",
+        "FJ3288.obj",
+        "FJ3290.obj",
+        "FJ3330.obj",
+        "FJ3331.obj",
+        "FJ3332.obj",
+        "FJ3333.obj",
+        "FJ3334.obj",
+        "FJ3335.obj",
+        "FJ3336.obj",
+        "FJ3337.obj",
+        "FJ3338.obj",
+        "FJ3339.obj",
+        "FJ3340.obj",
+        "FJ3341.obj",
+        "FJ3342.obj",
+        "FJ3343.obj",
+        "FJ3344.obj",
+        "FJ3345.obj",
+        "FJ3346.obj",
+        "FJ3347.obj",
+        "FJ3348.obj",
+        "FJ3362.obj",
+        "FJ3384.obj",
+        "FJ3393.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3152.obj",
+        "FJ3153.obj",
+        "FJ3178.obj",
+        "FJ3225.obj",
+        "FJ3226.obj",
+        "FJ3227.obj",
+        "FJ3228.obj",
+        "FJ3229.obj",
+        "FJ3230.obj",
+        "FJ3231.obj",
+        "FJ3232.obj",
+        "FJ3233.obj",
+        "FJ3234.obj",
+        "FJ3235.obj",
+        "FJ3236.obj",
+        "FJ3237.obj",
+        "FJ3239.obj",
+        "FJ3242.obj",
+        "FJ3245.obj",
+        "FJ3248.obj",
+        "FJ3251.obj",
+        "FJ3254.obj",
+        "FJ3255.obj",
+        "FJ3279.obj",
+        "FJ3288.obj",
+        "FJ3290.obj",
+        "FJ3330.obj",
+        "FJ3331.obj",
+        "FJ3332.obj",
+        "FJ3333.obj",
+        "FJ3334.obj",
+        "FJ3335.obj",
+        "FJ3336.obj",
+        "FJ3337.obj",
+        "FJ3338.obj",
+        "FJ3339.obj",
+        "FJ3340.obj",
+        "FJ3341.obj",
+        "FJ3342.obj",
+        "FJ3343.obj",
+        "FJ3344.obj",
+        "FJ3345.obj",
+        "FJ3346.obj",
+        "FJ3347.obj",
+        "FJ3348.obj",
+        "FJ3362.obj",
+        "FJ3384.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA46565",
+      "bpId": "BP9486",
+      "ta2Id": null,
+      "nameEn": "skull",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "skull"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": "FMA23876",
+      "childrenIds": [
+        "FMA53672",
+        "FMA53673"
+      ],
+      "elementFiles": [
+        "FJ1282.obj",
+        "FJ1285.obj",
+        "FJ1286.obj",
+        "FJ1289.obj",
+        "FJ1297.obj",
+        "FJ1299.obj",
+        "FJ1305.obj",
+        "FJ1317.obj",
+        "FJ1320.obj",
+        "FJ1331.obj",
+        "FJ1336.obj",
+        "FJ1337.obj",
+        "FJ1340.obj",
+        "FJ1348.obj",
+        "FJ1350.obj",
+        "FJ1356.obj",
+        "FJ1368.obj",
+        "FJ1371.obj",
+        "FJ1382.obj",
+        "FJ2772.obj",
+        "FJ3199.obj",
+        "FJ3200.obj",
+        "FJ3201.obj",
+        "FJ3263.obj",
+        "FJ3265.obj",
+        "FJ3269.obj",
+        "FJ3272.obj",
+        "FJ3273.obj",
+        "FJ3274.obj",
+        "FJ3281.obj",
+        "FJ3287.obj",
+        "FJ3289.obj",
+        "FJ3309.obj",
+        "FJ3369.obj",
+        "FJ3371.obj",
+        "FJ3375.obj",
+        "FJ3378.obj",
+        "FJ3379.obj",
+        "FJ3380.obj",
+        "FJ3386.obj",
+        "FJ3392.obj",
+        "FJ3394.obj",
+        "FJ3395.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA71221",
+      "bpId": "BP9345",
+      "ta2Id": "353",
+      "nameEn": "axial skeleton",
+      "nameLatin": "Skeleton axiale",
+      "nameVi": null,
+      "aliases": [
+        "axial skeleton",
+        "skeleton axiale"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 3,
+      "parentId": "FMA7483",
+      "childrenIds": [
+        "FMA13478"
+      ],
+      "elementFiles": [
+        "FJ3154.obj",
+        "FJ3155.obj",
+        "FJ3156.obj",
+        "FJ3157.obj",
+        "FJ3158.obj",
+        "FJ3159.obj",
+        "FJ3160.obj",
+        "FJ3161.obj",
+        "FJ3162.obj",
+        "FJ3163.obj",
+        "FJ3164.obj",
+        "FJ3165.obj",
+        "FJ3166.obj",
+        "FJ3167.obj",
+        "FJ3168.obj",
+        "FJ3169.obj",
+        "FJ3170.obj",
+        "FJ3171.obj",
+        "FJ3172.obj",
+        "FJ3173.obj",
+        "FJ3174.obj",
+        "FJ3175.obj",
+        "FJ3176.obj",
+        "FJ3177.obj",
+        "FJ3202.obj",
+        "FJ3203.obj",
+        "FJ3204.obj",
+        "FJ3205.obj",
+        "FJ3206.obj",
+        "FJ3207.obj",
+        "FJ3208.obj",
+        "FJ3209.obj",
+        "FJ3210.obj",
+        "FJ3211.obj",
+        "FJ3212.obj",
+        "FJ3213.obj",
+        "FJ3214.obj",
+        "FJ3215.obj",
+        "FJ3216.obj",
+        "FJ3217.obj",
+        "FJ3218.obj",
+        "FJ3219.obj",
+        "FJ3220.obj",
+        "FJ3221.obj",
+        "FJ3222.obj",
+        "FJ3223.obj",
+        "FJ3224.obj",
+        "FJ3393.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA53672",
+      "bpId": "BP9537",
+      "ta2Id": "354",
+      "nameEn": "neurocranium",
+      "nameLatin": "Neurocranium",
+      "nameVi": null,
+      "aliases": [
+        "neurocranium"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 3,
+      "parentId": "FMA46565",
+      "childrenIds": [
+        "FMA52734",
+        "FMA52735",
+        "FMA52789"
+      ],
+      "elementFiles": [
+        "FJ3199.obj",
+        "FJ3200.obj",
+        "FJ3274.obj",
+        "FJ3281.obj",
+        "FJ3309.obj",
+        "FJ3380.obj",
+        "FJ3386.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3199.obj",
+        "FJ3281.obj",
+        "FJ3380.obj",
+        "FJ3386.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA53673",
+      "bpId": "BP9485",
+      "ta2Id": "355",
+      "nameEn": "viscerocranium",
+      "nameLatin": "Viscerocranium",
+      "nameVi": null,
+      "aliases": [
+        "viscerocranium"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 3,
+      "parentId": "FMA46565",
+      "childrenIds": [
+        "FMA9710",
+        "FMA52736",
+        "FMA52738",
+        "FMA52739",
+        "FMA52740",
+        "FMA52748",
+        "FMA52749",
+        "FMA52892",
+        "FMA52893",
+        "FMA53082",
+        "FMA53083",
+        "FMA53645",
+        "FMA53646",
+        "FMA53647",
+        "FMA53648",
+        "FMA53649",
+        "FMA53650",
+        "FMA53655",
+        "FMA53656",
+        "FMA54737",
+        "FMA54738",
+        "FMA59654",
+        "FMA61670"
+      ],
+      "elementFiles": [
+        "FJ1282.obj",
+        "FJ1285.obj",
+        "FJ1286.obj",
+        "FJ1289.obj",
+        "FJ1297.obj",
+        "FJ1299.obj",
+        "FJ1305.obj",
+        "FJ1317.obj",
+        "FJ1320.obj",
+        "FJ1331.obj",
+        "FJ1336.obj",
+        "FJ1337.obj",
+        "FJ1340.obj",
+        "FJ1348.obj",
+        "FJ1350.obj",
+        "FJ1356.obj",
+        "FJ1368.obj",
+        "FJ1371.obj",
+        "FJ1382.obj",
+        "FJ2772.obj",
+        "FJ3199.obj",
+        "FJ3201.obj",
+        "FJ3263.obj",
+        "FJ3265.obj",
+        "FJ3269.obj",
+        "FJ3272.obj",
+        "FJ3273.obj",
+        "FJ3281.obj",
+        "FJ3287.obj",
+        "FJ3289.obj",
+        "FJ3369.obj",
+        "FJ3371.obj",
+        "FJ3375.obj",
+        "FJ3378.obj",
+        "FJ3379.obj",
+        "FJ3386.obj",
+        "FJ3392.obj",
+        "FJ3394.obj",
+        "FJ3395.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13478",
+      "bpId": "BP9340",
+      "ta2Id": "1001",
+      "nameEn": "vertebral column",
+      "nameLatin": "Columna vertebralis",
+      "nameVi": null,
+      "aliases": [
+        "columna vertebralis",
+        "vertebral column"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA71221",
+      "childrenIds": [
+        "FMA9140",
+        "FMA16202",
+        "FMA16203",
+        "FMA24138",
+        "FMA25511",
+        "FMA72063",
+        "FMA72064",
+        "FMA72065"
+      ],
+      "elementFiles": [
+        "FJ3154.obj",
+        "FJ3155.obj",
+        "FJ3156.obj",
+        "FJ3157.obj",
+        "FJ3158.obj",
+        "FJ3159.obj",
+        "FJ3160.obj",
+        "FJ3161.obj",
+        "FJ3162.obj",
+        "FJ3163.obj",
+        "FJ3164.obj",
+        "FJ3165.obj",
+        "FJ3166.obj",
+        "FJ3167.obj",
+        "FJ3168.obj",
+        "FJ3169.obj",
+        "FJ3170.obj",
+        "FJ3171.obj",
+        "FJ3172.obj",
+        "FJ3173.obj",
+        "FJ3174.obj",
+        "FJ3175.obj",
+        "FJ3176.obj",
+        "FJ3177.obj",
+        "FJ3202.obj",
+        "FJ3203.obj",
+        "FJ3204.obj",
+        "FJ3205.obj",
+        "FJ3206.obj",
+        "FJ3207.obj",
+        "FJ3208.obj",
+        "FJ3209.obj",
+        "FJ3210.obj",
+        "FJ3211.obj",
+        "FJ3212.obj",
+        "FJ3213.obj",
+        "FJ3214.obj",
+        "FJ3215.obj",
+        "FJ3216.obj",
+        "FJ3217.obj",
+        "FJ3218.obj",
+        "FJ3219.obj",
+        "FJ3220.obj",
+        "FJ3221.obj",
+        "FJ3222.obj",
+        "FJ3223.obj",
+        "FJ3224.obj",
+        "FJ3393.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA52734",
+      "bpId": "BP9668",
+      "ta2Id": "520",
+      "nameEn": "frontal bone",
+      "nameLatin": "Os frontale",
+      "nameVi": null,
+      "aliases": [
+        "frontal bone",
+        "os frontale"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53672",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3200.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3200.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA52735",
+      "bpId": "BP10180",
+      "ta2Id": "552",
+      "nameEn": "occipital bone",
+      "nameLatin": "Os occipitale",
+      "nameVi": null,
+      "aliases": [
+        "occipital bone",
+        "os occipitale"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53672",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3309.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3309.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA52789",
+      "bpId": "BP10199",
+      "ta2Id": null,
+      "nameEn": "left parietal bone",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left parietal bone"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53672",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3274.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3274.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA9710",
+      "bpId": "BP9960",
+      "ta2Id": "751",
+      "nameEn": "vomer",
+      "nameLatin": "Vomer",
+      "nameVi": null,
+      "aliases": [
+        "vomer"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3395.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3395.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA52736",
+      "bpId": "BP9806",
+      "ta2Id": "584",
+      "nameEn": "sphenoid bone",
+      "nameLatin": "Os sphenoideum",
+      "nameVi": null,
+      "aliases": [
+        "os sphenoideum",
+        "sphenoid bone"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3394.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3394.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA52738",
+      "bpId": "BP10032",
+      "ta2Id": null,
+      "nameEn": "right temporal bone",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right temporal bone"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3386.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3386.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA52739",
+      "bpId": "BP9536",
+      "ta2Id": null,
+      "nameEn": "left temporal bone",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left temporal bone"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3281.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3281.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA52740",
+      "bpId": "BP10084",
+      "ta2Id": null,
+      "nameEn": "ethmoid",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "ethmoid"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3199.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3199.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA52748",
+      "bpId": "BP9617",
+      "ta2Id": "835",
+      "nameEn": "mandible",
+      "nameLatin": "Mandibula",
+      "nameVi": null,
+      "aliases": [
+        "mandible",
+        "mandibula"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3289.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3289.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA52749",
+      "bpId": "BP10003",
+      "ta2Id": "876",
+      "nameEn": "hyoid bone",
+      "nameLatin": "Os hyoideum",
+      "nameVi": null,
+      "aliases": [
+        "hyoid bone",
+        "os hyoideum"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2772.obj",
+        "FJ3201.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2772.obj",
+        "FJ3201.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA52892",
+      "bpId": "BP9965",
+      "ta2Id": null,
+      "nameEn": "right zygomatic bone",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right zygomatic bone"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3392.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3392.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA52893",
+      "bpId": "BP9801",
+      "ta2Id": null,
+      "nameEn": "left zygomatic bone",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left zygomatic bone"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3287.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3287.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA53082",
+      "bpId": "BP7091",
+      "ta2Id": null,
+      "nameEn": "right orbit",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right orbit"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [
+        "FMA54667"
+      ],
+      "elementFiles": [
+        "FJ1336.obj",
+        "FJ1337.obj",
+        "FJ1340.obj",
+        "FJ1348.obj",
+        "FJ1350.obj",
+        "FJ1356.obj",
+        "FJ1368.obj",
+        "FJ1371.obj",
+        "FJ1382.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA53083",
+      "bpId": "BP7106",
+      "ta2Id": null,
+      "nameEn": "left orbit",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left orbit"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [
+        "FMA54668"
+      ],
+      "elementFiles": [
+        "FJ1282.obj",
+        "FJ1285.obj",
+        "FJ1286.obj",
+        "FJ1289.obj",
+        "FJ1297.obj",
+        "FJ1299.obj",
+        "FJ1305.obj",
+        "FJ1317.obj",
+        "FJ1320.obj",
+        "FJ1331.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA53645",
+      "bpId": "BP9936",
+      "ta2Id": null,
+      "nameEn": "right lacrimal bone",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right lacrimal bone"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3371.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3371.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA53646",
+      "bpId": "BP9614",
+      "ta2Id": null,
+      "nameEn": "left lacrimal bone",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left lacrimal bone"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3265.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3265.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA53647",
+      "bpId": "BP10124",
+      "ta2Id": null,
+      "nameEn": "right nasal bone",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right nasal bone"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3378.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3378.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA53648",
+      "bpId": "BP9837",
+      "ta2Id": null,
+      "nameEn": "left nasal bone",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left nasal bone"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3272.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3272.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA53649",
+      "bpId": "BP9705",
+      "ta2Id": null,
+      "nameEn": "right maxilla",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right maxilla"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3375.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3375.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA53650",
+      "bpId": "BP10118",
+      "ta2Id": null,
+      "nameEn": "left maxilla",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left maxilla"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3269.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3269.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA53655",
+      "bpId": "BP9748",
+      "ta2Id": null,
+      "nameEn": "right palatine bone",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right palatine bone"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3379.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3379.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA53656",
+      "bpId": "BP9484",
+      "ta2Id": null,
+      "nameEn": "left palatine bone",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left palatine bone"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3273.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3273.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA54737",
+      "bpId": "BP9752",
+      "ta2Id": null,
+      "nameEn": "right inferior nasal concha",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right inferior nasal concha"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3369.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3369.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA54738",
+      "bpId": "BP10109",
+      "ta2Id": null,
+      "nameEn": "left inferior nasal concha",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left inferior nasal concha"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3263.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3263.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA59654",
+      "bpId": "BP9759",
+      "ta2Id": null,
+      "nameEn": "osseous skeleton of nose",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "osseous skeleton of nose"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [
+        "FMA59655",
+        "FMA59656"
+      ],
+      "elementFiles": [
+        "FJ3263.obj",
+        "FJ3272.obj",
+        "FJ3369.obj",
+        "FJ3378.obj",
+        "FJ3395.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA61670",
+      "bpId": "BP9621",
+      "ta2Id": null,
+      "nameEn": "skeleton of mouth",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "skeleton of mouth"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA53673",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3289.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3289.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA9140",
+      "bpId": "BP9339",
+      "ta2Id": null,
+      "nameEn": "thoracic vertebral column",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "thoracic vertebral column"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA13478",
+      "childrenIds": [
+        "FMA26089",
+        "FMA26094",
+        "FMA26095",
+        "FMA26096",
+        "FMA26097",
+        "FMA26098",
+        "FMA26099",
+        "FMA26100",
+        "FMA26101",
+        "FMA26102",
+        "FMA26103"
+      ],
+      "elementFiles": [
+        "FJ3154.obj",
+        "FJ3155.obj",
+        "FJ3156.obj",
+        "FJ3158.obj",
+        "FJ3160.obj",
+        "FJ3163.obj",
+        "FJ3166.obj",
+        "FJ3169.obj",
+        "FJ3171.obj",
+        "FJ3173.obj",
+        "FJ3174.obj",
+        "FJ3175.obj",
+        "FJ3203.obj",
+        "FJ3204.obj",
+        "FJ3205.obj",
+        "FJ3206.obj",
+        "FJ3207.obj",
+        "FJ3208.obj",
+        "FJ3209.obj",
+        "FJ3210.obj",
+        "FJ3222.obj",
+        "FJ3223.obj",
+        "FJ3224.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3154.obj",
+        "FJ3155.obj",
+        "FJ3156.obj",
+        "FJ3158.obj",
+        "FJ3160.obj",
+        "FJ3163.obj",
+        "FJ3166.obj",
+        "FJ3169.obj",
+        "FJ3171.obj",
+        "FJ3173.obj",
+        "FJ3174.obj",
+        "FJ3175.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA16202",
+      "bpId": "BP10178",
+      "ta2Id": "1071",
+      "nameEn": "sacrum",
+      "nameLatin": "Os sacrum",
+      "nameVi": null,
+      "aliases": [
+        "os sacrum",
+        "sacrum"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA13478",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3393.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3393.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA16203",
+      "bpId": "BP9569",
+      "ta2Id": null,
+      "nameEn": "lumbar vertebral column",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "lumbar vertebral column"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA13478",
+      "childrenIds": [
+        "FMA26105",
+        "FMA26106",
+        "FMA26107",
+        "FMA26108",
+        "FMA26109"
+      ],
+      "elementFiles": [
+        "FJ3157.obj",
+        "FJ3159.obj",
+        "FJ3162.obj",
+        "FJ3165.obj",
+        "FJ3168.obj",
+        "FJ3212.obj",
+        "FJ3214.obj",
+        "FJ3215.obj",
+        "FJ3216.obj",
+        "FJ3217.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3157.obj",
+        "FJ3159.obj",
+        "FJ3162.obj",
+        "FJ3165.obj",
+        "FJ3168.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA24138",
+      "bpId": "BP9370",
+      "ta2Id": null,
+      "nameEn": "cervical vertebral column",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "cervical vertebral column"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA13478",
+      "childrenIds": [
+        "FMA25571",
+        "FMA26078",
+        "FMA26083",
+        "FMA26084",
+        "FMA26085",
+        "FMA26086"
+      ],
+      "elementFiles": [
+        "FJ3161.obj",
+        "FJ3164.obj",
+        "FJ3167.obj",
+        "FJ3170.obj",
+        "FJ3172.obj",
+        "FJ3176.obj",
+        "FJ3177.obj",
+        "FJ3202.obj",
+        "FJ3213.obj",
+        "FJ3218.obj",
+        "FJ3219.obj",
+        "FJ3220.obj",
+        "FJ3221.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3161.obj",
+        "FJ3164.obj",
+        "FJ3167.obj",
+        "FJ3170.obj",
+        "FJ3172.obj",
+        "FJ3176.obj",
+        "FJ3177.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA25511",
+      "bpId": "BP9766",
+      "ta2Id": "1683",
+      "nameEn": "intervertebral symphysis",
+      "nameLatin": "Symphysis intervertebralis",
+      "nameVi": null,
+      "aliases": [
+        "intervertebral symphysis",
+        "symphysis intervertebralis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA13478",
+      "childrenIds": [
+        "FMA10446"
+      ],
+      "elementFiles": [
+        "FJ3211.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72063",
+      "bpId": "BP9372",
+      "ta2Id": null,
+      "nameEn": "set of cervical vertebrae",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "set of cervical vertebrae"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA13478",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3161.obj",
+        "FJ3164.obj",
+        "FJ3167.obj",
+        "FJ3170.obj",
+        "FJ3172.obj",
+        "FJ3176.obj",
+        "FJ3177.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3161.obj",
+        "FJ3164.obj",
+        "FJ3167.obj",
+        "FJ3170.obj",
+        "FJ3172.obj",
+        "FJ3176.obj",
+        "FJ3177.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72064",
+      "bpId": "BP9562",
+      "ta2Id": null,
+      "nameEn": "set of thoracic vertebrae",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "set of thoracic vertebrae"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA13478",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3154.obj",
+        "FJ3155.obj",
+        "FJ3156.obj",
+        "FJ3158.obj",
+        "FJ3160.obj",
+        "FJ3163.obj",
+        "FJ3166.obj",
+        "FJ3169.obj",
+        "FJ3171.obj",
+        "FJ3173.obj",
+        "FJ3174.obj",
+        "FJ3175.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3154.obj",
+        "FJ3155.obj",
+        "FJ3156.obj",
+        "FJ3158.obj",
+        "FJ3160.obj",
+        "FJ3163.obj",
+        "FJ3166.obj",
+        "FJ3169.obj",
+        "FJ3171.obj",
+        "FJ3173.obj",
+        "FJ3174.obj",
+        "FJ3175.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72065",
+      "bpId": "BP9633",
+      "ta2Id": null,
+      "nameEn": "set of lumbar vertebrae",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "set of lumbar vertebrae"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA13478",
+      "childrenIds": [
+        "FMA13072",
+        "FMA13073",
+        "FMA13074",
+        "FMA13075",
+        "FMA13076"
+      ],
+      "elementFiles": [
+        "FJ3157.obj",
+        "FJ3159.obj",
+        "FJ3162.obj",
+        "FJ3165.obj",
+        "FJ3168.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA54667",
+      "bpId": "BP7092",
+      "ta2Id": null,
+      "nameEn": "right orbital compartment",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right orbital compartment"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA53082",
+      "childrenIds": [
+        "FMA260124"
+      ],
+      "elementFiles": [
+        "FJ1336.obj",
+        "FJ1337.obj",
+        "FJ1340.obj",
+        "FJ1348.obj",
+        "FJ1350.obj",
+        "FJ1356.obj",
+        "FJ1368.obj",
+        "FJ1371.obj",
+        "FJ1382.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA54668",
+      "bpId": "BP7107",
+      "ta2Id": null,
+      "nameEn": "left orbital compartment",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left orbital compartment"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA53083",
+      "childrenIds": [
+        "FMA260127"
+      ],
+      "elementFiles": [
+        "FJ1282.obj",
+        "FJ1285.obj",
+        "FJ1286.obj",
+        "FJ1289.obj",
+        "FJ1297.obj",
+        "FJ1299.obj",
+        "FJ1305.obj",
+        "FJ1317.obj",
+        "FJ1320.obj",
+        "FJ1331.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA59655",
+      "bpId": "BP9838",
+      "ta2Id": null,
+      "nameEn": "osseous skeleton of external nose",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "osseous skeleton of external nose"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA59654",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3272.obj",
+        "FJ3378.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3272.obj",
+        "FJ3378.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA59656",
+      "bpId": "BP9758",
+      "ta2Id": null,
+      "nameEn": "osseous skeleton of internal nose",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "osseous skeleton of internal nose"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA59654",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3263.obj",
+        "FJ3369.obj",
+        "FJ3395.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3263.obj",
+        "FJ3369.obj",
+        "FJ3395.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26089",
+      "bpId": "BP10176",
+      "ta2Id": null,
+      "nameEn": "first thoracic intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "first thoracic intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA9140",
+      "childrenIds": [
+        "FMA10458"
+      ],
+      "elementFiles": [
+        "FJ3222.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26094",
+      "bpId": "BP9816",
+      "ta2Id": null,
+      "nameEn": "second thoracic intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "second thoracic intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA9140",
+      "childrenIds": [
+        "FMA13495"
+      ],
+      "elementFiles": [
+        "FJ3223.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26095",
+      "bpId": "BP10095",
+      "ta2Id": null,
+      "nameEn": "third thoracic intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "third thoracic intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA9140",
+      "childrenIds": [
+        "FMA13500"
+      ],
+      "elementFiles": [
+        "FJ3224.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26096",
+      "bpId": "BP10224",
+      "ta2Id": null,
+      "nameEn": "fourth thoracic intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "fourth thoracic intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA9140",
+      "childrenIds": [
+        "FMA13501"
+      ],
+      "elementFiles": [
+        "FJ3203.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26097",
+      "bpId": "BP9871",
+      "ta2Id": null,
+      "nameEn": "fifth thoracic intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "fifth thoracic intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA9140",
+      "childrenIds": [
+        "FMA13502"
+      ],
+      "elementFiles": [
+        "FJ3204.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26098",
+      "bpId": "BP9890",
+      "ta2Id": null,
+      "nameEn": "sixth thoracic intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "sixth thoracic intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA9140",
+      "childrenIds": [
+        "FMA13503"
+      ],
+      "elementFiles": [
+        "FJ3205.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26099",
+      "bpId": "BP9770",
+      "ta2Id": null,
+      "nameEn": "seventh thoracic intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "seventh thoracic intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA9140",
+      "childrenIds": [
+        "FMA13504"
+      ],
+      "elementFiles": [
+        "FJ3206.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26100",
+      "bpId": "BP9995",
+      "ta2Id": null,
+      "nameEn": "eighth thoracic intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "eighth thoracic intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA9140",
+      "childrenIds": [
+        "FMA13505"
+      ],
+      "elementFiles": [
+        "FJ3207.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26101",
+      "bpId": "BP9917",
+      "ta2Id": null,
+      "nameEn": "ninth thoracic intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "ninth thoracic intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA9140",
+      "childrenIds": [
+        "FMA13506"
+      ],
+      "elementFiles": [
+        "FJ3208.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26102",
+      "bpId": "BP10129",
+      "ta2Id": null,
+      "nameEn": "tenth thoracic intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "tenth thoracic intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA9140",
+      "childrenIds": [
+        "FMA13507"
+      ],
+      "elementFiles": [
+        "FJ3209.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26103",
+      "bpId": "BP9338",
+      "ta2Id": null,
+      "nameEn": "eleventh thoracic intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "eleventh thoracic intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA9140",
+      "childrenIds": [
+        "FMA13508"
+      ],
+      "elementFiles": [
+        "FJ3210.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26105",
+      "bpId": "BP10039",
+      "ta2Id": null,
+      "nameEn": "first lumbar intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "first lumbar intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA16203",
+      "childrenIds": [
+        "FMA16033"
+      ],
+      "elementFiles": [
+        "FJ3212.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26106",
+      "bpId": "BP9908",
+      "ta2Id": null,
+      "nameEn": "second lumbar intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "second lumbar intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA16203",
+      "childrenIds": [
+        "FMA16034"
+      ],
+      "elementFiles": [
+        "FJ3214.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26107",
+      "bpId": "BP9568",
+      "ta2Id": null,
+      "nameEn": "third lumbar intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "third lumbar intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA16203",
+      "childrenIds": [
+        "FMA16035"
+      ],
+      "elementFiles": [
+        "FJ3215.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26108",
+      "bpId": "BP9689",
+      "ta2Id": null,
+      "nameEn": "fourth lumbar intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "fourth lumbar intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA16203",
+      "childrenIds": [
+        "FMA16036"
+      ],
+      "elementFiles": [
+        "FJ3216.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26109",
+      "bpId": "BP9969",
+      "ta2Id": null,
+      "nameEn": "fifth lumbar intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "fifth lumbar intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA16203",
+      "childrenIds": [
+        "FMA16037"
+      ],
+      "elementFiles": [
+        "FJ3217.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA25571",
+      "bpId": "BP10172",
+      "ta2Id": null,
+      "nameEn": "intervertebral symphysis of axis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral symphysis of axis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA24138",
+      "childrenIds": [
+        "FMA25058"
+      ],
+      "elementFiles": [
+        "FJ3202.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26078",
+      "bpId": "BP10194",
+      "ta2Id": null,
+      "nameEn": "third cervical intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "third cervical intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA24138",
+      "childrenIds": [
+        "FMA13896"
+      ],
+      "elementFiles": [
+        "FJ3213.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26083",
+      "bpId": "BP9924",
+      "ta2Id": null,
+      "nameEn": "fourth cervical intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "fourth cervical intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA24138",
+      "childrenIds": [
+        "FMA13897"
+      ],
+      "elementFiles": [
+        "FJ3218.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26084",
+      "bpId": "BP9492",
+      "ta2Id": null,
+      "nameEn": "fifth cervical intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "fifth cervical intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA24138",
+      "childrenIds": [
+        "FMA13898"
+      ],
+      "elementFiles": [
+        "FJ3219.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26085",
+      "bpId": "BP10188",
+      "ta2Id": null,
+      "nameEn": "sixth cervical intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "sixth cervical intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA24138",
+      "childrenIds": [
+        "FMA13899"
+      ],
+      "elementFiles": [
+        "FJ3220.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA26086",
+      "bpId": "BP9683",
+      "ta2Id": null,
+      "nameEn": "seventh cervical intervertebral symphysis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "seventh cervical intervertebral symphysis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA24138",
+      "childrenIds": [
+        "FMA13900"
+      ],
+      "elementFiles": [
+        "FJ3221.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA10446",
+      "bpId": "BP9765",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA25511",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3211.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3211.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13072",
+      "bpId": "BP10066",
+      "ta2Id": null,
+      "nameEn": "first lumbar vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "first lumbar vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA72065",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3157.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3157.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13073",
+      "bpId": "BP10088",
+      "ta2Id": null,
+      "nameEn": "second lumbar vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "second lumbar vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA72065",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3159.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3159.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13074",
+      "bpId": "BP9675",
+      "ta2Id": null,
+      "nameEn": "third lumbar vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "third lumbar vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA72065",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3162.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3162.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13075",
+      "bpId": "BP9632",
+      "ta2Id": null,
+      "nameEn": "fourth lumbar vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "fourth lumbar vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA72065",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3165.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3165.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13076",
+      "bpId": "BP9697",
+      "ta2Id": null,
+      "nameEn": "fifth lumbar vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "fifth lumbar vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA72065",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3168.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3168.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA260124",
+      "bpId": "BP7093",
+      "ta2Id": null,
+      "nameEn": "right orbital content",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right orbital content"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA54667",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1336.obj",
+        "FJ1337.obj",
+        "FJ1340.obj",
+        "FJ1348.obj",
+        "FJ1350.obj",
+        "FJ1356.obj",
+        "FJ1368.obj",
+        "FJ1371.obj",
+        "FJ1382.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1336.obj",
+        "FJ1337.obj",
+        "FJ1340.obj",
+        "FJ1348.obj",
+        "FJ1350.obj",
+        "FJ1356.obj",
+        "FJ1368.obj",
+        "FJ1371.obj",
+        "FJ1382.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA260127",
+      "bpId": "BP7108",
+      "ta2Id": null,
+      "nameEn": "left orbital content",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left orbital content"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA54668",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1282.obj",
+        "FJ1285.obj",
+        "FJ1286.obj",
+        "FJ1289.obj",
+        "FJ1297.obj",
+        "FJ1299.obj",
+        "FJ1305.obj",
+        "FJ1317.obj",
+        "FJ1320.obj",
+        "FJ1331.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1282.obj",
+        "FJ1285.obj",
+        "FJ1286.obj",
+        "FJ1289.obj",
+        "FJ1297.obj",
+        "FJ1299.obj",
+        "FJ1305.obj",
+        "FJ1317.obj",
+        "FJ1320.obj",
+        "FJ1331.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA10458",
+      "bpId": "BP10175",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of first thoracic vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of first thoracic vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26089",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3222.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3222.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13495",
+      "bpId": "BP9815",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of second thoracic vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of second thoracic vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26094",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3223.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3223.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13500",
+      "bpId": "BP10094",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of third thoracic vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of third thoracic vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26095",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3224.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3224.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13501",
+      "bpId": "BP10223",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of fourth thoracic vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of fourth thoracic vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26096",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3203.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3203.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13502",
+      "bpId": "BP9870",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of fifth thoracic vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of fifth thoracic vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26097",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3204.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3204.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13503",
+      "bpId": "BP9889",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of sixth thoracic vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of sixth thoracic vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26098",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3205.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3205.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13504",
+      "bpId": "BP9769",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of seventh thoracic vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of seventh thoracic vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26099",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3206.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3206.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13505",
+      "bpId": "BP9994",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of eighth thoracic vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of eighth thoracic vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26100",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3207.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3207.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13506",
+      "bpId": "BP9916",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of ninth thoracic vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of ninth thoracic vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26101",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3208.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3208.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13507",
+      "bpId": "BP10128",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of tenth thoracic vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of tenth thoracic vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26102",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3209.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3209.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13508",
+      "bpId": "BP9337",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of eleventh thoracic vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of eleventh thoracic vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26103",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3210.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3210.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA16033",
+      "bpId": "BP10038",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of first lumbar vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of first lumbar vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26105",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3212.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3212.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA16034",
+      "bpId": "BP9907",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of second lumbar vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of second lumbar vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26106",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3214.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3214.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA16035",
+      "bpId": "BP9567",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of third lumbar vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of third lumbar vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26107",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3215.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3215.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA16036",
+      "bpId": "BP9688",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of fourth lumbar vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of fourth lumbar vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26108",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3216.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3216.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA16037",
+      "bpId": "BP9968",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of fifth lumbar vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of fifth lumbar vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26109",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3217.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3217.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA25058",
+      "bpId": "BP10171",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of axis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of axis"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA25571",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3202.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3202.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13896",
+      "bpId": "BP10193",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of third cervical vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of third cervical vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26078",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3213.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3213.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13897",
+      "bpId": "BP9923",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of fourth cervical vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of fourth cervical vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26083",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3218.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3218.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13898",
+      "bpId": "BP9491",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of fifth cervical vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of fifth cervical vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26084",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3219.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3219.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13899",
+      "bpId": "BP10187",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of sixth cervical vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of sixth cervical vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26085",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3220.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3220.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13900",
+      "bpId": "BP9682",
+      "ta2Id": null,
+      "nameEn": "intervertebral disk of seventh cervical vertebra",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intervertebral disk of seventh cervical vertebra"
+      ],
+      "hint": null,
+      "system": "skeletal",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA26086",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3221.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3221.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    }
+  ]
+}

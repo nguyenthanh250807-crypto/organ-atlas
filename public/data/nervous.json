@@ -1,0 +1,3113 @@
+{
+  "id": "nervous",
+  "rootId": "FMA7157",
+  "nameVi": "Hệ thần kinh",
+  "nameEn": "Nervous system",
+  "color": "#facc15",
+  "isReferenceBones": false,
+  "uniqueElementFiles": [
+    "FJ1730.obj",
+    "FJ1731.obj",
+    "FJ1732.obj",
+    "FJ1733.obj",
+    "FJ1737.obj",
+    "FJ1738.obj",
+    "FJ1739.obj",
+    "FJ1740.obj",
+    "FJ1743.obj",
+    "FJ1744.obj",
+    "FJ1745.obj",
+    "FJ1746.obj",
+    "FJ1747.obj",
+    "FJ1748.obj",
+    "FJ1749.obj",
+    "FJ1750.obj",
+    "FJ1751.obj",
+    "FJ1758.obj",
+    "FJ1759.obj",
+    "FJ1760.obj",
+    "FJ1762.obj",
+    "FJ1767.obj",
+    "FJ1769.obj",
+    "FJ1770.obj",
+    "FJ1775.obj",
+    "FJ1779.obj",
+    "FJ1780.obj",
+    "FJ1781.obj",
+    "FJ1783.obj",
+    "FJ1784.obj",
+    "FJ1785.obj",
+    "FJ1786.obj",
+    "FJ1787.obj",
+    "FJ1788.obj",
+    "FJ1789.obj",
+    "FJ1790.obj",
+    "FJ1791.obj",
+    "FJ1792.obj",
+    "FJ1795.obj",
+    "FJ1797.obj",
+    "FJ1798.obj",
+    "FJ1800.obj",
+    "FJ1801.obj",
+    "FJ1806.obj",
+    "FJ1807.obj",
+    "FJ1808.obj",
+    "FJ1810.obj",
+    "FJ1814.obj",
+    "FJ1817.obj",
+    "FJ1822.obj",
+    "FJ1826.obj",
+    "FJ1828.obj",
+    "FJ1830.obj",
+    "FJ1831.obj",
+    "FJ1833.obj",
+    "FJ1834.obj",
+    "FJ1835.obj",
+    "FJ1836.obj",
+    "FJ1841.obj",
+    "FJ1842.obj"
+  ],
+  "items": [
+    {
+      "id": "FMA7157",
+      "bpId": "BP6678",
+      "ta2Id": "5363",
+      "nameEn": "nervous system",
+      "nameLatin": "Systema nervosum",
+      "nameVi": null,
+      "aliases": [
+        "nervous system",
+        "systema nervosum"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 0,
+      "parentId": null,
+      "childrenIds": [
+        "FMA55675"
+      ],
+      "elementFiles": [
+        "FJ1730.obj",
+        "FJ1731.obj",
+        "FJ1732.obj",
+        "FJ1733.obj",
+        "FJ1737.obj",
+        "FJ1738.obj",
+        "FJ1739.obj",
+        "FJ1740.obj",
+        "FJ1743.obj",
+        "FJ1744.obj",
+        "FJ1745.obj",
+        "FJ1746.obj",
+        "FJ1747.obj",
+        "FJ1748.obj",
+        "FJ1749.obj",
+        "FJ1750.obj",
+        "FJ1751.obj",
+        "FJ1758.obj",
+        "FJ1759.obj",
+        "FJ1760.obj",
+        "FJ1762.obj",
+        "FJ1767.obj",
+        "FJ1769.obj",
+        "FJ1770.obj",
+        "FJ1775.obj",
+        "FJ1779.obj",
+        "FJ1780.obj",
+        "FJ1781.obj",
+        "FJ1783.obj",
+        "FJ1784.obj",
+        "FJ1785.obj",
+        "FJ1786.obj",
+        "FJ1787.obj",
+        "FJ1788.obj",
+        "FJ1789.obj",
+        "FJ1790.obj",
+        "FJ1791.obj",
+        "FJ1792.obj",
+        "FJ1795.obj",
+        "FJ1797.obj",
+        "FJ1798.obj",
+        "FJ1800.obj",
+        "FJ1801.obj",
+        "FJ1806.obj",
+        "FJ1807.obj",
+        "FJ1808.obj",
+        "FJ1810.obj",
+        "FJ1814.obj",
+        "FJ1817.obj",
+        "FJ1822.obj",
+        "FJ1826.obj",
+        "FJ1828.obj",
+        "FJ1830.obj",
+        "FJ1831.obj",
+        "FJ1833.obj",
+        "FJ1834.obj",
+        "FJ1835.obj",
+        "FJ1836.obj",
+        "FJ1841.obj",
+        "FJ1842.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55675",
+      "bpId": "BP6679",
+      "ta2Id": null,
+      "nameEn": "neuraxis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "neuraxis"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 1,
+      "parentId": "FMA7157",
+      "childrenIds": [
+        "FMA7647",
+        "FMA50801",
+        "FMA242675"
+      ],
+      "elementFiles": [
+        "FJ1730.obj",
+        "FJ1731.obj",
+        "FJ1732.obj",
+        "FJ1733.obj",
+        "FJ1737.obj",
+        "FJ1738.obj",
+        "FJ1739.obj",
+        "FJ1740.obj",
+        "FJ1743.obj",
+        "FJ1744.obj",
+        "FJ1745.obj",
+        "FJ1746.obj",
+        "FJ1747.obj",
+        "FJ1748.obj",
+        "FJ1749.obj",
+        "FJ1750.obj",
+        "FJ1751.obj",
+        "FJ1758.obj",
+        "FJ1759.obj",
+        "FJ1760.obj",
+        "FJ1762.obj",
+        "FJ1767.obj",
+        "FJ1769.obj",
+        "FJ1770.obj",
+        "FJ1775.obj",
+        "FJ1779.obj",
+        "FJ1780.obj",
+        "FJ1781.obj",
+        "FJ1783.obj",
+        "FJ1784.obj",
+        "FJ1785.obj",
+        "FJ1786.obj",
+        "FJ1787.obj",
+        "FJ1788.obj",
+        "FJ1789.obj",
+        "FJ1790.obj",
+        "FJ1791.obj",
+        "FJ1792.obj",
+        "FJ1795.obj",
+        "FJ1797.obj",
+        "FJ1798.obj",
+        "FJ1800.obj",
+        "FJ1801.obj",
+        "FJ1806.obj",
+        "FJ1807.obj",
+        "FJ1808.obj",
+        "FJ1810.obj",
+        "FJ1814.obj",
+        "FJ1817.obj",
+        "FJ1822.obj",
+        "FJ1826.obj",
+        "FJ1828.obj",
+        "FJ1830.obj",
+        "FJ1831.obj",
+        "FJ1833.obj",
+        "FJ1834.obj",
+        "FJ1835.obj",
+        "FJ1836.obj",
+        "FJ1841.obj",
+        "FJ1842.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA7647",
+      "bpId": "BP6706",
+      "ta2Id": "6049",
+      "nameEn": "spinal cord",
+      "nameLatin": "Medulla spinalis",
+      "nameVi": null,
+      "aliases": [
+        "medulla spinalis",
+        "spinal cord"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": "FMA55675",
+      "childrenIds": [
+        "FMA78497"
+      ],
+      "elementFiles": [
+        "FJ1737.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA50801",
+      "bpId": "BP6687",
+      "ta2Id": "5415",
+      "nameEn": "brain",
+      "nameLatin": "Encephalon",
+      "nameVi": null,
+      "aliases": [
+        "brain",
+        "encephalon"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": "FMA55675",
+      "childrenIds": [
+        "FMA61992",
+        "FMA61993",
+        "FMA67687",
+        "FMA242787"
+      ],
+      "elementFiles": [
+        "FJ1730.obj",
+        "FJ1731.obj",
+        "FJ1732.obj",
+        "FJ1733.obj",
+        "FJ1738.obj",
+        "FJ1739.obj",
+        "FJ1740.obj",
+        "FJ1743.obj",
+        "FJ1744.obj",
+        "FJ1745.obj",
+        "FJ1746.obj",
+        "FJ1747.obj",
+        "FJ1748.obj",
+        "FJ1749.obj",
+        "FJ1750.obj",
+        "FJ1751.obj",
+        "FJ1758.obj",
+        "FJ1759.obj",
+        "FJ1760.obj",
+        "FJ1762.obj",
+        "FJ1767.obj",
+        "FJ1769.obj",
+        "FJ1770.obj",
+        "FJ1775.obj",
+        "FJ1779.obj",
+        "FJ1780.obj",
+        "FJ1781.obj",
+        "FJ1783.obj",
+        "FJ1784.obj",
+        "FJ1785.obj",
+        "FJ1786.obj",
+        "FJ1787.obj",
+        "FJ1788.obj",
+        "FJ1789.obj",
+        "FJ1790.obj",
+        "FJ1791.obj",
+        "FJ1792.obj",
+        "FJ1795.obj",
+        "FJ1797.obj",
+        "FJ1798.obj",
+        "FJ1800.obj",
+        "FJ1801.obj",
+        "FJ1806.obj",
+        "FJ1807.obj",
+        "FJ1808.obj",
+        "FJ1810.obj",
+        "FJ1814.obj",
+        "FJ1817.obj",
+        "FJ1822.obj",
+        "FJ1826.obj",
+        "FJ1828.obj",
+        "FJ1830.obj",
+        "FJ1831.obj",
+        "FJ1833.obj",
+        "FJ1834.obj",
+        "FJ1835.obj",
+        "FJ1836.obj",
+        "FJ1841.obj",
+        "FJ1842.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA242675",
+      "bpId": "BP6680",
+      "ta2Id": null,
+      "nameEn": "ventricular system of neuraxis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "ventricular system of neuraxis"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": "FMA55675",
+      "childrenIds": [
+        "FMA75007"
+      ],
+      "elementFiles": [
+        "FJ1730.obj",
+        "FJ1731.obj",
+        "FJ1737.obj",
+        "FJ1738.obj",
+        "FJ1767.obj",
+        "FJ1814.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1730.obj",
+        "FJ1731.obj",
+        "FJ1738.obj",
+        "FJ1767.obj",
+        "FJ1814.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA78497",
+      "bpId": "BP6682",
+      "ta2Id": null,
+      "nameEn": "central canal of spinal cord",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "central canal of spinal cord"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 3,
+      "parentId": "FMA7647",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1737.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1737.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA61992",
+      "bpId": "BP6688",
+      "ta2Id": null,
+      "nameEn": "forebrain",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "forebrain"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 3,
+      "parentId": "FMA50801",
+      "childrenIds": [
+        "FMA62000",
+        "FMA62001"
+      ],
+      "elementFiles": [
+        "FJ1730.obj",
+        "FJ1732.obj",
+        "FJ1733.obj",
+        "FJ1739.obj",
+        "FJ1740.obj",
+        "FJ1743.obj",
+        "FJ1744.obj",
+        "FJ1745.obj",
+        "FJ1746.obj",
+        "FJ1747.obj",
+        "FJ1748.obj",
+        "FJ1749.obj",
+        "FJ1750.obj",
+        "FJ1751.obj",
+        "FJ1758.obj",
+        "FJ1759.obj",
+        "FJ1760.obj",
+        "FJ1767.obj",
+        "FJ1780.obj",
+        "FJ1783.obj",
+        "FJ1784.obj",
+        "FJ1785.obj",
+        "FJ1786.obj",
+        "FJ1787.obj",
+        "FJ1788.obj",
+        "FJ1789.obj",
+        "FJ1790.obj",
+        "FJ1791.obj",
+        "FJ1792.obj",
+        "FJ1795.obj",
+        "FJ1797.obj",
+        "FJ1798.obj",
+        "FJ1800.obj",
+        "FJ1801.obj",
+        "FJ1806.obj",
+        "FJ1807.obj",
+        "FJ1808.obj",
+        "FJ1814.obj",
+        "FJ1828.obj",
+        "FJ1833.obj",
+        "FJ1834.obj",
+        "FJ1835.obj",
+        "FJ1836.obj",
+        "FJ1841.obj",
+        "FJ1842.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA61993",
+      "bpId": "BP6705",
+      "ta2Id": "5874",
+      "nameEn": "midbrain",
+      "nameLatin": "Mesencephalon",
+      "nameVi": null,
+      "aliases": [
+        "mesencephalon",
+        "midbrain"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 3,
+      "parentId": "FMA50801",
+      "childrenIds": [
+        "FMA78467",
+        "FMA83902"
+      ],
+      "elementFiles": [
+        "FJ1738.obj",
+        "FJ1762.obj",
+        "FJ1770.obj",
+        "FJ1779.obj",
+        "FJ1810.obj",
+        "FJ1817.obj",
+        "FJ1826.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1770.obj",
+        "FJ1817.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA67687",
+      "bpId": "BP6700",
+      "ta2Id": null,
+      "nameEn": "hindbrain",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "hindbrain"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 3,
+      "parentId": "FMA50801",
+      "childrenIds": [
+        "FMA62003"
+      ],
+      "elementFiles": [
+        "FJ1769.obj",
+        "FJ1775.obj",
+        "FJ1781.obj",
+        "FJ1822.obj",
+        "FJ1830.obj",
+        "FJ1831.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1769.obj",
+        "FJ1831.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA242787",
+      "bpId": "BP6683",
+      "ta2Id": null,
+      "nameEn": "ventricular system of brain",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "ventricular system of brain"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 3,
+      "parentId": "FMA50801",
+      "childrenIds": [
+        "FMA78469"
+      ],
+      "elementFiles": [
+        "FJ1730.obj",
+        "FJ1731.obj",
+        "FJ1738.obj",
+        "FJ1767.obj",
+        "FJ1814.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1730.obj",
+        "FJ1738.obj",
+        "FJ1767.obj",
+        "FJ1814.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA75007",
+      "bpId": "BP6681",
+      "ta2Id": null,
+      "nameEn": "cavity of neuraxis",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "cavity of neuraxis"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 3,
+      "parentId": "FMA242675",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1737.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1737.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA62000",
+      "bpId": "BP10492",
+      "ta2Id": "5430",
+      "nameEn": "telencephalon",
+      "nameLatin": "Telencephalon",
+      "nameVi": null,
+      "aliases": [
+        "telencephalon"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA61992",
+      "childrenIds": [
+        "FMA61819",
+        "FMA67292"
+      ],
+      "elementFiles": [
+        "FJ1732.obj",
+        "FJ1733.obj",
+        "FJ1739.obj",
+        "FJ1740.obj",
+        "FJ1744.obj",
+        "FJ1745.obj",
+        "FJ1746.obj",
+        "FJ1747.obj",
+        "FJ1748.obj",
+        "FJ1749.obj",
+        "FJ1750.obj",
+        "FJ1751.obj",
+        "FJ1758.obj",
+        "FJ1759.obj",
+        "FJ1767.obj",
+        "FJ1783.obj",
+        "FJ1784.obj",
+        "FJ1785.obj",
+        "FJ1786.obj",
+        "FJ1787.obj",
+        "FJ1788.obj",
+        "FJ1789.obj",
+        "FJ1790.obj",
+        "FJ1791.obj",
+        "FJ1792.obj",
+        "FJ1797.obj",
+        "FJ1798.obj",
+        "FJ1800.obj",
+        "FJ1801.obj",
+        "FJ1806.obj",
+        "FJ1807.obj",
+        "FJ1814.obj",
+        "FJ1833.obj",
+        "FJ1834.obj",
+        "FJ1835.obj",
+        "FJ1836.obj",
+        "FJ1841.obj",
+        "FJ1842.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA62001",
+      "bpId": "BP6689",
+      "ta2Id": "5661",
+      "nameEn": "diencephalon",
+      "nameLatin": "Diencephalon",
+      "nameVi": null,
+      "aliases": [
+        "diencephalon"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA61992",
+      "childrenIds": [
+        "FMA62008",
+        "FMA62009",
+        "FMA78454"
+      ],
+      "elementFiles": [
+        "FJ1730.obj",
+        "FJ1743.obj",
+        "FJ1760.obj",
+        "FJ1780.obj",
+        "FJ1795.obj",
+        "FJ1808.obj",
+        "FJ1828.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA78467",
+      "bpId": "BP6684",
+      "ta2Id": null,
+      "nameEn": "cerebral aqueduct",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "cerebral aqueduct"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA61993",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1738.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1738.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA83902",
+      "bpId": "BP10494",
+      "ta2Id": null,
+      "nameEn": "midbrain tectum",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "midbrain tectum"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA61993",
+      "childrenIds": [
+        "FMA73422",
+        "FMA73423",
+        "FMA73434",
+        "FMA73435"
+      ],
+      "elementFiles": [
+        "FJ1762.obj",
+        "FJ1779.obj",
+        "FJ1810.obj",
+        "FJ1826.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA62003",
+      "bpId": "BP6701",
+      "ta2Id": null,
+      "nameEn": "metencephalon",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "metencephalon"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA67687",
+      "childrenIds": [
+        "FMA67943"
+      ],
+      "elementFiles": [
+        "FJ1775.obj",
+        "FJ1781.obj",
+        "FJ1822.obj",
+        "FJ1830.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1781.obj",
+        "FJ1830.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA78469",
+      "bpId": "BP6686",
+      "ta2Id": "5966",
+      "nameEn": "fourth ventricle",
+      "nameLatin": "Ventriculus quartus",
+      "nameVi": null,
+      "aliases": [
+        "fourth ventricle",
+        "ventriculus quartus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA242787",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1731.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1731.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA61819",
+      "bpId": "BP10491",
+      "ta2Id": null,
+      "nameEn": "left cerebral hemisphere",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left cerebral hemisphere"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA62000",
+      "childrenIds": [
+        "FMA72970",
+        "FMA72972",
+        "FMA72974",
+        "FMA72976",
+        "FMA72978",
+        "FMA72981",
+        "FMA78450",
+        "FMA242182",
+        "FMA242186"
+      ],
+      "elementFiles": [
+        "FJ1732.obj",
+        "FJ1739.obj",
+        "FJ1744.obj",
+        "FJ1746.obj",
+        "FJ1748.obj",
+        "FJ1750.obj",
+        "FJ1758.obj",
+        "FJ1759.obj",
+        "FJ1767.obj",
+        "FJ1783.obj",
+        "FJ1785.obj",
+        "FJ1787.obj",
+        "FJ1789.obj",
+        "FJ1791.obj",
+        "FJ1797.obj",
+        "FJ1800.obj",
+        "FJ1833.obj",
+        "FJ1835.obj",
+        "FJ1841.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA67292",
+      "bpId": "BP10498",
+      "ta2Id": null,
+      "nameEn": "right cerebral hemisphere",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right cerebral hemisphere"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA62000",
+      "childrenIds": [
+        "FMA72969",
+        "FMA72971",
+        "FMA72973",
+        "FMA72975",
+        "FMA72977",
+        "FMA72980",
+        "FMA78449",
+        "FMA242180",
+        "FMA242184"
+      ],
+      "elementFiles": [
+        "FJ1733.obj",
+        "FJ1740.obj",
+        "FJ1745.obj",
+        "FJ1747.obj",
+        "FJ1749.obj",
+        "FJ1751.obj",
+        "FJ1784.obj",
+        "FJ1786.obj",
+        "FJ1788.obj",
+        "FJ1790.obj",
+        "FJ1792.obj",
+        "FJ1798.obj",
+        "FJ1801.obj",
+        "FJ1806.obj",
+        "FJ1807.obj",
+        "FJ1814.obj",
+        "FJ1834.obj",
+        "FJ1836.obj",
+        "FJ1842.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA62008",
+      "bpId": "BP6690",
+      "ta2Id": "5714",
+      "nameEn": "hypothalamus",
+      "nameLatin": "Hypothalamus",
+      "nameVi": null,
+      "aliases": [
+        "hypothalamus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA62001",
+      "childrenIds": [
+        "FMA62028"
+      ],
+      "elementFiles": [
+        "FJ1760.obj",
+        "FJ1780.obj",
+        "FJ1808.obj",
+        "FJ1828.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1760.obj",
+        "FJ1808.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA62009",
+      "bpId": "BP6697",
+      "ta2Id": "5675",
+      "nameEn": "epithalamus",
+      "nameLatin": "Epithalamus",
+      "nameVi": null,
+      "aliases": [
+        "epithalamus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA62001",
+      "childrenIds": [
+        "FMA62032",
+        "FMA62033"
+      ],
+      "elementFiles": [
+        "FJ1743.obj",
+        "FJ1795.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA78454",
+      "bpId": "BP6685",
+      "ta2Id": "5769",
+      "nameEn": "third ventricle",
+      "nameLatin": "Ventriculus tertius",
+      "nameVi": null,
+      "aliases": [
+        "third ventricle",
+        "ventriculus tertius"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA62001",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1730.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1730.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA73422",
+      "bpId": "BP10545",
+      "ta2Id": null,
+      "nameEn": "right superior colliculus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right superior colliculus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA83902",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1826.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1826.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA73423",
+      "bpId": "BP10493",
+      "ta2Id": null,
+      "nameEn": "left superior colliculus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left superior colliculus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA83902",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1779.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1779.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA73434",
+      "bpId": "BP10495",
+      "ta2Id": null,
+      "nameEn": "right inferior colliculus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right inferior colliculus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA83902",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1810.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1810.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA73435",
+      "bpId": "BP10551",
+      "ta2Id": null,
+      "nameEn": "left inferior colliculus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left inferior colliculus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA83902",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1762.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1762.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA67943",
+      "bpId": "BP6703",
+      "ta2Id": "5921",
+      "nameEn": "pons",
+      "nameLatin": "Pons",
+      "nameVi": null,
+      "aliases": [
+        "pons"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA62003",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1775.obj",
+        "FJ1822.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1775.obj",
+        "FJ1822.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72970",
+      "bpId": "BP10527",
+      "ta2Id": null,
+      "nameEn": "left frontal lobe",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left frontal lobe"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA61819",
+      "childrenIds": [
+        "FMA72662",
+        "FMA242209"
+      ],
+      "elementFiles": [
+        "FJ1744.obj",
+        "FJ1787.obj",
+        "FJ1800.obj",
+        "FJ1833.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72972",
+      "bpId": "BP10505",
+      "ta2Id": null,
+      "nameEn": "left temporal lobe",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left temporal lobe"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA61819",
+      "childrenIds": [
+        "FMA72686",
+        "FMA72688",
+        "FMA72690",
+        "FMA72706"
+      ],
+      "elementFiles": [
+        "FJ1746.obj",
+        "FJ1783.obj",
+        "FJ1785.obj",
+        "FJ1789.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72974",
+      "bpId": "BP10507",
+      "ta2Id": null,
+      "nameEn": "left parietal lobe",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left parietal lobe"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA61819",
+      "childrenIds": [
+        "FMA72666",
+        "FMA72668",
+        "FMA72670",
+        "FMA72672"
+      ],
+      "elementFiles": [
+        "FJ1732.obj",
+        "FJ1797.obj",
+        "FJ1835.obj",
+        "FJ1841.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72976",
+      "bpId": "BP10550",
+      "ta2Id": null,
+      "nameEn": "left occipital lobe",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left occipital lobe"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA61819",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1791.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1791.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72978",
+      "bpId": "BP10554",
+      "ta2Id": null,
+      "nameEn": "left insula",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left insula"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA61819",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1748.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1748.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72981",
+      "bpId": "BP10531",
+      "ta2Id": null,
+      "nameEn": "left limbic lobe",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left limbic lobe"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA61819",
+      "childrenIds": [
+        "FMA72718",
+        "FMA242611"
+      ],
+      "elementFiles": [
+        "FJ1739.obj",
+        "FJ1759.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA78450",
+      "bpId": "BP10543",
+      "ta2Id": null,
+      "nameEn": "left lateral ventricle",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left lateral ventricle"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA61819",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1767.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1767.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA242182",
+      "bpId": "BP10526",
+      "ta2Id": null,
+      "nameEn": "cortex of left cerebral hemisphere",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "cortex of left cerebral hemisphere"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA61819",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1744.obj",
+        "FJ1787.obj",
+        "FJ1833.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1744.obj",
+        "FJ1787.obj",
+        "FJ1833.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA242186",
+      "bpId": "BP10490",
+      "ta2Id": null,
+      "nameEn": "subcortex of left cerebral hemisphere",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "subcortex of left cerebral hemisphere"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA61819",
+      "childrenIds": [
+        "FMA260794"
+      ],
+      "elementFiles": [
+        "FJ1750.obj",
+        "FJ1758.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72969",
+      "bpId": "BP10514",
+      "ta2Id": null,
+      "nameEn": "right frontal lobe",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right frontal lobe"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA67292",
+      "childrenIds": [
+        "FMA72653",
+        "FMA72655",
+        "FMA72657",
+        "FMA72661"
+      ],
+      "elementFiles": [
+        "FJ1745.obj",
+        "FJ1788.obj",
+        "FJ1801.obj",
+        "FJ1834.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72971",
+      "bpId": "BP10519",
+      "ta2Id": null,
+      "nameEn": "right temporal lobe",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right temporal lobe"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA67292",
+      "childrenIds": [
+        "FMA72685",
+        "FMA72687",
+        "FMA72689"
+      ],
+      "elementFiles": [
+        "FJ1747.obj",
+        "FJ1784.obj",
+        "FJ1786.obj",
+        "FJ1790.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1786.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72973",
+      "bpId": "BP10537",
+      "ta2Id": null,
+      "nameEn": "right parietal lobe",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right parietal lobe"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA67292",
+      "childrenIds": [
+        "FMA72665",
+        "FMA72667",
+        "FMA72669",
+        "FMA72671"
+      ],
+      "elementFiles": [
+        "FJ1733.obj",
+        "FJ1798.obj",
+        "FJ1836.obj",
+        "FJ1842.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72975",
+      "bpId": "BP10509",
+      "ta2Id": null,
+      "nameEn": "right occipital lobe",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right occipital lobe"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA67292",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1792.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1792.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72977",
+      "bpId": "BP10549",
+      "ta2Id": null,
+      "nameEn": "right insula",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right insula"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA67292",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1749.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1749.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72980",
+      "bpId": "BP10502",
+      "ta2Id": null,
+      "nameEn": "right limbic lobe",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right limbic lobe"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA67292",
+      "childrenIds": [
+        "FMA72705",
+        "FMA72717",
+        "FMA242609"
+      ],
+      "elementFiles": [
+        "FJ1740.obj",
+        "FJ1786.obj",
+        "FJ1807.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA78449",
+      "bpId": "BP10503",
+      "ta2Id": null,
+      "nameEn": "right lateral ventricle",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right lateral ventricle"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA67292",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1814.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1814.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA242180",
+      "bpId": "BP10513",
+      "ta2Id": null,
+      "nameEn": "cortex of right cerebral hemisphere",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "cortex of right cerebral hemisphere"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA67292",
+      "childrenIds": [
+        "FMA242207"
+      ],
+      "elementFiles": [
+        "FJ1745.obj",
+        "FJ1788.obj",
+        "FJ1834.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA242184",
+      "bpId": "BP10497",
+      "ta2Id": null,
+      "nameEn": "subcortex of right cerebral hemisphere",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "subcortex of right cerebral hemisphere"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA67292",
+      "childrenIds": [
+        "FMA260791"
+      ],
+      "elementFiles": [
+        "FJ1751.obj",
+        "FJ1806.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA62028",
+      "bpId": "BP6691",
+      "ta2Id": null,
+      "nameEn": "intermediate hypothalamic region",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intermediate hypothalamic region"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 6,
+      "parentId": "FMA62008",
+      "childrenIds": [
+        "FMA62327"
+      ],
+      "elementFiles": [
+        "FJ1780.obj",
+        "FJ1828.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA62032",
+      "bpId": "BP6699",
+      "ta2Id": "5662",
+      "nameEn": "habenula",
+      "nameLatin": "Habenula",
+      "nameVi": null,
+      "aliases": [
+        "habenula"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA62009",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1743.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1743.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA62033",
+      "bpId": "BP6698",
+      "ta2Id": null,
+      "nameEn": "pineal body",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "pineal body"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA62009",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1795.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1795.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72662",
+      "bpId": "BP10542",
+      "ta2Id": null,
+      "nameEn": "left precentral gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left precentral gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72970",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1800.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1800.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA242209",
+      "bpId": "BP10525",
+      "ta2Id": null,
+      "nameEn": "cortex of left frontal lobe",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "cortex of left frontal lobe"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 7,
+      "parentId": "FMA72970",
+      "childrenIds": [
+        "FMA242627"
+      ],
+      "elementFiles": [
+        "FJ1744.obj",
+        "FJ1787.obj",
+        "FJ1833.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72686",
+      "bpId": "BP10517",
+      "ta2Id": null,
+      "nameEn": "left middle temporal gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left middle temporal gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72972",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1789.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1789.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72688",
+      "bpId": "BP10504",
+      "ta2Id": null,
+      "nameEn": "left inferior temporal gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left inferior temporal gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72972",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1746.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1746.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72690",
+      "bpId": "BP10521",
+      "ta2Id": null,
+      "nameEn": "left fusiform gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left fusiform gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72972",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1783.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1783.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72706",
+      "bpId": "BP10508",
+      "ta2Id": null,
+      "nameEn": "left parahippocampal gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left parahippocampal gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72972",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1785.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1785.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72666",
+      "bpId": "BP10547",
+      "ta2Id": null,
+      "nameEn": "left postcentral gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left postcentral gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72974",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1797.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1797.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72668",
+      "bpId": "BP10506",
+      "ta2Id": null,
+      "nameEn": "left supramarginal gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left supramarginal gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72974",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1841.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1841.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72670",
+      "bpId": "BP10539",
+      "ta2Id": null,
+      "nameEn": "left angular gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left angular gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72974",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1732.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1732.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72672",
+      "bpId": "BP10534",
+      "ta2Id": null,
+      "nameEn": "left superior parietal lobule",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left superior parietal lobule"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72974",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1835.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1835.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72718",
+      "bpId": "BP10546",
+      "ta2Id": null,
+      "nameEn": "left cingulate gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left cingulate gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72981",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1739.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1739.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA242611",
+      "bpId": "BP10530",
+      "ta2Id": null,
+      "nameEn": "left archicortex",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left archicortex"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 7,
+      "parentId": "FMA72981",
+      "childrenIds": [
+        "FMA261141"
+      ],
+      "elementFiles": [
+        "FJ1759.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA260794",
+      "bpId": "BP10489",
+      "ta2Id": null,
+      "nameEn": "white matter of left cerebral hemisphere",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "white matter of left cerebral hemisphere"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 7,
+      "parentId": "FMA242186",
+      "childrenIds": [
+        "FMA72907"
+      ],
+      "elementFiles": [
+        "FJ1750.obj",
+        "FJ1758.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1758.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72653",
+      "bpId": "BP10533",
+      "ta2Id": null,
+      "nameEn": "right superior frontal gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right superior frontal gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72969",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1834.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1834.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72655",
+      "bpId": "BP10538",
+      "ta2Id": null,
+      "nameEn": "right middle frontal gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right middle frontal gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72969",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1788.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1788.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72657",
+      "bpId": "BP10510",
+      "ta2Id": null,
+      "nameEn": "right inferior frontal gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right inferior frontal gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72969",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1745.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1745.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72661",
+      "bpId": "BP10535",
+      "ta2Id": null,
+      "nameEn": "right precentral gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right precentral gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72969",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1801.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1801.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72685",
+      "bpId": "BP10520",
+      "ta2Id": null,
+      "nameEn": "right middle temporal gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right middle temporal gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72971",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1790.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1790.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72687",
+      "bpId": "BP10553",
+      "ta2Id": null,
+      "nameEn": "right inferior temporal gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right inferior temporal gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72971",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1747.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1747.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72689",
+      "bpId": "BP10522",
+      "ta2Id": null,
+      "nameEn": "right fusiform gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right fusiform gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72971",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1784.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1784.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72665",
+      "bpId": "BP10552",
+      "ta2Id": null,
+      "nameEn": "right postcentral gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right postcentral gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72973",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1798.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1798.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72667",
+      "bpId": "BP10544",
+      "ta2Id": null,
+      "nameEn": "right supramarginal gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right supramarginal gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72973",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1842.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1842.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72669",
+      "bpId": "BP10541",
+      "ta2Id": null,
+      "nameEn": "right angular gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right angular gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72973",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1733.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1733.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72671",
+      "bpId": "BP10536",
+      "ta2Id": null,
+      "nameEn": "right superior parietal lobule",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right superior parietal lobule"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72973",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1836.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1836.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72705",
+      "bpId": "BP10518",
+      "ta2Id": null,
+      "nameEn": "right parahippocampal gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right parahippocampal gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72980",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1786.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1786.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72717",
+      "bpId": "BP10555",
+      "ta2Id": null,
+      "nameEn": "right cingulate gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right cingulate gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA72980",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1740.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1740.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA242609",
+      "bpId": "BP10501",
+      "ta2Id": null,
+      "nameEn": "right archicortex",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right archicortex"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 7,
+      "parentId": "FMA72980",
+      "childrenIds": [
+        "FMA261139"
+      ],
+      "elementFiles": [
+        "FJ1807.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA242207",
+      "bpId": "BP10512",
+      "ta2Id": null,
+      "nameEn": "cortex of right frontal lobe",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "cortex of right frontal lobe"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 7,
+      "parentId": "FMA242180",
+      "childrenIds": [
+        "FMA242625"
+      ],
+      "elementFiles": [
+        "FJ1745.obj",
+        "FJ1788.obj",
+        "FJ1834.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA260791",
+      "bpId": "BP10496",
+      "ta2Id": null,
+      "nameEn": "white matter of right cerebral hemisphere",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "white matter of right cerebral hemisphere"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 7,
+      "parentId": "FMA242184",
+      "childrenIds": [
+        "FMA72906"
+      ],
+      "elementFiles": [
+        "FJ1751.obj",
+        "FJ1806.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1806.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA62327",
+      "bpId": "BP6692",
+      "ta2Id": "5673",
+      "nameEn": "tuber cinereum",
+      "nameLatin": "Tuber cinereum",
+      "nameVi": null,
+      "aliases": [
+        "tuber cinereum"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 7,
+      "parentId": "FMA62028",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1780.obj",
+        "FJ1828.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1780.obj",
+        "FJ1828.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA242627",
+      "bpId": "BP10524",
+      "ta2Id": null,
+      "nameEn": "left prefrontal cortex",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left prefrontal cortex"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 8,
+      "parentId": "FMA242209",
+      "childrenIds": [
+        "FMA72654",
+        "FMA72656",
+        "FMA72658"
+      ],
+      "elementFiles": [
+        "FJ1744.obj",
+        "FJ1787.obj",
+        "FJ1833.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA261141",
+      "bpId": "BP10529",
+      "ta2Id": null,
+      "nameEn": "left hippocampal formation",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left hippocampal formation"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 8,
+      "parentId": "FMA242611",
+      "childrenIds": [
+        "FMA72714"
+      ],
+      "elementFiles": [
+        "FJ1759.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72907",
+      "bpId": "BP10532",
+      "ta2Id": null,
+      "nameEn": "left internal capsule",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left internal capsule"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 8,
+      "parentId": "FMA260794",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1750.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1750.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA261139",
+      "bpId": "BP10500",
+      "ta2Id": null,
+      "nameEn": "right hippocampal formation",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right hippocampal formation"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 8,
+      "parentId": "FMA242609",
+      "childrenIds": [
+        "FMA72713"
+      ],
+      "elementFiles": [
+        "FJ1807.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA242625",
+      "bpId": "BP10511",
+      "ta2Id": null,
+      "nameEn": "right prefrontal cortex",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right prefrontal cortex"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 8,
+      "parentId": "FMA242207",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1745.obj",
+        "FJ1788.obj",
+        "FJ1834.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1745.obj",
+        "FJ1788.obj",
+        "FJ1834.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72906",
+      "bpId": "BP10516",
+      "ta2Id": null,
+      "nameEn": "right internal capsule",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right internal capsule"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 8,
+      "parentId": "FMA260791",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1751.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1751.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72654",
+      "bpId": "BP10523",
+      "ta2Id": null,
+      "nameEn": "left superior frontal gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left superior frontal gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 9,
+      "parentId": "FMA242627",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1833.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1833.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72656",
+      "bpId": "BP10540",
+      "ta2Id": null,
+      "nameEn": "left middle frontal gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left middle frontal gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 9,
+      "parentId": "FMA242627",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1787.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1787.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72658",
+      "bpId": "BP10548",
+      "ta2Id": null,
+      "nameEn": "left inferior frontal gyrus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left inferior frontal gyrus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 9,
+      "parentId": "FMA242627",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1744.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1744.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72714",
+      "bpId": "BP10528",
+      "ta2Id": null,
+      "nameEn": "left hippocampus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left hippocampus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 9,
+      "parentId": "FMA261141",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1759.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1759.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72713",
+      "bpId": "BP10499",
+      "ta2Id": null,
+      "nameEn": "right hippocampus",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right hippocampus"
+      ],
+      "hint": null,
+      "system": "nervous",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 9,
+      "parentId": "FMA261139",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1807.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1807.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    }
+  ]
+}

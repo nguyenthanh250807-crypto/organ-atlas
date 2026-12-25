@@ -1,0 +1,335 @@
+{
+  "id": "urinary",
+  "rootId": "FMA7159",
+  "nameVi": "Hệ tiết niệu",
+  "nameEn": "Urinary system",
+  "color": "#f2cc8f",
+  "isReferenceBones": false,
+  "uniqueElementFiles": [
+    "FJ3144.obj",
+    "FJ3145.obj",
+    "FJ3146.obj",
+    "FJ3147.obj",
+    "FJ3148.obj",
+    "FJ3149.obj"
+  ],
+  "items": [
+    {
+      "id": "FMA7159",
+      "bpId": "BP9805",
+      "ta2Id": "3357",
+      "nameEn": "urinary system",
+      "nameLatin": "Systema urinarium",
+      "nameVi": "Hệ tiết niệu",
+      "aliases": [
+        "he tiet nieu",
+        "systema urinarium",
+        "urinary system"
+      ],
+      "hint": "Gồm thận, niệu quản, bàng quang và niệu đạo",
+      "system": "urinary",
+      "region": "overview",
+      "layer": "deep",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 0,
+      "parentId": null,
+      "childrenIds": [
+        "FMA45659",
+        "FMA71102",
+        "FMA71103"
+      ],
+      "elementFiles": [
+        "FJ3144.obj",
+        "FJ3145.obj",
+        "FJ3146.obj",
+        "FJ3147.obj",
+        "FJ3148.obj",
+        "FJ3149.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "Gồm thận, niệu quản, bàng quang và niệu đạo. Nước tiểu tạo ra từ thận theo niệu quản xuống bàng quang; khi dự trữ khoảng 300–500 ml sẽ được tống xuất ra ngoài qua niệu đạo.",
+      "descriptionSource": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf"
+    },
+    {
+      "id": "FMA45659",
+      "bpId": "BP9804",
+      "ta2Id": null,
+      "nameEn": "lower urinary tract",
+      "nameLatin": null,
+      "nameVi": "Đường tiết niệu dưới",
+      "aliases": [
+        "duong tiet nieu duoi",
+        "lower urinary tract"
+      ],
+      "hint": null,
+      "system": "urinary",
+      "region": "lower_urinary",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 1,
+      "parentId": "FMA7159",
+      "childrenIds": [
+        "FMA15900",
+        "FMA19667"
+      ],
+      "elementFiles": [
+        "FJ3148.obj",
+        "FJ3149.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA71102",
+      "bpId": "BP10047",
+      "ta2Id": null,
+      "nameEn": "right upper urinary tract",
+      "nameLatin": null,
+      "nameVi": "Đường tiết niệu trên bên phải",
+      "aliases": [
+        "duong tiet nieu tren phai",
+        "right upper urinary tract"
+      ],
+      "hint": null,
+      "system": "urinary",
+      "region": "upper_urinary",
+      "layer": "deep",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 1,
+      "parentId": "FMA7159",
+      "childrenIds": [
+        "FMA7204",
+        "FMA15571"
+      ],
+      "elementFiles": [
+        "FJ3146.obj",
+        "FJ3147.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA71103",
+      "bpId": "BP9941",
+      "ta2Id": null,
+      "nameEn": "left upper urinary tract",
+      "nameLatin": null,
+      "nameVi": "Đường tiết niệu trên bên trái",
+      "aliases": [
+        "duong tiet nieu tren trai",
+        "left upper urinary tract"
+      ],
+      "hint": null,
+      "system": "urinary",
+      "region": "upper_urinary",
+      "layer": "deep",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 1,
+      "parentId": "FMA7159",
+      "childrenIds": [
+        "FMA7205",
+        "FMA15572"
+      ],
+      "elementFiles": [
+        "FJ3144.obj",
+        "FJ3145.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15900",
+      "bpId": "BP9803",
+      "ta2Id": "3401",
+      "nameEn": "urinary bladder",
+      "nameLatin": "Vesica urinaria",
+      "nameVi": "Bàng quang",
+      "aliases": [
+        "bang quang",
+        "urinary bladder",
+        "vesica urinaria"
+      ],
+      "hint": "Túi chứa nước tiểu nằm sau xương mu",
+      "system": "urinary",
+      "region": "lower_urinary",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA45659",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3149.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3149.obj"
+      ],
+      "source": "partof",
+      "description": "Nơi chứa nước tiểu từ hai niệu quản đổ xuống (khoảng 300–500 ml). Khi rỗng nằm ở phần trước hố chậu, sau xương mu, trên hoành chậu; hình tháp gồm 3 mặt, 1 đáy và 1 đỉnh; cổ bàng quang bao quanh lỗ niệu đạo trong.",
+      "descriptionSource": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf"
+    },
+    {
+      "id": "FMA19667",
+      "bpId": "BP10143",
+      "ta2Id": "3425",
+      "nameEn": "urethra",
+      "nameLatin": "Urethra",
+      "nameVi": "Niệu đạo",
+      "aliases": [
+        "nieu dao",
+        "urethra"
+      ],
+      "hint": "Ống dẫn nước tiểu từ cổ bàng quang ra ngoài",
+      "system": "urinary",
+      "region": "lower_urinary",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA45659",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3148.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3148.obj"
+      ],
+      "source": "partof",
+      "description": "Ống dẫn nước tiểu từ bàng quang ra ngoài. Niệu đạo nam dài 14–16 cm (niệu đạo sau 4 cm gồm tiền liệt và màng; niệu đạo trước 10–12 cm). Niệu đạo nữ cố định, dài ~3 cm, liên quan chặt chẽ thành trước âm đạo.",
+      "descriptionSource": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf"
+    },
+    {
+      "id": "FMA7204",
+      "bpId": "BP10046",
+      "ta2Id": null,
+      "nameEn": "right kidney",
+      "nameLatin": null,
+      "nameVi": "Thận phải",
+      "aliases": [
+        "ren dexter",
+        "right kidney",
+        "than phai"
+      ],
+      "hint": "Tạng sau phúc mạc hình hạt đậu bên phải, thấp hơn thận trái",
+      "system": "urinary",
+      "region": "upper_urinary",
+      "layer": "deep",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA71102",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3147.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3147.obj"
+      ],
+      "source": "partof",
+      "description": "Hình hạt đậu màu nâu đỏ, cao ~12 cm, rộng ~6 cm, dày ~3 cm, nặng ~150 g; lọc và bài tiết nước tiểu, điều hòa nội môi và kích thích sản sinh hồng cầu. Nằm sau phúc mạc (T12–L3), cực dưới cách mào chậu ~3 cm; phía trước liên quan tuyến thượng thận phải, phần xuống tá tràng, vùng gan ngoài phúc mạc, góc kết tràng phải và ruột non.",
+      "descriptionSource": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf"
+    },
+    {
+      "id": "FMA15571",
+      "bpId": "BP10049",
+      "ta2Id": null,
+      "nameEn": "right ureter",
+      "nameLatin": null,
+      "nameVi": "Niệu quản phải",
+      "aliases": [
+        "nieu quan phai",
+        "right ureter"
+      ],
+      "hint": "Dài 25–28 cm từ bể thận phải xuống bàng quang",
+      "system": "urinary",
+      "region": "upper_urinary",
+      "layer": "deep",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA71102",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3146.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3146.obj"
+      ],
+      "source": "partof",
+      "description": "Đi từ bể thận chếch xuống dưới, vào trong và ra trước đổ vào mặt sau dưới bàng quang; dài 25–28 cm, đường kính trung bình ~5 mm, chia đoạn bụng và đoạn chậu. Bên phải đoạn bụng liên quan phần xuống tá tràng, tĩnh mạch chủ dưới và bắt chéo ĐM chậu ngoài.",
+      "descriptionSource": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf"
+    },
+    {
+      "id": "FMA7205",
+      "bpId": "BP10234",
+      "ta2Id": null,
+      "nameEn": "left kidney",
+      "nameLatin": null,
+      "nameVi": "Thận trái",
+      "aliases": [
+        "left kidney",
+        "ren sinister",
+        "than trai"
+      ],
+      "hint": "Tạng sau phúc mạc hình hạt đậu bên trái, cao hơn thận phải",
+      "system": "urinary",
+      "region": "upper_urinary",
+      "layer": "deep",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA71103",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3145.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3145.obj"
+      ],
+      "source": "partof",
+      "description": "Hình hạt đậu màu nâu đỏ, cao ~12 cm, rộng ~6 cm, dày ~3 cm, nặng ~150 g; nằm sau phúc mạc cao hơn thận phải khoảng bề ngang xương sườn XI, cực dưới cách mào chậu ~5 cm; phía trước liên quan tuyến thượng thận trái, mặt sau dạ dày (qua túi mạc nối), thân tụy, lách, góc kết tràng trái và ruột non.",
+      "descriptionSource": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf"
+    },
+    {
+      "id": "FMA15572",
+      "bpId": "BP9940",
+      "ta2Id": null,
+      "nameEn": "left ureter",
+      "nameLatin": null,
+      "nameVi": "Niệu quản trái",
+      "aliases": [
+        "left ureter",
+        "nieu quan trai"
+      ],
+      "hint": "Dài 25–28 cm từ bể thận trái xuống bàng quang",
+      "system": "urinary",
+      "region": "upper_urinary",
+      "layer": "deep",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA71103",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3144.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3144.obj"
+      ],
+      "source": "partof",
+      "description": "Đi từ bể thận chếch xuống dưới, vào trong và ra trước đổ vào mặt sau dưới bàng quang; dài 25–28 cm, đường kính trung bình ~5 mm, chia đoạn bụng và đoạn chậu. Bên trái đoạn bụng liên quan ĐM chủ bụng và bắt chéo ĐM chậu chung.",
+      "descriptionSource": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf"
+    }
+  ]
+}

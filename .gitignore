@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+*.pdf
+*.zip
+*.7z
+*.blend
+scripts/vi_refs/

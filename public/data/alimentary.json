@@ -1,0 +1,5601 @@
+{
+  "id": "alimentary",
+  "rootId": "FMA7152",
+  "nameVi": "Hệ tiêu hóa",
+  "nameEn": "Alimentary system",
+  "color": "#e07a5f",
+  "isReferenceBones": false,
+  "uniqueElementFiles": [
+    "FJ1252.obj",
+    "FJ1253.obj",
+    "FJ1883.obj",
+    "FJ1893.obj",
+    "FJ1895.obj",
+    "FJ1896.obj",
+    "FJ1913.obj",
+    "FJ1914.obj",
+    "FJ1916.obj",
+    "FJ2386.obj",
+    "FJ2404.obj",
+    "FJ2405.obj",
+    "FJ2409.obj",
+    "FJ2415.obj",
+    "FJ2416.obj",
+    "FJ2561.obj",
+    "FJ2563.obj",
+    "FJ2564.obj",
+    "FJ2565.obj",
+    "FJ2566.obj",
+    "FJ2567.obj",
+    "FJ2568.obj",
+    "FJ2569.obj",
+    "FJ2570.obj",
+    "FJ2571.obj",
+    "FJ2572.obj",
+    "FJ2573.obj",
+    "FJ2574.obj",
+    "FJ2575.obj",
+    "FJ2576.obj",
+    "FJ2577.obj",
+    "FJ2578.obj",
+    "FJ2579.obj",
+    "FJ2580.obj",
+    "FJ2581.obj",
+    "FJ2582.obj",
+    "FJ2583.obj",
+    "FJ2584.obj",
+    "FJ2585.obj",
+    "FJ2586.obj",
+    "FJ2587.obj",
+    "FJ2588.obj",
+    "FJ2589.obj",
+    "FJ2590.obj",
+    "FJ2591.obj",
+    "FJ2592.obj",
+    "FJ2593.obj",
+    "FJ2594.obj",
+    "FJ2595.obj",
+    "FJ2596.obj",
+    "FJ2597.obj",
+    "FJ2598.obj",
+    "FJ2599.obj",
+    "FJ2600.obj",
+    "FJ2601.obj",
+    "FJ2602.obj",
+    "FJ2603.obj",
+    "FJ2604.obj",
+    "FJ2605.obj",
+    "FJ2606.obj",
+    "FJ2607.obj",
+    "FJ2608.obj",
+    "FJ2609.obj",
+    "FJ2610.obj",
+    "FJ2611.obj",
+    "FJ2612.obj",
+    "FJ2613.obj",
+    "FJ2614.obj",
+    "FJ2615.obj",
+    "FJ2616.obj",
+    "FJ2617.obj",
+    "FJ2618.obj",
+    "FJ2619.obj",
+    "FJ2620.obj",
+    "FJ2621.obj",
+    "FJ2622.obj",
+    "FJ2623.obj",
+    "FJ2624.obj",
+    "FJ2625.obj",
+    "FJ2626.obj",
+    "FJ2627.obj",
+    "FJ2628.obj",
+    "FJ2629.obj",
+    "FJ2630.obj",
+    "FJ2741.obj",
+    "FJ2748.obj",
+    "FJ2753.obj",
+    "FJ2760.obj",
+    "FJ2761.obj",
+    "FJ2762.obj",
+    "FJ2765.obj",
+    "FJ2766.obj",
+    "FJ2767.obj",
+    "FJ2768.obj",
+    "FJ2770.obj",
+    "FJ2816.obj",
+    "FJ2817.obj",
+    "FJ2818.obj",
+    "FJ2819.obj",
+    "FJ2820.obj",
+    "FJ2821.obj",
+    "FJ2822.obj",
+    "FJ2823.obj",
+    "FJ2824.obj",
+    "FJ3071.obj",
+    "FJ3072.obj",
+    "FJ3073.obj",
+    "FJ3074.obj",
+    "FJ3075.obj",
+    "FJ3076.obj",
+    "FJ3077.obj",
+    "FJ3079.obj",
+    "FJ3080.obj",
+    "FJ3081.obj",
+    "FJ3083.obj",
+    "FJ3086.obj",
+    "FJ3088.obj",
+    "FJ3089.obj",
+    "FJ3090.obj",
+    "FJ3091.obj",
+    "FJ3092.obj",
+    "FJ3093.obj",
+    "FJ3095.obj",
+    "FJ3096.obj",
+    "FJ3102.obj",
+    "FJ3103.obj",
+    "FJ3104.obj",
+    "FJ3105.obj",
+    "FJ3106.obj",
+    "FJ3107.obj",
+    "FJ3108.obj",
+    "FJ3109.obj",
+    "FJ3110.obj",
+    "FJ3111.obj",
+    "FJ3112.obj",
+    "FJ3113.obj",
+    "FJ3114.obj",
+    "FJ3115.obj",
+    "FJ3116.obj",
+    "FJ3117.obj",
+    "FJ3122.obj",
+    "FJ3123.obj",
+    "FJ3124.obj",
+    "FJ3125.obj",
+    "FJ3126.obj",
+    "FJ3127.obj",
+    "FJ3128.obj",
+    "FJ3289.obj",
+    "FJ3396.obj",
+    "FJ3397.obj",
+    "FJ3398.obj"
+  ],
+  "items": [
+    {
+      "id": "FMA7152",
+      "bpId": "BP9331",
+      "ta2Id": null,
+      "nameEn": "alimentary system",
+      "nameLatin": null,
+      "nameVi": "Hệ tiêu hóa",
+      "aliases": [
+        "alimentary system",
+        "digestive system",
+        "he tieu hoa"
+      ],
+      "hint": "Gồm miệng, ống tiêu hóa và các tuyến tiêu hóa",
+      "system": "alimentary",
+      "region": "overview",
+      "layer": "superficial",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 0,
+      "parentId": null,
+      "childrenIds": [
+        "FMA49184",
+        "FMA71132",
+        "FMA265228",
+        "FMA54877",
+        "FMA7196"
+      ],
+      "elementFiles": [
+        "FJ1252.obj",
+        "FJ1253.obj",
+        "FJ1883.obj",
+        "FJ1893.obj",
+        "FJ1895.obj",
+        "FJ1896.obj",
+        "FJ1913.obj",
+        "FJ1914.obj",
+        "FJ1916.obj",
+        "FJ2386.obj",
+        "FJ2404.obj",
+        "FJ2405.obj",
+        "FJ2409.obj",
+        "FJ2415.obj",
+        "FJ2416.obj",
+        "FJ2563.obj",
+        "FJ2564.obj",
+        "FJ2565.obj",
+        "FJ2566.obj",
+        "FJ2567.obj",
+        "FJ2568.obj",
+        "FJ2569.obj",
+        "FJ2570.obj",
+        "FJ2571.obj",
+        "FJ2572.obj",
+        "FJ2573.obj",
+        "FJ2574.obj",
+        "FJ2575.obj",
+        "FJ2576.obj",
+        "FJ2577.obj",
+        "FJ2578.obj",
+        "FJ2579.obj",
+        "FJ2580.obj",
+        "FJ2581.obj",
+        "FJ2582.obj",
+        "FJ2583.obj",
+        "FJ2584.obj",
+        "FJ2585.obj",
+        "FJ2586.obj",
+        "FJ2587.obj",
+        "FJ2588.obj",
+        "FJ2589.obj",
+        "FJ2590.obj",
+        "FJ2591.obj",
+        "FJ2592.obj",
+        "FJ2593.obj",
+        "FJ2594.obj",
+        "FJ2595.obj",
+        "FJ2596.obj",
+        "FJ2597.obj",
+        "FJ2598.obj",
+        "FJ2599.obj",
+        "FJ2600.obj",
+        "FJ2601.obj",
+        "FJ2602.obj",
+        "FJ2603.obj",
+        "FJ2604.obj",
+        "FJ2605.obj",
+        "FJ2606.obj",
+        "FJ2607.obj",
+        "FJ2608.obj",
+        "FJ2609.obj",
+        "FJ2610.obj",
+        "FJ2611.obj",
+        "FJ2612.obj",
+        "FJ2613.obj",
+        "FJ2614.obj",
+        "FJ2615.obj",
+        "FJ2616.obj",
+        "FJ2617.obj",
+        "FJ2618.obj",
+        "FJ2619.obj",
+        "FJ2620.obj",
+        "FJ2621.obj",
+        "FJ2622.obj",
+        "FJ2623.obj",
+        "FJ2624.obj",
+        "FJ2625.obj",
+        "FJ2626.obj",
+        "FJ2627.obj",
+        "FJ2628.obj",
+        "FJ2629.obj",
+        "FJ2630.obj",
+        "FJ2741.obj",
+        "FJ2748.obj",
+        "FJ2753.obj",
+        "FJ2760.obj",
+        "FJ2761.obj",
+        "FJ2762.obj",
+        "FJ2766.obj",
+        "FJ2768.obj",
+        "FJ2816.obj",
+        "FJ2817.obj",
+        "FJ2818.obj",
+        "FJ2819.obj",
+        "FJ2820.obj",
+        "FJ2821.obj",
+        "FJ2822.obj",
+        "FJ2823.obj",
+        "FJ2824.obj",
+        "FJ3071.obj",
+        "FJ3072.obj",
+        "FJ3073.obj",
+        "FJ3074.obj",
+        "FJ3075.obj",
+        "FJ3076.obj",
+        "FJ3077.obj",
+        "FJ3079.obj",
+        "FJ3080.obj",
+        "FJ3081.obj",
+        "FJ3083.obj",
+        "FJ3086.obj",
+        "FJ3088.obj",
+        "FJ3089.obj",
+        "FJ3090.obj",
+        "FJ3091.obj",
+        "FJ3092.obj",
+        "FJ3093.obj",
+        "FJ3095.obj",
+        "FJ3096.obj",
+        "FJ3102.obj",
+        "FJ3103.obj",
+        "FJ3104.obj",
+        "FJ3105.obj",
+        "FJ3106.obj",
+        "FJ3107.obj",
+        "FJ3108.obj",
+        "FJ3109.obj",
+        "FJ3110.obj",
+        "FJ3111.obj",
+        "FJ3112.obj",
+        "FJ3113.obj",
+        "FJ3114.obj",
+        "FJ3115.obj",
+        "FJ3116.obj",
+        "FJ3117.obj",
+        "FJ3122.obj",
+        "FJ3123.obj",
+        "FJ3124.obj",
+        "FJ3125.obj",
+        "FJ3126.obj",
+        "FJ3127.obj",
+        "FJ3128.obj",
+        "FJ3289.obj",
+        "FJ3396.obj",
+        "FJ3397.obj",
+        "FJ3398.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "Chế biến thức ăn theo hình thức cơ học và hóa học rồi hấp thu chất dinh dưỡng vào máu. Bao gồm miệng, ống tiêu hóa (dài khoảng 5–9 m từ miệng tới hậu môn: thực quản, dạ dày, ruột non, ruột già) và các tuyến tiêu hóa (tuyến nước bọt, tuyến vị, tuyến ruột, gan và tuyến tụy).",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA49184",
+      "bpId": "BP9620",
+      "ta2Id": "119",
+      "nameEn": "mouth",
+      "nameLatin": "Stoma",
+      "nameVi": "Ổ miệng (Khoang miệng)",
+      "aliases": [
+        "khoang mieng",
+        "mieng",
+        "mouth",
+        "o mieng",
+        "stoma"
+      ],
+      "hint": "Nơi tiếp nhận, nghiền thức ăn và trộn nước bọt",
+      "system": "alimentary",
+      "region": "mouth_pharynx",
+      "layer": "superficial",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 1,
+      "parentId": "FMA7152",
+      "childrenIds": [
+        "FMA54640",
+        "FMA55021",
+        "FMA59398",
+        "FMA59399",
+        "FMA59763",
+        "FMA59764",
+        "FMA59992",
+        "FMA59804",
+        "FMA59805"
+      ],
+      "elementFiles": [
+        "FJ1252.obj",
+        "FJ1253.obj",
+        "FJ2741.obj",
+        "FJ2748.obj",
+        "FJ2753.obj",
+        "FJ2760.obj",
+        "FJ2761.obj",
+        "FJ2762.obj",
+        "FJ2766.obj",
+        "FJ2768.obj",
+        "FJ3289.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "Nhận thức ăn, nghiền về mặt cơ học (răng cắt, dập vỡ, nghiền thức ăn) và nhào trộn với nước bọt (lưỡi đảo lộn thức ăn khi nhai và nuốt, các tuyến nước bọt đổ dịch tiết vào khoang miệng).",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA71132",
+      "bpId": "BP9332",
+      "ta2Id": null,
+      "nameEn": "gastrointestinal tract",
+      "nameLatin": null,
+      "nameVi": "Ống tiêu hóa",
+      "aliases": [
+        "gastrointestinal tract",
+        "gi tract",
+        "ong tieu hoa"
+      ],
+      "hint": "Thành gồm 4 lớp từ ngoài vào trong",
+      "system": "alimentary",
+      "region": "overview",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 1,
+      "parentId": "FMA7152",
+      "childrenIds": [
+        "FMA7131",
+        "FMA7148",
+        "FMA7197",
+        "FMA7198",
+        "FMA7200",
+        "FMA7201",
+        "FMA7202",
+        "FMA9908",
+        "FMA14541",
+        "FMA14542",
+        "FMA14544",
+        "FMA14545",
+        "FMA14546",
+        "FMA14547",
+        "FMA14665",
+        "FMA49177",
+        "FMA49179"
+      ],
+      "elementFiles": [
+        "FJ1883.obj",
+        "FJ1893.obj",
+        "FJ1895.obj",
+        "FJ1896.obj",
+        "FJ1913.obj",
+        "FJ1914.obj",
+        "FJ1916.obj",
+        "FJ2386.obj",
+        "FJ2404.obj",
+        "FJ2405.obj",
+        "FJ2409.obj",
+        "FJ2415.obj",
+        "FJ2416.obj",
+        "FJ2563.obj",
+        "FJ2564.obj",
+        "FJ2565.obj",
+        "FJ2566.obj",
+        "FJ2567.obj",
+        "FJ2568.obj",
+        "FJ2569.obj",
+        "FJ2570.obj",
+        "FJ2571.obj",
+        "FJ2572.obj",
+        "FJ2573.obj",
+        "FJ2574.obj",
+        "FJ2575.obj",
+        "FJ2576.obj",
+        "FJ2577.obj",
+        "FJ2578.obj",
+        "FJ2579.obj",
+        "FJ2580.obj",
+        "FJ2581.obj",
+        "FJ2582.obj",
+        "FJ2583.obj",
+        "FJ2584.obj",
+        "FJ2585.obj",
+        "FJ2586.obj",
+        "FJ2587.obj",
+        "FJ2588.obj",
+        "FJ2589.obj",
+        "FJ2590.obj",
+        "FJ2591.obj",
+        "FJ2592.obj",
+        "FJ2593.obj",
+        "FJ2594.obj",
+        "FJ2595.obj",
+        "FJ2596.obj",
+        "FJ2597.obj",
+        "FJ2598.obj",
+        "FJ2599.obj",
+        "FJ2600.obj",
+        "FJ2601.obj",
+        "FJ2602.obj",
+        "FJ2603.obj",
+        "FJ2604.obj",
+        "FJ2605.obj",
+        "FJ2606.obj",
+        "FJ2607.obj",
+        "FJ2608.obj",
+        "FJ2609.obj",
+        "FJ2610.obj",
+        "FJ2611.obj",
+        "FJ2612.obj",
+        "FJ2613.obj",
+        "FJ2614.obj",
+        "FJ2615.obj",
+        "FJ2616.obj",
+        "FJ2617.obj",
+        "FJ2618.obj",
+        "FJ2619.obj",
+        "FJ2620.obj",
+        "FJ2621.obj",
+        "FJ2622.obj",
+        "FJ2623.obj",
+        "FJ2624.obj",
+        "FJ2625.obj",
+        "FJ2626.obj",
+        "FJ2627.obj",
+        "FJ2628.obj",
+        "FJ2629.obj",
+        "FJ2630.obj",
+        "FJ2816.obj",
+        "FJ2817.obj",
+        "FJ2818.obj",
+        "FJ2819.obj",
+        "FJ2820.obj",
+        "FJ2821.obj",
+        "FJ2822.obj",
+        "FJ2823.obj",
+        "FJ2824.obj",
+        "FJ3071.obj",
+        "FJ3072.obj",
+        "FJ3073.obj",
+        "FJ3074.obj",
+        "FJ3075.obj",
+        "FJ3076.obj",
+        "FJ3077.obj",
+        "FJ3079.obj",
+        "FJ3080.obj",
+        "FJ3081.obj",
+        "FJ3083.obj",
+        "FJ3086.obj",
+        "FJ3088.obj",
+        "FJ3089.obj",
+        "FJ3090.obj",
+        "FJ3091.obj",
+        "FJ3092.obj",
+        "FJ3093.obj",
+        "FJ3095.obj",
+        "FJ3096.obj",
+        "FJ3102.obj",
+        "FJ3103.obj",
+        "FJ3104.obj",
+        "FJ3105.obj",
+        "FJ3106.obj",
+        "FJ3107.obj",
+        "FJ3108.obj",
+        "FJ3109.obj",
+        "FJ3110.obj",
+        "FJ3111.obj",
+        "FJ3112.obj",
+        "FJ3113.obj",
+        "FJ3114.obj",
+        "FJ3115.obj",
+        "FJ3116.obj",
+        "FJ3117.obj",
+        "FJ3122.obj",
+        "FJ3123.obj",
+        "FJ3124.obj",
+        "FJ3125.obj",
+        "FJ3126.obj",
+        "FJ3127.obj",
+        "FJ3128.obj",
+        "FJ3396.obj",
+        "FJ3397.obj",
+        "FJ3398.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "Ống liên tục dài khoảng 5–9 m từ miệng tới hậu môn. Thành ống tiêu hóa nói chung gồm 4 lớp từ ngoài vào trong: lớp thanh mạc (phúc mạc tạng), lớp cơ trơn (dọc ngoài, vòng trong; dạ dày có thêm cơ chéo), lớp dưới niêm mạc và lớp niêm mạc.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA265228",
+      "bpId": "BP9330",
+      "ta2Id": null,
+      "nameEn": "pancreaticobiliary system",
+      "nameLatin": null,
+      "nameVi": "Hệ mật - tụy",
+      "aliases": [
+        "he mat tuy",
+        "pancreaticobiliary system"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "deep",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 1,
+      "parentId": "FMA7152",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1883.obj",
+        "FJ1895.obj",
+        "FJ1896.obj",
+        "FJ2629.obj",
+        "FJ2630.obj",
+        "FJ2817.obj",
+        "FJ3071.obj",
+        "FJ3072.obj",
+        "FJ3079.obj",
+        "FJ3080.obj",
+        "FJ3088.obj",
+        "FJ3089.obj",
+        "FJ3090.obj",
+        "FJ3096.obj",
+        "FJ3103.obj",
+        "FJ3104.obj",
+        "FJ3105.obj",
+        "FJ3108.obj",
+        "FJ3109.obj",
+        "FJ3110.obj",
+        "FJ3123.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1883.obj",
+        "FJ1895.obj",
+        "FJ1896.obj",
+        "FJ2629.obj",
+        "FJ2630.obj",
+        "FJ2817.obj",
+        "FJ3071.obj",
+        "FJ3072.obj",
+        "FJ3079.obj",
+        "FJ3080.obj",
+        "FJ3088.obj",
+        "FJ3089.obj",
+        "FJ3090.obj",
+        "FJ3096.obj",
+        "FJ3103.obj",
+        "FJ3104.obj",
+        "FJ3105.obj",
+        "FJ3108.obj",
+        "FJ3109.obj",
+        "FJ3110.obj",
+        "FJ3123.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA54640",
+      "bpId": "BP10138",
+      "ta2Id": "2820",
+      "nameEn": "tongue",
+      "nameLatin": "Lingua",
+      "nameVi": "Lưỡi",
+      "aliases": [
+        "lingua",
+        "luoi",
+        "tongue"
+      ],
+      "hint": "Tham gia đảo lộn thức ăn khi nhai và nuốt",
+      "system": "alimentary",
+      "region": "mouth_pharynx",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA49184",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2761.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2761.obj"
+      ],
+      "source": "partof",
+      "description": "Cơ quan trong khoang miệng góp phần đảo lộn thức ăn khi nhai và nuốt.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA55021",
+      "bpId": "BP9724",
+      "ta2Id": "2780",
+      "nameEn": "soft palate",
+      "nameLatin": "Palatum molle",
+      "nameVi": "Khẩu cái mềm (Màn hầu)",
+      "aliases": [
+        "khau cai mem",
+        "man hau",
+        "palatum molle",
+        "soft palate"
+      ],
+      "hint": "Thuộc nhóm cơ quan nuốt cùng hầu và thực quản",
+      "system": "alimentary",
+      "region": "mouth_pharynx",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": "FMA49184",
+      "childrenIds": [
+        "FMA46728",
+        "FMA46729",
+        "FMA46731",
+        "FMA46732",
+        "FMA55022"
+      ],
+      "elementFiles": [
+        "FJ2741.obj",
+        "FJ2748.obj",
+        "FJ2753.obj",
+        "FJ2760.obj",
+        "FJ2762.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "Cùng với hầu và thực quản tạo thành các cơ quan nuốt, giúp vận chuyển thức ăn xuống dạ dày.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA59398",
+      "bpId": "BP9619",
+      "ta2Id": null,
+      "nameEn": "mandibular part of mouth",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "mandibular part of mouth"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": "FMA49184",
+      "childrenIds": [
+        "FMA54398",
+        "FMA59802",
+        "FMA59803"
+      ],
+      "elementFiles": [
+        "FJ1253.obj",
+        "FJ2766.obj",
+        "FJ2768.obj",
+        "FJ3289.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA59399",
+      "bpId": "BP7407",
+      "ta2Id": null,
+      "nameEn": "maxillary part of mouth",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "maxillary part of mouth"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": "FMA49184",
+      "childrenIds": [
+        "FMA54397"
+      ],
+      "elementFiles": [
+        "FJ1252.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA59763",
+      "bpId": "BP7409",
+      "ta2Id": null,
+      "nameEn": "gingiva of upper jaw",
+      "nameLatin": null,
+      "nameVi": "Lợi hàm trên (Nướu trên)",
+      "aliases": [
+        "gingiva of upper jaw",
+        "loi ham tren",
+        "nuou tren"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "mouth_pharynx",
+      "layer": "superficial",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA49184",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1252.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1252.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA59764",
+      "bpId": "BP7406",
+      "ta2Id": null,
+      "nameEn": "gingiva of lower jaw",
+      "nameLatin": null,
+      "nameVi": "Lợi hàm dưới (Nướu dưới)",
+      "aliases": [
+        "gingiva of lower jaw",
+        "loi ham duoi",
+        "nuou duoi"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "mouth_pharynx",
+      "layer": "superficial",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA49184",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1253.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1253.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA59992",
+      "bpId": "BP10167",
+      "ta2Id": null,
+      "nameEn": "faucial part of mouth",
+      "nameLatin": null,
+      "nameVi": "Khẩu hầu (Phần hầu của miệng)",
+      "aliases": [
+        "faucial part of mouth",
+        "khau hau"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "mouth_pharynx",
+      "layer": "deep",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA49184",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2762.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2762.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA7131",
+      "bpId": "BP10206",
+      "ta2Id": "2887",
+      "nameEn": "esophagus",
+      "nameLatin": "Oesophagus",
+      "nameVi": "Thực quản",
+      "aliases": [
+        "esophagus",
+        "oesophagus",
+        "thuc quan"
+      ],
+      "hint": "Ống cơ dài khoảng 25 cm nối hầu xuống dạ dày",
+      "system": "alimentary",
+      "region": "upper_gi",
+      "layer": "deep",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA71132",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2563.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2563.obj"
+      ],
+      "source": "partof",
+      "description": "Ống cơ dài khoảng 25 cm, đi từ mức sụn nhẫn (cổ C6) tới dạ dày (ngực T10), qua lỗ thực quản của cơ hoành để vận chuyển thức ăn xuống dạ dày. Phần trên cơ hoành do ĐM chủ ngực cấp máu, phần dưới cơ hoành do ĐM thân tạng cấp máu.",
+      "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    },
+    {
+      "id": "FMA7148",
+      "bpId": "BP9480",
+      "ta2Id": "2901",
+      "nameEn": "stomach",
+      "nameLatin": "Gaster",
+      "nameVi": "Dạ dày",
+      "aliases": [
+        "bao tu",
+        "da day",
+        "gaster",
+        "stomach"
+      ],
+      "hint": "Nằm ở vùng thượng vị và dưới vòm hoành trái",
+      "system": "alimentary",
+      "region": "upper_gi",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA71132",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2564.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2564.obj"
+      ],
+      "source": "partof",
+      "description": "Nằm ở vùng thượng vị, dưới vòm hoành trái. Phân đoạn gồm vùng tâm vị, đáy vị, thân vị, hang môn vị, ống môn vị và lỗ môn vị; có bờ cong nhỏ và bờ cong lớn. Thành có lớp cơ dày gồm 3 lớp (dọc, vòng, chéo); ở môn vị cơ vòng dày tạo cơ thắt môn vị.",
+      "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    },
+    {
+      "id": "FMA7197",
+      "bpId": "BP9334",
+      "ta2Id": "3023",
+      "nameEn": "liver",
+      "nameLatin": "Hepar",
+      "nameVi": "Gan",
+      "aliases": [
+        "gan",
+        "hepar",
+        "liver"
+      ],
+      "hint": "Tạng to nhất cơ thể ở ô dưới hoành phải",
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "superficial",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": "FMA71132",
+      "childrenIds": [
+        "FMA13362",
+        "FMA13363",
+        "FMA14772",
+        "FMA15414",
+        "FMA15809",
+        "FMA15810",
+        "FMA68016"
+      ],
+      "elementFiles": [
+        "FJ1883.obj",
+        "FJ1893.obj",
+        "FJ1913.obj",
+        "FJ1914.obj",
+        "FJ1916.obj",
+        "FJ2386.obj",
+        "FJ2404.obj",
+        "FJ2405.obj",
+        "FJ2409.obj",
+        "FJ2415.obj",
+        "FJ2416.obj",
+        "FJ2816.obj",
+        "FJ2818.obj",
+        "FJ2819.obj",
+        "FJ2820.obj",
+        "FJ2821.obj",
+        "FJ2822.obj",
+        "FJ2823.obj",
+        "FJ2824.obj",
+        "FJ3071.obj",
+        "FJ3072.obj",
+        "FJ3073.obj",
+        "FJ3074.obj",
+        "FJ3075.obj",
+        "FJ3076.obj",
+        "FJ3077.obj",
+        "FJ3081.obj",
+        "FJ3083.obj",
+        "FJ3086.obj",
+        "FJ3088.obj",
+        "FJ3089.obj",
+        "FJ3090.obj",
+        "FJ3091.obj",
+        "FJ3092.obj",
+        "FJ3093.obj",
+        "FJ3095.obj",
+        "FJ3096.obj",
+        "FJ3102.obj",
+        "FJ3103.obj",
+        "FJ3104.obj",
+        "FJ3105.obj",
+        "FJ3106.obj",
+        "FJ3107.obj",
+        "FJ3108.obj",
+        "FJ3109.obj",
+        "FJ3110.obj",
+        "FJ3111.obj",
+        "FJ3112.obj",
+        "FJ3113.obj",
+        "FJ3114.obj",
+        "FJ3115.obj",
+        "FJ3116.obj",
+        "FJ3117.obj",
+        "FJ3122.obj",
+        "FJ3123.obj",
+        "FJ3124.obj",
+        "FJ3125.obj",
+        "FJ3126.obj",
+        "FJ3127.obj",
+        "FJ3128.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "Tạng to nhất trong cơ thể (vừa là tuyến nội tiết và ngoại tiết), màu nâu đỏ, người sống nặng khoảng 2300 g (người chết ~1500 g), kích thước ngang ~28 cm, trước sau ~18 cm, cao ~8 cm. Nằm ở tầng trên mạc treo kết tràng ngang trong ô dưới hoành phải lấn sang trái; gồm mặt hoành, mặt tạng (chia 4 thùy: phải, trái, vuông, đuôi) và 1 bờ dưới.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA7198",
+      "bpId": "BP9653",
+      "ta2Id": "3114",
+      "nameEn": "pancreas",
+      "nameLatin": "Pancreas",
+      "nameVi": "Tụy",
+      "aliases": [
+        "pancreas",
+        "tuy",
+        "tuyen tuy"
+      ],
+      "hint": "Tuyến pha vắt ngang trước cột sống thắt lưng",
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "deep",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": "FMA71132",
+      "childrenIds": [
+        "FMA63103",
+        "FMA63120"
+      ],
+      "elementFiles": [
+        "FJ1895.obj",
+        "FJ1896.obj",
+        "FJ2629.obj",
+        "FJ2630.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1895.obj"
+      ],
+      "source": "partof",
+      "description": "Vừa là tuyến ngoại tiết (tiết dịch tụy chứa men tiêu hóa đường, đạm, mỡ) vừa là tuyến nội tiết (tiết Insulin và Glucagon điều hòa đường huyết). Dài ~15 cm, cao ~6 cm, dày ~3 cm, nặng ~80 g; gồm 4 phần: đầu, cổ, thân và đuôi tụy.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA7200",
+      "bpId": "BP9352",
+      "ta2Id": "2933",
+      "nameEn": "small intestine",
+      "nameLatin": "Intestinum tenue",
+      "nameVi": "Ruột non",
+      "aliases": [
+        "intestinum tenue",
+        "ruot non",
+        "small intestine"
+      ],
+      "hint": "Gồm tá tràng, hỗng tràng và hồi tràng",
+      "system": "alimentary",
+      "region": "small_intestine",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": "FMA71132",
+      "childrenIds": [
+        "FMA7206",
+        "FMA7207",
+        "FMA7208",
+        "FMA14615"
+      ],
+      "elementFiles": [
+        "FJ2573.obj",
+        "FJ2574.obj",
+        "FJ2575.obj",
+        "FJ2576.obj",
+        "FJ2577.obj",
+        "FJ2578.obj",
+        "FJ2579.obj",
+        "FJ2580.obj",
+        "FJ2581.obj",
+        "FJ2582.obj",
+        "FJ2583.obj",
+        "FJ2584.obj",
+        "FJ2585.obj",
+        "FJ2586.obj",
+        "FJ2587.obj",
+        "FJ2588.obj",
+        "FJ2589.obj",
+        "FJ2590.obj",
+        "FJ2591.obj",
+        "FJ2592.obj",
+        "FJ2593.obj",
+        "FJ2594.obj",
+        "FJ2595.obj",
+        "FJ2596.obj",
+        "FJ2597.obj",
+        "FJ2598.obj",
+        "FJ2599.obj",
+        "FJ2600.obj",
+        "FJ2601.obj",
+        "FJ2602.obj",
+        "FJ2603.obj",
+        "FJ2604.obj",
+        "FJ2605.obj",
+        "FJ2606.obj",
+        "FJ2607.obj",
+        "FJ2608.obj",
+        "FJ2609.obj",
+        "FJ2610.obj",
+        "FJ2611.obj",
+        "FJ2612.obj",
+        "FJ2613.obj",
+        "FJ2614.obj",
+        "FJ2615.obj",
+        "FJ2616.obj",
+        "FJ2617.obj",
+        "FJ2618.obj",
+        "FJ2619.obj",
+        "FJ2620.obj",
+        "FJ2621.obj",
+        "FJ2622.obj",
+        "FJ2623.obj",
+        "FJ2624.obj",
+        "FJ2625.obj",
+        "FJ2626.obj",
+        "FJ2627.obj",
+        "FJ2628.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "Chức năng chính là tiêu hóa và hấp thu. Dài 5,5–9 m (tá tràng ~25 cm, hỗng tràng 4/5, hồi tràng 1/5), gồm 14–15 quai ruột chữ U xếp thành 2 nhóm (ngang bên trái, dọc bên phải); cấp máu bởi ĐM mạc treo tràng trên.",
+      "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    },
+    {
+      "id": "FMA7201",
+      "bpId": "BP9747",
+      "ta2Id": "2963",
+      "nameEn": "large intestine",
+      "nameLatin": "Intestinum crassum",
+      "nameVi": "Ruột già (Đại tràng)",
+      "aliases": [
+        "dai trang",
+        "intestinum crassum",
+        "ket trang",
+        "large intestine",
+        "ruot gia"
+      ],
+      "hint": "Đoạn cuối ống tiêu hóa có 3 dải cơ dọc",
+      "system": "alimentary",
+      "region": "large_intestine",
+      "layer": "superficial",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": "FMA71132",
+      "childrenIds": [
+        "FMA14619"
+      ],
+      "elementFiles": [
+        "FJ2566.obj",
+        "FJ2567.obj",
+        "FJ2568.obj",
+        "FJ2569.obj",
+        "FJ2570.obj",
+        "FJ2571.obj",
+        "FJ2572.obj",
+        "FJ2599.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2566.obj",
+        "FJ2567.obj",
+        "FJ2571.obj",
+        "FJ2572.obj",
+        "FJ2599.obj"
+      ],
+      "source": "partof",
+      "description": "Đoạn cuối của ống tiêu hóa, bổ sung hoàn chỉnh việc thấm hút, sản xuất một số vitamin, tạo phân và tống phân ra khỏi cơ thể. Lớp cơ dọc tập trung thành 3 dải (dải sán, dải mạc treo, dải mạc nối).",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA7202",
+      "bpId": "BP10105",
+      "ta2Id": "3081",
+      "nameEn": "gallbladder",
+      "nameLatin": "Vesica biliaris",
+      "nameVi": "Túi mật",
+      "aliases": [
+        "gallbladder",
+        "tui mat",
+        "vesica biliaris"
+      ],
+      "hint": "Tạng dưới thanh mạc nằm ở hố túi mật mặt tạng gan",
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "superficial",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA71132",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2817.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2817.obj"
+      ],
+      "source": "partof",
+      "description": "Tạng dưới thanh mạc nằm ở hố túi mật trên mặt tạng gan (khuyết túi mật ở bờ dưới gan), gồm đáy túi mật, thân túi mật và cổ túi mật nối tiếp với ống túi mật.",
+      "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    },
+    {
+      "id": "FMA9908",
+      "bpId": "BP10099",
+      "ta2Id": null,
+      "nameEn": "peritoneal sac",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "peritoneal sac"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": "FMA71132",
+      "childrenIds": [
+        "FMA9584"
+      ],
+      "elementFiles": [
+        "FJ3396.obj",
+        "FJ3397.obj",
+        "FJ3398.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA14541",
+      "bpId": "BP9992",
+      "ta2Id": "2970",
+      "nameEn": "cecum",
+      "nameLatin": "Caecum",
+      "nameVi": "Manh tràng",
+      "aliases": [
+        "caecum",
+        "cecum",
+        "manh trang"
+      ],
+      "hint": "Đoạn đầu ruột già ở bên phải",
+      "system": "alimentary",
+      "region": "large_intestine",
+      "layer": "superficial",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA71132",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2599.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2599.obj"
+      ],
+      "source": "partof",
+      "description": "Đoạn khởi đầu của ruột già (thuộc phôi thai ruột giữa), được cấp máu bởi động mạch mạc treo tràng trên.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA14542",
+      "bpId": "BP10087",
+      "ta2Id": null,
+      "nameEn": "appendix",
+      "nameLatin": null,
+      "nameVi": "Ruột thừa",
+      "aliases": [
+        "appendix",
+        "ruot thua"
+      ],
+      "hint": "Tạng dưới thanh mạc dễ bóc tách khi viêm",
+      "system": "alimentary",
+      "region": "large_intestine",
+      "layer": "superficial",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA71132",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2565.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2565.obj"
+      ],
+      "source": "partof",
+      "description": "Tạng dưới thanh mạc thuộc ruột già; cảm giác phúc mạc tạng dẫn truyền tương ứng tiết đoạn tủy gai D10 (vùng quanh rốn).",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA14544",
+      "bpId": "BP10203",
+      "ta2Id": "2998",
+      "nameEn": "rectum",
+      "nameLatin": "Rectum",
+      "nameVi": "Trực tràng",
+      "aliases": [
+        "rectum",
+        "truc trang"
+      ],
+      "hint": "Đoạn cuối ruột già không có lớp thanh mạc",
+      "system": "alimentary",
+      "region": "large_intestine",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA71132",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2571.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2571.obj"
+      ],
+      "source": "partof",
+      "description": "Thuộc ruột sau, cấp máu bởi ĐM mạc treo tràng dưới và nhận sợi đối giao cảm từ đám rối hạ vị dưới; ngoại trừ đoạn trên, trực tràng và ống hậu môn không có lớp thanh mạc bao như dạ dày và ruột non.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA14545",
+      "bpId": "BP10190",
+      "ta2Id": "2982",
+      "nameEn": "ascending colon",
+      "nameLatin": "Colon ascendens",
+      "nameVi": "Kết tràng lên (Đại tràng lên)",
+      "aliases": [
+        "ascending colon",
+        "colon ascendens",
+        "dai trang len",
+        "ket trang len"
+      ],
+      "hint": "Chạy dọc bên phải ổ bụng",
+      "system": "alimentary",
+      "region": "large_intestine",
+      "layer": "superficial",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA71132",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2566.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2566.obj"
+      ],
+      "source": "partof",
+      "description": "Thuộc ruột giữa, được cấp máu bởi ĐM mạc treo tràng trên. Tạo với thành bụng rãnh kết tràng thông thương giữa tầng trên ổ bụng với hố chậu.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA14546",
+      "bpId": "BP9746",
+      "ta2Id": "2984",
+      "nameEn": "transverse colon",
+      "nameLatin": "Colon transversum",
+      "nameVi": "Kết tràng ngang (Đại tràng ngang)",
+      "aliases": [
+        "colon transversum",
+        "dai trang ngang",
+        "ket trang ngang",
+        "transverse colon"
+      ],
+      "hint": "Vắt ngang ổ bụng qua 2/3 phải và 1/3 trái",
+      "system": "alimentary",
+      "region": "large_intestine",
+      "layer": "superficial",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA71132",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2572.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2572.obj"
+      ],
+      "source": "partof",
+      "description": "Phần 2/3 phải thuộc ruột giữa (cấp máu bởi ĐM mạc treo tràng trên); 1/3 trái thuộc ruột sau (cấp máu bởi ĐM mạc treo tràng dưới).",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA14547",
+      "bpId": "BP9937",
+      "ta2Id": "2986",
+      "nameEn": "descending colon",
+      "nameLatin": "Colon descendens",
+      "nameVi": "Kết tràng xuống (Đại tràng xuống)",
+      "aliases": [
+        "colon descendens",
+        "dai trang xuong",
+        "descending colon",
+        "ket trang xuong"
+      ],
+      "hint": "Chạy dọc bên trái ổ bụng",
+      "system": "alimentary",
+      "region": "large_intestine",
+      "layer": "superficial",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA71132",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2567.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2567.obj"
+      ],
+      "source": "partof",
+      "description": "Thuộc ruột sau, cấp máu bởi ĐM mạc treo tràng dưới. Tạo với thành bụng rãnh kết tràng trái thông thương giữa tầng trên ổ bụng với hố chậu; nhận sợi đối giao cảm từ đám rối hạ vị dưới.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA14665",
+      "bpId": "BP9329",
+      "ta2Id": null,
+      "nameEn": "biliary tree",
+      "nameLatin": null,
+      "nameVi": "Cây đường mật",
+      "aliases": [
+        "biliary tree",
+        "cay duong mat",
+        "duong dan mat"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "deep",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": "FMA71132",
+      "childrenIds": [
+        "FMA14539",
+        "FMA71891"
+      ],
+      "elementFiles": [
+        "FJ1883.obj",
+        "FJ3071.obj",
+        "FJ3072.obj",
+        "FJ3079.obj",
+        "FJ3080.obj",
+        "FJ3088.obj",
+        "FJ3089.obj",
+        "FJ3090.obj",
+        "FJ3096.obj",
+        "FJ3103.obj",
+        "FJ3104.obj",
+        "FJ3105.obj",
+        "FJ3108.obj",
+        "FJ3109.obj",
+        "FJ3110.obj",
+        "FJ3123.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "Hệ thống đường dẫn mật gồm ống gan phải, ống gan trái, ống gan chung, túi mật, ống túi mật và ống mật chủ đổ vào nhú tá lớn.",
+      "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    },
+    {
+      "id": "FMA49177",
+      "bpId": "BP9481",
+      "ta2Id": null,
+      "nameEn": "upper gastrointestinal tract",
+      "nameLatin": null,
+      "nameVi": "Đường tiêu hóa trên",
+      "aliases": [
+        "duong tieu hoa tren",
+        "upper gastrointestinal tract",
+        "upper gi tract"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "upper_gi",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA71132",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2563.obj",
+        "FJ2564.obj",
+        "FJ2573.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2563.obj",
+        "FJ2564.obj",
+        "FJ2573.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA49179",
+      "bpId": "BP9353",
+      "ta2Id": null,
+      "nameEn": "lower gastrointestinal tract",
+      "nameLatin": null,
+      "nameVi": "Đường tiêu hóa dưới",
+      "aliases": [
+        "duong tieu hoa duoi",
+        "lower gastrointestinal tract",
+        "lower gi tract"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "small_intestine",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA71132",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2565.obj",
+        "FJ2566.obj",
+        "FJ2567.obj",
+        "FJ2568.obj",
+        "FJ2569.obj",
+        "FJ2570.obj",
+        "FJ2571.obj",
+        "FJ2572.obj",
+        "FJ2574.obj",
+        "FJ2575.obj",
+        "FJ2576.obj",
+        "FJ2577.obj",
+        "FJ2578.obj",
+        "FJ2579.obj",
+        "FJ2580.obj",
+        "FJ2581.obj",
+        "FJ2582.obj",
+        "FJ2583.obj",
+        "FJ2584.obj",
+        "FJ2585.obj",
+        "FJ2586.obj",
+        "FJ2587.obj",
+        "FJ2588.obj",
+        "FJ2589.obj",
+        "FJ2590.obj",
+        "FJ2591.obj",
+        "FJ2592.obj",
+        "FJ2593.obj",
+        "FJ2594.obj",
+        "FJ2595.obj",
+        "FJ2596.obj",
+        "FJ2597.obj",
+        "FJ2598.obj",
+        "FJ2599.obj",
+        "FJ2600.obj",
+        "FJ2601.obj",
+        "FJ2602.obj",
+        "FJ2603.obj",
+        "FJ2604.obj",
+        "FJ2605.obj",
+        "FJ2606.obj",
+        "FJ2607.obj",
+        "FJ2608.obj",
+        "FJ2609.obj",
+        "FJ2610.obj",
+        "FJ2611.obj",
+        "FJ2612.obj",
+        "FJ2613.obj",
+        "FJ2614.obj",
+        "FJ2615.obj",
+        "FJ2616.obj",
+        "FJ2617.obj",
+        "FJ2618.obj",
+        "FJ2619.obj",
+        "FJ2620.obj",
+        "FJ2621.obj",
+        "FJ2622.obj",
+        "FJ2623.obj",
+        "FJ2624.obj",
+        "FJ2625.obj",
+        "FJ2626.obj",
+        "FJ2627.obj",
+        "FJ2628.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2565.obj",
+        "FJ2566.obj",
+        "FJ2567.obj",
+        "FJ2568.obj",
+        "FJ2569.obj",
+        "FJ2570.obj",
+        "FJ2571.obj",
+        "FJ2572.obj",
+        "FJ2574.obj",
+        "FJ2575.obj",
+        "FJ2576.obj",
+        "FJ2577.obj",
+        "FJ2578.obj",
+        "FJ2579.obj",
+        "FJ2580.obj",
+        "FJ2581.obj",
+        "FJ2582.obj",
+        "FJ2583.obj",
+        "FJ2584.obj",
+        "FJ2585.obj",
+        "FJ2586.obj",
+        "FJ2587.obj",
+        "FJ2588.obj",
+        "FJ2589.obj",
+        "FJ2590.obj",
+        "FJ2591.obj",
+        "FJ2592.obj",
+        "FJ2593.obj",
+        "FJ2594.obj",
+        "FJ2595.obj",
+        "FJ2596.obj",
+        "FJ2597.obj",
+        "FJ2598.obj",
+        "FJ2599.obj",
+        "FJ2600.obj",
+        "FJ2601.obj",
+        "FJ2602.obj",
+        "FJ2603.obj",
+        "FJ2604.obj",
+        "FJ2605.obj",
+        "FJ2606.obj",
+        "FJ2607.obj",
+        "FJ2608.obj",
+        "FJ2609.obj",
+        "FJ2610.obj",
+        "FJ2611.obj",
+        "FJ2612.obj",
+        "FJ2613.obj",
+        "FJ2614.obj",
+        "FJ2615.obj",
+        "FJ2616.obj",
+        "FJ2617.obj",
+        "FJ2618.obj",
+        "FJ2619.obj",
+        "FJ2620.obj",
+        "FJ2621.obj",
+        "FJ2622.obj",
+        "FJ2623.obj",
+        "FJ2624.obj",
+        "FJ2625.obj",
+        "FJ2626.obj",
+        "FJ2627.obj",
+        "FJ2628.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA46728",
+      "bpId": "BP10107",
+      "ta2Id": null,
+      "nameEn": "right levator veli palatini",
+      "nameLatin": null,
+      "nameVi": "Cơ nâng màn hầu phải",
+      "aliases": [
+        "co nang man hau phai",
+        "right levator veli palatini"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "mouth_pharynx",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 3,
+      "parentId": "FMA55021",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2753.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2753.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA46729",
+      "bpId": "BP9723",
+      "ta2Id": null,
+      "nameEn": "left levator veli palatini",
+      "nameLatin": null,
+      "nameVi": "Cơ nâng màn hầu trái",
+      "aliases": [
+        "co nang man hau trai",
+        "left levator veli palatini"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "mouth_pharynx",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 3,
+      "parentId": "FMA55021",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2741.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2741.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA46731",
+      "bpId": "BP9807",
+      "ta2Id": null,
+      "nameEn": "right tensor veli palatini",
+      "nameLatin": null,
+      "nameVi": "Cơ căng màn hầu phải",
+      "aliases": [
+        "co cang man hau phai",
+        "right tensor veli palatini"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "mouth_pharynx",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 3,
+      "parentId": "FMA55021",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2760.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2760.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA46732",
+      "bpId": "BP10150",
+      "ta2Id": null,
+      "nameEn": "left tensor veli palatini",
+      "nameLatin": null,
+      "nameVi": "Cơ căng màn hầu trái",
+      "aliases": [
+        "co cang man hau trai",
+        "left tensor veli palatini"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "mouth_pharynx",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 3,
+      "parentId": "FMA55021",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2748.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2748.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55022",
+      "bpId": "BP10166",
+      "ta2Id": null,
+      "nameEn": "uvula",
+      "nameLatin": null,
+      "nameVi": "Lưỡi gà",
+      "aliases": [
+        "luoi ga",
+        "uvula"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "mouth_pharynx",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 3,
+      "parentId": "FMA55021",
+      "childrenIds": [
+        "FMA46733"
+      ],
+      "elementFiles": [
+        "FJ2762.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA54398",
+      "bpId": "BP9618",
+      "ta2Id": null,
+      "nameEn": "lower jaw",
+      "nameLatin": null,
+      "nameVi": "Hàm dưới",
+      "aliases": [
+        "ham duoi",
+        "lower jaw"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "mouth_pharynx",
+      "layer": "superficial",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 3,
+      "parentId": "FMA59398",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1253.obj",
+        "FJ3289.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1253.obj",
+        "FJ3289.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA59802",
+      "bpId": "BP10168",
+      "ta2Id": null,
+      "nameEn": "right submandibular gland",
+      "nameLatin": null,
+      "nameVi": "Tuyến nước bọt dưới hàm phải",
+      "aliases": [
+        "right submandibular gland",
+        "tuyen duoi ham phai",
+        "tuyen nuoc bot duoi ham phai"
+      ],
+      "hint": "Ống Wharton đổ vào dưới lưỡi hai bên hãm lưỡi",
+      "system": "alimentary",
+      "region": "mouth_pharynx",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 3,
+      "parentId": "FMA59398",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2768.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2768.obj"
+      ],
+      "source": "partof",
+      "description": "Nằm ở sàn miệng, mặt trong xương hàm dưới trong hố tuyến dưới hàm, ngay dưới đường hàm móng. Ống tuyến dưới hàm (ống Wharton) đổ vào dưới lưỡi, hai bên hãm lưỡi.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA59803",
+      "bpId": "BP10210",
+      "ta2Id": null,
+      "nameEn": "left submandibular gland",
+      "nameLatin": null,
+      "nameVi": "Tuyến nước bọt dưới hàm trái",
+      "aliases": [
+        "left submandibular gland",
+        "tuyen duoi ham trai",
+        "tuyen nuoc bot duoi ham trai"
+      ],
+      "hint": "Ống Wharton đổ vào dưới lưỡi hai bên hãm lưỡi",
+      "system": "alimentary",
+      "region": "mouth_pharynx",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 3,
+      "parentId": "FMA59398",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2766.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2766.obj"
+      ],
+      "source": "partof",
+      "description": "Nằm ở sàn miệng, mặt trong xương hàm dưới trong hố tuyến dưới hàm, ngay dưới đường hàm móng. Ống tuyến dưới hàm (ống Wharton) đổ vào dưới lưỡi, hai bên hãm lưỡi.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA54397",
+      "bpId": "BP7408",
+      "ta2Id": null,
+      "nameEn": "upper jaw",
+      "nameLatin": null,
+      "nameVi": "Hàm trên",
+      "aliases": [
+        "ham tren",
+        "upper jaw"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "mouth_pharynx",
+      "layer": "superficial",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 3,
+      "parentId": "FMA59399",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1252.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1252.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13362",
+      "bpId": "BP9811",
+      "ta2Id": "3049",
+      "nameEn": "right lobe of liver",
+      "nameLatin": "Lobus dexter hepatis",
+      "nameVi": "Thùy phải gan",
+      "aliases": [
+        "lobus dexter hepatis",
+        "right lobe of liver",
+        "thuy phai gan"
+      ],
+      "hint": "Phần lớn nằm ở ô dưới hoành phải",
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "superficial",
+      "isCore": true,
+      "isLeaf": false,
+      "depth": 3,
+      "parentId": "FMA7197",
+      "childrenIds": [
+        "FMA14338",
+        "FMA14778",
+        "FMA15800",
+        "FMA71857"
+      ],
+      "elementFiles": [
+        "FJ1916.obj",
+        "FJ2386.obj",
+        "FJ2416.obj",
+        "FJ3071.obj",
+        "FJ3072.obj",
+        "FJ3075.obj",
+        "FJ3076.obj",
+        "FJ3083.obj",
+        "FJ3086.obj",
+        "FJ3108.obj",
+        "FJ3109.obj",
+        "FJ3110.obj",
+        "FJ3114.obj",
+        "FJ3115.obj",
+        "FJ3116.obj",
+        "FJ3117.obj",
+        "FJ3123.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "Một trong 4 thùy của gan phân chia bởi các rãnh hình chữ H trên mặt tạng và dây chằng liềm trên mặt hoành. Mặt tạng thùy phải có ấn kết tràng, ấn tá tràng và ấn thận.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA13363",
+      "bpId": "BP9333",
+      "ta2Id": "3050",
+      "nameEn": "left lobe of liver",
+      "nameLatin": "Lobus sinister hepatis",
+      "nameVi": "Thùy trái gan",
+      "aliases": [
+        "left lobe of liver",
+        "lobus sinister hepatis",
+        "thuy trai gan"
+      ],
+      "hint": "Nằm bên trái dây chằng liềm",
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "superficial",
+      "isCore": true,
+      "isLeaf": false,
+      "depth": 3,
+      "parentId": "FMA7197",
+      "childrenIds": [
+        "FMA13365",
+        "FMA14339",
+        "FMA14779",
+        "FMA15415",
+        "FMA71858"
+      ],
+      "elementFiles": [
+        "FJ1883.obj",
+        "FJ1893.obj",
+        "FJ2404.obj",
+        "FJ2415.obj",
+        "FJ2816.obj",
+        "FJ3077.obj",
+        "FJ3088.obj",
+        "FJ3089.obj",
+        "FJ3090.obj",
+        "FJ3091.obj",
+        "FJ3092.obj",
+        "FJ3093.obj",
+        "FJ3095.obj",
+        "FJ3096.obj",
+        "FJ3102.obj",
+        "FJ3103.obj",
+        "FJ3104.obj",
+        "FJ3105.obj",
+        "FJ3106.obj",
+        "FJ3107.obj",
+        "FJ3124.obj",
+        "FJ3125.obj",
+        "FJ3126.obj",
+        "FJ3127.obj",
+        "FJ3128.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "Một trong 4 thùy của gan, ngăn cách với thùy phải ở mặt hoành bởi dây chằng liềm và lấn sang ô dưới hoành trái. Mặt tạng thùy trái có ấn dạ dày.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA14772",
+      "bpId": "BP9378",
+      "ta2Id": null,
+      "nameEn": "hepatic artery proper",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "hepatic artery proper"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 3,
+      "parentId": "FMA7197",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1916.obj",
+        "FJ2386.obj",
+        "FJ3075.obj",
+        "FJ3076.obj",
+        "FJ3077.obj",
+        "FJ3081.obj",
+        "FJ3091.obj",
+        "FJ3092.obj",
+        "FJ3093.obj",
+        "FJ3095.obj",
+        "FJ3106.obj",
+        "FJ3107.obj",
+        "FJ3114.obj",
+        "FJ3115.obj",
+        "FJ3116.obj",
+        "FJ3117.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1916.obj",
+        "FJ2386.obj",
+        "FJ3075.obj",
+        "FJ3076.obj",
+        "FJ3077.obj",
+        "FJ3081.obj",
+        "FJ3091.obj",
+        "FJ3092.obj",
+        "FJ3093.obj",
+        "FJ3095.obj",
+        "FJ3106.obj",
+        "FJ3107.obj",
+        "FJ3114.obj",
+        "FJ3115.obj",
+        "FJ3116.obj",
+        "FJ3117.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15414",
+      "bpId": "BP9460",
+      "ta2Id": null,
+      "nameEn": "right portal vein",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right portal vein"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 3,
+      "parentId": "FMA7197",
+      "childrenIds": [
+        "FMA15419",
+        "FMA15422",
+        "FMA82695",
+        "FMA82706"
+      ],
+      "elementFiles": [
+        "FJ1913.obj",
+        "FJ1914.obj",
+        "FJ2405.obj",
+        "FJ3073.obj",
+        "FJ3074.obj",
+        "FJ3111.obj",
+        "FJ3112.obj",
+        "FJ3113.obj",
+        "FJ3122.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1913.obj",
+        "FJ2405.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15809",
+      "bpId": "BP10025",
+      "ta2Id": null,
+      "nameEn": "right hemiliver",
+      "nameLatin": null,
+      "nameVi": "Nửa gan phải",
+      "aliases": [
+        "nua gan phai",
+        "right hemiliver"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "superficial",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 3,
+      "parentId": "FMA7197",
+      "childrenIds": [
+        "FMA15748",
+        "FMA15749"
+      ],
+      "elementFiles": [
+        "FJ2409.obj",
+        "FJ2821.obj",
+        "FJ2822.obj",
+        "FJ2823.obj",
+        "FJ2824.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15810",
+      "bpId": "BP10030",
+      "ta2Id": null,
+      "nameEn": "left hemiliver",
+      "nameLatin": null,
+      "nameVi": "Nửa gan trái",
+      "aliases": [
+        "left hemiliver",
+        "nua gan trai"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "superficial",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 3,
+      "parentId": "FMA7197",
+      "childrenIds": [
+        "FMA15750",
+        "FMA15751"
+      ],
+      "elementFiles": [
+        "FJ2818.obj",
+        "FJ2819.obj",
+        "FJ2820.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA68016",
+      "bpId": "BP9336",
+      "ta2Id": null,
+      "nameEn": "intrahepatic biliary tree",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "intrahepatic biliary tree"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 3,
+      "parentId": "FMA7197",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1883.obj",
+        "FJ3071.obj",
+        "FJ3072.obj",
+        "FJ3088.obj",
+        "FJ3089.obj",
+        "FJ3090.obj",
+        "FJ3096.obj",
+        "FJ3103.obj",
+        "FJ3104.obj",
+        "FJ3105.obj",
+        "FJ3108.obj",
+        "FJ3109.obj",
+        "FJ3110.obj",
+        "FJ3123.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1883.obj",
+        "FJ3071.obj",
+        "FJ3072.obj",
+        "FJ3088.obj",
+        "FJ3089.obj",
+        "FJ3090.obj",
+        "FJ3096.obj",
+        "FJ3103.obj",
+        "FJ3104.obj",
+        "FJ3105.obj",
+        "FJ3108.obj",
+        "FJ3109.obj",
+        "FJ3110.obj",
+        "FJ3123.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA63103",
+      "bpId": "BP9652",
+      "ta2Id": null,
+      "nameEn": "pancreatic duct tree",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "pancreatic duct tree"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 3,
+      "parentId": "FMA7198",
+      "childrenIds": [
+        "FMA10419"
+      ],
+      "elementFiles": [
+        "FJ1896.obj",
+        "FJ2630.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2630.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA63120",
+      "bpId": "BP10192",
+      "ta2Id": null,
+      "nameEn": "parenchyma of pancreas",
+      "nameLatin": null,
+      "nameVi": "Nhu mô tụy (Tuyến tụy)",
+      "aliases": [
+        "nhu mo tuy",
+        "pancreas",
+        "parenchyma of pancreas",
+        "tuy",
+        "tuyen tuy"
+      ],
+      "hint": "Nằm ngang sau dạ dày từ tá tràng tới cuống lách",
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "deep",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 3,
+      "parentId": "FMA7198",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2629.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2629.obj"
+      ],
+      "source": "partof",
+      "description": "Vừa là tuyến ngoại tiết (tiết dịch tụy) vừa là tuyến nội tiết (tiết Insulin và Glucagon). Dài ~15 cm, cao ~6 cm, dày ~3 cm, nặng ~80 g; đi từ phần xuống tá tràng đến cuống lách, chia 4 phần: đầu (có mỏm móc), cổ, thân và đuôi tụy.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA7206",
+      "bpId": "BP9885",
+      "ta2Id": "2944",
+      "nameEn": "duodenum",
+      "nameLatin": "Duodenum",
+      "nameVi": "Tá tràng",
+      "aliases": [
+        "duodenum",
+        "ta trang"
+      ],
+      "hint": "Đoạn đầu ruột non dài ~25 cm ôm lấy đầu tụy",
+      "system": "alimentary",
+      "region": "small_intestine",
+      "layer": "deep",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 3,
+      "parentId": "FMA7200",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2573.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2573.obj"
+      ],
+      "source": "partof",
+      "description": "Đoạn đầu của ruột non, dài khoảng 25 cm, tạng bị thành hóa; gồm 4 đoạn: đoạn trên (hành tá tràng), đoạn xuống (có nhú tá lớn và nhú tá bé), đoạn ngang và đoạn lên tới góc tá hỗng tràng. Góc tá trên ngang L1, góc tá dưới ngang L3.",
+      "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    },
+    {
+      "id": "FMA7207",
+      "bpId": "BP9483",
+      "ta2Id": "2958",
+      "nameEn": "jejunum",
+      "nameLatin": "Jejunum",
+      "nameVi": "Hỗng tràng",
+      "aliases": [
+        "hong trang",
+        "jejunum"
+      ],
+      "hint": "Chiếm khoảng 4/5 phần hỗng - hồi tràng",
+      "system": "alimentary",
+      "region": "small_intestine",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": false,
+      "depth": 3,
+      "parentId": "FMA7200",
+      "childrenIds": [
+        "FMA16981",
+        "FMA16982",
+        "FMA16983"
+      ],
+      "elementFiles": [
+        "FJ2606.obj",
+        "FJ2607.obj",
+        "FJ2608.obj",
+        "FJ2609.obj",
+        "FJ2610.obj",
+        "FJ2611.obj",
+        "FJ2612.obj",
+        "FJ2613.obj",
+        "FJ2614.obj",
+        "FJ2615.obj",
+        "FJ2616.obj",
+        "FJ2617.obj",
+        "FJ2618.obj",
+        "FJ2619.obj",
+        "FJ2620.obj",
+        "FJ2621.obj",
+        "FJ2622.obj",
+        "FJ2623.obj",
+        "FJ2624.obj",
+        "FJ2625.obj",
+        "FJ2626.obj",
+        "FJ2627.obj",
+        "FJ2628.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "Tạng trong phúc mạc và di động, chiếm khoảng 4/5 chiều dài phần hỗng - hồi tràng của ruột non; thuộc ruột giữa, cấp máu bởi ĐM mạc treo tràng trên.",
+      "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    },
+    {
+      "id": "FMA7208",
+      "bpId": "BP9351",
+      "ta2Id": "2959",
+      "nameEn": "ileum",
+      "nameLatin": "Ileum",
+      "nameVi": "Hồi tràng",
+      "aliases": [
+        "hoi trang",
+        "ileum"
+      ],
+      "hint": "Chiếm khoảng 1/5 cuối phần hỗng - hồi tràng",
+      "system": "alimentary",
+      "region": "small_intestine",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": false,
+      "depth": 3,
+      "parentId": "FMA7200",
+      "childrenIds": [
+        "FMA14964",
+        "FMA14965",
+        "FMA14966"
+      ],
+      "elementFiles": [
+        "FJ2574.obj",
+        "FJ2575.obj",
+        "FJ2576.obj",
+        "FJ2577.obj",
+        "FJ2578.obj",
+        "FJ2579.obj",
+        "FJ2580.obj",
+        "FJ2581.obj",
+        "FJ2582.obj",
+        "FJ2583.obj",
+        "FJ2584.obj",
+        "FJ2585.obj",
+        "FJ2586.obj",
+        "FJ2587.obj",
+        "FJ2588.obj",
+        "FJ2589.obj",
+        "FJ2590.obj",
+        "FJ2591.obj",
+        "FJ2592.obj",
+        "FJ2593.obj",
+        "FJ2594.obj",
+        "FJ2595.obj",
+        "FJ2596.obj",
+        "FJ2597.obj",
+        "FJ2598.obj",
+        "FJ2599.obj",
+        "FJ2600.obj",
+        "FJ2601.obj",
+        "FJ2602.obj",
+        "FJ2603.obj",
+        "FJ2604.obj",
+        "FJ2605.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "Tạng trong phúc mạc và di động, chiếm khoảng 1/5 cuối phần hỗng - hồi tràng của ruột non; thuộc ruột giữa, cấp máu bởi ĐM mạc treo tràng trên.",
+      "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    },
+    {
+      "id": "FMA14615",
+      "bpId": "BP9991",
+      "ta2Id": null,
+      "nameEn": "wall of small intestine",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "wall of small intestine"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 3,
+      "parentId": "FMA7200",
+      "childrenIds": [
+        "FMA14618"
+      ],
+      "elementFiles": [
+        "FJ2599.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA14619",
+      "bpId": "BP9836",
+      "ta2Id": null,
+      "nameEn": "wall of large intestine",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "wall of large intestine"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 3,
+      "parentId": "FMA7201",
+      "childrenIds": [
+        "FMA14971"
+      ],
+      "elementFiles": [
+        "FJ2568.obj",
+        "FJ2569.obj",
+        "FJ2570.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA9584",
+      "bpId": "BP10098",
+      "ta2Id": "3729",
+      "nameEn": "peritoneum",
+      "nameLatin": "Peritoneum",
+      "nameVi": null,
+      "aliases": [
+        "peritoneum"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 3,
+      "parentId": "FMA9908",
+      "childrenIds": [
+        "FMA14703"
+      ],
+      "elementFiles": [
+        "FJ3396.obj",
+        "FJ3397.obj",
+        "FJ3398.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA14539",
+      "bpId": "BP10134",
+      "ta2Id": "3101",
+      "nameEn": "cystic duct",
+      "nameLatin": "Ductus cysticus",
+      "nameVi": "Ống túi mật",
+      "aliases": [
+        "cystic duct",
+        "ductus cysticus",
+        "ong tui mat"
+      ],
+      "hint": "Dài khoảng 3 cm nối cổ túi mật",
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "deep",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 3,
+      "parentId": "FMA14665",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3080.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3080.obj"
+      ],
+      "source": "partof",
+      "description": "Đoạn ống dẫn mật dài khoảng 3 cm tiếp nối từ cổ túi mật thuộc hệ đường dẫn mật.",
+      "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    },
+    {
+      "id": "FMA71891",
+      "bpId": "BP9328",
+      "ta2Id": null,
+      "nameEn": "hepatic biliary tree",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "hepatic biliary tree"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 3,
+      "parentId": "FMA14665",
+      "childrenIds": [
+        "FMA14668"
+      ],
+      "elementFiles": [
+        "FJ1883.obj",
+        "FJ3071.obj",
+        "FJ3072.obj",
+        "FJ3079.obj",
+        "FJ3088.obj",
+        "FJ3089.obj",
+        "FJ3090.obj",
+        "FJ3096.obj",
+        "FJ3103.obj",
+        "FJ3104.obj",
+        "FJ3105.obj",
+        "FJ3108.obj",
+        "FJ3109.obj",
+        "FJ3110.obj",
+        "FJ3123.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1883.obj",
+        "FJ3071.obj",
+        "FJ3072.obj",
+        "FJ3088.obj",
+        "FJ3089.obj",
+        "FJ3090.obj",
+        "FJ3096.obj",
+        "FJ3103.obj",
+        "FJ3104.obj",
+        "FJ3105.obj",
+        "FJ3108.obj",
+        "FJ3109.obj",
+        "FJ3110.obj",
+        "FJ3123.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA46733",
+      "bpId": "BP10165",
+      "ta2Id": null,
+      "nameEn": "uvular muscle",
+      "nameLatin": null,
+      "nameVi": "Cơ lưỡi gà",
+      "aliases": [
+        "co luoi ga",
+        "uvular muscle"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "mouth_pharynx",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA55022",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2762.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2762.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA14338",
+      "bpId": "BP7448",
+      "ta2Id": "4995",
+      "nameEn": "right hepatic vein",
+      "nameLatin": "Vena hepatica dextra",
+      "nameVi": null,
+      "aliases": [
+        "right hepatic vein",
+        "vena hepatica dextra"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA13362",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2416.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2416.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA14778",
+      "bpId": "BP9810",
+      "ta2Id": "4229",
+      "nameEn": "right hepatic artery",
+      "nameLatin": "Arteria hepatica dextra",
+      "nameVi": null,
+      "aliases": [
+        "arteria hepatica dextra",
+        "right hepatic artery"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA13362",
+      "childrenIds": [
+        "FMA70441",
+        "FMA70444",
+        "FMA70447",
+        "FMA70456"
+      ],
+      "elementFiles": [
+        "FJ1916.obj",
+        "FJ2386.obj",
+        "FJ3075.obj",
+        "FJ3076.obj",
+        "FJ3114.obj",
+        "FJ3115.obj",
+        "FJ3116.obj",
+        "FJ3117.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15800",
+      "bpId": "BP9879",
+      "ta2Id": null,
+      "nameEn": "anterior inferior segmental tributary of middle hepatic vein",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "anterior inferior segmental tributary of middle hepatic vein"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA13362",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3083.obj",
+        "FJ3086.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3083.obj",
+        "FJ3086.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA71857",
+      "bpId": "BP9899",
+      "ta2Id": null,
+      "nameEn": "right hepatic biliary tree",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "right hepatic biliary tree"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA13362",
+      "childrenIds": [
+        "FMA14669",
+        "FMA71861",
+        "FMA71862"
+      ],
+      "elementFiles": [
+        "FJ3071.obj",
+        "FJ3072.obj",
+        "FJ3108.obj",
+        "FJ3109.obj",
+        "FJ3110.obj",
+        "FJ3123.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA13365",
+      "bpId": "BP9928",
+      "ta2Id": null,
+      "nameEn": "caudate lobe of liver",
+      "nameLatin": null,
+      "nameVi": "Thùy đuôi gan",
+      "aliases": [
+        "caudate lobe of liver",
+        "thuy duoi gan"
+      ],
+      "hint": "Nằm ở phần sau mặt hoành / mặt tạng gan",
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "deep",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA13363",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2816.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2816.obj"
+      ],
+      "source": "partof",
+      "description": "Một trong 4 thùy của gan, nằm ở phần sau của mặt hoành (vùng không có phúc mạc che phủ) và mặt tạng gan; có mỏm gai và mỏm nhú.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA14339",
+      "bpId": "BP7457",
+      "ta2Id": "4997",
+      "nameEn": "left hepatic vein",
+      "nameLatin": "Vena hepatica sinistra",
+      "nameVi": null,
+      "aliases": [
+        "left hepatic vein",
+        "vena hepatica sinistra"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA13363",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2415.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2415.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA14779",
+      "bpId": "BP9377",
+      "ta2Id": "4234",
+      "nameEn": "left hepatic artery",
+      "nameLatin": "Arteria hepatica sinistra",
+      "nameVi": null,
+      "aliases": [
+        "arteria hepatica sinistra",
+        "left hepatic artery"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA13363",
+      "childrenIds": [
+        "FMA70448",
+        "FMA70451",
+        "FMA70455",
+        "FMA70457"
+      ],
+      "elementFiles": [
+        "FJ3077.obj",
+        "FJ3091.obj",
+        "FJ3092.obj",
+        "FJ3093.obj",
+        "FJ3095.obj",
+        "FJ3106.obj",
+        "FJ3107.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15415",
+      "bpId": "BP9694",
+      "ta2Id": null,
+      "nameEn": "left portal vein",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left portal vein"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA13363",
+      "childrenIds": [
+        "FMA15425",
+        "FMA15427",
+        "FMA15430",
+        "FMA82697"
+      ],
+      "elementFiles": [
+        "FJ1893.obj",
+        "FJ2404.obj",
+        "FJ3102.obj",
+        "FJ3124.obj",
+        "FJ3125.obj",
+        "FJ3126.obj",
+        "FJ3127.obj",
+        "FJ3128.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1893.obj",
+        "FJ2404.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA71858",
+      "bpId": "BP9327",
+      "ta2Id": null,
+      "nameEn": "left hepatic biliary tree",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "left hepatic biliary tree"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA13363",
+      "childrenIds": [
+        "FMA14670",
+        "FMA71863",
+        "FMA71864",
+        "FMA71889"
+      ],
+      "elementFiles": [
+        "FJ1883.obj",
+        "FJ3088.obj",
+        "FJ3089.obj",
+        "FJ3090.obj",
+        "FJ3096.obj",
+        "FJ3103.obj",
+        "FJ3104.obj",
+        "FJ3105.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15419",
+      "bpId": "BP9459",
+      "ta2Id": null,
+      "nameEn": "anterior branch of right portal vein",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "anterior branch of right portal vein"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA15414",
+      "childrenIds": [
+        "FMA15420",
+        "FMA15421"
+      ],
+      "elementFiles": [
+        "FJ3073.obj",
+        "FJ3074.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15422",
+      "bpId": "BP9818",
+      "ta2Id": null,
+      "nameEn": "posterior branch of right portal vein",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "posterior branch of right portal vein"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA15414",
+      "childrenIds": [
+        "FMA15423",
+        "FMA15424"
+      ],
+      "elementFiles": [
+        "FJ3111.obj",
+        "FJ3112.obj",
+        "FJ3113.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA82695",
+      "bpId": "BP10055",
+      "ta2Id": null,
+      "nameEn": "trunk of right portal vein",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "trunk of right portal vein"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA15414",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3122.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3122.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA82706",
+      "bpId": "BP6746",
+      "ta2Id": null,
+      "nameEn": "caudate lobe branch of right portal vein",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "caudate lobe branch of right portal vein"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA15414",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1914.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1914.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15748",
+      "bpId": "BP10024",
+      "ta2Id": null,
+      "nameEn": "anterior sector of right liver",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "anterior sector of right liver"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA15809",
+      "childrenIds": [
+        "FMA15743",
+        "FMA15746"
+      ],
+      "elementFiles": [
+        "FJ2821.obj",
+        "FJ2823.obj",
+        "FJ2824.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15749",
+      "bpId": "BP10202",
+      "ta2Id": null,
+      "nameEn": "posterior sector of right liver",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "posterior sector of right liver"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA15809",
+      "childrenIds": [
+        "FMA15744",
+        "FMA15745"
+      ],
+      "elementFiles": [
+        "FJ2409.obj",
+        "FJ2822.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15750",
+      "bpId": "BP10029",
+      "ta2Id": null,
+      "nameEn": "anterior sector of left liver",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "anterior sector of left liver"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA15810",
+      "childrenIds": [
+        "FMA15741",
+        "FMA15742"
+      ],
+      "elementFiles": [
+        "FJ2819.obj",
+        "FJ2820.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15751",
+      "bpId": "BP10037",
+      "ta2Id": null,
+      "nameEn": "posterior sector of left liver",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "posterior sector of left liver"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA15810",
+      "childrenIds": [
+        "FMA15739"
+      ],
+      "elementFiles": [
+        "FJ2818.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA10419",
+      "bpId": "BP6710",
+      "ta2Id": "3129",
+      "nameEn": "pancreatic duct",
+      "nameLatin": "Ductus pancreaticus",
+      "nameVi": "Ống tụy chính (Ống Wirsung)",
+      "aliases": [
+        "ductus pancreaticus",
+        "ong tuy",
+        "ong tuy chinh",
+        "ong wirsung",
+        "pancreatic duct"
+      ],
+      "hint": "Đổ cùng ống mật chủ vào nhú tá lớn",
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "deep",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA63103",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1896.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1896.obj"
+      ],
+      "source": "partof",
+      "description": "Ống tụy chính (Wirsung) cùng ống mật chủ (Cholédoque) đổ vào nhú tá lớn qua bóng Vater (có cơ vòng Oddi).",
+      "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    },
+    {
+      "id": "FMA16981",
+      "bpId": "BP9588",
+      "ta2Id": null,
+      "nameEn": "proximal part of jejunum",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "proximal part of jejunum"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA7207",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2606.obj",
+        "FJ2617.obj",
+        "FJ2622.obj",
+        "FJ2623.obj",
+        "FJ2624.obj",
+        "FJ2625.obj",
+        "FJ2626.obj",
+        "FJ2627.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2606.obj",
+        "FJ2617.obj",
+        "FJ2622.obj",
+        "FJ2623.obj",
+        "FJ2624.obj",
+        "FJ2625.obj",
+        "FJ2626.obj",
+        "FJ2627.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA16982",
+      "bpId": "BP9482",
+      "ta2Id": null,
+      "nameEn": "middle part of jejunum",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "middle part of jejunum"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA7207",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2607.obj",
+        "FJ2608.obj",
+        "FJ2609.obj",
+        "FJ2610.obj",
+        "FJ2628.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2607.obj",
+        "FJ2608.obj",
+        "FJ2609.obj",
+        "FJ2610.obj",
+        "FJ2628.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA16983",
+      "bpId": "BP9681",
+      "ta2Id": null,
+      "nameEn": "distal part of jejunum",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "distal part of jejunum"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA7207",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2611.obj",
+        "FJ2612.obj",
+        "FJ2613.obj",
+        "FJ2614.obj",
+        "FJ2615.obj",
+        "FJ2616.obj",
+        "FJ2618.obj",
+        "FJ2619.obj",
+        "FJ2620.obj",
+        "FJ2621.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2611.obj",
+        "FJ2612.obj",
+        "FJ2613.obj",
+        "FJ2614.obj",
+        "FJ2615.obj",
+        "FJ2616.obj",
+        "FJ2618.obj",
+        "FJ2619.obj",
+        "FJ2620.obj",
+        "FJ2621.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA14964",
+      "bpId": "BP9639",
+      "ta2Id": null,
+      "nameEn": "proximal part of ileum",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "proximal part of ileum"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA7208",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2574.obj",
+        "FJ2575.obj",
+        "FJ2585.obj",
+        "FJ2596.obj",
+        "FJ2600.obj",
+        "FJ2601.obj",
+        "FJ2602.obj",
+        "FJ2603.obj",
+        "FJ2604.obj",
+        "FJ2605.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2574.obj",
+        "FJ2575.obj",
+        "FJ2585.obj",
+        "FJ2596.obj",
+        "FJ2600.obj",
+        "FJ2601.obj",
+        "FJ2602.obj",
+        "FJ2603.obj",
+        "FJ2604.obj",
+        "FJ2605.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA14965",
+      "bpId": "BP9350",
+      "ta2Id": null,
+      "nameEn": "middle part of ileum",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "middle part of ileum"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA7208",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2576.obj",
+        "FJ2577.obj",
+        "FJ2578.obj",
+        "FJ2579.obj",
+        "FJ2580.obj",
+        "FJ2581.obj",
+        "FJ2582.obj",
+        "FJ2583.obj",
+        "FJ2584.obj",
+        "FJ2586.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2576.obj",
+        "FJ2577.obj",
+        "FJ2578.obj",
+        "FJ2579.obj",
+        "FJ2580.obj",
+        "FJ2581.obj",
+        "FJ2582.obj",
+        "FJ2583.obj",
+        "FJ2584.obj",
+        "FJ2586.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA14966",
+      "bpId": "BP9690",
+      "ta2Id": null,
+      "nameEn": "distal part of ileum",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "distal part of ileum"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA7208",
+      "childrenIds": [
+        "FMA17181"
+      ],
+      "elementFiles": [
+        "FJ2587.obj",
+        "FJ2588.obj",
+        "FJ2589.obj",
+        "FJ2590.obj",
+        "FJ2591.obj",
+        "FJ2592.obj",
+        "FJ2593.obj",
+        "FJ2594.obj",
+        "FJ2595.obj",
+        "FJ2597.obj",
+        "FJ2598.obj",
+        "FJ2599.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2587.obj",
+        "FJ2588.obj",
+        "FJ2589.obj",
+        "FJ2590.obj",
+        "FJ2591.obj",
+        "FJ2592.obj",
+        "FJ2593.obj",
+        "FJ2594.obj",
+        "FJ2595.obj",
+        "FJ2597.obj",
+        "FJ2598.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA14618",
+      "bpId": "BP9990",
+      "ta2Id": null,
+      "nameEn": "wall of ileum",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "wall of ileum"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA14615",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2599.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2599.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA14971",
+      "bpId": "BP9835",
+      "ta2Id": null,
+      "nameEn": "muscle layer of large intestine",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "muscle layer of large intestine"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA14619",
+      "childrenIds": [
+        "FMA15042",
+        "FMA15043",
+        "FMA15044"
+      ],
+      "elementFiles": [
+        "FJ2568.obj",
+        "FJ2569.obj",
+        "FJ2570.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA14703",
+      "bpId": "BP10097",
+      "ta2Id": "3732",
+      "nameEn": "visceral peritoneum",
+      "nameLatin": "Peritoneum viscerale",
+      "nameVi": null,
+      "aliases": [
+        "peritoneum viscerale",
+        "visceral peritoneum"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 4,
+      "parentId": "FMA9584",
+      "childrenIds": [
+        "FMA14643",
+        "FMA14647",
+        "FMA16549"
+      ],
+      "elementFiles": [
+        "FJ3396.obj",
+        "FJ3397.obj",
+        "FJ3398.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA14668",
+      "bpId": "BP10135",
+      "ta2Id": "3092",
+      "nameEn": "common hepatic duct",
+      "nameLatin": "Ductus hepaticus communis",
+      "nameVi": "Ống gan chung",
+      "aliases": [
+        "common hepatic duct",
+        "ductus hepaticus communis",
+        "ong gan chung"
+      ],
+      "hint": "Thuộc đường dẫn mật ngoài gan",
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "deep",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 4,
+      "parentId": "FMA71891",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3079.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3079.obj"
+      ],
+      "source": "partof",
+      "description": "Đoạn đường dẫn mật nằm giữa ống gan phải/trái và ống mật chủ trong hệ thống đường dẫn mật.",
+      "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    },
+    {
+      "id": "FMA70441",
+      "bpId": "BP10027",
+      "ta2Id": null,
+      "nameEn": "anterior segmental hepatic artery",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "anterior segmental hepatic artery"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA14778",
+      "childrenIds": [
+        "FMA70442",
+        "FMA70443"
+      ],
+      "elementFiles": [
+        "FJ3075.obj",
+        "FJ3076.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA70444",
+      "bpId": "BP9809",
+      "ta2Id": null,
+      "nameEn": "posterior segmental hepatic artery",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "posterior segmental hepatic artery"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA14778",
+      "childrenIds": [
+        "FMA70445",
+        "FMA70446"
+      ],
+      "elementFiles": [
+        "FJ3114.obj",
+        "FJ3115.obj",
+        "FJ3116.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA70447",
+      "bpId": "BP6949",
+      "ta2Id": null,
+      "nameEn": "caudate lobe branch of right hepatic artery",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "caudate lobe branch of right hepatic artery"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA14778",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1916.obj",
+        "FJ2386.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1916.obj",
+        "FJ2386.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA70456",
+      "bpId": "BP10065",
+      "ta2Id": null,
+      "nameEn": "trunk of right hepatic artery",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "trunk of right hepatic artery"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA14778",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3117.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3117.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA14669",
+      "bpId": "BP10222",
+      "ta2Id": "3093",
+      "nameEn": "right hepatic duct",
+      "nameLatin": "Ductus hepaticus dexter",
+      "nameVi": "Ống gan phải",
+      "aliases": [
+        "ductus hepaticus dexter",
+        "ong gan phai",
+        "right hepatic duct"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "deep",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA71857",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3123.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3123.obj"
+      ],
+      "source": "partof",
+      "description": "Thuộc hệ thống đường dẫn mật cùng ống gan trái, ống gan chung, ống mật chủ và túi mật.",
+      "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    },
+    {
+      "id": "FMA71861",
+      "bpId": "BP10059",
+      "ta2Id": null,
+      "nameEn": "anterior tributary of right hepatic biliary tree",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "anterior tributary of right hepatic biliary tree"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA71857",
+      "childrenIds": [
+        "FMA71867",
+        "FMA71868"
+      ],
+      "elementFiles": [
+        "FJ3071.obj",
+        "FJ3072.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA71862",
+      "bpId": "BP9898",
+      "ta2Id": null,
+      "nameEn": "posterior tributary of right hepatic biliary tree",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "posterior tributary of right hepatic biliary tree"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA71857",
+      "childrenIds": [
+        "FMA71869",
+        "FMA71870"
+      ],
+      "elementFiles": [
+        "FJ3108.obj",
+        "FJ3109.obj",
+        "FJ3110.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA70448",
+      "bpId": "BP9611",
+      "ta2Id": null,
+      "nameEn": "medial segmental hepatic artery",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "medial segmental hepatic artery"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA14779",
+      "childrenIds": [
+        "FMA70449",
+        "FMA70450"
+      ],
+      "elementFiles": [
+        "FJ3106.obj",
+        "FJ3107.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA70451",
+      "bpId": "BP9376",
+      "ta2Id": null,
+      "nameEn": "lateral segmental hepatic artery",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "lateral segmental hepatic artery"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA14779",
+      "childrenIds": [
+        "FMA70452",
+        "FMA70453"
+      ],
+      "elementFiles": [
+        "FJ3091.obj",
+        "FJ3092.obj",
+        "FJ3093.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA70455",
+      "bpId": "BP10182",
+      "ta2Id": null,
+      "nameEn": "caudate lobe branch of left hepatic artery",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "caudate lobe branch of left hepatic artery"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA14779",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3077.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3077.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA70457",
+      "bpId": "BP9905",
+      "ta2Id": null,
+      "nameEn": "trunk of left hepatic artery",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "trunk of left hepatic artery"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA14779",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3095.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3095.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15425",
+      "bpId": "BP10044",
+      "ta2Id": null,
+      "nameEn": "caudate lobe branch of left portal vein",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "caudate lobe branch of left portal vein"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA15415",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3124.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3124.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15427",
+      "bpId": "BP9693",
+      "ta2Id": null,
+      "nameEn": "medial branch of left portal vein",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "medial branch of left portal vein"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA15415",
+      "childrenIds": [
+        "FMA15428",
+        "FMA15429"
+      ],
+      "elementFiles": [
+        "FJ3127.obj",
+        "FJ3128.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15430",
+      "bpId": "BP10011",
+      "ta2Id": null,
+      "nameEn": "lateral branch of left portal vein",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "lateral branch of left portal vein"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA15415",
+      "childrenIds": [
+        "FMA15431",
+        "FMA15432"
+      ],
+      "elementFiles": [
+        "FJ3125.obj",
+        "FJ3126.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA82697",
+      "bpId": "BP10211",
+      "ta2Id": null,
+      "nameEn": "trunk of left portal vein",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "trunk of left portal vein"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA15415",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3102.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3102.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA14670",
+      "bpId": "BP9922",
+      "ta2Id": "3096",
+      "nameEn": "left hepatic duct",
+      "nameLatin": "Ductus hepaticus sinister",
+      "nameVi": "Ống gan trái",
+      "aliases": [
+        "ductus hepaticus sinister",
+        "left hepatic duct",
+        "ong gan trai"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "deep",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA71858",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3096.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3096.obj"
+      ],
+      "source": "partof",
+      "description": "Thuộc hệ thống đường dẫn mật cùng ống gan phải, ống gan chung, ống mật chủ và túi mật.",
+      "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    },
+    {
+      "id": "FMA71863",
+      "bpId": "BP9934",
+      "ta2Id": null,
+      "nameEn": "lateral tributary of left hepatic biliary tree",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "lateral tributary of left hepatic biliary tree"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA71858",
+      "childrenIds": [
+        "FMA71887",
+        "FMA71888"
+      ],
+      "elementFiles": [
+        "FJ3088.obj",
+        "FJ3089.obj",
+        "FJ3090.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA71864",
+      "bpId": "BP9326",
+      "ta2Id": null,
+      "nameEn": "medial tributary of left hepatic biliary tree",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "medial tributary of left hepatic biliary tree"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA71858",
+      "childrenIds": [
+        "FMA71885",
+        "FMA71886"
+      ],
+      "elementFiles": [
+        "FJ3103.obj",
+        "FJ3104.obj",
+        "FJ3105.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA71889",
+      "bpId": "BP7465",
+      "ta2Id": null,
+      "nameEn": "caudate lobe tributary of left hepatic biliary tree",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "caudate lobe tributary of left hepatic biliary tree"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA71858",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1883.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1883.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15420",
+      "bpId": "BP9458",
+      "ta2Id": null,
+      "nameEn": "anterior superior segmental branch of right portal vein",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "anterior superior segmental branch of right portal vein"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA15419",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3073.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3073.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15421",
+      "bpId": "BP9788",
+      "ta2Id": null,
+      "nameEn": "anterior inferior segmental branch of right portal vein",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "anterior inferior segmental branch of right portal vein"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA15419",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3074.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3074.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15423",
+      "bpId": "BP9817",
+      "ta2Id": null,
+      "nameEn": "posterior superior segmental branch of right portal vein",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "posterior superior segmental branch of right portal vein"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA15422",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3112.obj",
+        "FJ3113.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3112.obj",
+        "FJ3113.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15424",
+      "bpId": "BP9972",
+      "ta2Id": null,
+      "nameEn": "posterior inferior segmental branch of right portal vein",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "posterior inferior segmental branch of right portal vein"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA15422",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3111.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3111.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15743",
+      "bpId": "BP10079",
+      "ta2Id": null,
+      "nameEn": "hepatovenous segment v",
+      "nameLatin": null,
+      "nameVi": "Hạ phân thùy gan V",
+      "aliases": [
+        "ha phan thuy gan v",
+        "ha phan thuy v",
+        "hepatovenous segment v",
+        "segment v"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA15748",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2821.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2821.obj"
+      ],
+      "source": "partof",
+      "description": "Phân thùy gan theo đường mạch mật (hệ thống hạ phân thùy gan I–VIII).",
+      "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    },
+    {
+      "id": "FMA15746",
+      "bpId": "BP10023",
+      "ta2Id": null,
+      "nameEn": "hepatovenous segment viii",
+      "nameLatin": null,
+      "nameVi": "Hạ phân thùy gan VIII",
+      "aliases": [
+        "ha phan thuy gan viii",
+        "ha phan thuy viii",
+        "hepatovenous segment viii",
+        "segment viii"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA15748",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2823.obj",
+        "FJ2824.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2823.obj",
+        "FJ2824.obj"
+      ],
+      "source": "partof",
+      "description": "Phân thùy gan theo đường mạch mật (hệ thống hạ phân thùy gan I–VIII).",
+      "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    },
+    {
+      "id": "FMA15744",
+      "bpId": "BP10201",
+      "ta2Id": null,
+      "nameEn": "hepatovenous segment vi",
+      "nameLatin": null,
+      "nameVi": "Hạ phân thùy gan VI",
+      "aliases": [
+        "ha phan thuy gan vi",
+        "ha phan thuy vi",
+        "hepatovenous segment vi",
+        "segment vi"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA15749",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2822.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2822.obj"
+      ],
+      "source": "partof",
+      "description": "Phân thùy gan theo đường mạch mật (hệ thống hạ phân thùy gan I–VIII).",
+      "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    },
+    {
+      "id": "FMA15745",
+      "bpId": "BP7470",
+      "ta2Id": null,
+      "nameEn": "hepatovenous segment vii",
+      "nameLatin": null,
+      "nameVi": "Hạ phân thùy gan VII",
+      "aliases": [
+        "ha phan thuy gan vii",
+        "ha phan thuy vii",
+        "hepatovenous segment vii",
+        "segment vii"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA15749",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2409.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2409.obj"
+      ],
+      "source": "partof",
+      "description": "Phân thùy gan theo đường mạch mật (hệ thống hạ phân thùy gan I–VIII).",
+      "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    },
+    {
+      "id": "FMA15741",
+      "bpId": "BP10081",
+      "ta2Id": null,
+      "nameEn": "hepatovenous segment iii",
+      "nameLatin": null,
+      "nameVi": "Hạ phân thùy gan III",
+      "aliases": [
+        "ha phan thuy gan iii",
+        "ha phan thuy iii",
+        "hepatovenous segment iii",
+        "segment iii"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA15750",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2819.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2819.obj"
+      ],
+      "source": "partof",
+      "description": "Phân thùy gan theo đường mạch mật (hệ thống hạ phân thùy gan I–VIII).",
+      "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    },
+    {
+      "id": "FMA15742",
+      "bpId": "BP10028",
+      "ta2Id": null,
+      "nameEn": "hepatovenous segment iv",
+      "nameLatin": null,
+      "nameVi": "Hạ phân thùy gan IV",
+      "aliases": [
+        "ha phan thuy gan iv",
+        "ha phan thuy iv",
+        "hepatovenous segment iv",
+        "segment iv"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA15750",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2820.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2820.obj"
+      ],
+      "source": "partof",
+      "description": "Phân thùy gan theo đường mạch mật (hệ thống hạ phân thùy gan I–VIII).",
+      "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    },
+    {
+      "id": "FMA15739",
+      "bpId": "BP10036",
+      "ta2Id": null,
+      "nameEn": "hepatovenous segment ii",
+      "nameLatin": null,
+      "nameVi": "Hạ phân thùy gan II",
+      "aliases": [
+        "ha phan thuy gan ii",
+        "ha phan thuy ii",
+        "hepatovenous segment ii",
+        "segment ii"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA15751",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2818.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2818.obj"
+      ],
+      "source": "partof",
+      "description": "Phân thùy gan theo đường mạch mật (hệ thống hạ phân thùy gan I–VIII).",
+      "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    },
+    {
+      "id": "FMA17181",
+      "bpId": "BP9989",
+      "ta2Id": null,
+      "nameEn": "wall of distal part of ileum",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "wall of distal part of ileum"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 5,
+      "parentId": "FMA14966",
+      "childrenIds": [
+        "FMA11338"
+      ],
+      "elementFiles": [
+        "FJ2599.obj"
+      ],
+      "ownElementFiles": [],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15042",
+      "bpId": "BP9834",
+      "ta2Id": null,
+      "nameEn": "taenia mesocolica",
+      "nameLatin": null,
+      "nameVi": "Dải mạc treo",
+      "aliases": [
+        "dai mac treo",
+        "taenia mesocolica"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "large_intestine",
+      "layer": "superficial",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA14971",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2569.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2569.obj"
+      ],
+      "source": "partof",
+      "description": "Một trong 3 dải cơ dọc tập trung ở ruột già (cùng dải sán và dải mạc nối) có thể nhìn thấy bằng mắt thường.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA15043",
+      "bpId": "BP10141",
+      "ta2Id": null,
+      "nameEn": "taenia omentalis",
+      "nameLatin": null,
+      "nameVi": "Dải mạc nối",
+      "aliases": [
+        "dai mac noi",
+        "taenia omentalis"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "large_intestine",
+      "layer": "superficial",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA14971",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2570.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2570.obj"
+      ],
+      "source": "partof",
+      "description": "Một trong 3 dải cơ dọc tập trung ở ruột già (cùng dải sán và dải mạc treo) có thể nhìn thấy bằng mắt thường.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA15044",
+      "bpId": "BP10040",
+      "ta2Id": null,
+      "nameEn": "taenia libera",
+      "nameLatin": null,
+      "nameVi": "Dải tự do (Dải sán)",
+      "aliases": [
+        "dai san",
+        "dai tu do",
+        "taenia libera"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "large_intestine",
+      "layer": "superficial",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA14971",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2568.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2568.obj"
+      ],
+      "source": "partof",
+      "description": "Một trong 3 dải cơ dọc tập trung ở ruột già (cùng dải mạc treo và dải mạc nối) có thể nhìn thấy bằng mắt thường.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA14643",
+      "bpId": "BP10169",
+      "ta2Id": null,
+      "nameEn": "mesentery of small intestine",
+      "nameLatin": null,
+      "nameVi": "Mạc treo ruột non",
+      "aliases": [
+        "mac treo ruot",
+        "mac treo ruot non",
+        "mesentery of small intestine"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "peritoneum",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA14703",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3396.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3396.obj"
+      ],
+      "source": "partof",
+      "description": "Chia tầng dưới ổ bụng làm hai ô phải và trái; mặt phải tiếp tuyến với thành ruột trong khi mặt trái tạo thành góc vuông.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA14647",
+      "bpId": "BP10185",
+      "ta2Id": "3745",
+      "nameEn": "transverse mesocolon",
+      "nameLatin": "Mesocolon transversum",
+      "nameVi": "Mạc treo kết tràng ngang",
+      "aliases": [
+        "mac treo dai trang ngang",
+        "mac treo ket trang ngang",
+        "mesocolon transversum",
+        "transverse mesocolon"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "peritoneum",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA14703",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3398.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3398.obj"
+      ],
+      "source": "partof",
+      "description": "Nằm như một gác lửng chia ổ bụng thành hai tầng: tầng trên (gan, lách, dạ dày) và tầng dưới ổ bụng.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA16549",
+      "bpId": "BP10096",
+      "ta2Id": null,
+      "nameEn": "mesoappendix",
+      "nameLatin": null,
+      "nameVi": "Mạc treo ruột thừa",
+      "aliases": [
+        "mac treo ruot thua",
+        "mesoappendix"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "peritoneum",
+      "layer": "superficial",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 5,
+      "parentId": "FMA14703",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3397.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3397.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA70442",
+      "bpId": "BP10177",
+      "ta2Id": null,
+      "nameEn": "anterior superior segmental hepatic artery",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "anterior superior segmental hepatic artery"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA70441",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3076.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3076.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA70443",
+      "bpId": "BP10026",
+      "ta2Id": null,
+      "nameEn": "anterior inferior segmental hepatic artery",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "anterior inferior segmental hepatic artery"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA70441",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3075.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3075.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA70445",
+      "bpId": "BP9808",
+      "ta2Id": null,
+      "nameEn": "posterior superior segmental hepatic artery",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "posterior superior segmental hepatic artery"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA70444",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3115.obj",
+        "FJ3116.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3115.obj",
+        "FJ3116.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA70446",
+      "bpId": "BP10041",
+      "ta2Id": null,
+      "nameEn": "posterior inferior segmental hepatic artery",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "posterior inferior segmental hepatic artery"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA70444",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3114.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3114.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA71867",
+      "bpId": "BP10058",
+      "ta2Id": null,
+      "nameEn": "anterior superior tributary of right hepatic biliary tree",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "anterior superior tributary of right hepatic biliary tree"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA71861",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3071.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3071.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA71868",
+      "bpId": "BP10219",
+      "ta2Id": null,
+      "nameEn": "anterior inferior tributary of right hepatic biliary tree",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "anterior inferior tributary of right hepatic biliary tree"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA71861",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3072.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3072.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA71869",
+      "bpId": "BP9897",
+      "ta2Id": null,
+      "nameEn": "posterior superior tributary of right hepatic biliary tree",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "posterior superior tributary of right hepatic biliary tree"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA71862",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3109.obj",
+        "FJ3110.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3109.obj",
+        "FJ3110.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA71870",
+      "bpId": "BP10132",
+      "ta2Id": null,
+      "nameEn": "posterior inferior tributary of right hepatic biliary tree",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "posterior inferior tributary of right hepatic biliary tree"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA71862",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3108.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3108.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA70449",
+      "bpId": "BP9610",
+      "ta2Id": null,
+      "nameEn": "medial superior segmental hepatic artery",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "medial superior segmental hepatic artery"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA70448",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3107.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3107.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA70450",
+      "bpId": "BP9655",
+      "ta2Id": null,
+      "nameEn": "medial inferior segmental hepatic artery",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "medial inferior segmental hepatic artery"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA70448",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3106.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3106.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA70452",
+      "bpId": "BP9375",
+      "ta2Id": null,
+      "nameEn": "lateral superior segmental hepatic artery",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "lateral superior segmental hepatic artery"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA70451",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3091.obj",
+        "FJ3093.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3091.obj",
+        "FJ3093.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA70453",
+      "bpId": "BP9983",
+      "ta2Id": null,
+      "nameEn": "lateral inferior segmental hepatic artery",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "lateral inferior segmental hepatic artery"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA70451",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3092.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3092.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15428",
+      "bpId": "BP9692",
+      "ta2Id": null,
+      "nameEn": "medial superior segmental branch of left portal vein",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "medial superior segmental branch of left portal vein"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA15427",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3127.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3127.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15429",
+      "bpId": "BP10140",
+      "ta2Id": null,
+      "nameEn": "medial inferior segmental branch of left portal vein",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "medial inferior segmental branch of left portal vein"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA15427",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3128.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3128.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15431",
+      "bpId": "BP10010",
+      "ta2Id": null,
+      "nameEn": "lateral superior segmental branch of left portal vein",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "lateral superior segmental branch of left portal vein"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA15430",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3126.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3126.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA15432",
+      "bpId": "BP10082",
+      "ta2Id": null,
+      "nameEn": "lateral inferior segmental branch of left portal vein",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "lateral inferior segmental branch of left portal vein"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA15430",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3125.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3125.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA71887",
+      "bpId": "BP9933",
+      "ta2Id": null,
+      "nameEn": "lateral superior tributary of left hepatic biliary tree",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "lateral superior tributary of left hepatic biliary tree"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA71863",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3088.obj",
+        "FJ3090.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3088.obj",
+        "FJ3090.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA71888",
+      "bpId": "BP10013",
+      "ta2Id": null,
+      "nameEn": "lateral inferior tributary of left hepatic biliary tree",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "lateral inferior tributary of left hepatic biliary tree"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA71863",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3089.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3089.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA71885",
+      "bpId": "BP9670",
+      "ta2Id": null,
+      "nameEn": "medial superior tributary of left hepatic biliary tree",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "medial superior tributary of left hepatic biliary tree"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA71864",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3104.obj",
+        "FJ3105.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3104.obj",
+        "FJ3105.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA71886",
+      "bpId": "BP9325",
+      "ta2Id": null,
+      "nameEn": "medial inferior tributary of left hepatic biliary tree",
+      "nameLatin": null,
+      "nameVi": null,
+      "aliases": [
+        "medial inferior tributary of left hepatic biliary tree"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA71864",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3103.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3103.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA11338",
+      "bpId": "BP9988",
+      "ta2Id": null,
+      "nameEn": "ileocecal junction",
+      "nameLatin": null,
+      "nameVi": "Chỗ nối hồi - manh tràng",
+      "aliases": [
+        "cho noi hoi manh trang",
+        "goc hoi manh trang",
+        "ileocecal junction",
+        "van hoi manh trang"
+      ],
+      "hint": null,
+      "system": "alimentary",
+      "region": "small_intestine",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 6,
+      "parentId": "FMA17181",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2599.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2599.obj"
+      ],
+      "source": "partof",
+      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA59804",
+      "bpId": "BP8380",
+      "ta2Id": null,
+      "nameEn": "right sublingual gland",
+      "nameLatin": null,
+      "nameVi": "Tuyến nước bọt dưới lưỡi phải",
+      "aliases": [
+        "right sublingual gland",
+        "tuyen duoi luoi phai",
+        "tuyen nuoc bot duoi luoi phai"
+      ],
+      "hint": "Nằm ở mặt dưới lưỡi, nhiều ống nhỏ Rivinus",
+      "system": "alimentary",
+      "region": "mouth_pharynx",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA49184",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2767.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2767.obj"
+      ],
+      "source": "isa",
+      "description": "Nằm ở mặt dưới lưỡi. Ống tuyến dưới lưỡi (ống Rivinus) gồm nhiều ống nhỏ, đổ vào hai bên hãm lưỡi.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA59805",
+      "bpId": "BP8714",
+      "ta2Id": null,
+      "nameEn": "left sublingual gland",
+      "nameLatin": null,
+      "nameVi": "Tuyến nước bọt dưới lưỡi trái",
+      "aliases": [
+        "left sublingual gland",
+        "tuyen duoi luoi trai",
+        "tuyen nuoc bot duoi luoi trai"
+      ],
+      "hint": "Nằm ở mặt dưới lưỡi, nhiều ống nhỏ Rivinus",
+      "system": "alimentary",
+      "region": "mouth_pharynx",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA49184",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2765.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2765.obj"
+      ],
+      "source": "isa",
+      "description": "Nằm ở mặt dưới lưỡi. Ống tuyến dưới lưỡi (ống Rivinus) gồm nhiều ống nhỏ, đổ vào hai bên hãm lưỡi.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA54877",
+      "bpId": "BP9265",
+      "ta2Id": null,
+      "nameEn": "subdivision of pharynx",
+      "nameLatin": null,
+      "nameVi": "Hầu",
+      "aliases": [
+        "hau",
+        "hau hong",
+        "pharynx",
+        "subdivision of pharynx"
+      ],
+      "hint": "Cơ quan nuốt nối khoang miệng xuống thực quản",
+      "system": "alimentary",
+      "region": "mouth_pharynx",
+      "layer": "deep",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA7152",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2770.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2770.obj"
+      ],
+      "source": "isa",
+      "description": "Thuộc nhóm các cơ quan nuốt (khẩu cái, hầu và thực quản), vận chuyển thức ăn từ khoang miệng xuống thực quản.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    },
+    {
+      "id": "FMA7196",
+      "bpId": "BP8804",
+      "ta2Id": "5159",
+      "nameEn": "spleen",
+      "nameLatin": "Lien",
+      "nameVi": "Lách (Lá lách)",
+      "aliases": [
+        "la lach",
+        "lach",
+        "lien",
+        "spleen"
+      ],
+      "hint": "Nằm ở tầng trên ổ bụng bên trái, sát đuôi tụy",
+      "system": "alimentary",
+      "region": "hepatobiliary_pancreas",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": "FMA7152",
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2561.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2561.obj"
+      ],
+      "source": "isa",
+      "description": "Nằm ở tầng trên ổ bụng bên trái; rốn lách liên quan trực tiếp với đuôi tụy và động mạch lách.",
+      "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    }
+  ]
+}
