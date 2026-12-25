@@ -9,9 +9,10 @@
   * **Các hệ sẵn sàng mở rộng:** Xương (khung tham chiếu `Bones`), Hô hấp, Tim mạch, Thần kinh, Nội tiết, Sinh dục — kèm tên chuẩn **English + Latin (`TA2`)**.
 * **Chồng nhiều hệ cùng lúc** trên chung hệ tọa độ gốc BodyParts3D (không lệch vị trí giải phẫu).
 * **Luồng học chủ động:**
-  * `Study`: bấm vào mô hình 3D để xem tên Việt / Anh / Latin (`TA2`), mã `FMA`, gợi ý, mô tả kèm nguồn, `← / →` chuyển mục, phát âm **Voice** (`vi-VN` / `en-US`).
-  * `Practice` & `Test (NAME IT)`: tự động làm mờ cơ quan & xương xung quanh khi đang hỏi để nhìn rõ cơ quan mục tiêu tô đỏ (chống lộ tên trên hover tooltip và khóa `Find` khi đang `Test`).
-  * Chấp nhận đáp án **tiếng Việt có/không dấu**, tên trong ngoặc đơn (vd: `Kết tràng lên` hoặc `Đại tràng lên`), **English**, **Latin**, và `aliases`.
+  * `Study`: bấm vào mô hình 3D để xem tên Việt / Anh / Latin (`TA2`), mã `FMA`, gợi ý, mô tả kèm nguồn, `← / →` chuyển mục, phát âm **Voice** (`vi-VN` / `en-US`), và hàng nút **Luyện nhanh bộ phận này** (`Điền tên` / `MCQ 2 · Tên` / `Chức năng`).
+  * `Name It (Ô chữ kiểu FA Quiz)`: hiển thị ô gạch chân `_` đúng số chữ cái chia theo từ kèm gợi ý chữ cái đầu mỗi từ; hỗ trợ gõ tiếng Việt IME (Telex/VNI) hoặc không dấu; tô xanh lá khi đúng và tự động chuyển câu (`Enter` bỏ qua, `Ctrl+A` gõ lại).
+  * `MCQ 2` nội tại (**Hỏi Tên** & **Hỏi Chức năng**): đúng luồng 3 bước (chọn `A/B/C/D` → khóa nút tô xanh/đỏ & mở ô dự đoán giải thích → xem đối chiếu giải thích chuẩn lấy nguyên từ nguồn PDF đã kiểm chứng). Có thể **chuyển tự do giữa `Điền tên (Ô chữ)` ↔ `MCQ 2 · Tên` ↔ `MCQ 2 · Chức năng`** ngay trên thanh câu hỏi mà không mất tiến độ.
+  * Tự động làm mờ cơ quan & xương xung quanh khi đang kiểm tra để nhìn rõ mục tiêu tô đỏ (chống lộ tên trên hover tooltip và khóa `Find`).
   * Màn hình tổng kết có **`Practise the misses`** (ôn lại đúng các mục sai/bỏ qua).
 * **Công cụ 3D:** `Look from` (`Trước / Sau / Trái / Phải`), `X-ray`, `Peel inside` (ẩn lớp nông), `Bones` (khung xương mờ), zoom theo vùng bằng phím tắt **`0–9`**, **`R`** đặt lại góc nhìn.
 * **Đa thiết bị & Responsive:** Giao diện mobile dạng drawer trái/phải, lưu tiến độ bằng `localStorage` kèm nút **Xuất / Nhập file `.json`** để mang điểm/kỷ lục giữa laptop, điện thoại và iPad.

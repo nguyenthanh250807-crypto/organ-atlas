@@ -50,7 +50,8 @@ export interface SystemPayload {
   items: OrganItem[];
 }
 
-export type StudyMode = 'study' | 'practice' | 'test';
+export type StudyMode = 'study' | 'practice' | 'test' | 'mcq';
+export type McqKind = 'name' | 'function';
 export type ScopeMode = 'core' | 'all';
 export type QuizStatus = 'correct' | 'wrong';
 export type LookPreset = 'front' | 'back' | 'left' | 'right';

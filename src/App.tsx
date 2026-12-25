@@ -16,10 +16,13 @@ import {
 import Viewport3D from './components/Viewport3D';
 import InfoCard from './components/InfoCard';
 import TestPrompt from './components/TestPrompt';
+import McqPrompt from './components/McqPrompt';
+import type { LiveQuizFormat } from './components/QuizFormatBar';
 import ResultsModal from './components/ResultsModal';
 import type {
   FocusRequest,
   LookPreset,
+  McqKind,
   OrganItem,
   ProgressStore,
   QuizStatus,
@@ -28,7 +31,7 @@ import type {
   SystemMeta,
   SystemPayload,
 } from './types/anatomy';
-import { isCorrectAnswer, normalizeAnswer } from './utils/matching';
+import { normalizeAnswer } from './utils/matching';
 import {
   loadProgressStore,
   mergeImportedProgressJson,
@@ -72,6 +75,7 @@ export default function App() {
   const [showBones, setShowBones] = useState<boolean>(false);
 
   const [mode, setMode] = useState<StudyMode>('study');
+  const [mcqKind, setMcqKind] = useState<McqKind>('name');
   const [scope, setScope] = useState<ScopeMode>('core');
   const [regionFilter, setRegionFilter] = useState<string>('all');
   const [hintsOn, setHintsOn] = useState<boolean>(false);
@@ -190,6 +194,18 @@ export default function App() {
     return activeScopeItems.filter((it) => it.region === regionFilter);
   }, [activeScopeItems, regionFilter]);
 
+  const verifiedDescCount = useMemo(() => {
+    if (!activePayload) return 0;
+    const descs = new Set<string>();
+    for (const it of activePayload.items) {
+      if (it.descriptionSource && it.description.trim()) {
+        descs.add(it.description.trim());
+      }
+    }
+    return descs.size;
+  }, [activePayload]);
+  const canUseFunctionMcq = verifiedDescCount >= 4;
+
   const allLoadedItems = useMemo(() => {
     return loadedSystems.flatMap((s) => s.items);
   }, [loadedSystems]);
@@ -234,16 +250,51 @@ export default function App() {
   }, []);
 
   const startQuiz = useCallback(
-    (targetMode: StudyMode, poolSource: OrganItem[], missesOnly: boolean) => {
-      if (poolSource.length === 0) {
+    (
+      targetMode: StudyMode,
+      poolSource: OrganItem[],
+      missesOnly: boolean,
+      pinFirstItemId?: string,
+      overrideMcqKind?: McqKind,
+    ) => {
+      const effectiveKind = overrideMcqKind ?? mcqKind;
+      let effectivePool = poolSource;
+
+      if (targetMode === 'mcq' && effectiveKind === 'function' && !missesOnly) {
+        const verifiedInPool = poolSource.filter((x) => x.descriptionSource !== null);
+        if (verifiedInPool.length > 0) {
+          effectivePool = verifiedInPool;
+        } else {
+          const verifiedInSystem =
+            activePayload?.items.filter((x) => x.descriptionSource !== null) ?? [];
+          if (verifiedInSystem.length >= 4) {
+            effectivePool = verifiedInSystem;
+          } else {
+            showToast('Hệ này chưa đủ 4 mục có mô tả tiếng Việt — chuyển sang MCQ 2 (Tên).');
+            setMcqKind('name');
+          }
+        }
+      }
+
+      if (effectivePool.length === 0) {
         showToast('Không có mục nào trong vùng/phạm vi đang chọn để kiểm tra.');
         return;
       }
+
+      if (overrideMcqKind) setMcqKind(overrideMcqKind);
       setMode(targetMode);
       setResultsOpen(false);
       setQuizIsMissesRun(missesOnly);
-      setQuizPoolIds(poolSource.map((x) => x.id));
-      const shuffled = shuffle(poolSource).map((x) => x.id);
+      setQuizPoolIds(effectivePool.map((x) => x.id));
+
+      let shuffled: string[];
+      if (pinFirstItemId && effectivePool.some((x) => x.id === pinFirstItemId)) {
+        const rest = effectivePool.filter((x) => x.id !== pinFirstItemId);
+        shuffled = [pinFirstItemId, ...shuffle(rest).map((x) => x.id)];
+      } else {
+        shuffled = shuffle(effectivePool).map((x) => x.id);
+      }
+
       setQuizQueueIds(shuffled);
       setQuizStatuses({});
       setQuizMissedIds([]);
@@ -253,12 +304,12 @@ export default function App() {
       setQuizInput('');
       setQuizFeedback(null);
 
-      const first = poolSource.find((x) => x.id === shuffled[0]);
+      const first = effectivePool.find((x) => x.id === shuffled[0]);
       if (first) {
         flyToFiles(first.elementFiles);
       }
     },
-    [flyToFiles, showToast],
+    [mcqKind, activePayload, flyToFiles, showToast],
   );
 
   const handleSetMode = useCallback(
@@ -274,6 +325,51 @@ export default function App() {
       }
     },
     [filteredPool, startQuiz],
+  );
+
+  const handleLiveFormatSwitch = useCallback(
+    (target: LiveQuizFormat) => {
+      if (target === 'mcq-function' && !canUseFunctionMcq) {
+        showToast('Hệ này chưa đủ 4 mục có mô tả tiếng Việt kiểm chứng.');
+        return;
+      }
+      setQuizInput('');
+      setQuizFeedback(null);
+      if (target === 'nameit') {
+        setMode((prev) => (prev === 'practice' ? 'practice' : 'test'));
+      } else if (target === 'mcq-name') {
+        setMode('mcq');
+        setMcqKind('name');
+      } else {
+        setMode('mcq');
+        setMcqKind('function');
+      }
+    },
+    [canUseFunctionMcq, showToast],
+  );
+
+  const handleQuickPracticeFromCard = useCallback(
+    (format: LiveQuizFormat) => {
+      if (!selectedItem) return;
+      const basePool = filteredPool.some((x) => x.id === selectedItem.id)
+        ? filteredPool
+        : activeScopeItems.some((x) => x.id === selectedItem.id)
+          ? activeScopeItems
+          : (activePayload?.items ?? [selectedItem]);
+
+      if (format === 'nameit') {
+        startQuiz('test', basePool, false, selectedItem.id);
+      } else if (format === 'mcq-name') {
+        startQuiz('mcq', basePool, false, selectedItem.id, 'name');
+      } else {
+        if (!canUseFunctionMcq) {
+          showToast('Hệ này chưa đủ 4 mục có mô tả tiếng Việt kiểm chứng.');
+          return;
+        }
+        startQuiz('mcq', basePool, false, selectedItem.id, 'function');
+      }
+    },
+    [selectedItem, filteredPool, activeScopeItems, activePayload, canUseFunctionMcq, startQuiz, showToast],
   );
 
   const handleSelectRegion = useCallback(
@@ -298,10 +394,9 @@ export default function App() {
     [activeScopeItems, activePayload, mode, flyToFiles, startQuiz],
   );
 
-  const handleSubmitQuiz = useCallback(
-    (skip = false) => {
+  const advanceQuizWithResult = useCallback(
+    (isOk: boolean, skipped = false) => {
       if (!currentTargetItem) return;
-      const isOk = !skip && isCorrectAnswer(quizInput, currentTargetItem);
       const correctLabel = currentTargetItem.nameVi
         ? `${currentTargetItem.nameVi} (${currentTargetItem.nameEn})`
         : currentTargetItem.nameEn;
@@ -325,7 +420,7 @@ export default function App() {
         ok: isOk,
         text: isOk
           ? `Chính xác! ${correctLabel}`
-          : `${skip ? 'Đã bỏ qua' : 'Chưa đúng'} → Đáp án: ${correctLabel}`,
+          : `${skipped ? 'Đã bỏ qua' : 'Chưa đúng'} → Đáp án: ${correctLabel}`,
       });
 
       if (voiceOn) {
@@ -365,7 +460,6 @@ export default function App() {
     },
     [
       currentTargetItem,
-      quizInput,
       quizStatuses,
       quizMissedIds,
       quizStreak,
@@ -689,25 +783,65 @@ export default function App() {
         <div className="mb-2 text-[11px] font-bold uppercase tracking-wider text-slate-400">
           Chế độ học (Mode)
         </div>
-        <div className="grid grid-cols-3 gap-1.5">
-          {(['study', 'practice', 'test'] as StudyMode[]).map((m) => (
+        <div className="grid grid-cols-2 gap-1.5">
+          {(
+            [
+              { id: 'study', label: 'Study' },
+              { id: 'practice', label: 'Practice' },
+              { id: 'test', label: 'Name It' },
+              { id: 'mcq', label: 'MCQ 2' },
+            ] as { id: StudyMode; label: string }[]
+          ).map((m) => (
             <button
-              key={m}
+              key={m.id}
               type="button"
               onClick={() => {
-                handleSetMode(m);
+                handleSetMode(m.id);
                 setMobileRightOpen(false);
               }}
-              className={`rounded-lg border px-2 py-1.5 text-xs font-semibold capitalize ${
-                mode === m
-                  ? 'border-sky-400 bg-sky-500/20 text-sky-100'
+              className={`rounded-lg border px-2 py-1.5 text-xs font-semibold ${
+                mode === m.id
+                  ? 'border-[#7DD1FF] bg-[#7DD1FF]/15 text-[#7DD1FF]'
                   : 'border-slate-800 bg-slate-900/60 text-slate-300 hover:border-slate-700'
               }`}
             >
-              {m}
+              {m.label}
             </button>
           ))}
         </div>
+
+        {mode === 'mcq' && (
+          <div className="mt-2 grid grid-cols-2 gap-1.5">
+            <button
+              type="button"
+              onClick={() => setMcqKind('name')}
+              className={`rounded-md border px-2 py-1 text-[11px] font-medium ${
+                mcqKind === 'name'
+                  ? 'border-[#7DD1FF] bg-[#272B33] text-[#7DD1FF]'
+                  : 'border-slate-800 bg-slate-900/60 text-slate-400 hover:border-slate-700'
+              }`}
+            >
+              Hỏi Tên
+            </button>
+            <button
+              type="button"
+              disabled={!canUseFunctionMcq}
+              title={
+                canUseFunctionMcq
+                  ? 'Hỏi chức năng / đặc điểm giải phẫu theo MCQ 2'
+                  : 'Hệ này chưa đủ 4 mục có mô tả tiếng Việt kiểm chứng'
+              }
+              onClick={() => setMcqKind('function')}
+              className={`rounded-md border px-2 py-1 text-[11px] font-medium ${
+                mcqKind === 'function'
+                  ? 'border-[#7DD1FF] bg-[#272B33] text-[#7DD1FF]'
+                  : 'border-slate-800 bg-slate-900/60 text-slate-400 hover:border-slate-700'
+              } disabled:cursor-not-allowed disabled:opacity-40`}
+            >
+              Hỏi Chức năng
+            </button>
+          </div>
+        )}
       </div>
 
       <div>
@@ -756,17 +890,17 @@ export default function App() {
           <input
             type="text"
             value={searchQuery}
-            disabled={mode === 'test' && currentTargetId !== null}
+            disabled={(mode === 'test' || mode === 'mcq') && currentTargetId !== null}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder={
-              mode === 'test' && currentTargetId !== null
-                ? 'Tạm khóa khi đang Test'
+              (mode === 'test' || mode === 'mcq') && currentTargetId !== null
+                ? 'Tạm khóa khi đang kiểm tra'
                 : 'VD: gan, tụy, bladder...'
             }
             className="w-full rounded-lg border border-slate-700 bg-[#0b0f17] py-1.5 pl-8 pr-2.5 text-xs text-slate-100 placeholder-slate-500 outline-none focus:border-sky-400 disabled:opacity-50"
           />
         </div>
-        {searchResults.length > 0 && !(mode === 'test' && currentTargetId !== null) && (
+        {searchResults.length > 0 && !((mode === 'test' || mode === 'mcq') && currentTargetId !== null) && (
           <div className="mt-1.5 max-h-40 space-y-1 overflow-y-auto pr-0.5">
             {searchResults.map((it) => (
               <button
@@ -956,21 +1090,20 @@ export default function App() {
               item={selectedItem}
               hintsOn={hintsOn}
               indexText={selectedIndexText}
+              canPracticeFunction={canUseFunctionMcq}
               onPrev={() => stepSelected(-1)}
               onNext={() => stepSelected(1)}
               onZoom={() => selectedItem && flyToFiles(selectedItem.elementFiles)}
+              onQuickPractice={handleQuickPracticeFromCard}
             />
           )}
 
-          {mode !== 'study' && currentTargetItem && (
+          {(mode === 'test' || mode === 'practice') && currentTargetItem && (
             <TestPrompt
-              label={
-                quizIsMissesRun
-                  ? 'PRACTISE THE MISSES'
-                  : mode === 'practice'
-                    ? 'PRACTICE'
-                    : 'NAME IT'
-              }
+              mode={mode}
+              mcqKind={mcqKind}
+              canUseFunctionMcq={canUseFunctionMcq}
+              isMissesRun={quizIsMissesRun}
               targetItem={currentTargetItem}
               answeredCount={quizDone}
               totalCount={quizPoolIds.length}
@@ -980,8 +1113,28 @@ export default function App() {
               inputValue={quizInput}
               feedback={quizFeedback}
               onInputChange={setQuizInput}
-              onSubmit={() => handleSubmitQuiz(false)}
-              onSkip={() => handleSubmitQuiz(true)}
+              onCompleteCorrect={() => advanceQuizWithResult(true, false)}
+              onSubmitWrong={() => advanceQuizWithResult(false, false)}
+              onSkip={() => advanceQuizWithResult(false, true)}
+              onSwitchFormat={handleLiveFormatSwitch}
+            />
+          )}
+
+          {mode === 'mcq' && currentTargetItem && activePayload && (
+            <McqPrompt
+              mode={mode}
+              mcqKind={mcqKind}
+              canUseFunctionMcq={canUseFunctionMcq}
+              isMissesRun={quizIsMissesRun}
+              targetItem={currentTargetItem}
+              systemItems={activePayload.items}
+              answeredCount={quizDone}
+              totalCount={quizPoolIds.length}
+              streak={quizStreak}
+              timerSec={quizTimerSec}
+              onCompleteMcq={(isRight) => advanceQuizWithResult(isRight, false)}
+              onSkip={() => advanceQuizWithResult(false, true)}
+              onSwitchFormat={handleLiveFormatSwitch}
             />
           )}
         </section>
