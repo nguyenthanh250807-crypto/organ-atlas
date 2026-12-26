@@ -129,6 +129,30 @@ CARDIAC_CORE_IDS = {
     "FMA7239", "FMA7240", "FMA7246", "FMA7259",
 }
 
+# Disjoint skeletal/muscular cleanup: eliminate 50 muscle/wall meshes leaked into skeletal
+DROP_FROM_SKEL = {
+    "FMA79063", "FMA61680", "FMA24940", "FMA259054", "FMA14628", "FMA50060", "FMA87543",
+    "FMA57965", "FMA58775", "FMA7187", "FMA7188", "FMA51099", "FMA65018", "FMA65019",
+    "FMA22532", "FMA22544", "FMA22545", "FMA22473", "FMA22539", "FMA22552", "FMA22553",
+    "FMA22540", "FMA22554", "FMA22555", "FMA22538", "FMA22550", "FMA22551", "FMA51048",
+    "FMA58776", "FMA58777", "FMA58418", "FMA58419", "FMA58429", "FMA58430", "FMA58742",
+    "FMA58743", "FMA51044", "FMA51045", "FMA58421", "FMA58420", "FMA58741", "FMA7185",
+    "FMA7186", "FMA24880", "FMA24881", "FMA13413", "FMA13414", "FMA13415", "FMA32519",
+    "FMA32540", "FMA32541", "FMA11345", "FMA33642", "FMA87542", "FMA73103", "FMA61681",
+}
+DROP_FROM_MUSC = {
+    "FMA33644", "FMA33645", "FMA33646", "FMA33647", "FMA61472", "FMA61473", "FMA23218", "FMA23219",
+}
+MOVE_SKEL_TO_MUSC = {
+    "FMA79063", "FMA57965", "FMA58775", "FMA51099", "FMA65018", "FMA65019",
+    "FMA22532", "FMA22544", "FMA22545", "FMA22473", "FMA22539", "FMA22552", "FMA22553",
+    "FMA22540", "FMA22554", "FMA22555", "FMA22538", "FMA22550", "FMA22551", "FMA51048",
+    "FMA58776", "FMA58777", "FMA58418", "FMA58419", "FMA58429", "FMA58430", "FMA58742",
+    "FMA58743", "FMA51044", "FMA51045", "FMA58421", "FMA58420", "FMA58741",
+    "FMA13413", "FMA13414", "FMA13415", "FMA32519", "FMA32540", "FMA32541",
+}
+ABDOMINAL_WALL_OBJS_SET = {"FJ1452.obj", "FJ1452M.obj"}
+
 # Exact 12-system spec (9 expanded + 3 preserved legacy)
 SYSTEMS: list[dict[str, Any]] = [
     {
@@ -693,6 +717,11 @@ def build_data() -> int:
             if cands:
                 system_fmas[sid].add(cands[0])
 
+    # Guarantee 100% disjoint skeletal / muscular membership (no abdominal/thoracic wall muscles inside skeletal)
+    system_fmas["muscular"].update(MOVE_SKEL_TO_MUSC)
+    system_fmas["skeletal"] -= DROP_FROM_SKEL
+    system_fmas["muscular"] -= DROP_FROM_MUSC
+
     # Build raw items per system & enforce strict skin exclusion
     system_items_raw: dict[str, list[dict[str, Any]]] = {}
     system_unique_objs: dict[str, list[str]] = {}
@@ -767,33 +796,53 @@ def build_data() -> int:
                 }
             )
 
-            items.append(
-                {
-                    "id": fid,
-                    "bpId": bp_id,
-                    "ta2Id": ta2_id,
-                    "nameEn": name_en,
-                    "nameLatin": name_latin,
-                    "nameVi": name_vi.strip(),
-                    "aliases": aliases,
-                    "hint": hint,
-                    "system": sid,
-                    "region": region,
-                    "layer": layer,
-                    "isCore": is_core,
-                    "isLeaf": len(efiles) == 1,
-                    "depth": 1 if len(efiles) > 3 else 2,
-                    "parentId": None,
-                    "childrenIds": [],
-                    "elementFiles": efiles,
-                    "ownElementFiles": efiles,
-                    "pieceCount": len(efiles),
-                    "glbShard": "",  # filled after canonical shard assignment
-                    "source": src_kind,
-                    "description": description,
-                    "descriptionSource": description_source,
-                }
-            )
+            item_dict: dict[str, Any] = {
+                "id": fid,
+                "bpId": bp_id,
+                "ta2Id": ta2_id,
+                "nameEn": name_en,
+                "nameLatin": name_latin,
+                "nameVi": name_vi.strip(),
+                "aliases": aliases,
+                "hint": hint,
+                "system": sid,
+                "region": region,
+                "layer": layer,
+                "isCore": is_core,
+                "isLeaf": len(efiles) == 1,
+                "depth": 1 if len(efiles) > 3 else 2,
+                "parentId": None,
+                "childrenIds": [],
+                "elementFiles": efiles,
+                "ownElementFiles": efiles,
+                "pieceCount": len(efiles),
+                "glbShard": "",  # filled after canonical shard assignment
+                "source": src_kind,
+                "description": description,
+                "descriptionSource": description_source,
+            }
+            if sid == "muscular":
+                en_low = name_en.lower()
+                tags: list[str] = []
+                if (
+                    bool(set(efiles) & ABDOMINAL_WALL_OBJS_SET)
+                    or "external oblique" in en_low
+                    or "anterior abdominal wall" in en_low
+                ):
+                    tags.append("abdominal_wall")
+                if "diaphragm" in en_low or fid == "FMA13295":
+                    tags.append("diaphragm")
+                if not tags:
+                    if region in ("thorax_resp", "diaphragm_primary_resp", "accessory_resp_muscles", "larynx_neck"):
+                        tags.append("resp_neck")
+                    elif region == "upper_limb":
+                        tags.append("upper_limb")
+                    elif region == "lower_limb":
+                        tags.append("lower_limb")
+                    else:
+                        tags.append("trunk_other")
+                item_dict["tags"] = tags
+            items.append(item_dict)
 
         # Ensure every system has a sensible Core count for Study/Quiz Core mode
         if sid not in ("alimentary", "urinary", "endocrine", "genital", "cardiac"):
@@ -1126,6 +1175,32 @@ def verify_data() -> int:
             f"{sum(1 for x in items if x.get('nameVi')):>6} "
             f"{sum(1 for x in items if x.get('descriptionSource')):>6}"
         )
+
+    # Check disjoint skeletal vs muscular meshes (no abdominal wall muscle inside skeletal)
+    skel_p = DATA_OUT_DIR / "skeletal.json"
+    musc_p = DATA_OUT_DIR / "muscular.json"
+    if skel_p.exists() and musc_p.exists():
+        skel_d = json.loads(skel_p.read_text(encoding="utf-8"))
+        musc_d = json.loads(musc_p.read_text(encoding="utf-8"))
+        skel_objs = set(skel_d.get("uniqueElementFiles", []))
+        musc_objs = set(musc_d.get("uniqueElementFiles", []))
+        overlap = sorted(skel_objs & musc_objs)
+        if overlap:
+            print(f"FAIL: skeletal & muscular share {len(overlap)} overlapping meshes: {overlap[:8]}")
+            ok = False
+        for abd_fn in ("FJ1452.obj", "FJ1452M.obj"):
+            if abd_fn in skel_objs:
+                print(f"FAIL: abdominal wall mesh {abd_fn} leaked into skeletal.json")
+                ok = False
+            if abd_fn not in musc_objs:
+                print(f"FAIL: abdominal wall mesh {abd_fn} missing from muscular.json")
+                ok = False
+        abd_tagged = sum(1 for it in musc_d.get("items", []) if "abdominal_wall" in (it.get("tags") or []))
+        if abd_tagged == 0:
+            print("FAIL: muscular.json has 0 items tagged 'abdominal_wall'")
+            ok = False
+        else:
+            print(f"Skeletal/Muscular disjoint OK (overlap=0, abdominal_wall tagged={abd_tagged})")
 
     # Check obsolete files gone
     for old_name in ("cardiovascular.json", "muscles_fascia.json"):

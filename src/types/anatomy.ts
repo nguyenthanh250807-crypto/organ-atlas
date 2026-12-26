@@ -48,6 +48,7 @@ export interface OrganItem {
   source: 'partof' | 'isa';
   description: string;
   descriptionSource: string | null;
+  tags?: string[];
 }
 
 export interface SystemPayload {
@@ -128,4 +129,41 @@ export interface FocusRequest {
   files?: string[];
   look?: LookPreset;
   reset?: boolean;
+}
+
+export type MuscleTagId =
+  | 'abdominal_wall'
+  | 'diaphragm'
+  | 'resp_neck'
+  | 'trunk_other'
+  | 'upper_limb'
+  | 'lower_limb';
+
+export type OrganBundleLayerId =
+  | 'parenchyma'
+  | 'arterial'
+  | 'venous'
+  | 'peritoneum'
+  | 'nervous';
+
+export interface OrganBundleItemRef {
+  sys: string;
+  id: string;
+}
+
+export interface OrganBundle {
+  id: string;
+  group: 'digestive' | 'other';
+  nameVi: string;
+  nameEn: string;
+  primarySystem: string;
+  primaryFmaId: string;
+  requiredSystems: string[];
+  totalItems: number;
+  layers: Record<OrganBundleLayerId, OrganBundleItemRef[]>;
+}
+
+export interface OrganBundlesPayload {
+  version: number;
+  bundles: OrganBundle[];
 }

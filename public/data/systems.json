@@ -9,13 +9,13 @@
     "legacy": false,
     "overviewVi": "Hệ xương tạo khung nâng đỡ cơ thể, bảo vệ nội tạng và phối hợp hệ cơ tạo vận động. Bao gồm xương sọ, cột sống, lồng ngực, đai vai/chi trên, khung chậu/chi dưới và răng.",
     "priority": 1,
-    "conceptCount": 638,
+    "conceptCount": 582,
     "coreCount": 45,
-    "objCount": 383,
-    "ta2MatchedCount": 82,
-    "viMappedCount": 638,
-    "descVerifiedCount": 117,
-    "sizeMB": 3.7,
+    "objCount": 326,
+    "ta2MatchedCount": 75,
+    "viMappedCount": 582,
+    "descVerifiedCount": 116,
+    "sizeMB": 3.36,
     "shards": [
       {
         "file": "alimentary-hepatobiliary_pancreas.glb",
@@ -31,41 +31,6 @@
         "file": "alimentary-upper_gi.glb",
         "sizeKB": 11.3,
         "pieceCount": 2
-      },
-      {
-        "file": "arterial-upper_limb.glb",
-        "sizeKB": 709.0,
-        "pieceCount": 85
-      },
-      {
-        "file": "muscular-lower_limb.glb",
-        "sizeKB": 882.9,
-        "pieceCount": 82
-      },
-      {
-        "file": "muscular-thorax_resp-1.glb",
-        "sizeKB": 1339.6,
-        "pieceCount": 7
-      },
-      {
-        "file": "muscular-thorax_resp-2.glb",
-        "sizeKB": 1438.4,
-        "pieceCount": 6
-      },
-      {
-        "file": "muscular-thorax_resp-3.glb",
-        "sizeKB": 880.4,
-        "pieceCount": 14
-      },
-      {
-        "file": "muscular-trunk_back-1.glb",
-        "sizeKB": 1459.2,
-        "pieceCount": 34
-      },
-      {
-        "file": "muscular-upper_limb.glb",
-        "sizeKB": 1208.0,
-        "pieceCount": 94
       },
       {
         "file": "respiratory-nose_larynx.glb",
@@ -104,13 +69,13 @@
       },
       {
         "file": "skeletal-pelvis_lower_limb.glb",
-        "sizeKB": 318.4,
-        "pieceCount": 20
+        "sizeKB": 51.0,
+        "pieceCount": 8
       },
       {
         "file": "skeletal-shoulder_upper_limb.glb",
-        "sizeKB": 328.5,
-        "pieceCount": 16
+        "sizeKB": 244.5,
+        "pieceCount": 11
       },
       {
         "file": "skeletal-skull_hyoid.glb",
@@ -146,11 +111,6 @@
         "file": "venous-thorax.glb",
         "sizeKB": 1217.5,
         "pieceCount": 144
-      },
-      {
-        "file": "venous-upper_limb.glb",
-        "sizeKB": 757.6,
-        "pieceCount": 64
       }
     ]
   },
@@ -164,13 +124,13 @@
     "legacy": false,
     "overviewVi": "Hệ cơ vân gồm cơ hoành, cơ hô hấp, cơ dưới móng, cơ thanh quản, cơ thân mình, sàn chậu và các cơ chi trên/chi dưới giúp vận động và hô hấp.",
     "priority": 1,
-    "conceptCount": 708,
+    "conceptCount": 738,
     "coreCount": 42,
-    "objCount": 440,
-    "ta2MatchedCount": 60,
-    "viMappedCount": 708,
+    "objCount": 436,
+    "ta2MatchedCount": 62,
+    "viMappedCount": 738,
     "descVerifiedCount": 50,
-    "sizeMB": 9.52,
+    "sizeMB": 9.86,
     "shards": [
       {
         "file": "cardiac-heart_chambers_valves.glb",
@@ -194,8 +154,8 @@
       },
       {
         "file": "muscular-lower_limb.glb",
-        "sizeKB": 882.9,
-        "pieceCount": 82
+        "sizeKB": 1150.3,
+        "pieceCount": 94
       },
       {
         "file": "muscular-pelvic_floor.glb",
@@ -219,33 +179,23 @@
       },
       {
         "file": "muscular-trunk_back-1.glb",
-        "sizeKB": 1459.2,
+        "sizeKB": 1472.8,
         "pieceCount": 34
       },
       {
         "file": "muscular-trunk_back-2.glb",
-        "sizeKB": 616.8,
-        "pieceCount": 38
+        "sizeKB": 656.2,
+        "pieceCount": 41
       },
       {
         "file": "muscular-upper_limb.glb",
-        "sizeKB": 1208.0,
-        "pieceCount": 94
+        "sizeKB": 1239.1,
+        "pieceCount": 96
       },
       {
         "file": "respiratory-overview.glb",
         "sizeKB": 623.8,
         "pieceCount": 12
-      },
-      {
-        "file": "skeletal-pelvis_lower_limb.glb",
-        "sizeKB": 318.4,
-        "pieceCount": 20
-      },
-      {
-        "file": "skeletal-shoulder_upper_limb.glb",
-        "sizeKB": 328.5,
-        "pieceCount": 16
       }
     ]
   },
@@ -289,8 +239,8 @@
       },
       {
         "file": "muscular-trunk_back-2.glb",
-        "sizeKB": 616.8,
-        "pieceCount": 38
+        "sizeKB": 656.2,
+        "pieceCount": 41
       },
       {
         "file": "venous-coronary_vessels.glb",
@@ -384,8 +334,8 @@
       },
       {
         "file": "muscular-trunk_back-2.glb",
-        "sizeKB": 616.8,
-        "pieceCount": 38
+        "sizeKB": 656.2,
+        "pieceCount": 41
       },
       {
         "file": "respiratory-trachea_bronchi.glb",
@@ -694,8 +644,8 @@
       },
       {
         "file": "muscular-trunk_back-2.glb",
-        "sizeKB": 616.8,
-        "pieceCount": 38
+        "sizeKB": 656.2,
+        "pieceCount": 41
       },
       {
         "file": "respiratory-mouth_pharynx.glb",

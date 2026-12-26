@@ -54,6 +54,9 @@ interface InfoCardProps {
   onHideItem: () => void;
   onCopyDeepLink: () => void;
   onQuickPractice: (format: LiveQuizFormat) => void;
+  matchingBundle?: { id: string; nameVi: string } | null;
+  isBundleActive?: boolean;
+  onEnterBundle?: (bundleId: string) => void;
 }
 
 export default function InfoCard({
@@ -75,6 +78,9 @@ export default function InfoCard({
   onHideItem,
   onCopyDeepLink,
   onQuickPractice,
+  matchingBundle,
+  isBundleActive,
+  onEnterBundle,
 }: InfoCardProps) {
   const [cardTab, setCardTab] = useState<'macro' | 'micro'>('macro');
   const [piecesOpen, setPiecesOpen] = useState<boolean>(false);
@@ -310,6 +316,17 @@ export default function InfoCard({
           <ChevronRight className="h-3.5 w-3.5" />
         </button>
       </div>
+
+      {/* Deep Organ Focus Bundle Entry */}
+      {matchingBundle && !isBundleActive && onEnterBundle && (
+        <button
+          type="button"
+          onClick={() => onEnterBundle(matchingBundle.id)}
+          className="mt-2.5 flex w-full items-center justify-center gap-1.5 rounded-lg border border-amber-400/50 bg-amber-500/15 px-2.5 py-1.5 text-[11px] font-bold text-amber-200 transition hover:border-amber-300 hover:bg-amber-500/25"
+        >
+          Học chuyên sâu: {matchingBundle.nameVi} (ĐM · TM · Mạc) →
+        </button>
+      )}
 
       {/* RASA / BioDigital Dissection & Reference Actions */}
       <div className="mt-2 grid grid-cols-4 gap-1">

@@ -1,0 +1,2169 @@
+{
+  "version": 1,
+  "bundles": [
+    {
+      "id": "mouth_pharynx",
+      "group": "digestive",
+      "nameVi": "Miệng – Lưỡi – Nước bọt – Hầu",
+      "nameEn": "Mouth, Tongue, Salivary Glands & Pharynx",
+      "primarySystem": "alimentary",
+      "primaryFmaId": "FMA54640",
+      "requiredSystems": [
+        "alimentary",
+        "connective"
+      ],
+      "totalItems": 17,
+      "layers": {
+        "parenchyma": [
+          {
+            "sys": "alimentary",
+            "id": "FMA54640"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA54877"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA55021"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA59802"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA59803"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA59804"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA59805"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA59992"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA55022"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA59398"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA59399"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA55093"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA59791"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA9597"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA59788"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA49184"
+          }
+        ],
+        "arterial": [],
+        "venous": [],
+        "peritoneum": [
+          {
+            "sys": "connective",
+            "id": "FMA55077"
+          }
+        ],
+        "nervous": []
+      }
+    },
+    {
+      "id": "esophagus",
+      "group": "digestive",
+      "nameVi": "Thực quản",
+      "nameEn": "Esophagus",
+      "primarySystem": "alimentary",
+      "primaryFmaId": "FMA7131",
+      "requiredSystems": [
+        "alimentary",
+        "arterial"
+      ],
+      "totalItems": 3,
+      "layers": {
+        "parenchyma": [
+          {
+            "sys": "alimentary",
+            "id": "FMA7131"
+          }
+        ],
+        "arterial": [
+          {
+            "sys": "arterial",
+            "id": "FMA4149"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA71537"
+          }
+        ],
+        "venous": [],
+        "peritoneum": [],
+        "nervous": []
+      }
+    },
+    {
+      "id": "stomach",
+      "group": "digestive",
+      "nameVi": "Dạ dày",
+      "nameEn": "Stomach",
+      "primarySystem": "alimentary",
+      "primaryFmaId": "FMA7148",
+      "requiredSystems": [
+        "alimentary",
+        "arterial"
+      ],
+      "totalItems": 11,
+      "layers": {
+        "parenchyma": [
+          {
+            "sys": "alimentary",
+            "id": "FMA7148"
+          }
+        ],
+        "arterial": [
+          {
+            "sys": "arterial",
+            "id": "FMA70436"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA76574"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14812"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14776"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14768"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14775"
+          }
+        ],
+        "venous": [
+          {
+            "sys": "alimentary",
+            "id": "FMA15397"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15390"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15400"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15399"
+          }
+        ],
+        "peritoneum": [],
+        "nervous": []
+      }
+    },
+    {
+      "id": "duodenum",
+      "group": "digestive",
+      "nameVi": "Tá tràng",
+      "nameEn": "Duodenum",
+      "primarySystem": "alimentary",
+      "primaryFmaId": "FMA7206",
+      "requiredSystems": [
+        "alimentary",
+        "arterial",
+        "venous"
+      ],
+      "totalItems": 13,
+      "layers": {
+        "parenchyma": [
+          {
+            "sys": "alimentary",
+            "id": "FMA7206"
+          }
+        ],
+        "arterial": [
+          {
+            "sys": "arterial",
+            "id": "FMA14784"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14782"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70481"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70436"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA76574"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14749"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14805"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70480"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70479"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70437"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14775"
+          }
+        ],
+        "venous": [
+          {
+            "sys": "venous",
+            "id": "FMA15398"
+          }
+        ],
+        "peritoneum": [],
+        "nervous": []
+      }
+    },
+    {
+      "id": "jejunum_ileum",
+      "group": "digestive",
+      "nameVi": "Hỗng – Hồi tràng",
+      "nameEn": "Jejunum & Ileum",
+      "primarySystem": "alimentary",
+      "primaryFmaId": "FMA7207",
+      "requiredSystems": [
+        "alimentary",
+        "arterial",
+        "venous"
+      ],
+      "totalItems": 26,
+      "layers": {
+        "parenchyma": [
+          {
+            "sys": "alimentary",
+            "id": "FMA7207"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA7208"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA11338"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14965"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA16982"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14964"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA16981"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14966"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA16983"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14618"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA17181"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14963"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA16980"
+          }
+        ],
+        "arterial": [
+          {
+            "sys": "arterial",
+            "id": "FMA21520"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14823"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14819"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14820"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14821"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14815"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14809"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14749"
+          }
+        ],
+        "venous": [
+          {
+            "sys": "venous",
+            "id": "FMA15405"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA15408"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14332"
+          }
+        ],
+        "peritoneum": [
+          {
+            "sys": "alimentary",
+            "id": "FMA20570"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14643"
+          }
+        ],
+        "nervous": []
+      }
+    },
+    {
+      "id": "colon_cecum",
+      "group": "digestive",
+      "nameVi": "Đại tràng – Manh tràng – Ruột thừa",
+      "nameEn": "Colon, Cecum & Appendix",
+      "primarySystem": "alimentary",
+      "primaryFmaId": "FMA14545",
+      "requiredSystems": [
+        "alimentary",
+        "arterial",
+        "venous"
+      ],
+      "totalItems": 44,
+      "layers": {
+        "parenchyma": [
+          {
+            "sys": "alimentary",
+            "id": "FMA14545"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14546"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14547"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14541"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14542"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15041"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15043"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15042"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15044"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14971"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA7201"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14619"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA222905"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14540"
+          }
+        ],
+        "arterial": [
+          {
+            "sys": "arterial",
+            "id": "FMA14828"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14829"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA21520"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14823"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14819"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14820"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14821"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA21521"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14815"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14810"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14811"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14826"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14830"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14817"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14816"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14750"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14749"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14818"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14824"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14831"
+          }
+        ],
+        "venous": [
+          {
+            "sys": "venous",
+            "id": "FMA15395"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA15406"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA15407"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA15408"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15391"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14332"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA15394"
+          }
+        ],
+        "peritoneum": [
+          {
+            "sys": "alimentary",
+            "id": "FMA14647"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14645"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA16549"
+          }
+        ],
+        "nervous": []
+      }
+    },
+    {
+      "id": "rectum_anus",
+      "group": "digestive",
+      "nameVi": "Trực tràng – Hậu môn",
+      "nameEn": "Rectum & Anal Canal",
+      "primarySystem": "alimentary",
+      "primaryFmaId": "FMA14544",
+      "requiredSystems": [
+        "alimentary",
+        "venous"
+      ],
+      "totalItems": 3,
+      "layers": {
+        "parenchyma": [
+          {
+            "sys": "alimentary",
+            "id": "FMA14544"
+          }
+        ],
+        "arterial": [
+          {
+            "sys": "alimentary",
+            "id": "FMA14832"
+          }
+        ],
+        "venous": [
+          {
+            "sys": "venous",
+            "id": "FMA15393"
+          }
+        ],
+        "peritoneum": [],
+        "nervous": []
+      }
+    },
+    {
+      "id": "liver",
+      "group": "digestive",
+      "nameVi": "Gan & Phân thùy gan",
+      "nameEn": "Liver & Couinaud Segments",
+      "primarySystem": "alimentary",
+      "primaryFmaId": "FMA7197",
+      "requiredSystems": [
+        "alimentary",
+        "arterial",
+        "venous"
+      ],
+      "totalItems": 101,
+      "layers": {
+        "parenchyma": [
+          {
+            "sys": "alimentary",
+            "id": "FMA7197"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA13362"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA13363"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA13365"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14668"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15739"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15741"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15742"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15743"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15744"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15745"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15746"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15749"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15751"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15748"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15750"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14495"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14669"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14670"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA76903"
+          }
+        ],
+        "arterial": [
+          {
+            "sys": "arterial",
+            "id": "FMA45628"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA71708"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA71710"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA70447"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA70455"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14837"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA71709"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA71736"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70433"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70439"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70440"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA76547"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA76582"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA70456"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA70457"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14769"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14771"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA70453"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA70450"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA70451"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA70444"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA70446"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA70445"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA70448"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA70452"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA70449"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA70441"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA70443"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA70442"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14778"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14772"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14779"
+          }
+        ],
+        "venous": [
+          {
+            "sys": "venous",
+            "id": "FMA15796"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA15803"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA15802"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA15798"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA50735"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA71904"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA45847"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA15747"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15430"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15432"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA15804"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15429"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA15801"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15424"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA15797"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15423"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15431"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15428"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15421"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15800"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15420"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15422"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15425"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA82706"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15427"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15419"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA17541"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA15793"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA15791"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA15794"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA71903"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA71905"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA71906"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA71907"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14329"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA82695"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA82697"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA15737"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA66645"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15414"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA15415"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA14337"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14340"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14338"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14339"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA15756"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA15755"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA15757"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA50736"
+          }
+        ],
+        "peritoneum": [],
+        "nervous": []
+      }
+    },
+    {
+      "id": "gallbladder_biliary",
+      "group": "digestive",
+      "nameVi": "Túi mật & Cây đường mật",
+      "nameEn": "Gallbladder & Biliary Tree",
+      "primarySystem": "alimentary",
+      "primaryFmaId": "FMA7202",
+      "requiredSystems": [
+        "alimentary"
+      ],
+      "totalItems": 30,
+      "layers": {
+        "parenchyma": [
+          {
+            "sys": "alimentary",
+            "id": "FMA7202"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14668"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14539"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71891"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71857"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71858"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA68016"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14665"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71888"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71870"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71886"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71868"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71863"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71865"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71866"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71862"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71889"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71864"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71887"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71869"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71885"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71867"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71861"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71856"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71859"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA71860"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14669"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14670"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA9706"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14678"
+          }
+        ],
+        "arterial": [],
+        "venous": [],
+        "peritoneum": [],
+        "nervous": []
+      }
+    },
+    {
+      "id": "pancreas",
+      "group": "digestive",
+      "nameVi": "Tụy & Ống tụy",
+      "nameEn": "Pancreas & Pancreatic Ducts",
+      "primarySystem": "alimentary",
+      "primaryFmaId": "FMA63120",
+      "requiredSystems": [
+        "alimentary",
+        "arterial",
+        "venous"
+      ],
+      "totalItems": 17,
+      "layers": {
+        "parenchyma": [
+          {
+            "sys": "alimentary",
+            "id": "FMA63120"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA10419"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA63103"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA7198"
+          }
+        ],
+        "arterial": [
+          {
+            "sys": "arterial",
+            "id": "FMA14790"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14787"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14792"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14784"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14782"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14793"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70481"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70471"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14805"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70480"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70479"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70437"
+          }
+        ],
+        "venous": [
+          {
+            "sys": "venous",
+            "id": "FMA15398"
+          }
+        ],
+        "peritoneum": [],
+        "nervous": []
+      }
+    },
+    {
+      "id": "spleen",
+      "group": "digestive",
+      "nameVi": "Lách",
+      "nameEn": "Spleen",
+      "primarySystem": "alimentary",
+      "primaryFmaId": "FMA7196",
+      "requiredSystems": [
+        "alimentary",
+        "arterial",
+        "venous"
+      ],
+      "totalItems": 5,
+      "layers": {
+        "parenchyma": [
+          {
+            "sys": "alimentary",
+            "id": "FMA7196"
+          }
+        ],
+        "arterial": [
+          {
+            "sys": "arterial",
+            "id": "FMA70470"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14773"
+          }
+        ],
+        "venous": [
+          {
+            "sys": "venous",
+            "id": "FMA15387"
+          },
+          {
+            "sys": "alimentary",
+            "id": "FMA14331"
+          }
+        ],
+        "peritoneum": [],
+        "nervous": []
+      }
+    },
+    {
+      "id": "kidney_ureter",
+      "group": "other",
+      "nameVi": "Thận – Niệu quản",
+      "nameEn": "Kidney & Ureter",
+      "primarySystem": "urinary",
+      "primaryFmaId": "FMA7203",
+      "requiredSystems": [
+        "arterial",
+        "urinary",
+        "venous"
+      ],
+      "totalItems": 44,
+      "layers": {
+        "parenchyma": [
+          {
+            "sys": "urinary",
+            "id": "FMA7203"
+          },
+          {
+            "sys": "urinary",
+            "id": "FMA15571"
+          },
+          {
+            "sys": "urinary",
+            "id": "FMA15572"
+          },
+          {
+            "sys": "urinary",
+            "id": "FMA7204"
+          },
+          {
+            "sys": "urinary",
+            "id": "FMA7205"
+          },
+          {
+            "sys": "urinary",
+            "id": "FMA9704"
+          }
+        ],
+        "arterial": [
+          {
+            "sys": "arterial",
+            "id": "FMA14755"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14756"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70488"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70489"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70490"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70485"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70486"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70487"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA86346"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA86347"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA86348"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA86349"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA86340"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA86341"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA66362"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA66363"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA66364"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70484"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70491"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70492"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70493"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA69264"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA69265"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA69266"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14754"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14751"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70494"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70502"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70503"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA70499"
+          },
+          {
+            "sys": "urinary",
+            "id": "FMA14752"
+          },
+          {
+            "sys": "urinary",
+            "id": "FMA14753"
+          }
+        ],
+        "venous": [
+          {
+            "sys": "venous",
+            "id": "FMA14343"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA14349"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA14348"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA14334"
+          },
+          {
+            "sys": "urinary",
+            "id": "FMA14335"
+          },
+          {
+            "sys": "urinary",
+            "id": "FMA14336"
+          }
+        ],
+        "peritoneum": [],
+        "nervous": []
+      }
+    },
+    {
+      "id": "lung_bronchi",
+      "group": "other",
+      "nameVi": "Phổi – Cây phế quản",
+      "nameEn": "Lung & Bronchial Tree",
+      "primarySystem": "respiratory",
+      "primaryFmaId": "FMA7394",
+      "requiredSystems": [
+        "arterial",
+        "respiratory",
+        "venous"
+      ],
+      "totalItems": 73,
+      "layers": {
+        "parenchyma": [
+          {
+            "sys": "respiratory",
+            "id": "FMA7394"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68215"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68213"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68214"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68212"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68220"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68218"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68230"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68321"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68231"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68211"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA31741"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA7396"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68227"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68226"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68236"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68225"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68237"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68216"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68228"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68235"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68222"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68238"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68322"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68232"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68229"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68221"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68233"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68320"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68219"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68234"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68223"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA26661"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA26662"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68318"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68317"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68319"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA31747"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA31748"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA31744"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA31746"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA7409"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA7405"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA7395"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68418"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA7383"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA7333"
+          }
+        ],
+        "arterial": [
+          {
+            "sys": "arterial",
+            "id": "FMA10704"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA50872"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68658"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA14177"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA67994"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA67995"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA8612"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA8615"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA8755"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA68109"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA9311"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA50873"
+          }
+        ],
+        "venous": [
+          {
+            "sys": "respiratory",
+            "id": "FMA68003"
+          },
+          {
+            "sys": "respiratory",
+            "id": "FMA68002"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA49907"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA68005"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA68004"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA8648"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA68878"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA49910"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA9413"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA49911"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA49913"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA49908"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA49914"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA49916"
+          }
+        ],
+        "peritoneum": [],
+        "nervous": []
+      }
+    },
+    {
+      "id": "heart",
+      "group": "other",
+      "nameVi": "Tim & Mạch vành",
+      "nameEn": "Heart & Coronary Vessels",
+      "primarySystem": "cardiac",
+      "primaryFmaId": "FMA7088",
+      "requiredSystems": [
+        "arterial",
+        "cardiac",
+        "venous"
+      ],
+      "totalItems": 72,
+      "layers": {
+        "parenchyma": [
+          {
+            "sys": "cardiac",
+            "id": "FMA7088"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA7259"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA9535"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA11359"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA9291"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA7239"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA7238"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA7240"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA7165"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA7216"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA9457"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA9533"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA7096"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA7098"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA7234"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA7246"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA7261"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA7260"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA7262"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA84931"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA83447"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA7250"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA7249"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA7247"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA84856"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA9550"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA9552"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA9555"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA73703"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA49207"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA9553"
+          },
+          {
+            "sys": "cardiac",
+            "id": "FMA84842"
+          }
+        ],
+        "arterial": [
+          {
+            "sys": "arterial",
+            "id": "FMA3818"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA3860"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA13921"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA3840"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA3862"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA3895"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA3868"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA13912"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA3835"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA3837"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA3813"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA3815"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA13914"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA3870"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA3876"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA3874"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA3872"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA3845"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA3892"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA3848"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA3847"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA66327"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA66328"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA7166"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA74912"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA4677"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA87218"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA3802"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA3855"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA49893"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA50039"
+          },
+          {
+            "sys": "arterial",
+            "id": "FMA50040"
+          }
+        ],
+        "venous": [
+          {
+            "sys": "venous",
+            "id": "FMA50308"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA66403"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA12846"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA4713"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA4707"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA4714"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA76767"
+          },
+          {
+            "sys": "venous",
+            "id": "FMA4706"
+          }
+        ],
+        "peritoneum": [],
+        "nervous": []
+      }
+    }
+  ]
+}

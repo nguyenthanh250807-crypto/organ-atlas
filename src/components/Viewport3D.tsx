@@ -15,11 +15,20 @@ import type {
   TransformTool,
   ViewportCameraHandle,
 } from '../types/anatomy';
+import { getDistinctAnatomyColor, type DistinctColorGroup } from '../utils/anatomyColorMap';
 import { buildEffectiveFilesMap, resolveClickedOrgan } from '../utils/meshMapping';
 
 interface Viewport3DProps {
   loadedSystems: SystemPayload[];
   visibleSystemIds: string[];
+  suppressedFiles?: string[];
+  bundleAllowedFiles?: string[] | null;
+  distinctColors: boolean;
+  highlightedColorGroupId: string | null;
+  onSelectColorGroup?: (groupId: string | null) => void;
+  quickHideMode: boolean;
+  onQuickHideOrgan?: (item: OrganItem) => void;
+  onExitQuickHide?: () => void;
   bonesLevel: LayerLevel;
   diaphragmLevel: LayerLevel;
   abdominalWallLevel: LayerLevel;
@@ -215,6 +224,14 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
   {
     loadedSystems,
     visibleSystemIds,
+    suppressedFiles,
+    bundleAllowedFiles,
+    distinctColors,
+    highlightedColorGroupId,
+    onSelectColorGroup,
+    quickHideMode,
+    onQuickHideOrgan,
+    onExitQuickHide,
     bonesLevel,
     diaphragmLevel,
     abdominalWallLevel,
@@ -260,8 +277,14 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
   const [loadError, setLoadError] = useState<string | null>(null);
   const [webglError, setWebglError] = useState<string | null>(null);
   const [hoverInfo, setHoverInfo] = useState<{ label: string; x: number; y: number } | null>(null);
+  const [legendExpanded, setLegendExpanded] = useState<boolean>(true);
 
   const visibleSet = useMemo(() => new Set(visibleSystemIds), [visibleSystemIds]);
+  const suppressedSet = useMemo(() => new Set(suppressedFiles ?? []), [suppressedFiles]);
+  const bundleSet = useMemo(
+    () => (bundleAllowedFiles ? new Set(bundleAllowedFiles) : null),
+    [bundleAllowedFiles],
+  );
 
   const fitBoxIntoCamera = (targetBox: THREE.Box3, look?: LookPreset, zoomMult = 1.7) => {
     const camera = cameraRef.current;
@@ -335,60 +358,102 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
     },
   }));
 
-  // Build candidate item lists, disjoint file ownership, and required GLB shards
-  const { activePoolItems, allLoadedItems, fileOwnerMap, requiredFiles, requiredShards } =
-    useMemo(() => {
-      const visibleSystems = loadedSystems.filter((s) => visibleSet.has(s.id));
-      const activeSys = loadedSystems.find((s) => s.id === activeSystemId);
-      const activePool = activeSys
-        ? activeSys.items.filter((it) => (scope === 'core' ? it.isCore : true))
-        : [];
+  // Build candidate item lists, disjoint file ownership, color groups, and required GLB shards
+  const {
+    activePoolItems,
+    allLoadedItems,
+    fileOwnerMap,
+    distinctGroupMap,
+    legendGroups,
+    requiredFiles,
+    requiredShards,
+  } = useMemo(() => {
+    const visibleSystems = loadedSystems.filter((s) => visibleSet.has(s.id));
+    const activeSys = loadedSystems.find((s) => s.id === activeSystemId);
+    const activePool = activeSys
+      ? activeSys.items.filter((it) => (scope === 'core' ? it.isCore : true))
+      : [];
 
-      const allItems: OrganItem[] = [];
-      const reqFiles = new Set<string>();
-      const reqShards = new Set<string>();
+    const allItems: OrganItem[] = [];
+    const reqFiles = new Set<string>();
+    const reqShards = new Set<string>();
 
-      for (const sys of visibleSystems) {
-        for (const it of sys.items) allItems.push(it);
-        const shardMap = sys.pieceShardMap ?? {};
-        for (const fn of sys.uniqueElementFiles) {
-          reqFiles.add(fn);
-          const sf = shardMap[fn];
-          if (sf) reqShards.add(sf);
-        }
+    for (const sys of visibleSystems) {
+      for (const it of sys.items) allItems.push(it);
+      const shardMap = sys.pieceShardMap ?? {};
+      for (const fn of sys.uniqueElementFiles) {
+        if (suppressedSet.has(fn)) continue;
+        if (bundleSet !== null && !bundleSet.has(fn)) continue;
+        reqFiles.add(fn);
+        const sf = shardMap[fn];
+        if (sf) reqShards.add(sf);
       }
+    }
 
-      // Disjoint file -> owning organ map (active system pool has priority)
-      const owner = new Map<string, { item: OrganItem; systemColor: string }>();
-      for (const sys of visibleSystems) {
-        const pool = sys.items.filter((it) => (scope === 'core' ? it.isCore : true));
-        const eff = buildEffectiveFilesMap(pool);
-        for (const it of pool) {
-          const files = eff.get(it.id) ?? [];
-          for (const fn of files) {
-            if (!owner.has(fn) || sys.id === activeSystemId) {
-              owner.set(fn, { item: it, systemColor: sys.color });
-            }
+    // Disjoint file -> owning organ map (active system pool has priority)
+    const owner = new Map<string, { item: OrganItem; systemColor: string }>();
+    for (const sys of visibleSystems) {
+      const pool = sys.items.filter((it) => (scope === 'core' ? it.isCore : true));
+      const eff = buildEffectiveFilesMap(pool);
+      for (const it of pool) {
+        const files = eff.get(it.id) ?? [];
+        for (const fn of files) {
+          if (!reqFiles.has(fn)) continue;
+          if (!owner.has(fn) || sys.id === activeSystemId) {
+            owner.set(fn, { item: it, systemColor: sys.color });
           }
         }
-        for (const fn of sys.uniqueElementFiles) {
-          if (!owner.has(fn)) {
-            const resolved = resolveClickedOrgan(fn, sys.items);
-            if (resolved) {
-              owner.set(fn, { item: resolved, systemColor: sys.color });
-            }
+      }
+      for (const fn of sys.uniqueElementFiles) {
+        if (!reqFiles.has(fn)) continue;
+        if (!owner.has(fn)) {
+          const resolved = resolveClickedOrgan(fn, sys.items);
+          if (resolved) {
+            owner.set(fn, { item: resolved, systemColor: sys.color });
           }
         }
       }
+    }
 
-      return {
-        activePoolItems: activePool,
-        allLoadedItems: allItems,
-        fileOwnerMap: owner,
-        requiredFiles: Array.from(reqFiles),
-        requiredShards: Array.from(reqShards).sort(),
-      };
-    }, [loadedSystems, visibleSet, activeSystemId, scope]);
+    // Build high-contrast digestive/organ distinct color map using the MOST SPECIFIC item per piece
+    const dMap = new Map<string, DistinctColorGroup>();
+    const legendById = new Map<string, DistinctColorGroup>();
+    const primaryOrder = [...visibleSystems].sort((a, b) =>
+      a.id === activeSystemId ? -1 : b.id === activeSystemId ? 1 : 0,
+    );
+    for (const fn of reqFiles) {
+      let specific: OrganItem | null = null;
+      for (const sys of primaryOrder) {
+        if (!sys.uniqueElementFiles.includes(fn)) continue;
+        const cand = resolveClickedOrgan(fn, sys.items);
+        if (cand) {
+          if (!specific || cand.elementFiles.length < specific.elementFiles.length) {
+            specific = cand;
+          }
+        }
+      }
+      const fallback = owner.get(fn)?.item ?? specific;
+      const grp = fallback ? getDistinctAnatomyColor(fallback) : null;
+      if (grp) {
+        dMap.set(fn, grp);
+        if (!legendById.has(grp.groupId)) {
+          legendById.set(grp.groupId, grp);
+        }
+      }
+    }
+
+    const sortedLegend = Array.from(legendById.values()).sort((a, b) => a.order - b.order);
+
+    return {
+      activePoolItems: activePool,
+      allLoadedItems: allItems,
+      fileOwnerMap: owner,
+      distinctGroupMap: dMap,
+      legendGroups: sortedLegend,
+      requiredFiles: Array.from(reqFiles),
+      requiredShards: Array.from(reqShards).sort(),
+    };
+  }, [loadedSystems, visibleSet, suppressedSet, bundleSet, activeSystemId, scope]);
 
   // Keep refs fresh for pointer handlers without re-initializing WebGL
   const interactionRef = useRef({
@@ -397,6 +462,8 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
     mode,
     currentTargetId,
     showEnglish,
+    quickHideMode,
+    onQuickHideOrgan,
     onSelectOrgan,
     onUserInteract,
   });
@@ -406,6 +473,8 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
     mode,
     currentTargetId,
     showEnglish,
+    quickHideMode,
+    onQuickHideOrgan,
     onSelectOrgan,
     onUserInteract,
   };
@@ -538,9 +607,18 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
       const fileName = pickHit(e.clientX, e.clientY);
       if (!fileName) return;
       const item = resolveOrgan(fileName);
-      if (item) {
-        interactionRef.current.onSelectOrgan(item);
+      if (!item) return;
+      const {
+        mode: curMode,
+        currentTargetId: curTarget,
+        quickHideMode: isQH,
+        onQuickHideOrgan: onQH,
+      } = interactionRef.current;
+      if ((curMode === 'study' || curTarget === null) && (isQH || e.altKey) && onQH) {
+        onQH(item);
+        return;
       }
+      interactionRef.current.onSelectOrgan(item);
     };
 
     const onPointerMove = (e: PointerEvent) => {
@@ -548,6 +626,7 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
         mode: curMode,
         currentTargetId: curTarget,
         showEnglish: showEn,
+        quickHideMode: isQH,
       } = interactionRef.current;
       if (curMode !== 'study' && curTarget !== null) {
         setHoverInfo(null);
@@ -557,23 +636,24 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
       const fileName = pickHit(e.clientX, e.clientY);
       if (!fileName) {
         setHoverInfo(null);
-        renderer.domElement.style.cursor = 'grab';
+        renderer.domElement.style.cursor = isQH ? 'crosshair' : 'grab';
         return;
       }
       const item = resolveOrgan(fileName);
       if (!item) {
         setHoverInfo(null);
-        renderer.domElement.style.cursor = 'grab';
+        renderer.domElement.style.cursor = isQH ? 'crosshair' : 'grab';
         return;
       }
       const rect = host.getBoundingClientRect();
-      renderer.domElement.style.cursor = 'pointer';
-      const label =
+      const hideActive = isQH || e.altKey;
+      renderer.domElement.style.cursor = hideActive ? 'crosshair' : 'pointer';
+      const baseLabel =
         showEn && item.nameVi
           ? `${item.nameVi} · ${item.nameEn}`
           : item.nameVi ?? item.nameEn;
       setHoverInfo({
-        label,
+        label: hideActive ? `[Ẩn nhanh] ${baseLabel}` : baseLabel,
         x: e.clientX - rect.left,
         y: e.clientY - rect.top,
       });
@@ -1107,16 +1187,32 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
         emissiveHex = 0x0c4a6e;
         renderOrder = 1;
       } else {
-        if (ownerInfo) {
+        const dGroup = distinctColors ? distinctGroupMap.get(fileName) : undefined;
+        if (dGroup) {
+          customColor = makeVariantColor(dGroup.hex, fileName);
+        } else if (ownerInfo) {
           customColor = makeVariantColor(ownerInfo.systemColor, ownerInfo.item.id);
         }
         const outsideRegion =
           regionFilter !== 'all' &&
           ownerItem?.system === activeSystemId &&
           ownerItem.region !== regionFilter;
+        const outsideColorGroup = Boolean(
+          distinctColors &&
+            highlightedColorGroupId &&
+            dGroup?.groupId !== highlightedColorGroupId,
+        );
+        const insideColorGroup = Boolean(
+          distinctColors &&
+            highlightedColorGroupId &&
+            dGroup?.groupId === highlightedColorGroupId,
+        );
         const dimmedByXray = xray && !isTarget && !isSelected && !qStatus;
-        if (isQuizActive || dimmedByXray || outsideRegion) {
-          opacity = isQuizActive ? 0.18 : 0.14;
+        if (insideColorGroup) {
+          emissiveHex = 0x1e293b;
+          renderOrder = 2;
+        } else if (isQuizActive || dimmedByXray || outsideRegion || outsideColorGroup) {
+          opacity = isQuizActive ? 0.18 : outsideColorGroup ? 0.1 : 0.14;
           transparent = true;
           depthWrite = false;
         } else if (modelOpacity < 0.99) {
@@ -1165,6 +1261,9 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
     isolatedItemId,
     hiddenItemIds,
     highlightedPieceFile,
+    distinctColors,
+    distinctGroupMap,
+    highlightedColorGroupId,
     modelOpacity,
     explodeFactor,
     explodeBySystem,
@@ -1224,6 +1323,85 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
       <div className="pointer-events-none absolute left-3 top-3 z-10 hidden rounded-full border border-slate-700/70 bg-slate-950/75 px-3 py-1 text-[10.5px] text-slate-300 backdrop-blur sm:block">
         Nam trưởng thành · Trái/phải theo cơ thể
       </div>
+
+      {/* Quick-hide mode indicator */}
+      {quickHideMode && (mode === 'study' || currentTargetId === null) && (
+        <div className="absolute left-1/2 top-3 z-20 flex -translate-x-1/2 items-center gap-2 rounded-full border border-amber-400/80 bg-amber-950/92 px-3 py-1 text-[11px] font-semibold text-amber-200 shadow-lg backdrop-blur">
+          <span>Ẩn nhanh: Click cơ quan để ẩn · [H] thoát · [Ctrl+Z] hoàn tác</span>
+          {onExitQuickHide && (
+            <button
+              type="button"
+              onClick={onExitQuickHide}
+              className="rounded-full bg-amber-400/25 px-2 py-0.5 text-[10px] font-bold text-amber-100 hover:bg-amber-400/40"
+            >
+              Thoát
+            </button>
+          )}
+        </div>
+      )}
+
+      {/* Interactive High-Contrast Color Legend Bar */}
+      {distinctColors &&
+        legendGroups.length > 1 &&
+        (mode === 'study' || currentTargetId === null) && (
+          <div className="absolute left-3 top-11 z-10 max-w-[min(520px,calc(100%-64px))] rounded-xl border border-slate-700/80 bg-slate-950/82 p-1.5 text-[10px] backdrop-blur">
+            <div className="flex items-center justify-between gap-2 px-1">
+              <button
+                type="button"
+                onClick={() => setLegendExpanded((v) => !v)}
+                className="font-bold text-slate-200 hover:text-[#7DD1FF]"
+              >
+                Bảng màu chi tiết ({legendGroups.length}) {legendExpanded ? '▾' : '▸'}
+              </button>
+              {highlightedColorGroupId && (
+                <button
+                  type="button"
+                  onClick={() => onSelectColorGroup?.(null)}
+                  className="rounded bg-slate-800 px-1.5 py-0.5 text-[9.5px] font-semibold text-sky-300 hover:bg-slate-700"
+                >
+                  Hiện tất cả
+                </button>
+              )}
+            </div>
+            {legendExpanded && (
+              <div className="mt-1 flex max-h-24 flex-wrap gap-1 overflow-y-auto px-0.5 pb-0.5">
+                {legendGroups.map((grp) => {
+                  const active = highlightedColorGroupId === grp.groupId;
+                  return (
+                    <button
+                      key={grp.groupId}
+                      type="button"
+                      onClick={() => {
+                        const nextId = active ? null : grp.groupId;
+                        onSelectColorGroup?.(nextId);
+                        if (nextId) {
+                          const box = new THREE.Box3();
+                          for (const [fn, g] of meshGroupsRef.current.entries()) {
+                            if (g.visible && distinctGroupMap.get(fn)?.groupId === nextId) {
+                              box.expandByObject(g);
+                            }
+                          }
+                          if (!box.isEmpty()) fitBoxIntoCamera(box, undefined, 1.8);
+                        }
+                      }}
+                      className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 font-medium transition ${
+                        active
+                          ? 'border-white bg-slate-800 text-white shadow'
+                          : 'border-slate-700/80 bg-slate-900/80 text-slate-200 hover:border-slate-400'
+                      }`}
+                    >
+                      <span
+                        className="inline-block h-2 w-2 shrink-0 rounded-full"
+                        style={{ backgroundColor: grp.hex }}
+                      />
+                      <span>{grp.labelVi}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            )}
+          </div>
+        )}
 
       {/* Empty scene notice when user clicked "Ẩn hết" */}
       {visibleSystemIds.length === 0 && bonesLevel === 0 && diaphragmLevel === 0 && (
