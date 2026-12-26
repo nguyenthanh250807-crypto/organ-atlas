@@ -100,4 +100,22 @@ describe('mcq utilities', () => {
     expect(buildFunctionMcq(unverified, pool)).toBeNull();
     expect(buildFunctionMcq(pool[0], pool.slice(0, 3))).toBeNull();
   });
+
+  it('deduplicates name MCQ distractors with identical normalized NFC/whitespace Vietnamese labels', () => {
+    const dupPool: OrganItem[] = [
+      makeOrgan({ id: 'FMA1', nameVi: 'Phần xa hỗng tràng', nameEn: 'distal part of jejunum' }),
+      makeOrgan({
+        id: 'FMA2',
+        nameVi: 'Phần xa  hỗng tràng'.normalize('NFD'),
+        nameEn: 'distal jejunum segment',
+      }),
+      makeOrgan({ id: 'FMA3', nameVi: 'Phần gần hỗng tràng', nameEn: 'proximal part of jejunum' }),
+      makeOrgan({ id: 'FMA4', nameVi: 'Phần giữa hỗng tràng', nameEn: 'middle part of jejunum' }),
+      makeOrgan({ id: 'FMA5', nameVi: 'Hỗng tràng', nameEn: 'jejunum' }),
+    ];
+    const q = buildNameMcq(dupPool[0], dupPool, () => 0.13);
+    expect(q).not.toBeNull();
+    expect(q!.options).toHaveLength(4);
+    expect(new Set(q!.options.map((o) => o.text.normalize('NFC').replace(/\s+/g, ' ').trim().toLowerCase())).size).toBe(4);
+  });
 });

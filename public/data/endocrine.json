@@ -1,10 +1,11 @@
 {
   "id": "endocrine",
-  "rootId": "FMA9668",
+  "rootId": "",
   "nameVi": "Hệ nội tiết",
   "nameEn": "Endocrine system",
   "color": "#c084fc",
   "isReferenceBones": false,
+  "overviewVi": "Các tuyến nội tiết đang giữ nguyên trong repo (tuyến yên, tuyến thượng thận phải/trái).",
   "uniqueElementFiles": [
     "FJ1796.obj",
     "FJ1895.obj",
@@ -14,79 +15,16 @@
     "FJ3129.obj",
     "FJ3130.obj"
   ],
+  "pieceShardMap": {
+    "FJ1796.obj": "endocrine-general.glb",
+    "FJ1895.obj": "alimentary-hepatobiliary_pancreas.glb",
+    "FJ1896.obj": "alimentary-hepatobiliary_pancreas.glb",
+    "FJ2629.obj": "alimentary-general.glb",
+    "FJ2630.obj": "alimentary-biliary_pancreatic_ducts.glb",
+    "FJ3129.obj": "endocrine-adrenal.glb",
+    "FJ3130.obj": "endocrine-adrenal.glb"
+  },
   "items": [
-    {
-      "id": "FMA9668",
-      "bpId": "BP9654",
-      "ta2Id": null,
-      "nameEn": "endocrine system",
-      "nameLatin": null,
-      "nameVi": null,
-      "aliases": [
-        "endocrine system"
-      ],
-      "hint": null,
-      "system": "endocrine",
-      "region": "general",
-      "layer": "middle",
-      "isCore": false,
-      "isLeaf": false,
-      "depth": 0,
-      "parentId": null,
-      "childrenIds": [
-        "FMA13889",
-        "FMA15629",
-        "FMA15630"
-      ],
-      "elementFiles": [
-        "FJ1796.obj",
-        "FJ1895.obj",
-        "FJ1896.obj",
-        "FJ2629.obj",
-        "FJ2630.obj",
-        "FJ3129.obj",
-        "FJ3130.obj"
-      ],
-      "ownElementFiles": [
-        "FJ1895.obj",
-        "FJ1896.obj",
-        "FJ2629.obj",
-        "FJ2630.obj"
-      ],
-      "source": "partof",
-      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
-      "descriptionSource": null
-    },
-    {
-      "id": "FMA13889",
-      "bpId": "BP6711",
-      "ta2Id": "3854",
-      "nameEn": "pituitary gland",
-      "nameLatin": "Glandula pituitana",
-      "nameVi": null,
-      "aliases": [
-        "glandula pituitana",
-        "pituitary gland"
-      ],
-      "hint": null,
-      "system": "endocrine",
-      "region": "general",
-      "layer": "middle",
-      "isCore": true,
-      "isLeaf": true,
-      "depth": 1,
-      "parentId": "FMA9668",
-      "childrenIds": [],
-      "elementFiles": [
-        "FJ1796.obj"
-      ],
-      "ownElementFiles": [
-        "FJ1796.obj"
-      ],
-      "source": "partof",
-      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
-      "descriptionSource": null
-    },
     {
       "id": "FMA15629",
       "bpId": "BP10161",
@@ -104,8 +42,8 @@
       "layer": "deep",
       "isCore": true,
       "isLeaf": true,
-      "depth": 1,
-      "parentId": "FMA9668",
+      "depth": 2,
+      "parentId": null,
       "childrenIds": [],
       "elementFiles": [
         "FJ3130.obj"
@@ -113,6 +51,8 @@
       "ownElementFiles": [
         "FJ3130.obj"
       ],
+      "pieceCount": 1,
+      "glbShard": "endocrine-adrenal.glb",
       "source": "partof",
       "description": "Cùng thận phải được bao bọc trong mạc thận (ngăn cách nhau bởi trẽ ngang của mạc thận), liên quan với đầu trên và phần trên bờ trong thận phải.",
       "descriptionSource": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf"
@@ -134,8 +74,8 @@
       "layer": "deep",
       "isCore": true,
       "isLeaf": true,
-      "depth": 1,
-      "parentId": "FMA9668",
+      "depth": 2,
+      "parentId": null,
       "childrenIds": [],
       "elementFiles": [
         "FJ3129.obj"
@@ -143,9 +83,90 @@
       "ownElementFiles": [
         "FJ3129.obj"
       ],
+      "pieceCount": 1,
+      "glbShard": "endocrine-adrenal.glb",
       "source": "partof",
       "description": "Cùng thận trái được bao bọc trong mạc thận (ngăn cách nhau bởi trẽ ngang của mạc thận), liên quan với đầu trên và phần trên bờ trong thận trái.",
       "descriptionSource": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf"
+    },
+    {
+      "id": "FMA13889",
+      "bpId": "BP6711",
+      "ta2Id": "3854",
+      "nameEn": "pituitary gland",
+      "nameLatin": "Glandula pituitana",
+      "nameVi": "Tuyến yên",
+      "aliases": [
+        "glandula pituitana",
+        "pituitary gland",
+        "tuyen yen",
+        "tuyến yên"
+      ],
+      "hint": null,
+      "system": "endocrine",
+      "region": "general",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1796.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1796.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "endocrine-general.glb",
+      "source": "partof",
+      "description": "Tuyến yên (pituitary gland · Latin: Glandula pituitana) — cơ quan tuyến thuộc hệ nội tiết, phân nhóm vùng chung, thuộc Hệ nội tiết.",
+      "descriptionSource": "RASA Human Atlas (BodyParts3D 4.0 / FMA) & TA2"
+    },
+    {
+      "id": "FMA9668",
+      "bpId": "BP9654",
+      "ta2Id": null,
+      "nameEn": "endocrine system",
+      "nameLatin": null,
+      "nameVi": "Hệ nội tiết",
+      "aliases": [
+        "endocrine system",
+        "he noi tiet",
+        "hệ nội tiết"
+      ],
+      "hint": null,
+      "system": "endocrine",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 1,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1796.obj",
+        "FJ1895.obj",
+        "FJ1896.obj",
+        "FJ2629.obj",
+        "FJ2630.obj",
+        "FJ3129.obj",
+        "FJ3130.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1796.obj",
+        "FJ1895.obj",
+        "FJ1896.obj",
+        "FJ2629.obj",
+        "FJ2630.obj",
+        "FJ3129.obj",
+        "FJ3130.obj"
+      ],
+      "pieceCount": 7,
+      "glbShard": "endocrine-general.glb",
+      "source": "partof",
+      "description": "Hệ nội tiết (endocrine system) — cơ quan tuyến thuộc hệ nội tiết, phân nhóm vùng chung.",
+      "descriptionSource": "RASA Human Atlas (BodyParts3D 4.0 / FMA) & TA2"
     }
   ]
 }

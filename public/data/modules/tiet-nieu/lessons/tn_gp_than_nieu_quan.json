@@ -1,0 +1,193 @@
+{
+  "id": "tn_gp_than_nieu_quan",
+  "moduleId": "tiet-nieu",
+  "folderId": "giai-phau-mo-phoi",
+  "title": "Đại cương hệ tiết niệu: Thận, niệu quản, bàng quang và niệu đạo",
+  "shortTitle": "GP Thận, niệu quản & đường niệu",
+  "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+  "pageCount": 13,
+  "pdfPath": null,
+  "objectives": [
+    "Mô tả được vị trí, hình thể ngoài các cấu trúc hệ tiết niệu và hệ sinh dục.",
+    "Phân tích được liên quan các cấu trúc hệ tiết niệu và hệ sinh dục."
+  ],
+  "linkedFmaIds": [
+    "urinary:FMA7159",
+    "urinary:FMA71102",
+    "urinary:FMA71103",
+    "urinary:FMA7204",
+    "urinary:FMA7205",
+    "urinary:FMA14752",
+    "urinary:FMA14753",
+    "urinary:FMA14335",
+    "urinary:FMA14336",
+    "urinary:FMA15571",
+    "urinary:FMA15572",
+    "urinary:FMA45659",
+    "urinary:FMA15900",
+    "urinary:FMA19667",
+    "muscles_fascia:FMA13295",
+    "muscles_fascia:FMA22342",
+    "muscles_fascia:FMA22343"
+  ],
+  "toc": [
+    { "id": "tong-quan-tiet-nieu", "label": "1. Đại cương & hình thể ngoài thận" },
+    { "id": "vi-tri-than", "label": "2. Vị trí & đối chiếu thận" },
+    { "id": "mac-than", "label": "3. Mạc thận & các lớp mỡ" },
+    { "id": "lien-quan-than", "label": "4. Liên quan của thận" },
+    { "id": "nieu-quan", "label": "5. Niệu quản" },
+    { "id": "bang-quang-nieu-dao", "label": "6. Bàng quang & niệu đạo" }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan-tiet-nieu",
+      "heading": "1. Đại cương hệ tiết niệu & hình thể ngoài thận",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hệ tiết niệu gồm thận, niệu quản, bàng quang và niệu đạo. Nước tiểu được tạo ra từ thận, theo niệu quản xuống bàng quang; khi dự trữ được khoảng 300-500 ml sẽ bị tống xuất ra ngoài qua niệu đạo. Thận là cơ quan chính của hệ tiết niệu, có nhiệm vụ lọc và bài tiết nước tiểu, điều hoà nội môi và kích thích sản sinh hồng cầu."
+        },
+        {
+          "type": "table",
+          "headers": ["Thông số hình thể ngoài thận", "Giá trị theo bài giảng (tr.1)"],
+          "rows": [
+            ["Hình dạng, màu sắc, bề mặt", "Hình hạt đậu, màu nâu đỏ, bề mặt trơn láng (bao xơ bình thường bóc ra dễ dàng)"],
+            ["Kích thước (cao × rộng × dày)", "Khoảng 12 cm × 6 cm × 3 cm"],
+            ["Trọng lượng mỗi thận", "Khoảng 150 g"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Hai mặt: mặt trước lồi, mặt sau phẳng.",
+            "Hai bờ: bờ ngoài lồi; bờ trong lồi phần trên và phần dưới, phần giữa lõm sâu gọi là rốn thận (nơi động mạch vào thận, tĩnh mạch và niệu quản ra khỏi thận).",
+            "Hai đầu: đầu trên và đầu dưới."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vi-tri-than",
+      "heading": "2. Vị trí & đối chiếu hình chiếu thận",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Vị trí: nằm sau phúc mạc, trong góc hợp bởi xương sườn XI và cột sống thắt lưng, ngay phía trước cơ thắt lưng.",
+            "Giới hạn theo đốt sống: cực trên ngang mức bờ trên đốt sống ngực XII, cực dưới ngang mức đốt sống thắt lưng III.",
+            "Trục lớn của thận: chạy chếch từ trên xuống dưới, từ trong ra ngoài và từ trước ra sau.",
+            "Chiếu lên mặt trước (tư thế nằm): rốn thận ngang mức môn vị, cách đường giữa khoảng 5 cm; cực trên cách đường giữa 2,5 cm; cực dưới cách đường giữa 7,5 cm.",
+            "Đối chiếu lên thành sau: rốn thận ngang mức bờ dưới mỏm gai đốt sống thắt lưng I. Cực trên thận trái cao hơn thận phải khoảng bề ngang một xương sườn (XI). Cực dưới thận trái cách điểm cao nhất mào chậu khoảng 5 cm, thận phải cách mào chậu khoảng 3 cm.",
+            "Thay đổi vị trí: ở tư thế đứng thận xuống thấp hơn khoảng 2,5 cm. Vì nằm ngay dưới cơ hoành nên vị trí thận thay đổi theo cơ hoành trong các thì hô hấp."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mac-than",
+      "heading": "3. Mạc thận & các lớp mỡ quanh thận",
+      "sourcePage": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mỗi thận và tuyến thượng thận cùng bên được bao bọc trong mạc thận; giữa thận và tuyến thượng thận có một trẽ ngang ngăn cách hai cơ quan này (tr.1). Mạc thận gồm hai lá trước và sau sắp xếp như sau (tr.2):"
+        },
+        {
+          "type": "table",
+          "headers": ["Phía", "Sắp xếp của hai lá mạc thận (tr.2)"],
+          "rows": [
+            ["Phía trên (trên tuyến thượng thận)", "Hai lá chập vào nhau và dính vào lá mạc dưới cơ hoành"],
+            ["Phía dưới", "Hai lá sát nhau nhưng vẫn riêng, rồi hòa lẫn vào lớp mô ngoài phúc mạc"],
+            ["Phía trong", "Lá sau hòa lẫn vào mạc cơ thắt lưng đến bám vào thân đốt sống thắt lưng; lá trước đi trước bó mạch thận và động mạch chủ rồi liên tiếp với lá trước bên đối diện. Hai lá phải và trái đều dính vào cuống thận và tổ chức liên kết quanh mạch máu ở rốn thận"],
+            ["Phía ngoài", "Hai lá chập vào nhau và hòa lẫn vào lớp mô liên kết ngoài phúc mạc"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Bao mỡ (lớp mỡ quanh thận): lớp mỡ ngăn cách giữa mạc thận và bao xơ của thận.",
+            "Lớp mỡ cạnh thận: lớp mỡ nằm ngoài mạc thận."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lien-quan-than",
+      "heading": "4. Liên quan của thận",
+      "sourcePage": 2,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Hướng liên quan", "Thận phải", "Thận trái"],
+          "rows": [
+            ["Phía trước — tầng phúc mạc (tr.2)", "Gần hết trong tầng trên mạc treo kết tràng ngang nhưng ngoài phúc mạc", "Một nửa tầng trên, một nửa tầng dưới mạc treo kết tràng ngang; rễ mạc treo kết tràng ngang bắt chéo phía trước"],
+            ["Phía trước — tạng (tr.2)", "Đầu trên & phần trên bờ trong: tuyến thượng thận. Bờ trong & cuống thận: phần xuống tá tràng. Mặt trước: vùng gan ngoài phúc mạc, góc kết tràng phải và ruột non", "Đầu trên & phần trên bờ trong: tuyến thượng thận. Dưới đó lần lượt: mặt sau dạ dày qua túi mạc nối, thân tụy và lách, góc kết tràng trái, phần trên kết tràng xuống và ruột non"],
+            ["Phía trong — mạch lớn (tr.3)", "Tĩnh mạch chủ dưới", "Động mạch chủ bụng"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Phía sau (tr.3): là mặt phẫu thuật của thận; xương sườn XII chắn ngang chia làm 2 tầng. Tầng ngực liên quan chủ yếu với xương sườn 12, cơ hoành và ngách sườn - hoành của mặt phổi [nguyên văn bài giảng]. Tầng thắt lưng từ trong ra ngoài liên quan đến cơ thắt lưng, cơ vuông thắt lưng và cơ ngang bụng.",
+            "Phía trong chung cho hai thận (tr.3): cơ thắt lưng và phần bụng thân thần kinh giao cảm ở bờ cong cơ này; bó mạch tuyến thượng thận, bó mạch thận, bể thận và phần trên niệu quản, bó mạch tinh hoàn hay buồng trứng."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nieu-quan",
+      "heading": "5. Niệu quản",
+      "sourcePage": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Niệu quản đi từ bể thận chếch xuống dưới, vào trong và ra trước đổ vào mặt sau dưới bàng quang; dài 25 - 28 cm, đường kính trung bình 5 mm, chia làm 2 đoạn:"
+        },
+        {
+          "type": "table",
+          "headers": ["Đoạn niệu quản", "Giới hạn & liên quan chính theo bài giảng (tr.3)"],
+          "rows": [
+            ["Đoạn bụng", "Từ bể thận tới đường cung xương chậu. Sau: cơ thắt lưng, 3 mỏm ngang L3, L4, L5, bắt chéo thần kinh sinh dục đùi; niệu quản trái bắt chéo ĐM chậu chung, niệu quản phải bắt chéo ĐM chậu ngoài. Trước: ĐM sinh dục chạy chéo qua trước; bên phải còn liên quan phần xuống tá tràng, rễ mạc treo kết tràng ngang và động mạch kết tràng trái [nguyên văn bài giảng]. Trong: phải liên quan TM chủ dưới, trái liên quan ĐM chủ bụng"],
+            ["Đoạn chậu", "Từ đường cung xương chậu đến lỗ niệu quản trong lòng bàng quang. Chạy theo thành bên chậu hông cạnh ĐM chậu trong rồi quay vào trong ra trước tới mặt sau bàng quang. Ở nam: bắt chéo ở sau ống dẫn tinh, chạy giữa bàng quang và túi tinh. Ở nữ: chui vào đáy dây chằng rộng, tới giữa dây chằng rộng bắt chéo ở sau ĐM tử cung cách cổ tử cung 0,8 - 1,5 cm"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Hai niệu quản cắm trong thành bàng quang theo đường chếch xuống dưới, vào trong và ra trước rồi mở vào lòng bàng quang bằng một khe nhỏ gọi là lỗ niệu quản (tr.3)."
+        }
+      ]
+    },
+    {
+      "id": "bang-quang-nieu-dao",
+      "heading": "6. Bàng quang & niệu đạo",
+      "sourcePage": 4,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Vị trí & hình thể ngoài bàng quang (tr.3–4): khi rỗng nằm ở phần trước hố chậu, sau xương mu, trước các tạng sinh dục và trực tràng, trên hoành chậu; khi căng có hình cầu nằm trong ổ bụng; ở trẻ em nằm trong ổ bụng. Hình tháp gồm 3 mặt, 1 đáy và 1 đỉnh: mặt trên (phủ phúc mạc, lồi khi đầy, lõm khi rỗng), hai mặt dưới bên (tựa trên hoành chậu, gặp nhau ở trước bởi 1 bờ tròn đôi khi gọi là mặt trước), mặt sau/đáy (phần trên có phúc mạc phủ), đỉnh bàng quang (có dây chằng rốn giữa treo vào rốn). Phần giữa đỉnh và đáy là thân bàng quang; quanh lỗ niệu đạo trong là cổ bàng quang.",
+            "Liên quan phúc mạc (tr.4): phủ lên thành bụng trước, thành bên chậu; phía sau phủ lên tử cung ở nữ (túi cùng bàng quang - tử cung) hoặc túi tinh ở nam (túi cùng bàng quang - trực tràng).",
+            "Liên quan cơ quan xung quanh (tr.4): hai mặt dưới bên liên quan khoang sau xương mu (ngoài phúc mạc, hình chữ U mở ra sau, từ nền chậu tới rốn) qua đó liên quan xương mu và khớp mu. Mặt trên: nam liên quan ruột non và kết tràng xích ma; nữ liên quan thân tử cung khi rỗng. Mặt sau: nam liên quan ống dẫn tinh, túi tinh, trực tràng; nữ liên quan thành trước âm đạo và cổ tử cung.",
+            "Phương tiện cố định bàng quang (tr.4): cố định vững chắc nhất ở đáy và cổ bàng quang. Cổ bàng quang gắn chặt vào hoành chậu, tiếp nối với tuyến tiền liệt và niệu đạo gắn chặt vào hoành niệu dục. Đỉnh có dây chằng rốn giữa (do ống niệu rốn hóa xơ và bít tắc); hai mặt dưới bên có dây chằng rốn trong (do động mạch rốn hóa xơ).",
+            "Niệu đạo nam (tr.4–5): dài 14-16 cm, gồm niệu đạo sau (dài 4 cm: niệu đạo tiền liệt tuyến và niệu đạo màng, xuyên qua cân đáy chậu giữa) và niệu đạo trước (dài 10-12 cm: niệu đạo dương vật, niệu đạo bìu và niệu đạo tầng sinh môn).",
+            "Niệu đạo nữ (tr.5): cố định, dài 3 cm, tương ứng với niệu đạo sau ở nam, liên quan chặt chẽ với thành trước âm đạo."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Cấu trúc chưa có mesh riêng trong mô hình 3D BodyParts3D",
+          "text": "Trong public/data/urinary.json (14 mục), các cấu trúc bên trong thận gồm đài – bể thận và vỏ – tủy thận chưa có mesh riêng trên mô hình 3D BodyParts3D; ngoài ra bao xơ thận, mạc thận, tuyến thượng thận, cơ vuông thắt lưng và cơ ngang bụng cũng chưa có mesh riêng trong urinary.json hoặc muscles_fascia.json."
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Phạm vi tài liệu & lưu ý nguyên văn",
+          "text": "Tệp nguồn 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf gồm 13 trang (phần A. Hệ tiết niệu: tr.1–5; phần B. Hệ sinh dục: tr.5–13). Bài học này chỉ tổng hợp phần A; chi tiết đoạn niệu quản nội thành, cấu trúc 3 lớp thành niệu quản và đáy chậu được trình bày ở bài Niệu quản – bàng quang & Đáy chậu (NQQ Tập 2). Một số cách viết nguyên văn cần lưu ý khi đối chiếu sách khác: tr.3 ghi niệu quản phải đoạn bụng liên quan \"động mạch kết tràng trái\" và \"ngách sườn - hoành của mặt phổi\"."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "lessonId": "gp_b1_ong_th",
+  "sourceFile": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf",
+  "questions": [
+    {
+      "id": "gp_b1_ong_th_q01",
+      "lessonId": "gp_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Ống tuyến nước bọt mang tai đổ vào tiền đình miệng ở vị trí ngang mức răng nào?",
+      "options": {
+        "A": "Răng hàm trên số 6",
+        "B": "Răng hàm trên số 7",
+        "C": "Răng hàm dưới số 7",
+        "D": "Răng hàm dưới số 6"
+      },
+      "correctKey": "B",
+      "tags": ["ổ miệng", "tiền đình miệng", "tuyến nước bọt"],
+      "explanation": "Ống tuyến nước bọt mang tai mở vào tiền đình miệng ngang mức răng hàm trên số 7.",
+      "sourceFile": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "Có ống tuyến nước bọt mang tai đổ vào tiền đình miệng ngang mức răng hàm trên số 7.",
+      "targetSectionId": "o-mieng"
+    },
+    {
+      "id": "gp_b1_ong_th_q02",
+      "lessonId": "gp_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Thành phần nào sau đây được mô tả là tổ chức cứng nhất cơ thể phủ ngoài ngà ở thân răng?",
+      "options": {
+        "A": "Men răng",
+        "B": "Tủy răng",
+        "C": "Xương răng",
+        "D": "Lợi răng"
+      },
+      "correctKey": "A",
+      "tags": ["răng", "ổ miệng"],
+      "explanation": "Men răng là tổ chức cứng nhất cơ thể, phủ bên ngoài ngà răng ở phần thân răng.",
+      "sourceFile": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Men răng: Là một tổ chức cứng nhất cơ thể, phủ bên ngoài ngà răng ở phần thân răng.",
+      "targetSectionId": "rang-loi"
+    },
+    {
+      "id": "gp_b1_ong_th_q03",
+      "lessonId": "gp_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Dây thần kinh nào vận động tất cả các cơ của lưỡi?",
+      "options": {
+        "A": "Thần kinh thiệt hầu",
+        "B": "Thần kinh lang thang",
+        "C": "Thần kinh hàm dưới",
+        "D": "Thần kinh hạ thiệt"
+      },
+      "correctKey": "D",
+      "tags": ["lưỡi", "thần kinh sọ"],
+      "explanation": "Thần kinh XII tức thần kinh hạ thiệt vận động tất cả các cơ của lưỡi.",
+      "sourceFile": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Vận động: Thần kinh XII (TK hạ thiệt) vận động tất cả các cơ của lưỡi.",
+      "targetSectionId": "luoi-tk-v"
+    },
+    {
+      "id": "gp_b1_ong_th_q04",
+      "lessonId": "gp_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Nhánh thần kinh hàm trên đi từ hạch sinh ba qua lỗ nào để đến hố chân bướm – khẩu cái?",
+      "options": {
+        "A": "Lỗ tròn",
+        "B": "Khe ổ mắt trên",
+        "C": "Lỗ bầu dục",
+        "D": "Lỗ hàm dưới"
+      },
+      "correctKey": "A",
+      "tags": ["thần kinh V", "giải phẫu"],
+      "explanation": "Dây thần kinh hàm trên đi qua lỗ tròn để đến hố chân bướm – khẩu cái; trong khi thần kinh hàm dưới qua lỗ bầu dục và thần kinh mắt qua khe ổ mắt trên.",
+      "sourceFile": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Dây thần kinh hàm trên từ hạch sinh ba chạy qua lỗ tròn, đến hố chân bướm - khẩu cái",
+      "targetSectionId": "luoi-tk-v"
+    },
+    {
+      "id": "gp_b1_ong_th_q05",
+      "lessonId": "gp_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Cơ trâm hầu được điều khiển vận động bởi dây thần kinh sọ nào?",
+      "options": {
+        "A": "Thần kinh số VII",
+        "B": "Thần kinh số X",
+        "C": "Thần kinh số IX",
+        "D": "Thần kinh số XII"
+      },
+      "correctKey": "C",
+      "tags": ["hầu", "thần kinh sọ"],
+      "explanation": "Thần kinh X vận động tất cả các cơ hầu, ngoại trừ cơ trâm hầu do thần kinh IX điều khiển.",
+      "sourceFile": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "Về vận động, thần kinh X chi phối tất cả các cơ, ngoại trừ cơ trâm hầu do thần kinh IX điều khiển.",
+      "targetSectionId": "hau"
+    },
+    {
+      "id": "gp_b1_ong_th_q06",
+      "lessonId": "gp_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Trong bài giảng giải phẫu, thực quản có chiều dài khoảng bao nhiêu xentimét?",
+      "options": {
+        "A": "Khoảng 12 đến 15 cm",
+        "B": "Khoảng 18 đến 20 cm",
+        "C": "Khoảng 30 đến 35 cm",
+        "D": "Khoảng 25 cm trung bình"
+      },
+      "correctKey": "D",
+      "tags": ["thực quản", "kích thước"],
+      "explanation": "Thực quản là ống dài khoảng 25 cm nối hầu với dạ dày; hầu dài 12–15 cm.",
+      "sourceFile": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "Thực quản là ống dài khoảng 25 cm, dẹt theo chiều trước sau do các thành áp sát vào nhau",
+      "targetSectionId": "thuc-quan"
+    },
+    {
+      "id": "gp_b1_ong_th_q07",
+      "lessonId": "gp_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Cặp tạng nào sau đây được bài giảng xếp vào nhóm tạng bị thành hóa?",
+      "options": {
+        "A": "Dạ dày và hỗng tràng",
+        "B": "Tá tràng và tuyến tụy",
+        "C": "Túi mật và ruột thừa",
+        "D": "Hồi tràng và manh tràng"
+      },
+      "correctKey": "B",
+      "tags": ["phúc mạc", "tạng"],
+      "explanation": "Tá tràng và tụy là các tạng bị thành hóa: gốc phôi thai nằm trong ổ phúc mạc nhưng sau đó dính vào phúc mạc thành.",
+      "sourceFile": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "nó bị dính vào phúc mạc thành và được xem như tạng ngoài phúc mạc: tá tràng, tuỵ...",
+      "targetSectionId": "phuc-mac"
+    },
+    {
+      "id": "gp_b1_ong_th_q08",
+      "lessonId": "gp_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Hố hạnh nhân nằm giữa hai cung nào và chứa cấu trúc bạch huyết gì?",
+      "options": {
+        "A": "Giữa cung khẩu cái lưỡi và cung khẩu cái hầu chứa hạnh nhân khẩu cái",
+        "B": "Giữa cung khẩu cái lưỡi và rãnh tận cùng chứa hạnh nhân lưỡi",
+        "C": "Giữa vòm hầu và lỗ hầu vòi tai chứa hạnh nhân hầu",
+        "D": "Giữa màng giáp móng và nếp phễu nắp chứa hạnh nhân vòi"
+      },
+      "correctKey": "A",
+      "tags": ["khẩu cái", "hạnh nhân", "ổ miệng"],
+      "explanation": "Hố hạnh nhân là hố lõm nằm giữa cung khẩu cái lưỡi và cung khẩu cái hầu, nơi chứa hạnh nhân khẩu cái.",
+      "sourceFile": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Giữa hai cung khẩu cái lưỡi và khẩu cái hầu là một hố lõm gọi là hố hạnh nhân, chứa hạnh nhân khẩu cái.",
+      "targetSectionId": "o-mieng"
+    },
+    {
+      "id": "gp_b1_ong_th_q09",
+      "lessonId": "gp_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Chi phối cảm giác cho 2/3 trước của lưỡi được phân chia như thế nào?",
+      "options": {
+        "A": "Thần kinh thiệt hầu phụ trách thân thể còn thần kinh lang thang phụ trách vị giác",
+        "B": "Thần kinh hàm trên phụ trách thân thể còn thần kinh hạ thiệt phụ trách vị giác",
+        "C": "Thần kinh lưỡi phụ trách thân thể còn thừng nhĩ phụ trách vị giác",
+        "D": "Thần kinh hạ thiệt phụ trách thân thể còn thần kinh thiệt hầu phụ trách vị giác"
+      },
+      "correctKey": "C",
+      "tags": ["lưỡi", "cảm giác", "vị giác"],
+      "explanation": "Ở 2/3 trước lưỡi, thần kinh lưỡi nhánh hàm dưới nhận cảm giác thân thể, còn thừng nhĩ của thần kinh mặt nhận cảm giác vị giác.",
+      "sourceFile": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Ở 2/3 trước của lưỡi: thần kinh lưỡi (nhánh của TK hàm dưới) tiếp nhận cảm giác thân thể, còn thừng nhĩ của thần kinh mặt tiếp nhận cảm giác vị giác.",
+      "targetSectionId": "luoi-tk-v"
+    },
+    {
+      "id": "gp_b1_ong_th_q10",
+      "lessonId": "gp_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Ở thanh hầu, dị vật thường dễ mắc lại tại cấu trúc nào sau đây?",
+      "options": {
+        "A": "Cung khẩu cái hầu ở thành bên",
+        "B": "Hai ngách hình lê cạnh thanh quản",
+        "C": "Lỗ hầu vòi tai ở thành bên",
+        "D": "Nếp lưỡi nắp và vùng thung lũng"
+      },
+      "correctKey": "B",
+      "tags": ["thanh hầu", "dị vật"],
+      "explanation": "Hai ngách hình lê nằm hai bên lỗ thanh quản thuộc thành trước thanh hầu, là nơi dị vật nếu có thường mắc lại.",
+      "sourceFile": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "Hai bên là hai ngách hình lê, là hai rãnh dài nằm hai bên lỗ thanh quản",
+      "targetSectionId": "hau"
+    },
+    {
+      "id": "gp_b1_ong_th_q11",
+      "lessonId": "gp_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Vì sao viêm nhiễm tại khoang sau hầu lại dễ dàng lan xuống trung thất trên?",
+      "options": {
+        "A": "Vì khoang chứa nhiều hạch bạch huyết nối trực tiếp với ổ phúc mạc lớn",
+        "B": "Vì khoang nằm trước khí quản thông trực tiếp vào màng phổi hai bên",
+        "C": "Vì khoang không có thành sau nên dịch chảy thẳng vào lỗ tâm vị",
+        "D": "Vì khoang chứa mô liên kết lỏng lẻo chạy dài tới phía trên lồng ngực"
+      },
+      "correctKey": "D",
+      "tags": ["khoang sau hầu", "trung thất"],
+      "explanation": "Khoang sau hầu là lớp tổ chức liên kết lỏng lẻo giữa lá trước cột sống mạc cổ và mạc má hầu, chạy dài từ nền sọ xuống trung thất nên viêm nhiễm dễ lan xuống trung thất trên.",
+      "sourceFile": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "chạy dài từ nền sọ xuống trung thất, hai bên được giới hạn bởi bao cảnh. Do đó một viêm nhiễm ở đây dễ dàng lan xuống trung thất trên.",
+      "targetSectionId": "hau"
+    },
+    {
+      "id": "gp_b1_ong_th_q12",
+      "lessonId": "gp_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Theo bài giảng giải phẫu, dị vật thực quản thường dừng lại ở vị trí hẹp nào?",
+      "options": {
+        "A": "Ngang mức cung động mạch chủ và phế quản chính trái",
+        "B": "Ngang mức chỗ nối hầu thực quản cạnh sụn nhẫn",
+        "C": "Ngang mức chỗ nối với tâm vị dưới cơ hoành",
+        "D": "Ngang mức eo họng sau bờ dưới khẩu cái mềm"
+      },
+      "correctKey": "A",
+      "tags": ["thực quản", "chỗ hẹp", "dị vật"],
+      "explanation": "Thực quản có 3 chỗ hẹp, và bài giảng giải phẫu ghi dị vật thường dừng ở chỗ hẹp ngang mức cung động mạch chủ và phế quản chính trái.",
+      "sourceFile": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "Các dị vật thường dừng ở chỗ hẹp ở mức cung động mạch chủ và phế quản chính trái.",
+      "targetSectionId": "thuc-quan"
+    },
+    {
+      "id": "gp_b1_ong_th_q13",
+      "lessonId": "gp_b1_ong_th",
+      "difficulty": "medium",
+      "question": "So với bài giảng mô học, bài giải phẫu mô tả tỷ lệ cơ vân ở phần trên thực quản như thế nào?",
+      "options": {
+        "A": "Bài giải phẫu ghi đoạn cơ vân chiếm một phần tư trên thực quản",
+        "B": "Bài giải phẫu ghi đoạn cơ vân chiếm hai phần ba trên thực quản",
+        "C": "Bài giải phẫu ghi đoạn cơ vân chiếm một phần ba trên thực quản",
+        "D": "Bài giải phẫu ghi đoạn cơ vân chiếm một phần hai trên thực quản"
+      },
+      "correctKey": "C",
+      "tags": ["thực quản", "cơ vân", "đối chiếu"],
+      "explanation": "Bài giải phẫu (tr.6) ghi 1/3 trên thực quản là cơ vân theo ý muốn do dây X chi phối, còn bài mô học (tr.2) ghi 1/4 trên là cơ vân.",
+      "sourceFile": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "1/3 trên cấu tạo bởi cơ vân, cơ hoạt động theo ý muốn và chịu sự chi phối của các sợi vận động theo ý muốn của dây X",
+      "targetSectionId": "thuc-quan"
+    },
+    {
+      "id": "gp_b1_ong_th_q14",
+      "lessonId": "gp_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Đặc điểm nào giúp phân biệt hồi tràng với hỗng tràng trên giải phẫu đại thể?",
+      "options": {
+        "A": "Hồi tràng có đường kính lớn hơn và nằm ngang phía trên trái",
+        "B": "Hồi tràng có mảng bạch huyết và nằm phía dưới phải ổ bụng",
+        "C": "Hồi tràng có nang bạch huyết đơn độc và nằm phía trên trái",
+        "D": "Hồi tràng có nếp bán nguyệt dày và nằm phía trên phải ổ bụng"
+      },
+      "correctKey": "B",
+      "tags": ["ruột non", "hỗng tràng", "hồi tràng"],
+      "explanation": "Mô bạch huyết ở hỗng tràng là nang đơn độc, còn ở hồi tràng tập trung thành mảng bạch huyết; các quai hồi tràng nằm phía dưới bên phải ổ bụng.",
+      "sourceFile": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf",
+      "sourcePage": 10,
+      "sourceQuote": "Mô bạch huyết ở hỗng tràng tạo nên các nang đơn độc, ở hồi tràng là các mảng bạch huyết.",
+      "targetSectionId": "ruot-non-gia"
+    },
+    {
+      "id": "gp_b1_ong_th_q15",
+      "lessonId": "gp_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Lớp niêm mạc của kết tràng có đặc điểm cấu tạo nào khác với ruột non?",
+      "options": {
+        "A": "Không có nếp bán nguyệt mà chỉ có các nếp vòng cao dày",
+        "B": "Không có nang bạch huyết mà chỉ có các mảng bạch huyết lớn",
+        "C": "Không có nếp ngang và van mà chỉ có các mao tràng dày",
+        "D": "Không có nếp vòng và mao tràng mà chỉ có nếp bán nguyệt"
+      },
+      "correctKey": "D",
+      "tags": ["ruột già", "kết tràng", "niêm mạc"],
+      "explanation": "Lớp niêm mạc kết tràng không có nếp vòng và mao tràng, chỉ có những nếp bán nguyệt và nhiều nang bạch huyết đơn độc.",
+      "sourceFile": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf",
+      "sourcePage": 11,
+      "sourceQuote": "lớp niêm mạc của kết tràng không có nếp vòng và mao tràng, chỉ có những nếp bán nguyệt.",
+      "targetSectionId": "ruot-non-gia"
+    }
+  ]
+}

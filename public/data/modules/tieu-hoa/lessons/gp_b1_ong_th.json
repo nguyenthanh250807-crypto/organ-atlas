@@ -1,0 +1,274 @@
+{
+  "id": "gp_b1_ong_th",
+  "moduleId": "tieu-hoa",
+  "folderId": "giai-phau-mo-phoi",
+  "title": "Giải phẫu miệng, hầu, thực quản – Phúc mạc, dạ dày, ruột non, ruột già",
+  "shortTitle": "GP Ống tiêu hóa & phúc mạc",
+  "sourceFile": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf",
+  "pageCount": 12,
+  "pdfPath": null,
+  "objectives": [
+    "Trình bày được phân chia và giới hạn của khoang miệng, các thành phần trong khoang miệng.",
+    "Trình bày được phân chia, cấu tạo, động mạch và thần kinh chi phối cho hầu và thực quản.",
+    "Trình bày được cấu tạo, các thành phần của phúc mạc và phân chia ổ bụng theo phúc mạc.",
+    "Trình bày được liên quan, cấu tạo, mạch máu, bạch huyết và thần kinh của dạ dày, ruột non và ruột già."
+  ],
+  "linkedFmaIds": [
+    "FMA49184",
+    "FMA54640",
+    "FMA55021",
+    "FMA55022",
+    "FMA46733",
+    "FMA46728",
+    "FMA46729",
+    "FMA46731",
+    "FMA46732",
+    "FMA59763",
+    "FMA59764",
+    "FMA59992",
+    "FMA54877",
+    "FMA7131",
+    "FMA9584",
+    "FMA9908",
+    "FMA7148",
+    "FMA7200",
+    "FMA7206",
+    "FMA7207",
+    "FMA7208",
+    "FMA7201",
+    "FMA14541",
+    "FMA14542",
+    "FMA14545",
+    "FMA14546",
+    "FMA14547",
+    "FMA14544",
+    "FMA14643",
+    "FMA14647",
+    "FMA16549",
+    "FMA11338",
+    "FMA15042",
+    "FMA15043",
+    "FMA15044"
+  ],
+  "toc": [
+    { "id": "o-mieng", "label": "1. Ổ miệng & khẩu cái" },
+    { "id": "rang-loi", "label": "2. Răng & lợi" },
+    { "id": "luoi-tk-v", "label": "3. Lưỡi & thần kinh V" },
+    { "id": "hau", "label": "4. Hầu (họng)" },
+    { "id": "thuc-quan", "label": "5. Thực quản" },
+    { "id": "phuc-mac", "label": "6. Phúc mạc & phân khu ổ bụng" },
+    { "id": "da-day", "label": "7. Dạ dày" },
+    { "id": "ruot-non-gia", "label": "8. Ruột non & ruột già" }
+  ],
+  "sections": [
+    {
+      "id": "o-mieng",
+      "heading": "1. Các phần của ổ miệng & khẩu cái",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Tiền đình miệng: khoang hẹp hình móng ngựa; giới hạn ngoài là má và môi, giới hạn trong là cung răng lợi, thông ra ngoài qua khe miệng. Ống tuyến nước bọt mang tai đổ vào tiền đình miệng ngang mức răng hàm trên số 7.",
+            "Ổ miệng chính thức: phía trong cung răng lợi, thông với hầu qua eo họng; giới hạn trên là khẩu cái cứng và khẩu cái mềm; giới hạn dưới là sàn miệng có lưỡi nằm trên đó.",
+            "Khẩu cái cứng (vòm khẩu cái): vách ngăn giữa ổ mũi và ổ miệng; phần xương do mỏm khẩu cái xương hàm trên và mảnh ngang xương khẩu cái tạo nên. Hai nửa phải và trái không dính ở đường giữa gây tật hở vòm khẩu cái (hở hàm ếch).",
+            "Khẩu cái mềm (màng khẩu cái): 2 mặt (trước nhìn ổ miệng, sau nhìn hầu); bờ trước dính khẩu cái cứng, bờ sau tự do ở giữa có lưỡi gà nhô ra dài khoảng 1–1,5 cm."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["Cơ khẩu cái mềm (5 cơ)", "Đường đi / đặc điểm theo bài giảng"],
+          "rows": [
+            ["Cơ lưỡi gà", "Cơ đơn đi từ khẩu cái cứng đến lưỡi gà"],
+            ["Cơ nâng màng khẩu cái & cơ căng màng khẩu cái", "Từ mặt ngoài nền sọ xuống khẩu cái mềm"],
+            ["Cơ khẩu cái lưỡi", "Từ khẩu cái mềm xuống lưỡi, tạo cung khẩu cái lưỡi"],
+            ["Cơ khẩu cái hầu", "Từ khẩu cái mềm xuống thành bên hầu, tạo cung khẩu cái hầu (tr.2)"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Giữa cung khẩu cái lưỡi và cung khẩu cái hầu là hố lõm gọi là hố hạnh nhân, chứa hạnh nhân khẩu cái (tr.2)."
+        }
+      ]
+    },
+    {
+      "id": "rang-loi",
+      "heading": "2. Răng – lợi",
+      "sourcePage": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Lợi là lớp tổ chức xơ dày đặc che phủ mỏm huyệt răng xương hàm trên và phần huyệt răng xương hàm dưới, len vào giữa các răng và che phủ một phần thân răng."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Cấu tạo răng (4 thành phần): tủy răng (trong buồng tủy, thông ra ngoài qua lỗ đỉnh chân răng), ngà răng (bao quanh buồng tủy), men răng (tổ chức cứng nhất cơ thể, phủ ngà ở thân răng) và xương răng (phủ ngà ở chân răng).",
+            "Các phần của răng (3 phần): thân răng, chân răng và cổ răng.",
+            "Số chân răng: mỗi răng thường có 1 chân; răng cối hàm dưới 2 chân; răng cối hàm trên 3 chân; răng tiền cối thứ nhất hàm trên thường có chân tách đôi; răng nanh có chân dài nhất.",
+            "Các mặt răng (5 mặt): mặt giữa, mặt xa, mặt tiền đình (phía ngoài), mặt lưỡi (phía trong) và mặt khép hay mặt nhai."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luoi-tk-v",
+      "heading": "3. Lưỡi & dây thần kinh sinh ba (V)",
+      "sourcePage": 3,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Khung lưỡi: xương móng và 2 cân gồm cân lưỡi (mặt phẳng đứng ngang, từ thân xương móng đến lưỡi, cao khoảng 1 cm) và vách lưỡi (mặt phẳng đứng dọc, từ giữa mặt trước cân lưỡi đến đỉnh lưỡi).",
+            "Cơ của lưỡi (15 cơ): 4 đôi cơ ngoại lai (móng lưỡi, sụn lưỡi, cằm lưỡi, trâm lưỡi) và 7 cơ nội tại (1 cơ dọc lưỡi trên, 2 dọc lưỡi dưới, 2 ngang lưỡi, 2 thẳng lưỡi).",
+            "Động mạch lưỡi: nhánh bên của ĐM cảnh ngoài, tách ra ngang mức xương móng, trên ĐM giáp trên khoảng 1 cm; 2 nhánh bên (trên móng, lưng lưỡi) và 2 nhánh tận (ĐM dưới lưỡi và ĐM lưỡi sâu).",
+            "Tĩnh mạch lưỡi: hợp từ TM lưỡi sâu, TM dưới lưỡi và TM lưng lưỡi; thường đổ vào TM cảnh trong qua thân TM giáp lưỡi mặt."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["Chi phối thần kinh lưỡi", "Dây thần kinh"],
+          "rows": [
+            ["Vận động tất cả cơ của lưỡi", "Thần kinh XII (hạ thiệt)"],
+            ["Cảm giác thân thể 2/3 trước lưỡi", "Thần kinh lưỡi (nhánh của TK hàm dưới)"],
+            ["Cảm giác vị giác 2/3 trước lưỡi", "Thừng nhĩ của thần kinh mặt (VII)"],
+            ["1/3 sau lưỡi (sau rãnh tận cùng)", "Thần kinh thiệt hầu (IX) và thần kinh lang thang (X)"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dây thần kinh sinh ba (V) có nguyên ủy thật cảm giác là hạch sinh ba và nhân vận động ở cầu não. Ba nhánh gồm: dây TK mắt qua khe ổ mắt trên; dây TK hàm trên qua lỗ tròn đến hố chân bướm – khẩu cái, tận cùng là nhánh dưới ổ mắt (tr.4); dây TK hàm dưới qua lỗ bầu dục đến hố dưới thái dương, vận động cơ nhai, cơ hàm móng, bụng trước cơ hai thân và cảm giác răng lợi hàm dưới, 2/3 trước lưỡi (tr.4)."
+        }
+      ]
+    },
+    {
+      "id": "hau",
+      "heading": "4. Hầu (họng)",
+      "sourcePage": 4,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hầu là ống cơ mạc không có thành trước, từ dưới nền sọ đến bờ dưới sụn nhẫn (ngang mức đốt sống C6), dài 12–15 cm, rộng nhất ở dưới nền sọ (5 cm) và hẹp nhất chỗ nối thực quản (khoảng 2 cm)."
+        },
+        {
+          "type": "table",
+          "headers": ["Phần hầu", "Vị trí / giới hạn", "Đặc điểm nổi bật"],
+          "rows": [
+            ["Tỵ hầu (phần mũi)", "Sau ổ mũi, trên khẩu cái mềm (tr.4)", "Hạnh nhân hầu (viêm gây VA ở trẻ em); lỗ hầu vòi tai sau xoăn mũi dưới khoảng 1 cm có hạnh nhân vòi"],
+            ["Khẩu hầu (phần miệng)", "Sau eo họng, từ C1 đến bờ dưới C3 (tr.5)", "Vòng bạch huyết: hạnh nhân hầu, lưỡi, vòi và khẩu cái"],
+            ["Thanh hầu (phần thanh quản)", "Từ bờ trên sụn nắp đến bờ dưới sụn nhẫn, C4–C6 (tr.5)", "Hai ngách hình lê nằm hai bên lỗ thanh quản, nơi dị vật thường mắc lại"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Khoang quanh hầu (tr.5): khoang sau hầu (giữa lá trước cột sống mạc cổ và mạc má hầu, chạy từ nền sọ xuống trung thất nên viêm nhiễm dễ lan xuống trung thất trên) và khoang bên hầu (từ nền sọ đến ngang xương móng).",
+            "Cấp máu (tr.5): nguồn chính là ĐM hầu lên (tách từ chỗ chia đôi ĐM cảnh chung, tr.6) và ĐM giáp trên; phụ có ĐM khẩu cái lên (nhánh ĐM mặt) và ĐM bướm khẩu cái (nhánh ĐM hàm).",
+            "Thần kinh (tr.6): đám rối hầu do nhánh hầu của TK IX, X và giao cảm cổ. Vận động: TK X chi phối tất cả cơ hầu, ngoại trừ cơ trâm hầu do TK IX điều khiển."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thuc-quan",
+      "heading": "5. Thực quản",
+      "sourcePage": 6,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Kích thước & đường đi: dài khoảng 25 cm, gồm 3 đoạn (cổ, ngực, bụng); qua lỗ thực quản ở cơ hoành để đổ vào dạ dày ở lỗ tâm vị.",
+            "3 chỗ hẹp sinh lý: (1) chỗ nối với hầu (mức sụn nhẫn, ngang C6); (2) ngang mức cung ĐM chủ và phế quản chính trái (dị vật thường dừng tại đây); (3) chỗ nối với tâm vị.",
+            "Cấu tạo thành thực quản (theo bài GP): 3 lớp (niêm mạc, dưới niêm mạc, cơ). Lớp cơ gồm cơ dọc ở nông và cơ vòng ở sâu; 1/3 trên là cơ vân hoạt động theo ý muốn do dây X chi phối, 2/3 dưới là cơ trơn do đối giao cảm dây X và giao cảm chi phối.",
+            "Vòng nối cửa – chủ: tĩnh mạch phần dưới thực quản nối với tĩnh mạch vị trái."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Đối chiếu chênh lệch giữa bài Giải phẫu và Mô học",
+          "text": "Bài giảng Giải phẫu (gp_b1_ong_th, tr.6) ghi 1/3 trên thực quản là cơ vân (2/3 dưới cơ trơn) và trình bày thành thực quản 3 lớp (niêm mạc, dưới niêm mạc, cơ). Trong khi đó bài Mô học (mh_b1_ong_th, tr.2) ghi 1/4 trên là cơ vân (3/4 dưới cơ trơn) và chia 4 tầng đồng tâm (niêm mạc, dưới niêm mạc, cơ, vỏ ngoài)."
+        }
+      ]
+    },
+    {
+      "id": "phuc-mac",
+      "heading": "6. Phúc mạc & phân khu ổ bụng",
+      "sourcePage": 7,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Phúc mạc là màng thanh mạc gồm lá thành, lá tạng và phần trung gian (mạc treo, mạc dính, mạc nối, mạc chằng). Ổ phúc mạc là khoang ảo; dịch tích tụ gọi là bụng báng. Ở phụ nữ, ổ phúc mạc thông với bên ngoài qua lỗ bụng của vòi tử cung. Diện tích phúc mạc bằng diện tích da của cơ thể (tr.8)."
+        },
+        {
+          "type": "table",
+          "headers": ["Phân loại tạng theo phúc mạc (tr.7)", "Ví dụ trong bài giảng"],
+          "rows": [
+            ["Tạng trong phúc mạc (bọc gần hết chu vi, di động)", "Dạ dày, hỗng tràng, hồi tràng"],
+            ["Tạng ngoài phúc mạc", "Các tạng thuộc hệ tiết niệu – sinh dục"],
+            ["Tạng bị thành hóa (gốc trong PM, sau dính thành sau)", "Tá tràng, tụy"],
+            ["Tạng dưới thanh mạc (thanh mạc dễ bóc tách)", "Túi mật, ruột thừa"],
+            ["Tạng trong ổ phúc mạc duy nhất", "Buồng trứng"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Các cấu trúc khác (tr.8): túi cùng (chỗ thấp nhất khi đứng), ngách (thoát vị bên trong gây tắc ruột do nghẹt), hố và nếp phúc mạc.",
+            "Chức năng phúc mạc (tr.8): tăng vững chắc tạng, giúp tạng trượt dễ dàng, chống và khu trú nhiễm trùng, dự trữ mỡ.",
+            "Phân khu ổ bụng (tr.8): các mạc nối chia thành túi mạc nối và ổ phúc mạc lớn. Mạc treo kết tràng ngang chia tầng trên (gan, lách, dạ dày; ổ mủ gọi là áp xe dưới cơ hoành) và tầng dưới (chia ô phải/trái bởi mạc treo ruột). Mạc treo đại tràng sigma giống như một nắp đậy chậu hông."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da-day",
+      "heading": "7. Dạ dày",
+      "sourcePage": 9,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Thành trước: phần thành ngực liên quan phổi, màng phổi trái, tim, màng ngoài tim qua vòm hoành trái và một phần thùy gan trái; phần thành bụng nằm trong tam giác giới hạn bởi bờ dưới gan, cung sườn trái và mặt trên kết tràng ngang.",
+            "Thành sau: đáy tâm vị nằm trên trụ trái cơ hoành (có dây chằng vị hoành); thân vị là thành trước hậu cung mạc nối (liên quan đuôi tụy, mạch rốn lách, thận và thượng thận trái); ống môn vị tựa mặt trên mạc treo kết tràng ngang.",
+            "Bờ cong vị nhỏ: có mạc nối nhỏ bám chứa vòng ĐM bờ cong vị nhỏ và chuỗi hạch bạch huyết; qua hậu cung mạc nối liên quan ĐM chủ bụng, ĐM thân tạng và đám rối tạng.",
+            "Bờ cong vị lớn (3 đoạn): đoạn đáy vị (áp vòm hoành trái, liên quan lách); đoạn có mạc nối vị lách (chứa các ĐM vị ngắn); đoạn có mạc nối lớn (chứa vòng ĐM bờ cong vị lớn).",
+            "Thần kinh: 2 thân TK lang thang trước và sau (phó giao cảm) và sợi từ đám rối tạng (giao cảm)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ruot-non-gia",
+      "heading": "8. Ruột non & ruột già",
+      "sourcePage": 10,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Tiêu chí phân biệt (tr.10)", "Hỗng tràng", "Hồi tràng"],
+          "rows": [
+            ["Đường kính", "Lớn hơn", "Nhỏ hơn"],
+            ["Mô bạch huyết", "Nang đơn độc", "Các mảng bạch huyết"],
+            ["Vị trí các quai ruột", "Nằm ngang phía trên bên trái", "Phía dưới bên phải ổ bụng"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Ruột non: 5 lớp (thanh mạc, dưới thanh mạc, cơ, dưới niêm mạc, niêm mạc); bạch huyết về 2 chuỗi hạch (mạc treo tràng trên và hồi kết tràng); TK tự động từ đám rối thân tạng và mạc treo tràng trên, sợi cảm giác theo dây TK tạng vào tủy gai.",
+            "Phúc mạc ruột già (tr.10): manh tràng bọc hoàn toàn PM (di động); ruột thừa có mạc treo chứa ĐM ruột thừa ở bờ tự do; mạc dính kết tràng phải và trái; mạc treo kết tràng ngang là giới hạn dưới hậu cung mạc nối.",
+            "Cấu tạo ruột già (tr.10–11): 5 lớp; thanh mạc có túi thừa mạc nối; cơ dọc tập trung thành 3 dải cơ dọc; niêm mạc không có nếp vòng và mao tràng, chỉ có nếp bán nguyệt và nhiều nang bạch huyết đơn độc.",
+            "Đặc điểm riêng (tr.11): van hồi manh tràng (van Bauhin) gồm 2 lá trên và dưới; lỗ ruột thừa có van Gerlach, nhiều nang bạch huyết chùm; trực tràng có 3 nếp ngang hình lưỡi liềm; ống hậu môn nối với da qua đường lược (cột hậu môn, van hậu môn, xoang hậu môn).",
+            "Bạch huyết kết tràng trái (tr.11): dòng trên theo ĐM kết tràng trái về chuỗi hạch gần gốc ĐM mạc treo tràng dưới; dòng dưới theo TM mạc treo tràng dưới về các hạch sau tụy. Phần xa kết tràng do đám rối hạ vị dưới chi phối."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Cấu trúc chưa có mesh riêng trong mô hình 3D BodyParts3D",
+          "text": "Các cấu trúc nêu trong bài nhưng chưa có mesh riêng trong public/data/alimentary.json gồm: khẩu cái cứng, đại tràng sigma (chỉ có ĐM kết tràng xích ma), ống hậu môn, mạc nối lớn, mạc nối nhỏ, mạc treo đại tràng sigma, ống tuyến nước bọt mang tai, ống tuyến dưới hàm, hạnh nhân hầu/vòi/khẩu cái, vòi tai, xương móng, các dây thần kinh sọ và động mạch vùng miệng – hầu."
+        }
+      ]
+    }
+  ]
+}

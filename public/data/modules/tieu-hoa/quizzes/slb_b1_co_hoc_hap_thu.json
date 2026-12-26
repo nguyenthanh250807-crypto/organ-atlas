@@ -1,0 +1,337 @@
+{
+  "lessonId": "slb_b1_co_hoc_hap_thu",
+  "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_CƠ_HỌC_VÀ_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.2.pdf",
+  "questions": [
+    {
+      "id": "slb_b1_co_hoc_hap_thu_q01",
+      "lessonId": "slb_b1_co_hoc_hap_thu",
+      "difficulty": "easy",
+      "question": "Trên phim X-quang, hình ảnh dạ dày trong trạng thái tăng co bóp là gì?",
+      "options": {
+        "A": "Dạ dày ngắn lại và nằm ngang",
+        "B": "Dạ dày giãn dài và sa thấp",
+        "C": "Dạ dày thẳng đứng và hẹp đều",
+        "D": "Dạ dày cong gập và tụt sâu"
+      },
+      "correctKey": "A",
+      "tags": [
+        "dạ dày",
+        "tăng co bóp",
+        "X-quang"
+      ],
+      "explanation": "Tăng co bóp làm tăng trương lực và nhu động nên trên phim X-quang thấy hình ảnh dạ dày ngắn lại, nằm ngang.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_CƠ_HỌC_VÀ_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.2.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "X quang: hình ảnh dạ dày ngắn lại, nằm ngang",
+      "targetSectionId": "sec-dd-co-bop"
+    },
+    {
+      "id": "slb_b1_co_hoc_hap_thu_q02",
+      "lessonId": "slb_b1_co_hoc_hap_thu",
+      "difficulty": "easy",
+      "question": "Mỗi ngày, ruột chỉ để lại khoảng bao nhiêu dịch để phân tạo khuôn?",
+      "options": {
+        "A": "Khoảng 20 đến 40 ml dịch",
+        "B": "Khoảng 100 đến 150 ml dịch",
+        "C": "Khoảng 400 đến 500 ml dịch",
+        "D": "Khoảng 700 đến 800 ml dịch"
+      },
+      "correctKey": "B",
+      "tags": [
+        "tiêu chảy",
+        "cân bằng dịch"
+      ],
+      "explanation": "Trong hàng chục lít dịch từ ăn uống và các tuyến tiêu hóa đổ vào ruột mỗi ngày, ruột hấp thu gần hết và chỉ chừa lại khoảng 100–150 ml để tạo khuôn phân.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_CƠ_HỌC_VÀ_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.2.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "chỉ để lại khoảng 100ml - 150ml để \nphân tạo khuôn",
+      "targetSectionId": "sec-tieu-chay"
+    },
+    {
+      "id": "slb_b1_co_hoc_hap_thu_q03",
+      "lessonId": "slb_b1_co_hoc_hap_thu",
+      "difficulty": "easy",
+      "question": "Chất cặn bã nằm lại ở đại tràng khoảng bao lâu sau bữa ăn thì bị tống ra ngoài?",
+      "options": {
+        "A": "Khoảng 6 giờ sau bữa ăn",
+        "B": "Khoảng 12 giờ sau bữa ăn",
+        "C": "Khoảng 24 giờ sau bữa ăn",
+        "D": "Khoảng 48 giờ sau bữa ăn"
+      },
+      "correctKey": "C",
+      "tags": [
+        "đại tràng",
+        "co bóp ruột"
+      ],
+      "explanation": "Thức ăn đến ruột non sau 1,5–3 giờ, xuống đại tràng vào giờ thứ 6–7 và nằm lại đại tràng khoảng 24 giờ sau bữa ăn rồi bị tống ra ngoài.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_CƠ_HỌC_VÀ_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.2.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Ở đại tràng chất cặn bã nằm lại khoảng 24h sau bữa ăn thì bị tống ra ngoài",
+      "targetSectionId": "sec-tieu-chay"
+    },
+    {
+      "id": "slb_b1_co_hoc_hap_thu_q04",
+      "lessonId": "slb_b1_co_hoc_hap_thu",
+      "difficulty": "easy",
+      "question": "Khi một đoạn ruột bị tắc, phần trên chỗ tắc tăng co bóp tạo biểu hiện nào?",
+      "options": {
+        "A": "Bụng xẹp mềm mất tiếng sôi",
+        "B": "Nhu động giảm dần không đau",
+        "C": "Phân lỏng liên tục màu vàng",
+        "D": "Đau từng cơn kèm dấu rắn bò"
+      },
+      "correctKey": "D",
+      "tags": [
+        "tắc ruột",
+        "triệu chứng"
+      ],
+      "explanation": "Khi một đoạn ruột bị tắc, phần trên chỗ tắc tăng co bóp biểu hiện dấu hiệu “rắn bò”, đau từng cơn dữ dội và nôn, còn phần dưới giảm co bóp.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_CƠ_HỌC_VÀ_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.2.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "phần trên chỗ tắc tăng co bóp biểu hiện có dấu hiệu \n“rắn bò”, đau từng cơn dữ dội",
+      "targetSectionId": "sec-tac-ruot"
+    },
+    {
+      "id": "slb_b1_co_hoc_hap_thu_q05",
+      "lessonId": "slb_b1_co_hoc_hap_thu",
+      "difficulty": "easy",
+      "question": "Theo bài giảng, thành phần chủ yếu cấu tạo nên phân gồm những gì?",
+      "options": {
+        "A": "Chất xơ, xác vi khuẩn và nước",
+        "B": "Chất béo, muối mật và chất nhầy",
+        "C": "Tinh bột, axit amin và đường đơn",
+        "D": "Hồng cầu, bạch cầu và sợi fibrin"
+      },
+      "correctKey": "A",
+      "tags": [
+        "táo bón",
+        "phân"
+      ],
+      "explanation": "Tài liệu nêu rõ thành phần chủ yếu của phân là chất xơ trong thức ăn, xác vi khuẩn và nước.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_CƠ_HỌC_VÀ_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.2.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "Thành phần chủ yếu của phân là chất xơ trong thức ăn, xác vi khuẩn và nước",
+      "targetSectionId": "sec-tao-bon"
+    },
+    {
+      "id": "slb_b1_co_hoc_hap_thu_q06",
+      "lessonId": "slb_b1_co_hoc_hap_thu",
+      "difficulty": "easy",
+      "question": "Đoạn nào của ống tiêu hóa không diễn ra quá trình hấp thu?",
+      "options": {
+        "A": "Khoang miệng",
+        "B": "Thực quản",
+        "C": "Dạ dày",
+        "D": "Ruột già"
+      },
+      "correctKey": "B",
+      "tags": [
+        "hấp thu",
+        "ống tiêu hóa"
+      ],
+      "explanation": "Thực quản không có sự hấp thu; khoang miệng hấp thu vài chất như morphin, adrenalin, steroid; dạ dày hấp thu hạn chế và ruột già chủ yếu hấp thu nước.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_CƠ_HỌC_VÀ_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.2.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "Thực quản: không có sự hấp thu",
+      "targetSectionId": "sec-hap-thu-doan"
+    },
+    {
+      "id": "slb_b1_co_hoc_hap_thu_q07",
+      "lessonId": "slb_b1_co_hoc_hap_thu",
+      "difficulty": "easy",
+      "question": "Trong ba yếu tố giữ đoạn đầu ruột non vô trùng, yếu tố nào quan trọng nhất?",
+      "options": {
+        "A": "Kháng thể tiết vào lòng ruột",
+        "B": "Môi trường axit của dịch vị",
+        "C": "Sóng nhu động của ruột non",
+        "D": "Lớp chất nhầy phủ biểu mô"
+      },
+      "correctKey": "C",
+      "tags": [
+        "hấp thu",
+        "vi khuẩn"
+      ],
+      "explanation": "Đoạn đầu ruột non bình thường vô trùng nhờ sóng nhu động ruột non, pH axit dạ dày và kháng thể tiết vào lòng ruột, trong đó sóng nhu động là yếu tố quan trọng nhất.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_CƠ_HỌC_VÀ_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.2.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "bình \nthường đoạn đầu ruột non ở trong điều kiện vô trùng vì những lý do sau: sóng nhu \nđộng của ruột non, pH axit của dạ dày, sự chế tiết vào lòng ruột kháng thể). Tuy nhiên, \nyếu tố đầu tiên là quan trọng nhất",
+      "targetSectionId": "sec-rlht-nguyen-nhan"
+    },
+    {
+      "id": "slb_b1_co_hoc_hap_thu_q08",
+      "lessonId": "slb_b1_co_hoc_hap_thu",
+      "difficulty": "medium",
+      "question": "Vì sao loét dạ dày – tá tràng hoặc độ axit dịch vị tăng cao làm giảm nhu động dạ dày?",
+      "options": {
+        "A": "Gây liệt cơ thành dạ dày do kéo dài sẹo hẹp",
+        "B": "Kích thích dây thần kinh X làm giảm tiết dịch",
+        "C": "Làm tăng trương lực vùng túi hơi sát tâm vị",
+        "D": "Làm chậm phản xạ mở môn vị từ phía tá tràng"
+      },
+      "correctKey": "D",
+      "tags": [
+        "dạ dày",
+        "giảm co bóp"
+      ],
+      "explanation": "Trong loét dạ dày – tá tràng hoặc khi axit dịch vị tăng cao, phản xạ mở môn vị từ tá tràng lên dạ dày bị chậm lại, dẫn tới giảm nhu động nhưng chưa giảm trương lực.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_CƠ_HỌC_VÀ_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.2.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Do phản xạ mở môn vị từ tá tràng lên quá chậm: gặp trong loét dạ dày – tá tràng hoặc \nkhi độ axit dịch vị tăng cao",
+      "targetSectionId": "sec-dd-co-bop"
+    },
+    {
+      "id": "slb_b1_co_hoc_hap_thu_q09",
+      "lessonId": "slb_b1_co_hoc_hap_thu",
+      "difficulty": "medium",
+      "question": "Ung thư ruột dạng carcinoid gây tiêu chảy chủ yếu thông qua tác động nào?",
+      "options": {
+        "A": "Làm ruột tiết nhiều serotonin kích thích co bóp",
+        "B": "Phá hủy tế bào viền gây tình trạng vô toan",
+        "C": "Gây tắc ống dẫn tụy làm thiếu men tiêu mỡ",
+        "D": "Làm giảm tiết muối mật gây phân nhiều nước"
+      },
+      "correctKey": "A",
+      "tags": [
+        "tiêu chảy",
+        "cơ chế"
+      ],
+      "explanation": "Tài liệu xếp ung thư ruột dạng carcinoid vào nhóm làm tăng nhu động ruột do khối u làm ruột tiết nhiều serotonin kích thích co bóp ruột.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_CƠ_HỌC_VÀ_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.2.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "ung thư ruột \ndạng carcinoid (làm ruột tiết nhiều serotonin làm tăng co bóp ruột)",
+      "targetSectionId": "sec-tieu-chay"
+    },
+    {
+      "id": "slb_b1_co_hoc_hap_thu_q10",
+      "lessonId": "slb_b1_co_hoc_hap_thu",
+      "difficulty": "medium",
+      "question": "Hậu quả của tiêu chảy mạn khác biệt với tiêu chảy cấp ở điểm chính nào?",
+      "options": {
+        "A": "Gây mất nước cấp dẫn tới tụt huyết áp nhanh",
+        "B": "Không gây mất nước nhưng gây thiếu chất kéo dài",
+        "C": "Gây cô đặc máu kèm nhiễm toan chuyển hóa sớm",
+        "D": "Làm thận ngừng thải nước tiểu do giảm tuần hoàn"
+      },
+      "correctKey": "B",
+      "tags": [
+        "tiêu chảy cấp",
+        "tiêu chảy mạn"
+      ],
+      "explanation": "Tiêu chảy cấp gây mất nước nặng, cô đặc máu, trụy tim mạch và nhiễm toan; trong khi tiêu chảy mạn không gây mất nước nhưng làm rối loạn hấp thu, thiếu protein, vitamin, Fe, Ca2+.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_CƠ_HỌC_VÀ_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.2.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Không gây mất nước nhưng kéo dài làm rối loạn hấp thu, giảm khả năng tiêu \nhóa dẫn đến thiếu protein, vitamin, Fe, Ca2+",
+      "targetSectionId": "sec-tieu-chay"
+    },
+    {
+      "id": "slb_b1_co_hoc_hap_thu_q11",
+      "lessonId": "slb_b1_co_hoc_hap_thu",
+      "difficulty": "medium",
+      "question": "So sánh rối loạn toan – kiềm giữa tắc môn vị và tắc tá tràng nào sau đây là đúng?",
+      "options": {
+        "A": "Cả hai vị trí đều chủ yếu gây nhiễm kiềm chuyển hóa",
+        "B": "Cả hai vị trí đều chủ yếu gây nhiễm toan chuyển hóa",
+        "C": "Tắc môn vị gây nhiễm kiềm còn tắc tá tràng nhiễm axit",
+        "D": "Tắc môn vị gây nhiễm axit còn tắc tá tràng nhiễm kiềm"
+      },
+      "correctKey": "C",
+      "tags": [
+        "tắc ruột",
+        "toan kiềm"
+      ],
+      "explanation": "Tắc môn vị nôn nhiều mất axit dịch vị dẫn đến nhiễm kiềm; tắc tá tràng nôn ra dịch ruột tính kiềm dẫn đến mất nước và nhiễm axit.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_CƠ_HỌC_VÀ_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.2.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "Tắc ở môn vị: bệnh nhân nôn rất nhiều dẫn đến mất axit dịch vị (nhiễm kiềm) \n- Tắc ở tá tràng: nôn ra dịch ruột (kiềm) dẫn đến mất nước và nhiễm axit",
+      "targetSectionId": "sec-tac-ruot"
+    },
+    {
+      "id": "slb_b1_co_hoc_hap_thu_q12",
+      "lessonId": "slb_b1_co_hoc_hap_thu",
+      "difficulty": "medium",
+      "question": "Đặc điểm lâm sàng – sinh lý bệnh nào điển hình cho tắc ruột ở thấp?",
+      "options": {
+        "A": "Nôn rất nhiều gây mất muối và nước sớm",
+        "B": "Mất dịch vị nhanh kèm biểu hiện nhiễm kiềm",
+        "C": "Ít chướng bụng và ít sinh độc tố vi khuẩn",
+        "D": "Nhiễm độc sớm và nặng hơn mức độ mất nước"
+      },
+      "correctKey": "D",
+      "tags": [
+        "tắc ruột",
+        "vị trí tắc"
+      ],
+      "explanation": "Tắc ở thấp tại trực tràng hoặc đại tràng biểu hiện nôn ít, bụng chướng, nhiễm độc xảy ra sớm hơn và nặng hơn tình trạng mất nước.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_CƠ_HỌC_VÀ_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.2.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "Tắc ở thấp (trực tràng, đại tràng): bệnh nhân nhiễm độc sớm hơn, nặng hơn so \nvới tình trạng mất nước",
+      "targetSectionId": "sec-tac-ruot"
+    },
+    {
+      "id": "slb_b1_co_hoc_hap_thu_q13",
+      "lessonId": "slb_b1_co_hoc_hap_thu",
+      "difficulty": "medium",
+      "question": "Tăng sinh vi khuẩn yếm khí Gram dương ở ruột non trực tiếp gây phân mỡ bằng cách nào?",
+      "options": {
+        "A": "Phân hủy muối mật kết hợp gây tái hấp thu sớm",
+        "B": "Ức chế tiết lipase tụy thông qua độc tố ruột",
+        "C": "Phá hủy men phân giải đường đôi tại bờ bàn chải",
+        "D": "Làm co thắt bóng Vater ngăn dòng mật xuống ruột"
+      },
+      "correctKey": "A",
+      "tags": [
+        "rối loạn hấp thu",
+        "muối mật"
+      ],
+      "explanation": "Vi khuẩn yếm khí Gram dương phân hủy muối mật kết hợp thành muối mật tự do dễ hấp thu sớm ở đoạn đầu ruột non thay vì hồi tràng, làm suy yếu nhũ tương và micelle gây phân mỡ.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_CƠ_HỌC_VÀ_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.2.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "yếm khí \nGram dương làm phân hủy các muối mật kết hợp, tạo thành các muối mật tự do, dễ \ndàng được hấp thu ở đoạn đầu của ruột non",
+      "targetSectionId": "sec-rlht-nguyen-nhan"
+    },
+    {
+      "id": "slb_b1_co_hoc_hap_thu_q14",
+      "lessonId": "slb_b1_co_hoc_hap_thu",
+      "difficulty": "medium",
+      "question": "Vì sao bệnh lý suy giảm tiết dịch tụy chủ yếu gây rối loạn tiêu hóa mỡ?",
+      "options": {
+        "A": "Tuyến tụy không tham gia sản xuất men tiêu đường",
+        "B": "Men tiêu glucid và protid còn có ở ngoài tụy",
+        "C": "Lipid trong thức ăn chỉ hấp thu được ở hồi tràng",
+        "D": "Dịch mật bị bất hoạt khi thiếu enzym trypsin tụy"
+      },
+      "correctKey": "B",
+      "tags": [
+        "dịch tụy",
+        "rối loạn hấp thu"
+      ],
+      "explanation": "Khi tụy suy giảm tiết trypsin, chymotrypsin, amylase và lipase, rối loạn tiêu hóa mỡ nổi trội nhất vì các enzym tiêu glucid và protid còn được tìm thấy ở nơi khác ngoài tụy.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_CƠ_HỌC_VÀ_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.2.pdf",
+      "sourcePage": 8,
+      "sourceQuote": "gây rối loạn tiêu hóa mỡ là chính vì các enzym tiêu glucid, protid \ncó thể tìm thấy ở những nơi khác ngoài tụy",
+      "targetSectionId": "sec-rlht-nguyen-nhan"
+    },
+    {
+      "id": "slb_b1_co_hoc_hap_thu_q15",
+      "lessonId": "slb_b1_co_hoc_hap_thu",
+      "difficulty": "medium",
+      "question": "Trong bệnh thiếu máu ác tính Biermer, rối loạn hấp thu axit amin liên quan trực tiếp đến thiếu chất nào?",
+      "options": {
+        "A": "Thiếu sắt tự do làm giảm tạo hồng cầu non",
+        "B": "Thiếu canxi máu làm yếu trương lực ống tiêu hóa",
+        "C": "Thiếu vitamin B12 cản trở tổng hợp ADN và ARN",
+        "D": "Thiếu vitamin B1 gây liệt nhu động đại tràng"
+      },
+      "correctKey": "C",
+      "tags": [
+        "Biermer",
+        "rối loạn hấp thu"
+      ],
+      "explanation": "Bài giảng giải thích thiếu vitamin B12 khiến cơ thể không hấp thu axit amin được vì vitamin B12 cần cho chuyển đổi tạo nucleozid để tổng hợp ADN và ARN (tài liệu gốc viết AND và ARN) nhân tế bào.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_CƠ_HỌC_VÀ_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.2.pdf",
+      "sourcePage": 8,
+      "sourceQuote": "Thiếu máu ác tính Biermer: do thiếu vitamin B12 nên không hấp thu axit amin được",
+      "targetSectionId": "sec-rlht-nguyen-nhan"
+    }
+  ]
+}

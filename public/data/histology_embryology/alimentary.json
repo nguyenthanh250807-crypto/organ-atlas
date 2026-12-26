@@ -1,0 +1,539 @@
+{
+  "moduleId": "tieu-hoa",
+  "items": {
+    "FMA71132": {
+      "histology": [
+        {
+          "label": "4 tầng áo đồng tâm",
+          "text": "Từ trong ra ngoài gồm tầng niêm mạc (lớp biểu mô, lớp đệm, lớp cơ niêm), tầng dưới niêm mạc (đám rối Meissner), tầng cơ (vòng trong, dọc ngoài; giữa 2 lớp có đám rối Auerbach) và tầng vỏ ngoài.",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "embryology": [
+        {
+          "label": "Ống ruột nguyên thủy",
+          "text": "Hình thành do sự khép mình của phôi, lợp bởi nội bì; chia 3 đoạn theo hướng đầu – đuôi: ruột trước, ruột giữa và ruột sau.",
+          "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "linkedLessons": [
+        { "lessonId": "gp_b1_ong_th", "title": "GP ống tiêu hóa" },
+        { "lessonId": "mh_b1_ong_th", "title": "Vi thể ống tiêu hóa" },
+        { "lessonId": "pt_b1_tieu_hoa", "title": "Phôi thai tiêu hóa" }
+      ]
+    },
+    "FMA7131": {
+      "histology": [
+        {
+          "label": "Niêm mạc & Dưới niêm mạc",
+          "text": "Niêm mạc dày 500–800 µm, biểu mô lát tầng không sừng hóa, cơ niêm rất dày. Tầng dưới niêm mạc có tuyến thực quản chính thức (kiểu chùm nho, tế bào nhầy).",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+          "sourcePage": 2
+        },
+        {
+          "label": "Tầng cơ thực quản",
+          "text": "Dày 0,5–2,2 mm; theo mô học, 1/4 trên là cơ vân, 3/4 dưới là cơ trơn (lưu ý: bài Giải phẫu tr.6 ghi 1/3 trên cơ vân, 2/3 dưới cơ trơn).",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+          "sourcePage": 2
+        }
+      ],
+      "embryology": [
+        {
+          "label": "Ruột trước & Vách khí–thanh quản",
+          "text": "Đoạn sau ruột trước được ngăn thành 2 ống bởi vách khí – thanh quản: ống phía bụng là thanh – khí quản, ống phía lưng là thực quản. Dị tật thường gặp: rò khí – thực quản, tịt thực quản.",
+          "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "linkedLessons": [
+        { "lessonId": "gp_b1_ong_th", "title": "GP Miệng–Hầu–TQ" },
+        { "lessonId": "mh_b1_ong_th", "title": "Vi thể ống tiêu hóa" },
+        { "lessonId": "pt_b1_tieu_hoa", "title": "Phôi thai tiêu hóa" },
+        { "lessonId": "cdha_b2_xquang", "title": "X-quang thực quản" }
+      ]
+    },
+    "FMA7148": {
+      "histology": [
+        {
+          "label": "Biểu mô & 3 vùng tuyến",
+          "text": "Biểu mô trụ đơn cao 20–40 µm tiết nhầy. Chia 3 vùng: tuyến tâm vị, tuyến đáy vị (thân/đáy vị) và tuyến môn vị. Dạ dày có khoảng 15 triệu tuyến và 3,5 triệu rãnh.",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+          "sourcePage": 3
+        },
+        {
+          "label": "Tuyến đáy vị (4 loại tế bào)",
+          "text": "Tế bào chính (chứa hạt propepsin 1–3 µm), tế bào viền (~25 µm, ưa acid, nhiều ti thể, sản xuất HCl), tế bào nhầy cổ tuyến và tế bào ưa bạc (tiết serotonin; ở vùng môn vị tiết gastrin).",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+          "sourcePage": 4
+        },
+        {
+          "label": "Tầng cơ đặc trưng",
+          "text": "Gồm 3 lớp cơ trơn: trong chéo, giữa vòng, ngoài dọc. Giữa lớp vòng và dọc có đám rối Auerbach; ở môn vị có cơ thắt môn vị hướng vòng.",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+          "sourcePage": 5
+        }
+      ],
+      "embryology": [
+        {
+          "label": "Xoay dạ dày (tuần 5)",
+          "text": "Xuất hiện dạng đoạn nở hình thoi ở đoạn dưới ruột trước. Xoay 90° theo chiều kim đồng hồ quanh trục dọc (mặt trái thành trước, mặt phải thành sau) và xoay trục trước – sau (môn vị lên trên–phải, tâm vị sang trái–dưới). Dị tật: phì đại môn vị bẩm sinh.",
+          "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+          "sourcePage": 2
+        }
+      ],
+      "linkedLessons": [
+        { "lessonId": "gp_b1_ong_th", "title": "GP dạ dày" },
+        { "lessonId": "mh_b1_ong_th", "title": "Vi thể dạ dày" },
+        { "lessonId": "pt_b1_tieu_hoa", "title": "Phôi thai dạ dày" },
+        { "lessonId": "gpb_b1_ong_th", "title": "GPB bệnh lý dạ dày" },
+        { "lessonId": "dl_b1_thuoc_loet", "title": "Thuốc loét DD–TT" },
+        { "lessonId": "cdha_b2_xquang", "title": "X-quang dạ dày" }
+      ]
+    },
+    "FMA7200": {
+      "histology": [
+        {
+          "label": "3 hình thức tăng diện tích hấp thu",
+          "text": "Van ngang (Kerckring, cao 8–10 mm, dài 2–5 cm), nhung mao ruột (cao 200–500 µm có mạch dưỡng trấp trung tâm và cơ Brucke) và vi nhung mao (mâm khía tế bào hấp thu).",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+          "sourcePage": 5
+        },
+        {
+          "label": "Tuyến Lieberkuhn & Tế bào",
+          "text": "Biểu mô trụ đơn gồm tế bào hấp thu (20–26 µm), tế bào hình đài, tế bào ưa bạc (serotonin). Tuyến Lieberkuhn có thêm tế bào Paneth ở đáy tuyến.",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+          "sourcePage": 6
+        }
+      ],
+      "embryology": [
+        {
+          "label": "Ruột giữa & Xoay 270°",
+          "text": "Thoát vị sinh lý vào dây rốn khoảng tuần 6; xoay ngược chiều kim đồng hồ 270° quanh trục ĐM mạc treo tràng trên; thụt về ổ bụng cuối tháng thứ 3.",
+          "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+          "sourcePage": 5
+        }
+      ],
+      "linkedLessons": [
+        { "lessonId": "gp_b1_ong_th", "title": "GP ruột non" },
+        { "lessonId": "mh_b1_ong_th", "title": "Vi thể ruột non" },
+        { "lessonId": "pt_b1_tieu_hoa", "title": "Phôi thai ruột giữa" },
+        { "lessonId": "sl_b1_co_hoc_hap_thu", "title": "Cơ học & hấp thu" }
+      ]
+    },
+    "FMA7206": {
+      "histology": [
+        {
+          "label": "Tuyến Brunner đặc trưng",
+          "text": "Chỉ có ở tá tràng, nằm ở lớp đệm và tầng dưới niêm mạc; tiết đổ vào ruột qua tuyến Lieberkuhn. Ở tá tràng chưa có van ngang Kerckring.",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+          "sourcePage": 8
+        }
+      ],
+      "embryology": [
+        {
+          "label": "Giao thoa ruột trước – ruột giữa",
+          "text": "Tạo bởi đoạn cuối ruột trước và đoạn đầu ruột giữa (ranh giới ngay nơi phát sinh mầm gan). Do dạ dày xoay nên tạo hình chữ U cong sang phải. Dị tật: tụy hình vòng.",
+          "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+          "sourcePage": 3
+        }
+      ],
+      "linkedLessons": [
+        { "lessonId": "gp_b2_tuyen_th", "title": "GP khối tá tụy" },
+        { "lessonId": "mh_b1_ong_th", "title": "Vi thể tá tràng" },
+        { "lessonId": "pt_b1_tieu_hoa", "title": "Phôi thai tá tràng" },
+        { "lessonId": "cdha_b2_xquang", "title": "X-quang tá tràng" }
+      ]
+    },
+    "FMA7207": {
+      "histology": [
+        {
+          "label": "Van ngang phát triển nhất",
+          "text": "Từ đoạn đầu đến đoạn cuối hỗng tràng, van ngang (Kerckring) nhiều dần và cao dần; mô bạch huyết chủ yếu là các nang đơn độc.",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+          "sourcePage": 5
+        }
+      ],
+      "embryology": [
+        {
+          "label": "Đoạn trên quai ruột nguyên thủy",
+          "text": "Phát triển từ đoạn trên của quai ruột nguyên thủy (ruột giữa) sau quá trình thoát vị sinh lý và xoay 270° ngược chiều kim đồng hồ.",
+          "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+          "sourcePage": 5
+        }
+      ],
+      "linkedLessons": [
+        { "lessonId": "gp_b1_ong_th", "title": "GP hỗng–hồi tràng" },
+        { "lessonId": "mh_b1_ong_th", "title": "Vi thể ruột non" },
+        { "lessonId": "cdha_b2_xquang", "title": "X-quang tiểu tràng" }
+      ]
+    },
+    "FMA7208": {
+      "histology": [
+        {
+          "label": "Mảng Peyer đặc trưng",
+          "text": "Ở hồi tràng, van ngang giảm dần số lượng và chiều cao; mô bạch huyết tập hợp thành mảng Peyer bầu dục dài 8–20 mm (30–40 nang bạch huyết), dễ viêm loét – xuất huyết – thủng trong thương hàn.",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+          "sourcePage": 7
+        }
+      ],
+      "embryology": [
+        {
+          "label": "Di tích cuống noãn hoàng",
+          "text": "Gồm cả đoạn trên và đoạn dưới quai ruột nguyên thủy. Bài gốc ghi \"túi thừa Merkel\" (2–4% trẻ sơ sinh, tương ứng túi thừa Meckel) là di tích cuống noãn hoàng ở hồi tràng.",
+          "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+          "sourcePage": 8
+        }
+      ],
+      "linkedLessons": [
+        { "lessonId": "gp_b1_ong_th", "title": "GP hỗng–hồi tràng" },
+        { "lessonId": "mh_b1_ong_th", "title": "Vi thể hồi tràng" },
+        { "lessonId": "pt_b1_tieu_hoa", "title": "Di tích noãn hoàng" },
+        { "lessonId": "cdha_b2_xquang", "title": "X-quang & Crohn" }
+      ]
+    },
+    "FMA7201": {
+      "histology": [
+        {
+          "label": "Niêm mạc & 3 dải cơ dọc",
+          "text": "Mặt niêm mạc nhẵn, không có nhung mao và van ngang; nhiều tế bào hình đài và tuyến Lieberkuhn dài thẳng (ít tế bào ưa bạc và Paneth). Lớp cơ dọc dày lên thành 3 dải cơ lồi ra ngoài.",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+          "sourcePage": 8
+        }
+      ],
+      "embryology": [
+        {
+          "label": "Nguồn gốc kép ruột giữa & ruột sau",
+          "text": "Ruột giữa tạo manh tràng, ruột thừa, đại tràng lên và 2/3 gần đại tràng ngang; ruột sau tạo 1/3 xa đại tràng ngang, đại tràng xuống, sigma, trực tràng và đoạn trên ống hậu môn.",
+          "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+          "sourcePage": 5
+        }
+      ],
+      "linkedLessons": [
+        { "lessonId": "gp_b1_ong_th", "title": "GP ruột già" },
+        { "lessonId": "mh_b1_ong_th", "title": "Vi thể ruột già" },
+        { "lessonId": "pt_b1_tieu_hoa", "title": "Phôi thai ruột sau" },
+        { "lessonId": "cdha_b2_xquang", "title": "X-quang đại tràng" }
+      ]
+    },
+    "FMA14542": {
+      "histology": [
+        {
+          "label": "Mô bạch huyết rất phát triển",
+          "text": "Ống kín một đầu dài 5 cm, lòng hình khế; thành dày do nhiều nang bạch huyết ở lớp đệm lan xuống tầng dưới niêm mạc; cơ niêm mỏng, không liên tục; không có 3 dải cơ dọc.",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+          "sourcePage": 9
+        }
+      ],
+      "embryology": [
+        {
+          "label": "Đoạn dưới quai ruột giữa",
+          "text": "Phát triển từ đoạn dưới của quai ruột nguyên thủy (thuộc ruột giữa).",
+          "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+          "sourcePage": 5
+        }
+      ],
+      "linkedLessons": [
+        { "lessonId": "gp_b1_ong_th", "title": "GP ruột thừa" },
+        { "lessonId": "mh_b1_ong_th", "title": "Vi thể ruột thừa" },
+        { "lessonId": "gpb_b1_ong_th", "title": "GPB ống tiêu hóa" }
+      ]
+    },
+    "FMA14544": {
+      "histology": [
+        {
+          "label": "Chuyển tiếp ống hậu môn",
+          "text": "Đoạn nối đầu dưới trực tràng tới lỗ hậu môn có cột Morgagni (bài gốc: Mocganhi), phía trên là biểu mô lát tầng không sừng hóa, xuống lỗ hậu môn là lát tầng sừng hóa; đám rối tĩnh mạch lớn giãn gây trĩ.",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+          "sourcePage": 10
+        }
+      ],
+      "embryology": [
+        {
+          "label": "Vách niệu – trực tràng",
+          "text": "Chia ổ nhớp thành xoang niệu – sinh dục (trước) và ống hậu môn – trực tràng (sau). Phần trên ống hậu môn nguồn gốc nội bì, phần dưới nguồn gốc ngoại bì (lõm hậu môn). Dị tật: không thủng hậu môn, tịt/rò trực tràng.",
+          "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+          "sourcePage": 6
+        }
+      ],
+      "linkedLessons": [
+        { "lessonId": "gp_b1_ong_th", "title": "GP trực tràng" },
+        { "lessonId": "mh_b1_ong_th", "title": "Vi thể hậu môn" },
+        { "lessonId": "pt_b1_tieu_hoa", "title": "Dị tật ruột sau" }
+      ]
+    },
+    "FMA7197": {
+      "histology": [
+        {
+          "label": "Tiểu thùy gan cổ điển",
+          "text": "Tĩnh mạch trung tâm (50–500 µm), bè Remak (tế bào gan đa diện 20–30 µm, glycogen α 100 nm & β 20–30 nm), mao mạch nan hoa (tế bào nội mô có lỗ thủng + tế bào Kupffer), khoảng Disse (chứa tế bào tích mỡ) và vi quản mật.",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+          "sourcePage": 1
+        },
+        {
+          "label": "Khoảng cửa (Kiernan)",
+          "text": "Chứa nhánh tĩnh mạch cửa (lòng rộng, thành mỏng), nhánh động mạch gan (tròn đều, thành dày), ống mật (ống trung gian Héring, quanh và gian tiểu thùy) và mao mạch bạch huyết.",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+          "sourcePage": 2
+        }
+      ],
+      "embryology": [
+        {
+          "label": "Mầm gan nguyên thủy (tuần 3)",
+          "text": "Nội bì đoạn xa ruột trước dày lên tạo mầm gan nguyên thủy tiến vào vách ngang; dây tế bào gan phối hợp xoang máu từ TM noãn hoàng và TM rốn tạo nhu mô gan, mô liên kết từ trung mô vách ngang.",
+          "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+          "sourcePage": 3
+        }
+      ],
+      "linkedLessons": [
+        { "lessonId": "gp_b2_tuyen_th", "title": "GP gan – mật" },
+        { "lessonId": "mh_b2_tuyen_th", "title": "Vi thể gan" },
+        { "lessonId": "hs_b2_gan_mat", "title": "Hóa sinh gan – mật" },
+        { "lessonId": "gpb_b2_benh_hoc_gan", "title": "GPB bệnh học gan" },
+        { "lessonId": "cdha_b1_sieu_am", "title": "Siêu âm gan – mật" }
+      ]
+    },
+    "FMA13362": {
+      "histology": [
+        {
+          "label": "Cấu tạo chung nhu mô gan",
+          "text": "Cấu tạo từ các tiểu thùy gan (bè Remak, mao mạch nan hoa, tế bào Kupffer, khoảng Disse) và khoảng cửa Kiernan.",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "embryology": [
+        {
+          "label": "Phân nhánh mầm gan",
+          "text": "Khi gan chia thùy phải và thùy trái, cuống mầm gan nguyên thủy chia 2 nhánh tiến vào 2 thùy trở thành ống gan phải và ống gan trái.",
+          "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+          "sourcePage": 4
+        }
+      ],
+      "linkedLessons": [
+        { "lessonId": "gp_b2_tuyen_th", "title": "Phân thùy gan" },
+        { "lessonId": "mh_b2_tuyen_th", "title": "Vi thể gan" },
+        { "lessonId": "cdha_b1_sieu_am", "title": "Siêu âm gan" }
+      ]
+    },
+    "FMA13363": {
+      "histology": [
+        {
+          "label": "Cấu tạo chung nhu mô gan",
+          "text": "Gồm tiểu thùy gan cổ điển, bè Remak, mao mạch nan hoa có tế bào Kupffer và khoảng cửa Kiernan.",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "embryology": [
+        {
+          "label": "Phân nhánh mầm gan",
+          "text": "Phát sinh từ mầm gan nguyên thủy nội bì đoạn xa ruột trước vào giữa tuần thứ 3.",
+          "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+          "sourcePage": 3
+        }
+      ],
+      "linkedLessons": [
+        { "lessonId": "gp_b2_tuyen_th", "title": "Phân thùy gan" },
+        { "lessonId": "mh_b2_tuyen_th", "title": "Vi thể gan" },
+        { "lessonId": "cdha_b1_sieu_am", "title": "Siêu âm gan" }
+      ]
+    },
+    "FMA13365": {
+      "histology": [
+        {
+          "label": "Cấu tạo tiểu thùy gan",
+          "text": "Cấu tạo vi thể tương tự nhu mô gan chung; chú ý đối chiếu phân chia hạ phân thùy I (tách riêng vs gộp với IV ở siêu âm).",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "embryology": [
+        {
+          "label": "Phát sinh từ mầm gan",
+          "text": "Phát triển từ mầm gan nguyên thủy (nội bì) và trung mô vách ngang.",
+          "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+          "sourcePage": 3
+        }
+      ],
+      "linkedLessons": [
+        { "lessonId": "gp_b2_tuyen_th", "title": "Phân thùy gan (I–VIII)" },
+        { "lessonId": "cdha_b1_sieu_am", "title": "Siêu âm gan" }
+      ]
+    },
+    "FMA7202": {
+      "histology": [
+        {
+          "label": "3 tầng mô đường mật ngoài gan",
+          "text": "Thành túi mật, ống gan, ống mật chủ và ống túi mật gồm 3 tầng mô: tầng niêm mạc, tầng xơ cơ và tầng vỏ ngoài.",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+          "sourcePage": 3
+        }
+      ],
+      "embryology": [
+        {
+          "label": "Mầm sau đường dẫn mật",
+          "text": "Từ cuống mầm gan nảy ra mầm sau: phần phình to tạo túi mật, cuống tạo ống túi mật; đoạn dưới chỗ hợp lưu thành ống mật chủ. Dị tật: tịt túi mật/đường mật do rối loạn không bào hóa.",
+          "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+          "sourcePage": 4
+        }
+      ],
+      "linkedLessons": [
+        { "lessonId": "gp_b2_tuyen_th", "title": "GP đường mật" },
+        { "lessonId": "mh_b2_tuyen_th", "title": "Vi thể đường mật" },
+        { "lessonId": "cdha_b1_sieu_am", "title": "Siêu âm túi mật & sỏi" }
+      ]
+    },
+    "FMA7198": {
+      "histology": [
+        {
+          "label": "Tuyến pha (ngoại tiết & nội tiết)",
+          "text": "Ngoại tiết kiểu túi chùm nho (tế bào chế tiết và tế bào trung tâm nang tuyến; ống trung gian, trong/gian tiểu thùy → ống Santorini & Wirsung). Nội tiết là tiểu đảo Langerhans nằm xen kẽ.",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+          "sourcePage": 3
+        }
+      ],
+      "embryology": [
+        {
+          "label": "2 mầm tụy bụng và lưng (tuần 4)",
+          "text": "Mầm bụng tạo đầu tụy và ống Wirsung; mầm lưng tạo phần trên đầu, thân, đuôi tụy và ống Santorini. Tháng thứ 2 hai mầm sáp nhập sau khi dạ dày xoay. Dị tật: tụy hình vòng, mô tụy lạc chỗ.",
+          "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+          "sourcePage": 4
+        }
+      ],
+      "linkedLessons": [
+        { "lessonId": "gp_b2_tuyen_th", "title": "GP khối tá tụy" },
+        { "lessonId": "mh_b2_tuyen_th", "title": "Vi thể tụy" },
+        { "lessonId": "hs_b1_tuy_ngoai_tiet", "title": "Hóa sinh tụy" },
+        { "lessonId": "pt_b1_tieu_hoa", "title": "Phôi thai tụy" }
+      ]
+    },
+    "FMA63120": {
+      "histology": [
+        {
+          "label": "Nang tụy ngoại tiết & tiểu đảo",
+          "text": "Thành nang lợp bởi tế bào chế tiết và tế bào trung tâm nang tuyến; tiểu đảo Langerhans rải rác trong tiểu thuỳ.",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+          "sourcePage": 4
+        }
+      ],
+      "embryology": [
+        {
+          "label": "Nguồn gốc nội bì ruột trước",
+          "text": "Phát sinh từ 2 mầm bụng và lưng; tiểu đảo tụy nội tiết tách từ nhu mô tụy ngoại tiết rồi bị mao mạch xâm nhập chia thành lưới.",
+          "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+          "sourcePage": 5
+        }
+      ],
+      "linkedLessons": [
+        { "lessonId": "mh_b2_tuyen_th", "title": "Vi thể tụy" },
+        { "lessonId": "hs_b1_tuy_ngoai_tiet", "title": "Hóa sinh tụy" }
+      ]
+    },
+    "FMA59802": {
+      "histology": [
+        {
+          "label": "Cấu tạo chung tuyến nước bọt",
+          "text": "Tuyến ngoại tiết chùm nho có tế bào cơ–biểu mô tạo giỏ Boll; 3 loại nang (nước, nhầy, pha có liềm Gianuzzi gồm tế bào tiết nước sẫm màu bên ngoài). Bài xuất qua ống Boll, ống có vạch Pfluger, ống lớn.",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+          "sourcePage": 4
+        }
+      ],
+      "embryology": [
+        {
+          "label": "Tài liệu không trình bày chi tiết",
+          "text": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực] — Bài Phôi thai học chỉ đề cập từ thực quản trở xuống.",
+          "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "linkedLessons": [
+        { "lessonId": "gp_b2_tuyen_th", "title": "GP tuyến nước bọt" },
+        { "lessonId": "mh_b2_tuyen_th", "title": "Vi thể tuyến nước bọt" },
+        { "lessonId": "sl_b2_bai_tiet", "title": "Bài tiết nước bọt" }
+      ]
+    },
+    "FMA59804": {
+      "histology": [
+        {
+          "label": "Nang tuyến & Ống bài xuất",
+          "text": "Gồm phần chế tiết (màng đáy, tế bào cơ–biểu mô giỏ Boll, tế bào tiết nước/nhầy tạo nang nước, nhầy, pha có liềm Gianuzzi) và ống Boll, ống Pfluger.",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+          "sourcePage": 4
+        }
+      ],
+      "embryology": [
+        {
+          "label": "Tài liệu không trình bày chi tiết",
+          "text": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực] — Bài Phôi thai học chỉ đề cập từ thực quản trở xuống.",
+          "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "linkedLessons": [
+        { "lessonId": "gp_b2_tuyen_th", "title": "GP tuyến nước bọt" },
+        { "lessonId": "mh_b2_tuyen_th", "title": "Vi thể tuyến nước bọt" }
+      ]
+    },
+    "FMA14812": {
+      "histology": [],
+      "embryology": [],
+      "linkedLessons": [
+        { "lessonId": "gp_b3_mach_mau", "title": "Mạch máu ống & tuyến TH" }
+      ]
+    },
+    "FMA14749": {
+      "histology": [],
+      "embryology": [
+        {
+          "label": "Trục xoay quai ruột giữa",
+          "text": "Quai ruột nguyên thủy xoay khoảng 270° ngược chiều kim đồng hồ quanh trục của động mạch mạc treo tràng trên.",
+          "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+          "sourcePage": 6
+        }
+      ],
+      "linkedLessons": [
+        { "lessonId": "gp_b3_mach_mau", "title": "ĐM mạc treo tràng trên" },
+        { "lessonId": "pt_b1_tieu_hoa", "title": "Xoay ruột giữa" }
+      ]
+    },
+    "FMA14750": {
+      "histology": [],
+      "embryology": [],
+      "linkedLessons": [
+        { "lessonId": "gp_b3_mach_mau", "title": "ĐM mạc treo tràng dưới" }
+      ]
+    },
+    "FMA14329": {
+      "histology": [
+        {
+          "label": "Đặc điểm trong khoảng cửa",
+          "text": "Trong khoảng cửa Kiernan, nhánh tĩnh mạch cửa có lòng rộng hơn động mạch gan, lòng không đều, thành mỏng, áo xơ chun mỏng.",
+          "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+          "sourcePage": 2
+        }
+      ],
+      "embryology": [],
+      "linkedLessons": [
+        { "lessonId": "gp_b3_mach_mau", "title": "Tĩnh mạch cửa & vòng nối" },
+        { "lessonId": "cdha_b1_sieu_am", "title": "Cuống gan (đầu chuột Mickey)" }
+      ]
+    },
+    "FMA9584": {
+      "histology": [],
+      "embryology": [],
+      "linkedLessons": [
+        { "lessonId": "gp_b1_ong_th", "title": "Phúc mạc & phân khu ổ bụng" }
+      ]
+    },
+    "FMA14643": {
+      "histology": [],
+      "embryology": [],
+      "linkedLessons": [
+        { "lessonId": "gp_b1_ong_th", "title": "Phúc mạc & mạc treo" },
+        { "lessonId": "gp_b3_mach_mau", "title": "ĐM mạc treo tràng trên" }
+      ]
+    }
+  }
+}

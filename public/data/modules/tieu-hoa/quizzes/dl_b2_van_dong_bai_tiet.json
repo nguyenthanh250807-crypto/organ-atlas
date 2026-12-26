@@ -1,0 +1,291 @@
+{
+  "lessonId": "dl_b2_van_dong_bai_tiet",
+  "sourceFile": "Handout-THUỐC_ĐIỀU_CHỈNH_CHỨC_NĂNG_VẬN_ĐỘNG_BÀI_TIẾT_ĐƯỜNG_TIÊU_HÓA10.2.pdf",
+  "questions": [
+    {
+      "id": "dl_b2_van_dong_bai_tiet_q01",
+      "lessonId": "dl_b2_van_dong_bai_tiet",
+      "difficulty": "easy",
+      "question": "Thuốc nào dưới đây gây nôn theo cơ chế trung ương nhờ tác dụng cường dopamin trên hệ tiêu hóa?",
+      "options": {
+        "A": "Đồng sulfat",
+        "B": "Apomorphin",
+        "C": "Kẽm sulfat",
+        "D": "Ipecacuanha"
+      },
+      "correctKey": "B",
+      "tags": ["gay-non", "apomorphin"],
+      "explanation": "Apomorphin là thuốc gây nôn trung ương, cường dopamin trên hệ tiêu hóa, kích thích vùng nhận cảm hóa học trigger và trung tâm nôn.",
+      "sourceFile": "Handout-THUỐC_ĐIỀU_CHỈNH_CHỨC_NĂNG_VẬN_ĐỘNG_BÀI_TIẾT_ĐƯỜNG_TIÊU_HÓA10.2.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Apomorphin là thuốc cường dopamin trên hệ tiêu hóa: kích thích trung tâm nôn",
+      "targetSectionId": "sec_gay_non"
+    },
+    {
+      "id": "dl_b2_van_dong_bai_tiet_q02",
+      "lessonId": "dl_b2_van_dong_bai_tiet",
+      "difficulty": "easy",
+      "question": "Khi sử dụng thuốc nhuận tràng tạo khối, người bệnh cần uống kèm tối thiểu bao nhiêu nước?",
+      "options": {
+        "A": "Ít nhất khoảng 30 ml nước",
+        "B": "Ít nhất khoảng 100 ml nước",
+        "C": "Ít nhất khoảng 240 ml nước",
+        "D": "Ít nhất khoảng 50 ml nước"
+      },
+      "correctKey": "C",
+      "tags": ["nhuan-trang", "tao-khoi"],
+      "explanation": "Thuốc nhuận tràng tạo khối có thể gây tắc nghẽn ruột hoặc thực quản nếu không uống đủ nước, nên khuyến cáo uống với ít nhất 240 ml nước.",
+      "sourceFile": "Handout-THUỐC_ĐIỀU_CHỈNH_CHỨC_NĂNG_VẬN_ĐỘNG_BÀI_TIẾT_ĐƯỜNG_TIÊU_HÓA10.2.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Tắc nghẽn ruột, thực quản khi không uống đủ nước. Nên uống với ít nhất 240 ml nước.",
+      "targetSectionId": "sec_nhuan_tay"
+    },
+    {
+      "id": "dl_b2_van_dong_bai_tiet_q03",
+      "lessonId": "dl_b2_van_dong_bai_tiet",
+      "difficulty": "easy",
+      "question": "Liều uống của dầu thầu dầu hoặc magnesi sulfat khi dùng với mục đích tẩy tràng theo bài giảng là bao nhiêu?",
+      "options": {
+        "A": "Uống một lần liều 2 đến 5 g",
+        "B": "Uống một lần liều 5 đến 10 g",
+        "C": "Uống một lần liều 40 đến 60 g",
+        "D": "Uống một lần liều 15 đến 30 g"
+      },
+      "correctKey": "D",
+      "tags": ["tay-trang", "lieu-dung"],
+      "explanation": "Thuốc tẩy muối (magnesi sulfat, natri sulfat) và thuốc tẩy dầu (dầu thầu dầu) đều dùng liều uống 15–30 g.",
+      "sourceFile": "Handout-THUỐC_ĐIỀU_CHỈNH_CHỨC_NĂNG_VẬN_ĐỘNG_BÀI_TIẾT_ĐƯỜNG_TIÊU_HÓA10.2.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "Thường dùng magnesi sulfat, natri sulfat uống 15 - 30g với nhiều nước.",
+      "targetSectionId": "sec_nhuan_tay"
+    },
+    {
+      "id": "dl_b2_van_dong_bai_tiet_q04",
+      "lessonId": "dl_b2_van_dong_bai_tiet",
+      "difficulty": "easy",
+      "question": "Theo bài giảng, thuốc điều hòa vận động nào chống chỉ định cho trẻ em dưới 12 tuổi và cân nặng dưới 35 kg?",
+      "options": {
+        "A": "Domperidon",
+        "B": "Cisaprid",
+        "C": "Trimebutin",
+        "D": "Alverin citrat"
+      },
+      "correctKey": "A",
+      "tags": ["dieu-hoa-vd", "domperidon"],
+      "explanation": "Domperidon chống chỉ định ở trẻ em dưới 12 tuổi, người cân nặng dưới 35 kg, suy gan trung bình–nặng và bệnh tim mạch/kéo dài QT.",
+      "sourceFile": "Handout-THUỐC_ĐIỀU_CHỈNH_CHỨC_NĂNG_VẬN_ĐỘNG_BÀI_TIẾT_ĐƯỜNG_TIÊU_HÓA10.2.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "Trẻ em dưới 12 tuổi. - Người cân nặng dưới 35kg",
+      "targetSectionId": "sec_dieu_hoa_vd"
+    },
+    {
+      "id": "dl_b2_van_dong_bai_tiet_q05",
+      "lessonId": "dl_b2_van_dong_bai_tiet",
+      "difficulty": "easy",
+      "question": "Nồng độ glucose trong dung dịch Oresol áp lực thẩm thấu thấp là bao nhiêu mmol/l?",
+      "options": {
+        "A": "Đạt mức 111 mmol/l theo chuẩn",
+        "B": "Đạt mức 75 mmol/l theo chuẩn",
+        "C": "Đạt mức 90 mmol/l theo chuẩn",
+        "D": "Đạt mức 65 mmol/l theo chuẩn"
+      },
+      "correctKey": "B",
+      "tags": ["ors", "thanh-phan"],
+      "explanation": "Theo Bảng 2, ORS ALTT thấp chứa Glucose 75 mmol/l (Na+ 75, K+ 20, Cl- 65, Citrat 10 mmol/l), giảm so với 111 mmol/l ở ORS ALTT cao.",
+      "sourceFile": "Handout-THUỐC_ĐIỀU_CHỈNH_CHỨC_NĂNG_VẬN_ĐỘNG_BÀI_TIẾT_ĐƯỜNG_TIÊU_HÓA10.2.pdf",
+      "sourcePage": 10,
+      "sourceQuote": "Glucose \n111 mmol/l \n75 mmol/l",
+      "targetSectionId": "sec_ors"
+    },
+    {
+      "id": "dl_b2_van_dong_bai_tiet_q06",
+      "lessonId": "dl_b2_van_dong_bai_tiet",
+      "difficulty": "easy",
+      "question": "Theo phác đồ B của tài liệu, liều uống ORS điều trị mất nước nhẹ và vừa trong 4 giờ đầu là bao nhiêu?",
+      "options": {
+        "A": "Uống 50 ml/kg trong 4 giờ đầu",
+        "B": "Uống 100 ml/kg trong 4 giờ đầu",
+        "C": "Uống 75 ml/kg trong 4 giờ đầu",
+        "D": "Uống 200 ml/kg trong 4 giờ đầu"
+      },
+      "correctKey": "C",
+      "tags": ["ors", "phac-do-b"],
+      "explanation": "Phác đồ B điều trị mất nước vừa và nhẹ là uống 75 ml/kg trong 4 giờ đầu, sau đó điều chỉnh theo mức độ khát và đáp ứng.",
+      "sourceFile": "Handout-THUỐC_ĐIỀU_CHỈNH_CHỨC_NĂNG_VẬN_ĐỘNG_BÀI_TIẾT_ĐƯỜNG_TIÊU_HÓA10.2.pdf",
+      "sourcePage": 11,
+      "sourceQuote": "uống 75 ml/ kg trong 4 giờ đầu.",
+      "targetSectionId": "sec_ors"
+    },
+    {
+      "id": "dl_b2_van_dong_bai_tiet_q07",
+      "lessonId": "dl_b2_van_dong_bai_tiet",
+      "difficulty": "easy",
+      "question": "Không được dùng chế phẩm Saccharomyces boulardii đồng thời với nhóm thuốc nào sau đây?",
+      "options": {
+        "A": "Thuốc kháng histamin",
+        "B": "Thuốc kháng acid",
+        "C": "Thuốc lợi mật",
+        "D": "Thuốc kháng nấm"
+      },
+      "correctKey": "D",
+      "tags": ["men-vi-sinh", "tuong-tac"],
+      "explanation": "Saccharomyces boulardii là nấm men sống, không được dùng cùng các thuốc chống nấm và không trộn với nước/thức ăn nóng, quá lạnh hoặc có rượu.",
+      "sourceFile": "Handout-THUỐC_ĐIỀU_CHỈNH_CHỨC_NĂNG_VẬN_ĐỘNG_BÀI_TIẾT_ĐƯỜNG_TIÊU_HÓA10.2.pdf",
+      "sourcePage": 13,
+      "sourceQuote": "Saccharomyces boulardii không dùng cùng với các thuốc chống nấm.",
+      "targetSectionId": "sec_chong_tieu_chay"
+    },
+    {
+      "id": "dl_b2_van_dong_bai_tiet_q08",
+      "lessonId": "dl_b2_van_dong_bai_tiet",
+      "difficulty": "medium",
+      "question": "Cơ chế nào giúp lactulose được lựa chọn trong điều trị hôn mê gan?",
+      "options": {
+        "A": "Acid hóa trực tràng chuyển NH3 thành NH4 không hấp thu",
+        "B": "Bao phủ niêm mạc ruột ngăn hấp thu bilirubin trực tiếp",
+        "C": "Kích thích tế bào gan tăng tổng hợp albumin trong máu",
+        "D": "Ức chế trực tiếp enzym urease của tế bào biểu mô ruột"
+      },
+      "correctKey": "A",
+      "tags": ["nhuan-trang", "lactulose"],
+      "explanation": "Vi khuẩn ruột phân giải lactulose thành acid ngắn gây acid hóa trực tràng, kéo NH3 từ máu vào ruột và tạo NH4 không hấp thu đào thải theo phân.",
+      "sourceFile": "Handout-THUỐC_ĐIỀU_CHỈNH_CHỨC_NĂNG_VẬN_ĐỘNG_BÀI_TIẾT_ĐƯỜNG_TIÊU_HÓA10.2.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "NH3 kết hợp H+ tạo NH4, NH4 không hấp thu qua màng ruột nên theo phân ra ngoài.",
+      "targetSectionId": "sec_nhuan_tay"
+    },
+    {
+      "id": "dl_b2_van_dong_bai_tiet_q09",
+      "lessonId": "dl_b2_van_dong_bai_tiet",
+      "difficulty": "medium",
+      "question": "Vì sao không nên uống dầu khoáng làm mềm phân ngay lúc đi ngủ hoặc ở tư thế nằm?",
+      "options": {
+        "A": "Dễ gây co thắt cơ vòng Oddi vào ban đêm",
+        "B": "Nguy cơ hít sặc gây bệnh viêm phổi lipid",
+        "C": "Tăng mạnh bài tiết acid dịch vị khi nằm ngửa",
+        "D": "Giảm đào thải muối magnesi qua đường nước tiểu"
+      },
+      "correctKey": "B",
+      "tags": ["nhuan-trang", "dau-khoang"],
+      "explanation": "Dầu khoáng có thể gây bệnh viêm phổi lipid nếu hít vào phổi (nhất là trẻ em, người cao tuổi, khó nuốt, suy nhược), nên không uống lúc đi ngủ hay nằm.",
+      "sourceFile": "Handout-THUỐC_ĐIỀU_CHỈNH_CHỨC_NĂNG_VẬN_ĐỘNG_BÀI_TIẾT_ĐƯỜNG_TIÊU_HÓA10.2.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "Bệnh viêm phổi lipid do hít phải dầu khoáng.",
+      "targetSectionId": "sec_nhuan_tay"
+    },
+    {
+      "id": "dl_b2_van_dong_bai_tiet_q10",
+      "lessonId": "dl_b2_van_dong_bai_tiet",
+      "difficulty": "medium",
+      "question": "Điểm khác biệt chính về dược động học và tác dụng không mong muốn giữa metoclopramid và domperidon là gì?",
+      "options": {
+        "A": "Metoclopramid chọn lọc ruột nên không gây buồn ngủ",
+        "B": "Domperidon qua hàng rào máu não gây loạn trương lực",
+        "C": "Metoclopramid vào trung ương dễ gây phản ứng ngoại tháp",
+        "D": "Domperidon kích thích trực tiếp cả thực quản và đại tràng"
+      },
+      "correctKey": "C",
+      "tags": ["dieu-hoa-vd", "so-sanh"],
+      "explanation": "Khác domperidon không qua hàng rào máu–não, metoclopramid dễ qua hàng rào máu–não nên phong bế D2 cả trung ương, gây an thần và phản ứng ngoại tháp.",
+      "sourceFile": "Handout-THUỐC_ĐIỀU_CHỈNH_CHỨC_NĂNG_VẬN_ĐỘNG_BÀI_TIẾT_ĐƯỜNG_TIÊU_HÓA10.2.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "metoclopramid có tác dụng an thần và có thể gây phản ứng ngoại tháp",
+      "targetSectionId": "sec_dieu_hoa_vd"
+    },
+    {
+      "id": "dl_b2_van_dong_bai_tiet_q11",
+      "lessonId": "dl_b2_van_dong_bai_tiet",
+      "difficulty": "medium",
+      "question": "Đặc điểm tác dụng nổi bật nào phân biệt trimebutin với các thuốc điều hòa vận động khác?",
+      "options": {
+        "A": "Chỉ ức chế receptor D2 ở sàn não thất bốn",
+        "B": "Kích thích trực tiếp enzym cholinesterase tại thành ruột",
+        "C": "Đối kháng chọn lọc các receptor H1 ở ngoại biên",
+        "D": "Tác động khi rối loạn, không ảnh hưởng ruột lành"
+      },
+      "correctKey": "D",
+      "tags": ["dieu-hoa-vd", "trimebutin"],
+      "explanation": "Trimebutin kích thích receptor enkephalinergic ở ruột khi có rối loạn (kích thích cơ giảm vận động, chống co thắt cơ tăng vận động), không có tác dụng trên ruột bình thường.",
+      "sourceFile": "Handout-THUỐC_ĐIỀU_CHỈNH_CHỨC_NĂNG_VẬN_ĐỘNG_BÀI_TIẾT_ĐƯỜNG_TIÊU_HÓA10.2.pdf",
+      "sourcePage": 8,
+      "sourceQuote": "Kích thích receptor enkephalinergic ở ruột khi có rối loạn. Không có tác dụng trên ruột bình thường.",
+      "targetSectionId": "sec_dieu_hoa_vd"
+    },
+    {
+      "id": "dl_b2_van_dong_bai_tiet_q12",
+      "lessonId": "dl_b2_van_dong_bai_tiet",
+      "difficulty": "medium",
+      "question": "Tại sao hyoscin N-butylbromid chỉ có tác dụng hủy phó giao cảm ở ngoại biên?",
+      "options": {
+        "A": "Mang amin bậc 4 nên không vượt qua thần kinh trung ương",
+        "B": "Bị enzym tiêu hóa bất hoạt ngay khi thấm qua gan",
+        "C": "Gắn không hồi phục với protein huyết tương trong tuần hoàn",
+        "D": "Kích thước nhỏ nên bị thải nhanh qua ống thận trước"
+      },
+      "correctKey": "A",
+      "tags": ["chong-co-that", "hyoscin"],
+      "explanation": "Khác atropin sulfat tác dụng cả trung ương và ngoại biên, hyoscin N-butylbromid mang amin bậc 4 nên không vào được thần kinh trung ương.",
+      "sourceFile": "Handout-THUỐC_ĐIỀU_CHỈNH_CHỨC_NĂNG_VẬN_ĐỘNG_BÀI_TIẾT_ĐƯỜNG_TIÊU_HÓA10.2.pdf",
+      "sourcePage": 9,
+      "sourceQuote": "Vì mang amin bậc 4 nên không vào được thần kinh trung ương",
+      "targetSectionId": "sec_chong_non_ct"
+    },
+    {
+      "id": "dl_b2_van_dong_bai_tiet_q13",
+      "lessonId": "dl_b2_van_dong_bai_tiet",
+      "difficulty": "medium",
+      "question": "So với papaverin, thuốc chống co thắt trực tiếp alverin citrat có đặc tính hiệu lực và độc tính ra sao?",
+      "options": {
+        "A": "Tác dụng yếu hơn 3 lần, độc tính tăng 3 lần",
+        "B": "Tác dụng mạnh hơn 3 lần, độc tính kém 3 lần",
+        "C": "Tác dụng mạnh hơn 3 lần, độc tính ngang nhau",
+        "D": "Tác dụng tương đương nhau, độc tính kém 3 lần"
+      },
+      "correctKey": "B",
+      "tags": ["chong-co-that", "alverin"],
+      "explanation": "Bài giảng ghi rõ: so với papaverin, alverin citrat có tác dụng mạnh hơn 3 lần và độc tính kém 3 lần.",
+      "sourceFile": "Handout-THUỐC_ĐIỀU_CHỈNH_CHỨC_NĂNG_VẬN_ĐỘNG_BÀI_TIẾT_ĐƯỜNG_TIÊU_HÓA10.2.pdf",
+      "sourcePage": 9,
+      "sourceQuote": "So với papaverin, tác dụng mạnh hơn 3 lần, độc tính kém 3 lần.",
+      "targetSectionId": "sec_chong_non_ct"
+    },
+    {
+      "id": "dl_b2_van_dong_bai_tiet_q14",
+      "lessonId": "dl_b2_van_dong_bai_tiet",
+      "difficulty": "medium",
+      "question": "Đặc điểm nào giúp racecadotril khác với loperamid trong điều trị tiêu chảy cấp ở trẻ em?",
+      "options": {
+        "A": "Làm tăng trương lực cơ vòng hậu môn và giảm đau",
+        "B": "Ức chế chọn lọc nhu động đại tràng kéo dài vận chuyển",
+        "C": "Chỉ giảm tiết dịch ruột mà không giảm nhu động ruột",
+        "D": "Tạo lớp màng bao phủ niêm mạc và hấp phụ khí ruột"
+      },
+      "correctKey": "C",
+      "tags": ["chong-tieu-chay", "racecadotril"],
+      "explanation": "Racecadotril ức chế enkephalinase có hồi phục tại ruột, chỉ giảm tiết dịch và điện giải, không làm giảm nhu động ruột và không tăng trương lực cơ vòng hậu môn.",
+      "sourceFile": "Handout-THUỐC_ĐIỀU_CHỈNH_CHỨC_NĂNG_VẬN_ĐỘNG_BÀI_TIẾT_ĐƯỜNG_TIÊU_HÓA10.2.pdf",
+      "sourcePage": 12,
+      "sourceQuote": "Chỉ có tác dụng giảm tiết, không làm giảm nhu động ruột, không gây tăng trương lực cơ vòng co thắt hậu môn.",
+      "targetSectionId": "sec_chong_tieu_chay"
+    },
+    {
+      "id": "dl_b2_van_dong_bai_tiet_q15",
+      "lessonId": "dl_b2_van_dong_bai_tiet",
+      "difficulty": "medium",
+      "question": "Cơ chế sinh lý chủ yếu giúp thuốc thông mật làm thoát mật khỏi túi mật là gì?",
+      "options": {
+        "A": "Tăng tiết nước và điện giải của tế bào đường mật",
+        "B": "Kích thích trực tiếp tế bào gan tăng tổng hợp muối mật",
+        "C": "Ức chế acetylcholin gây giãn cơ trơn toàn bộ túi mật",
+        "D": "Làm tiết CCK gây co túi mật và giãn cơ tròn Oddi"
+      },
+      "correctKey": "D",
+      "tags": ["thong-mat", "co-che"],
+      "explanation": "Thuốc thông mật gây co thắt túi mật đồng thời giãn cơ tròn Oddi để mật thoát ra; tác dụng này hầu như do làm bài tiết CCK–PZ từ tá tràng.",
+      "sourceFile": "Handout-THUỐC_ĐIỀU_CHỈNH_CHỨC_NĂNG_VẬN_ĐỘNG_BÀI_TIẾT_ĐƯỜNG_TIÊU_HÓA10.2.pdf",
+      "sourcePage": 14,
+      "sourceQuote": "Hầu như các thuốc có tác dụng thông mật là do làm bài tiết CCK - PZ.",
+      "targetSectionId": "sec_loi_thong_mat"
+    }
+  ]
+}

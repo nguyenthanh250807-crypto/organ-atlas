@@ -1,43 +1,18 @@
 {
   "id": "genital",
-  "rootId": "FMA7160",
+  "rootId": "",
   "nameVi": "Hệ sinh dục",
   "nameEn": "Genital system",
   "color": "#f472b6",
   "isReferenceBones": false,
+  "overviewVi": "Hệ sinh dục nam đang giữ nguyên trong repo (tuyến tiền liệt).",
   "uniqueElementFiles": [
     "FJ3139.obj"
   ],
+  "pieceShardMap": {
+    "FJ3139.obj": "genital-general.glb"
+  },
   "items": [
-    {
-      "id": "FMA7160",
-      "bpId": "BP9785",
-      "ta2Id": null,
-      "nameEn": "genital system",
-      "nameLatin": null,
-      "nameVi": null,
-      "aliases": [
-        "genital system"
-      ],
-      "hint": null,
-      "system": "genital",
-      "region": "general",
-      "layer": "middle",
-      "isCore": false,
-      "isLeaf": false,
-      "depth": 0,
-      "parentId": null,
-      "childrenIds": [
-        "FMA9600"
-      ],
-      "elementFiles": [
-        "FJ3139.obj"
-      ],
-      "ownElementFiles": [],
-      "source": "partof",
-      "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
-      "descriptionSource": null
-    },
     {
       "id": "FMA9600",
       "bpId": "BP9784",
@@ -57,8 +32,8 @@
       "layer": "middle",
       "isCore": true,
       "isLeaf": true,
-      "depth": 1,
-      "parentId": "FMA7160",
+      "depth": 2,
+      "parentId": null,
       "childrenIds": [],
       "elementFiles": [
         "FJ3139.obj"
@@ -66,9 +41,44 @@
       "ownElementFiles": [
         "FJ3139.obj"
       ],
+      "pieceCount": 1,
+      "glbShard": "genital-general.glb",
       "source": "partof",
       "description": "Tiếp nối ngay dưới cổ bàng quang ở nam giới, gắn chặt vào hoành niệu dục và bao quanh đoạn niệu đạo tiền liệt.",
       "descriptionSource": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf"
+    },
+    {
+      "id": "FMA7160",
+      "bpId": "BP9785",
+      "ta2Id": null,
+      "nameEn": "genital system",
+      "nameLatin": null,
+      "nameVi": "Hệ sinh dục",
+      "aliases": [
+        "genital system",
+        "he sinh duc",
+        "hệ sinh dục"
+      ],
+      "hint": null,
+      "system": "genital",
+      "region": "general",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3139.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3139.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "genital-general.glb",
+      "source": "partof",
+      "description": "Hệ sinh dục (genital system) — cấu trúc thuộc hệ sinh dục, phân nhóm vùng chung.",
+      "descriptionSource": "RASA Human Atlas (BodyParts3D 4.0 / FMA) & TA2"
     }
   ]
 }

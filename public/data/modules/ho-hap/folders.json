@@ -1,0 +1,62 @@
+[
+  {
+    "id": "giai-phau-mo-phoi",
+    "title": "Giải phẫu – Mô phôi",
+    "description": "Đường hô hấp trên, khí quản, phổi – phế quản – màng phổi, cơ thành ngực – bụng và cơ hoành.",
+    "accent": "#38bdf8",
+    "order": 1,
+    "lessonIds": [
+      "hh_gp_duong_ho_hap_tren",
+      "hh_gp_phoi_phe_quan",
+      "hh_gp_co_hoanh_co_che"
+    ]
+  },
+  {
+    "id": "sinh-ly",
+    "title": "Sinh lý",
+    "description": "Đang chờ bạn gửi bổ sung PDF bài giảng phân môn này.",
+    "accent": "#34d399",
+    "order": 2,
+    "lessonIds": []
+  },
+  {
+    "id": "hoa-sinh",
+    "title": "Hóa sinh",
+    "description": "Đang chờ bạn gửi bổ sung PDF bài giảng phân môn này.",
+    "accent": "#fbbf24",
+    "order": 3,
+    "lessonIds": []
+  },
+  {
+    "id": "sinh-ly-benh",
+    "title": "Sinh lý bệnh",
+    "description": "Đang chờ bạn gửi bổ sung PDF bài giảng phân môn này.",
+    "accent": "#fb7185",
+    "order": 4,
+    "lessonIds": []
+  },
+  {
+    "id": "giai-phau-benh",
+    "title": "Giải phẫu bệnh",
+    "description": "Đang chờ bạn gửi bổ sung PDF bài giảng phân môn này.",
+    "accent": "#c084fc",
+    "order": 5,
+    "lessonIds": []
+  },
+  {
+    "id": "duoc-ly",
+    "title": "Dược lý",
+    "description": "Đang chờ bạn gửi bổ sung PDF bài giảng phân môn này.",
+    "accent": "#2dd4bf",
+    "order": 6,
+    "lessonIds": []
+  },
+  {
+    "id": "chan-doan-hinh-anh",
+    "title": "Chẩn đoán hình ảnh",
+    "description": "Đang chờ bạn gửi bổ sung PDF bài giảng phân môn này.",
+    "accent": "#60a5fa",
+    "order": 7,
+    "lessonIds": []
+  }
+]

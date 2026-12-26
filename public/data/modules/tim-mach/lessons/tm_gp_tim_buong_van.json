@@ -1,0 +1,228 @@
+{
+  "id": "tm_gp_tim_buong_van",
+  "moduleId": "tim-mach",
+  "folderId": "giai-phau-mo-phoi",
+  "title": "Giải phẫu tim: hình thể ngoài, bốn buồng tim, van tim và hệ dẫn truyền",
+  "shortTitle": "GP Tim, Buồng & Van tim",
+  "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+  "pageCount": 8,
+  "pdfPath": null,
+  "objectives": [
+    "Mô tả vị trí, kích thước, trọng lượng và liên quan đáy tim, mặt ức sườn cùng hình chiếu tứ giác của tim lên thành ngực.",
+    "Mô tả đặc điểm hình thể trong của hai tâm nhĩ và hai tâm thất, kèm cấu tạo của bốn van tim và hệ thống cơ nhú – thừng gân.",
+    "Trình bày ba lớp cấu tạo thành tim (ngoại tâm mạc, cơ tim, nội tâm mạc), hai xoang ngoại tâm mạc và sơ đồ hệ thống dẫn truyền của tim."
+  ],
+  "linkedFmaIds": [
+    "cardiovascular:FMA7165",
+    "cardiovascular:FMA7096",
+    "cardiovascular:FMA11359",
+    "cardiovascular:FMA9457",
+    "cardiovascular:FMA7098",
+    "cardiovascular:FMA9291",
+    "cardiovascular:FMA9533",
+    "cardiovascular:FMA9535",
+    "cardiovascular:FMA7216",
+    "cardiovascular:FMA7234",
+    "cardiovascular:FMA7238",
+    "cardiovascular:FMA7239",
+    "cardiovascular:FMA7240",
+    "cardiovascular:FMA7246",
+    "cardiovascular:FMA7247",
+    "cardiovascular:FMA7249",
+    "cardiovascular:FMA7250",
+    "cardiovascular:FMA7259",
+    "cardiovascular:FMA7260",
+    "cardiovascular:FMA7261",
+    "cardiovascular:FMA7262",
+    "cardiovascular:FMA84856",
+    "cardiovascular:FMA50040",
+    "cardiovascular:FMA3862",
+    "cardiovascular:FMA3734",
+    "cardiovascular:FMA50872",
+    "cardiovascular:FMA50873"
+  ],
+  "toc": [
+    { "id": "dai-cuong-hinh-the-ngoai", "label": "1. Đại cương, đáy tim & mặt ức sườn" },
+    { "id": "cac-tam-nhi", "label": "2. Tâm nhĩ phải & tâm nhĩ trái" },
+    { "id": "tam-that-va-van-tim", "label": "3. Hai tâm thất & bốn van tim" },
+    { "id": "ngoai-tam-mac", "label": "4. Ngoại tâm mạc (màng ngoài tim)" },
+    { "id": "co-tim-dan-truyen", "label": "5. Cơ tim, hệ dẫn truyền & nội tâm mạc" }
+  ],
+  "sections": [
+    {
+      "id": "dai-cuong-hinh-the-ngoai",
+      "heading": "1. Đại cương, đáy tim & mặt ức sườn",
+      "sourcePage": 76,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Vị trí và chức năng: tim (cor) là khối cơ đặc biệt bọc khoang rỗng bốn buồng, hoạt động như cái bơm vừa hút vừa đẩy máu; nằm trong trung thất giữa, trên cơ hoành, sau xương ức, giữa hai phổi, hơi lệch sang trái (tr. PDF 76).",
+            "Kích thước và trọng lượng: cân nặng trung bình ở người trưởng thành là 270gr ở nam và 260gr ở nữ; thể tích bằng nắm tay người lớn; trục lớn từ đáy tới đỉnh khoảng 12cm, bề ngang khoảng 8cm (tr. PDF 76).",
+            "Hướng tim: giống hình tháp ba mặt, một đáy và một đỉnh; đỉnh quay ra trước hơi sang trái, đáy quay ra sau hơi sang phải; trục lớn đi từ sau ra trước hơi chếch xuống dưới và sang trái (tr. PDF 76)."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["Mặt / phần tim", "Đặc điểm giải phẫu & liên quan (tr. PDF 76–77)", "Chi tiết nổi bật"],
+          "rows": [
+            [
+              "Đáy tim (basis cordis)",
+              "Quay ra sau ứng với mặt sau hai tâm nhĩ, ngăn bởi rãnh gian nhĩ. Bên phải là tâm nhĩ phải liên quan màng phổi phải và thần kinh hoành phải; bên trái là tâm nhĩ trái liên quan thực quản.",
+              "Mặt sau tâm nhĩ phải có rãnh tận cùng (sulcus terminalis) nối bờ phải tĩnh mạch chủ trên và dưới, tạo xoang tĩnh mạch chủ. Khi suy tim, tâm nhĩ trái phình to có thể đè vào thực quản."
+            ],
+            [
+              "Mặt ức sườn (facies sternocostalis)",
+              "Liên quan phía trước với mặt sau xương ức và các sụn sườn III–VI; ở trẻ em thường có tuyến ức nằm chen giữa tim và thành ngực.",
+              "Rãnh vành ngăn tâm nhĩ trên với tâm thất dưới; thân động mạch phổi ở bên trái, động mạch chủ ở bên phải; hai bên là tiểu nhĩ phải và trái. Rãnh gian thất trước chứa nhánh gian thất trước động mạch vành trái (a. coronaris sinistra) và tĩnh mạch tim lớn (v. cordis magna)."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Hình chiếu tứ giác mặt ức sườn lên thành ngực (tr. PDF 77): góc trên trái ở khoang gian sườn 2 cạnh bờ trái xương ức; góc trên phải ở khoang gian sườn 2 cạnh bờ phải xương ức; góc dưới trái ở khoang gian sườn V ngay dưới núm vú trái khoảng 1 cm; góc dưới phải ở khoang gian sườn V cạnh bờ phải xương ức."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Lưu ý về phạm vi trang nguồn",
+          "text": "Các trang PDF 78–80 (mặt hoành, mặt phổi, hình chiếu chi tiết lỗ van trên Hình 32.3 và phần đầu mô tả vách gian nhĩ – gian thất) không nằm trong bộ ảnh PNG đính kèm của bài học này nên không được tự bổ sung."
+        }
+      ]
+    },
+    {
+      "id": "cac-tam-nhi",
+      "heading": "2. Tâm nhĩ phải & tâm nhĩ trái",
+      "sourcePage": 81,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mỗi tâm nhĩ thông với một túi nhỏ phía trước gọi là tiểu nhĩ và thông với tâm thất cùng bên qua lỗ nhĩ thất có van đậy kín (tr. PDF 81)."
+        },
+        {
+          "type": "table",
+          "headers": ["Buồng tim", "Các lỗ đổ vào & van liên quan", "Đặc điểm thành trong (tr. PDF 81–82)"],
+          "rows": [
+            [
+              "Tâm nhĩ phải (atrium dextrum)",
+              "Lỗ nhĩ thất phải (phía trước); lỗ tĩnh mạch chủ dưới (phía sau dưới, có van tĩnh mạch chủ dưới); lỗ xoang tĩnh mạch vành (gần lỗ nhĩ thất, đậy một phần bởi van xoang tĩnh mạch vành); lỗ tĩnh mạch chủ trên (phía trên, không có van); nhiều lỗ tĩnh mạch nhỏ (foramina venarum minimarum).",
+              "Thành trong có hố bầu dục và viền hố bầu dục; phía trên lỗ nhĩ thất là tiểu nhĩ phải. Mào tận cùng (crista terminalis) ứng với rãnh tận cùng bên ngoài; bên phải rãnh có các cơ lược (mm. pectinati); phía dưới thành sau đôi khi có củ gian tĩnh mạch (tuberculum intervenosum)."
+            ],
+            [
+              "Tâm nhĩ trái (atrium sinistrum)",
+              "Lỗ nhĩ thất trái (phía trước); bốn lỗ tĩnh mạch phổi (ostia venarum pulmonalium).",
+              "Thành trong có van lỗ bầu dục; phía trên thông với tiểu nhĩ trái (auricula sinistra)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tam-that-va-van-tim",
+      "heading": "3. Hai tâm thất & bốn van tim",
+      "sourcePage": 82,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hai tâm thất đều có thành rất dày (đặc biệt là tâm thất trái để bóp máu vào vòng tuần hoàn lớn), mặt trong sần sùi vì nhiều cơ nổi lên và có các động mạch lớn đi ra mang van đậy rất kín (tr. PDF 82–83)."
+        },
+        {
+          "type": "table",
+          "headers": ["Cấu trúc", "Tâm thất phải (ventriculus dexter)", "Tâm thất trái (ventriculus sinister)"],
+          "rows": [
+            [
+              "Hình dạng & thành",
+              "Hình tháp ba mặt (trước, sau, trong), một nền sau và một đỉnh trước; thể tích nhỏ hơn và thành mỏng hơn tâm thất trái (tr. PDF 82).",
+              "Hình nón dẹt, hai thành trái (ngoài) và phải (trong), một nền và một đỉnh; thành rất dầy (tr. PDF 83)."
+            ],
+            [
+              "Van nhĩ thất",
+              "Van nhĩ thất phải hay van ba lá (valva tricuspidalis): lá trước, lá sau và lá vách (lá trong) ứng với ba thành thất (tr. PDF 82).",
+              "Van nhĩ thất trái hay van tăng mạo / mũ ni (valva mitralis): hai lá gồm lá trước (lá ngoài) và lá sau (lá trong) (tr. PDF 83)."
+            ],
+            [
+              "Van động mạch",
+              "Lỗ thân động mạch phổi ở phía trước trên lỗ nhĩ thất phải, có van thân động mạch phổi gồm 3 van bán nguyệt: trước, phải và trái; giữa bờ tự do mỗi van có cục van bán nguyệt (tr. PDF 82).",
+              "Lỗ động mạch chủ nằm ở phía phải lỗ nhĩ thất trái, có van động mạch chủ gồm 3 van bán nguyệt: sau, phải và trái; mỗi van đều có cục van bán nguyệt (tr. PDF 83)."
+            ],
+            [
+              "Đường ra & cấu trúc đặc biệt",
+              "Phần gần lỗ thân động mạch phổi hẹp lại thành nón động mạch (phễu / infundibulum), ngăn với phần còn lại bởi mào trên tâm thất (crista supraventricularis). Đôi khi có bè vách viền (trabecula septomarginalis) nối thành vách tới cơ nhú trước, chứa trụ phải bó nhĩ thất (tr. PDF 82–83).",
+              "Máu đi qua động mạch chủ vào vòng tuần hoàn lớn khắp cơ thể (tr. PDF 83)."
+            ],
+            [
+              "Cơ nhú & thừng gân",
+              "Ba nhóm cơ nhú ứng với ba thành: cơ nhú trước, cơ nhú sau và các cơ nhú vách; thừng gân (chordae tendineae) nối đầu tự do cơ nhú với các lá van ba lá (tr. PDF 83).",
+              "Hai cơ nhú gồm cơ nhú trước và cơ nhú sau; thừng gân dính từ đỉnh cơ tới các lá van tăng mạo (tr. PDF 83–84)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ngoai-tam-mac",
+      "heading": "4. Ngoại tâm mạc (màng ngoài tim)",
+      "sourcePage": 84,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Thành tim gồm ba lớp: ngoại tâm mạc, cơ tim và nội tâm mạc. Ngoại tâm mạc (pericardium) hay màng ngoài tim là một túi kín gồm bao sợi ở ngoài và bao thanh mạc ở trong (tr. PDF 84)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Ngoại tâm mạc sợi (pericardium fibrosum): bao bọc phía ngoài tim, có các thớ sợi dính vào cơ hoành, cột sống, xương ức, khí quản, phế quản và thực quản; các thớ bám xương ức biệt hóa thành dây chằng ức ngoại tâm mạc (ligg. sternopericardiaca) (tr. PDF 84).",
+            "Ngoại tâm mạc thanh mạc (pericardium serosum): gồm lá thành (lamina parietalis) và lá tạng (lamina visceralis); giữa hai lá là khoang ảo ổ ngoại tâm mạc (cavum pericardii), khi viêm chứa nhiều dịch (tr. PDF 84).",
+            "Hai bao mạch ở đáy tim: bao động mạch ở phía trước bọc động mạch chủ và thân động mạch phổi; bao tĩnh mạch ở phía sau bọc các tĩnh mạch phổi và tĩnh mạch chủ trên (tr. PDF 84).",
+            "Xoang ngang ngoại tâm mạc (sinus transversus pericardii): nằm giữa hai bao mạch; khi thọc ngón tay qua xoang ngang, tay luồn phía sau các động mạch và phía trước các tĩnh mạch (tr. PDF 84–85).",
+            "Xoang chếch ngoại tâm mạc (sinus obliquus pericardii): hố nông lõm như túi cùng nằm giữa hai tĩnh mạch phổi phải và hai tĩnh mạch phổi trái ở mặt sau tâm nhĩ trái (tr. PDF 85)."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Lưu ý giới hạn mô hình 3D BodyParts3D",
+          "text": "Cấu trúc màng ngoài tim (ngoại tâm mạc sợi, ngoại tâm mạc thanh mạc, xoang ngang và xoang chếch) hiện chưa có mesh tách riêng trong BodyParts3D (tệp cardiovascular.json). Đồng thời, bộ dữ liệu 3D tim mạch hiện tại chỉ tách chi tiết các buồng và van nửa phải tim (tâm nhĩ phải, tâm thất phải, van ba lá, van động mạch phổi) cùng hệ động mạch vành và các động mạch lớn; nửa trái tim và hệ dẫn truyền chưa có mesh riêng."
+        }
+      ]
+    },
+    {
+      "id": "co-tim-dan-truyen",
+      "heading": "5. Cơ tim, hệ dẫn truyền & nội tâm mạc",
+      "sourcePage": 85,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Cơ tim (myocardium): mỏng ở tâm nhĩ, rất dày ở tâm thất đặc biệt là tâm thất trái. Đại bộ phận là sợi cơ co bóp; phần nhỏ là sợi cơ kém biệt hóa mang tính chất thần kinh tạo thành hệ thống dẫn truyền của tim (tr. PDF 85).",
+            "Cốt sợi của tim: cơ tim bám vào bốn vòng sợi (anuli fibrosi) quây quanh hai lỗ nhĩ thất, lỗ động mạch chủ và lỗ thân động mạch phổi. Phần sợi giáp giới giữa lỗ động mạch chủ với hai lỗ nhĩ thất dày và chắc gọi là các tam giác sợi (trigona fibrosa). Các thớ cơ gồm loại riêng cho từng buồng và loại chung cho hai tâm nhĩ hoặc hai tâm thất (tr. PDF 85)."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["Thành phần hệ dẫn truyền", "Vị trí & đường đi theo bài giảng (tr. PDF 86)"],
+          "rows": [
+            [
+              "Nút xoang nhĩ (nodus sinuatrialis)",
+              "Nằm ở thành phải của tâm nhĩ phải, phía ngoài lỗ tĩnh mạch chủ trên."
+            ],
+            [
+              "Nút nhĩ thất (nodus atrioventricularis)",
+              "Nằm trong thành của tâm nhĩ phải, giữa lá trong của van ba lá và lỗ xoang tĩnh mạch vành."
+            ],
+            [
+              "Bó nhĩ thất (fasciculus atrioventricularis)",
+              "Tách ra từ nút nhĩ thất, nằm ở mặt phải của vách nhĩ thất; đi hết phần màng của vách gian thất thì chia hai trụ: trụ phải (crus dextrum) phân nhánh trong thành tâm thất phải, nằm trong bè vách viền và tận cùng ở chân các cơ nhú; trụ trái (crus sinistrum) chui qua vách tỏa vào thành tâm thất trái và cũng tận cùng ở chân các cơ nhú."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nội tâm mạc (endocardium) hay màng trong tim là màng rất mỏng phủ và dính chặt lên toàn bộ mặt trong các buồng tim, liên tiếp với nội mạc của các mạch máu ra vào tim. Viêm nội tâm mạc có thể gây hẹp hoặc hở các van tim, hoặc tạo các cục huyết khối làm tắc động mạch (tr. PDF 86)."
+        }
+      ]
+    }
+  ]
+}

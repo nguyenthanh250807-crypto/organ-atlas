@@ -1,0 +1,83 @@
+[
+  {
+    "id": "giai-phau-mo-phoi",
+    "title": "Giải phẫu – Mô phôi",
+    "description": "Ống tiêu hóa, tuyến tiêu hóa, mạch máu, cấu trúc vi thể và phôi thai học.",
+    "accent": "#38bdf8",
+    "order": 1,
+    "lessonIds": [
+      "gp_b1_ong_th",
+      "gp_b2_tuyen_th",
+      "gp_b3_mach_mau",
+      "mh_b1_ong_th",
+      "mh_b2_tuyen_th",
+      "pt_b1_tieu_hoa"
+    ]
+  },
+  {
+    "id": "sinh-ly",
+    "title": "Sinh lý",
+    "description": "Hoạt động cơ học, hấp thu, bài tiết và điều hòa bài tiết tiêu hóa.",
+    "accent": "#34d399",
+    "order": 2,
+    "lessonIds": [
+      "sl_b1_co_hoc_hap_thu",
+      "sl_b2_bai_tiet"
+    ]
+  },
+  {
+    "id": "hoa-sinh",
+    "title": "Hóa sinh",
+    "description": "Dịch tụy ngoại tiết, enzyme tụy và chức phận hóa sinh – xét nghiệm gan mật.",
+    "accent": "#fbbf24",
+    "order": 3,
+    "lessonIds": [
+      "hs_b1_tuy_ngoai_tiet",
+      "hs_b2_gan_mat"
+    ]
+  },
+  {
+    "id": "sinh-ly-benh",
+    "title": "Sinh lý bệnh",
+    "description": "Rối loạn hoạt động cơ học, hấp thu và rối loạn bài tiết hệ tiêu hóa.",
+    "accent": "#fb7185",
+    "order": 4,
+    "lessonIds": [
+      "slb_b1_co_hoc_hap_thu",
+      "slb_b2_bai_tiet"
+    ]
+  },
+  {
+    "id": "giai-phau-benh",
+    "title": "Giải phẫu bệnh",
+    "description": "Tổn thương đại thể và vi thể ống tiêu hóa và bệnh học gan.",
+    "accent": "#c084fc",
+    "order": 5,
+    "lessonIds": [
+      "gpb_b1_ong_th",
+      "gpb_b2_benh_hoc_gan"
+    ]
+  },
+  {
+    "id": "duoc-ly",
+    "title": "Dược lý",
+    "description": "Thuốc điều trị viêm loét dạ dày – tá tràng và thuốc điều chỉnh vận động, bài tiết.",
+    "accent": "#2dd4bf",
+    "order": 6,
+    "lessonIds": [
+      "dl_b1_thuoc_loet",
+      "dl_b2_van_dong_bai_tiet"
+    ]
+  },
+  {
+    "id": "chan-doan-hinh-anh",
+    "title": "Chẩn đoán hình ảnh",
+    "description": "Siêu âm gan mật – CLVT và X-quang thường quy ống tiêu hóa.",
+    "accent": "#60a5fa",
+    "order": 7,
+    "lessonIds": [
+      "cdha_b1_sieu_am",
+      "cdha_b2_xquang"
+    ]
+  }
+]

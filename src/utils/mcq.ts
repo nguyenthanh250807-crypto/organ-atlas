@@ -2,6 +2,27 @@ import type { OrganItem } from '../types/anatomy';
 
 export type McqOptionKey = 'A' | 'B' | 'C' | 'D';
 const OPTION_KEYS: McqOptionKey[] = ['A', 'B', 'C', 'D'];
+export const MCQ_WRITE_EXP_STORAGE_KEY = 'organ_atlas_mcq_write_exp_v1';
+
+export function loadMcqWriteExpPref(): boolean {
+  if (typeof window === 'undefined' || !window.localStorage) return true;
+  try {
+    const raw = window.localStorage.getItem(MCQ_WRITE_EXP_STORAGE_KEY);
+    if (raw === '0' || raw === 'false') return false;
+    return true;
+  } catch {
+    return true;
+  }
+}
+
+export function saveMcqWriteExpPref(enabled: boolean): void {
+  if (typeof window === 'undefined' || !window.localStorage) return;
+  try {
+    window.localStorage.setItem(MCQ_WRITE_EXP_STORAGE_KEY, enabled ? '1' : '0');
+  } catch {
+    // ignore storage quota errors
+  }
+}
 
 export interface McqOption {
   key: McqOptionKey;
@@ -72,13 +93,17 @@ export function maskSelfNameInDescription(description: string, item: Pick<OrganI
   return masked;
 }
 
+function normalizeChoiceKey(s: string): string {
+  return s.normalize('NFC').replace(/\s+/g, ' ').trim().toLowerCase();
+}
+
 export function buildNameMcq(
   target: OrganItem,
   systemItems: OrganItem[],
   rng: () => number = Math.random,
 ): McqQuestion | null {
   const targetTitle = getOrganDisplayTitle(target);
-  const targetKey = targetTitle.toLowerCase();
+  const targetKey = normalizeChoiceKey(targetTitle);
 
   const tier1 = systemItems.filter(
     (it) => it.id !== target.id && it.isCore === target.isCore && it.region === target.region,
@@ -94,7 +119,7 @@ export function buildNameMcq(
   for (const tier of [tier1, tier2, tier3]) {
     if (chosen.length >= 3) break;
     for (const cand of shuffleWithRng(tier, rng)) {
-      const titleKey = getOrganDisplayTitle(cand).toLowerCase();
+      const titleKey = normalizeChoiceKey(getOrganDisplayTitle(cand));
       if (usedTitles.has(titleKey)) continue;
       usedTitles.add(titleKey);
       chosen.push(cand);

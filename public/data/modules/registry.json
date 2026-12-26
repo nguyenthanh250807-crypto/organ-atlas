@@ -1,0 +1,38 @@
+[
+  {
+    "id": "tieu-hoa",
+    "title": "Module Tiêu Hóa",
+    "shortTitle": "Tiêu Hóa",
+    "subtitle": "Đủ 7/7 phân môn · 18 bài giảng · 270 câu trắc nghiệm",
+    "accent": "#7DD1FF",
+    "systemId": "alimentary",
+    "status": "complete"
+  },
+  {
+    "id": "ho-hap",
+    "title": "Module Hô Hấp",
+    "shortTitle": "Hô Hấp",
+    "subtitle": "Giải phẫu & Cơ chế thông khí (NQQ Tập 1–2) · Chờ bổ sung 6 phân môn",
+    "accent": "#38bdf8",
+    "systemId": "respiratory",
+    "status": "anatomy-ready"
+  },
+  {
+    "id": "tim-mach",
+    "title": "Module Tim Mạch",
+    "shortTitle": "Tim Mạch",
+    "subtitle": "Giải phẫu Tim, Van tim & Mạch lớn (NQQ Tập 2) · Chờ bổ sung 6 phân môn",
+    "accent": "#fb7185",
+    "systemId": "cardiac",
+    "status": "anatomy-ready"
+  },
+  {
+    "id": "tiet-nieu",
+    "title": "Module Tiết Niệu",
+    "shortTitle": "Tiết Niệu",
+    "subtitle": "Giải phẫu Tiết niệu & Sàn chậu (7.2 PDF + NQQ Tập 2) · Chờ bổ sung 6 phân môn",
+    "accent": "#fbbf24",
+    "systemId": "urinary",
+    "status": "anatomy-ready"
+  }
+]

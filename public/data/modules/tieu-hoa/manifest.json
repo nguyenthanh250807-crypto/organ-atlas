@@ -1,0 +1,128 @@
+{
+  "id": "tieu-hoa",
+  "title": "Module Tiêu Hóa",
+  "subtitle": "Thư viện lý thuyết & ngân hàng trắc nghiệm chuẩn RemNote Zero-Hint (18 PDF · 7 phân môn)",
+  "institution": "ĐH Y Dược Thái Bình (theo bộ bài giảng đính kèm)",
+  "theme": "dark",
+  "folderCount": 7,
+  "lessonCount": 18,
+  "questionCount": 270,
+  "difficultyPolicy": {
+    "allowed": ["easy", "medium"],
+    "removedNote": "Đã bỏ độ khó 'hard' theo yêu cầu; mỗi bài gồm 7 câu Dễ + 8 câu Trung bình."
+  },
+  "sources": [
+    {
+      "lessonId": "gp_b1_ong_th",
+      "folderId": "giai-phau-mo-phoi",
+      "sourceFile": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf",
+      "pageCount": 12
+    },
+    {
+      "lessonId": "gp_b2_tuyen_th",
+      "folderId": "giai-phau-mo-phoi",
+      "sourceFile": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf",
+      "pageCount": 4
+    },
+    {
+      "lessonId": "gp_b3_mach_mau",
+      "folderId": "giai-phau-mo-phoi",
+      "sourceFile": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf",
+      "pageCount": 6
+    },
+    {
+      "lessonId": "mh_b1_ong_th",
+      "folderId": "giai-phau-mo-phoi",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "pageCount": 11
+    },
+    {
+      "lessonId": "mh_b2_tuyen_th",
+      "folderId": "giai-phau-mo-phoi",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+      "pageCount": 5
+    },
+    {
+      "lessonId": "pt_b1_tieu_hoa",
+      "folderId": "giai-phau-mo-phoi",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "pageCount": 9
+    },
+    {
+      "lessonId": "sl_b1_co_hoc_hap_thu",
+      "folderId": "sinh-ly",
+      "sourceFile": "HOẠT_ĐỘNG_CƠ_HỌC,_HOẠT_ĐỘNG_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.1.pdf",
+      "pageCount": 11
+    },
+    {
+      "lessonId": "sl_b2_bai_tiet",
+      "folderId": "sinh-ly",
+      "sourceFile": "HOẠT_ĐỘNG_BÀI_TIẾT_VÀ_ĐIỀU_HÒA_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.1.pdf",
+      "pageCount": 13
+    },
+    {
+      "lessonId": "hs_b1_tuy_ngoai_tiet",
+      "folderId": "hoa-sinh",
+      "sourceFile": "Hóa_sinh_tụy9.1.pdf",
+      "pageCount": 10
+    },
+    {
+      "lessonId": "hs_b2_gan_mat",
+      "folderId": "hoa-sinh",
+      "sourceFile": "HÓA_SINH_GAN8.pdf",
+      "pageCount": 18
+    },
+    {
+      "lessonId": "slb_b1_co_hoc_hap_thu",
+      "folderId": "sinh-ly-benh",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_CƠ_HỌC_VÀ_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.2.pdf",
+      "pageCount": 9
+    },
+    {
+      "lessonId": "slb_b2_bai_tiet",
+      "folderId": "sinh-ly-benh",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.2.pdf",
+      "pageCount": 9
+    },
+    {
+      "lessonId": "gpb_b1_ong_th",
+      "folderId": "giai-phau-benh",
+      "sourceFile": "Handout_GPB_một_số_bệnh_lý_ống_tiêu_hóa2.2_(02.2025).pdf",
+      "pageCount": 9
+    },
+    {
+      "lessonId": "gpb_b2_benh_hoc_gan",
+      "folderId": "giai-phau-benh",
+      "sourceFile": "TỔN_THƯƠNG_ĐẠI_THỂ_VÀ_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA_gan_6.2.pdf",
+      "pageCount": 10
+    },
+    {
+      "lessonId": "dl_b1_thuoc_loet",
+      "folderId": "duoc-ly",
+      "sourceFile": "Handout_-_thuốc_dạ_dày_tá_tràng4.1.pdf",
+      "pageCount": 13
+    },
+    {
+      "lessonId": "dl_b2_van_dong_bai_tiet",
+      "folderId": "duoc-ly",
+      "sourceFile": "Handout-THUỐC_ĐIỀU_CHỈNH_CHỨC_NĂNG_VẬN_ĐỘNG_BÀI_TIẾT_ĐƯỜNG_TIÊU_HÓA10.2.pdf",
+      "pageCount": 14
+    },
+    {
+      "lessonId": "cdha_b1_sieu_am",
+      "folderId": "chan-doan-hinh-anh",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "pageCount": 8
+    },
+    {
+      "lessonId": "cdha_b2_xquang",
+      "folderId": "chan-doan-hinh-anh",
+      "sourceFile": "X_-_QUANG_THƯỜNG_QUY_HỆ_TIÊU_HOÁ9.2.pdf",
+      "pageCount": 16
+    }
+  ],
+  "notes": [
+    "Toàn bộ nội dung tóm tắt, bảng biểu, số liệu và trích dẫn đều đối chiếu nguyên văn từ 18 bài giảng PDF đã gửi.",
+    "Chênh lệch giữa các bài giảng gốc được giữ minh bạch: gp_b2_tuyen_th (tr.2) chia phân thùy đuôi I riêng biệt (5 phân thùy), trong khi cdha_b1_sieu_am (tr.2) xếp I vào phân thùy giữa gan trái cùng IV; pt_b1_tieu_hoa (tr.7–8) in \"túi thừa Merkel\" (tương ứng túi thừa Meckel); gp_b1_ong_th (tr.6) ghi 1/3 trên thực quản là cơ vân, trong khi mh_b1_ong_th (tr.2) ghi 1/4 trên."
+  ]
+}

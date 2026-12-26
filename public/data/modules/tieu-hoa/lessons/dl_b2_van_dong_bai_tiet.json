@@ -1,0 +1,201 @@
+{
+  "id": "dl_b2_van_dong_bai_tiet",
+  "moduleId": "tieu-hoa",
+  "folderId": "duoc-ly",
+  "title": "Thuốc điều chỉnh chức năng vận động và bài tiết đường tiêu hóa",
+  "shortTitle": "Thuốc vận động & bài tiết",
+  "sourceFile": "Handout-THUỐC_ĐIỀU_CHỈNH_CHỨC_NĂNG_VẬN_ĐỘNG_BÀI_TIẾT_ĐƯỜNG_TIÊU_HÓA10.2.pdf",
+  "pageCount": 14,
+  "pdfPath": null,
+  "objectives": [
+    "Phân tích được cơ chế, đặc điểm tác dụng, áp dụng điều trị của các thuốc kích thích và điều chỉnh vận động đường tiêu hóa.",
+    "Trình bày được cơ chế, đặc điểm tác dụng của các thuốc chống co thắt và làm giảm nhu động ruột.",
+    "Phân tích được cơ chế và đặc điểm tác dụng và áp dụng điều trị của các thuốc chống tiêu chảy.",
+    "Trình bày được cơ chế, đặc điểm tác dụng của các thuốc lợi mật và thông mật."
+  ],
+  "linkedFmaIds": [
+    "FMA71132",
+    "FMA7148",
+    "FMA7200",
+    "FMA7201",
+    "FMA7206",
+    "FMA7202",
+    "FMA14665",
+    "FMA14544",
+    "FMA7197"
+  ],
+  "toc": [
+    { "id": "sec_gay_non", "label": "1. Thuốc gây nôn" },
+    { "id": "sec_nhuan_tay", "label": "2. Thuốc nhuận tràng & thuốc tẩy tràng" },
+    { "id": "sec_dieu_hoa_vd", "label": "3. Thuốc điều hòa chức năng vận động tiêu hóa" },
+    { "id": "sec_chong_non_ct", "label": "4. Thuốc chống nôn & chống co thắt cơ trơn" },
+    { "id": "sec_ors", "label": "5. Bù nước – điện giải (ORS ALTT cao vs thấp)" },
+    { "id": "sec_chong_tieu_chay", "label": "6. Thuốc giảm tiết/nhu động, hấp phụ & men vi sinh" },
+    { "id": "sec_loi_thong_mat", "label": "7. Thuốc lợi mật và thuốc thông mật" }
+  ],
+  "sections": [
+    {
+      "id": "sec_gay_non",
+      "heading": "1. Thuốc gây nôn",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Trung tâm nôn nằm ở hành não, chịu sự chi phối của mê đạo và vùng nhận cảm hóa học ở sàn não thất 4 (area postrema, “trigger zone”). Thuốc gây nôn được chỉ định trong ngộ độc cấp tính qua đường tiêu hóa (nhưng thực hành thường rửa dạ dày tốt hơn) và không dùng cho người đã hôn mê hoặc nhiễm độc chất ăn mòn (acid, base)."
+        },
+        {
+          "type": "table",
+          "headers": ["Loại thuốc gây nôn", "Cơ chế tác dụng", "Thuốc & liều dùng theo PDF (tr.2)"],
+          "rows": [
+            ["Trung ương", "Kích thích vùng nhận cảm hóa học “trigger”.", "Apomorphin (cường dopamin trên hệ tiêu hóa: kích thích trung tâm nôn, tăng nhu động dạ dày)."],
+            ["Ngoại biên", "Kích thích ngọn dây thần kinh lưỡi, hầu và dây phế vị tại niêm mạc dạ dày.", "Đồng sulfat, kẽm sulfat."],
+            ["Cơ chế hỗn hợp", "Cơ chế hỗn hợp (trung ương và ngoại biên).", "Ipeca / ipecacuanha: nang bột 1–2 g, rượu thuốc 5–20 mL, hoặc siro 15 mL; có thể nhắc lại từng 15 phút đến khi nôn."]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_nhuan_tay",
+      "heading": "2. Thuốc nhuận tràng & thuốc tẩy tràng",
+      "sourcePage": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Thuốc nhuận tràng làm tăng nhu động chủ yếu ở ruột già để trị táo bón, làm sạch ruột trước phẫu thuật/X-quang/nội soi đại tràng; không nên dùng kéo dài vì gây rối loạn nước – điện giải và mất trương lực đại tràng. Thuốc tẩy tràng tác dụng ở cả ruột non và ruột già, thường chỉ dùng 1 lần để tống chất độc/giun sán hoặc chuẩn bị thủ thuật."
+        },
+        {
+          "type": "table",
+          "headers": ["Nhóm nhuận tràng", "Thuốc đại diện", "Cơ chế & khởi phát tác dụng", "TDKMM / Chống chỉ định chính (tr.2–5)"],
+          "rows": [
+            ["Tạo khối (bulk)", "Methylcellulose, stercullia gum…", "Polysaccharid không hòa tan, trương nở trong nước; lên men tạo nước, CO2, metan, acid béo bay hơi kích thích nhu động. Tác dụng sau 12–24 giờ (hoàn toàn 2–3 ngày).", "Tắc ruột/thực quản nếu thiếu nước (uống với ≥ 240 ml nước). An toàn cho phụ nữ có thai, cho con bú. CCĐ: hẹp, dính, tắc ruột, đại trực tràng phình to."],
+            ["Thẩm thấu (osmotic)", "Lactulose, sorbitol, glycerin, macrogol (PEG), MgSO4, NaSO4, Na3PO4…", "Tăng áp lực thẩm thấu kéo/giữ nước làm mềm phân. Lactulose bị vi khuẩn trực tràng phân giải tạo acid ngắn (lactic, formic, acetic) acid hóa trực tràng, chuyển NH3 thành NH4 không hấp thu để trị hôn mê gan. Trực tràng 15–30 phút; uống 4 giờ (lactulose sau vài ngày).", "Rối loạn nước–điện giải; muối phosphat giảm Ca2+ máu làm nặng suy tim sung huyết; MgSO4 độc ở suy thận. CCĐ: trẻ < 2 tuổi (muối vô cơ); thuốc chứa Na với tăng HA, suy tim, phù; suy tim sung huyết, trĩ, kết tràng to bẩm sinh."],
+            ["Kích thích ruột non", "Dầu thầu dầu (castor oil)", "Thủy giải ở ruột non thành acid ricinoleic kích thích nhu động ruột non. Khởi phát 2–6 giờ.", "Mất nhiều nước–điện giải, tiêu chảy, đau bụng. CCĐ: chất độc thân dầu, phụ nữ có thai (có thể gây sinh non)."],
+            ["Kích thích ruột già", "Anthraquinon, bisacodyl, picosulfat natri, sennosid…", "Kích thích đám rối thần kinh thành ruột và tăng thấm nước–điện giải vào lòng kết tràng. Uống: 6–12 giờ (nên uống trước ngủ); trực tràng: 15 phút–2 giờ.", "Mất trương lực ruột, lệ thuộc (không dùng quá 1 tuần); kích ứng nóng rát trực tràng. CCĐ: viêm kết tràng, đau bụng không rõ nguyên nhân, phụ nữ có thai, cho con bú."],
+            ["Làm mềm phân (nhũ hóa)", "Poloxamer, dehydrocholat, docusat natri/calci/kali", "Chất nhũ hóa tăng tương tác nước, chất béo, chất xơ; kích thích tiết nước–điện giải. Tác dụng chậm (sau vài ngày).", "Giảm hấp thu vitamin tan trong dầu, nguy cơ viêm phổi nếu hít (người già, suy nhược). Không dùng docusat natri ở tăng HA, suy tim sung huyết."],
+            ["Làm mềm phân (dầu khoáng)", "Dầu khoáng", "Không tiêu hóa, làm trơn phân/niêm mạc và ngăn hấp thu nước. Tác dụng sau 6–8 giờ.", "Hòa tan/giảm hấp thu vitamin A, D, E, K; viêm phổi lipid do hít (không uống lúc đi ngủ hay nằm); rỉ hậu môn gây ngứa. CCĐ/TT: trẻ < 6 tuổi, nằm liệt giường, người già."]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Thuốc tẩy muối (tr.5): magnesi sulfat, natri sulfat — uống 15–30 g với nhiều nước.",
+            "Thuốc tẩy dầu (tr.5): dầu thầu dầu (ricin) thủy phân bởi lipase tụy thành acid ricinoleic (sau đó có thể chuyển thành natri ricinoleat không hấp thu) — uống 15–30 g. Lưu ý có thể làm dễ hấp thu một số thuốc chống giun sán gây ngộ độc."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_dieu_hoa_vd",
+      "heading": "3. Thuốc điều hòa chức năng vận động đường tiêu hóa",
+      "sourcePage": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Hoạt chất & nhóm", "Cơ chế & đặc điểm tác dụng", "TDKMM & CCĐ / thận trọng", "Liều dùng (nguyên văn PDF tr.6–8)"],
+          "rows": [
+            ["Domperidon (kháng D2 ngoại biên)", "Đối kháng receptor D2 chỉ ở ngoại biên (không qua hàng rào máu–não); chống nôn qua sàn não thất IV (ngoài hàng rào máu–não); làm nhanh rỗng dạ dày, tăng trương lực cơ thắt thực quản và nhu động tá tràng.", "Nhức đầu, tăng prolactin máu (chảy sữa, rối loạn kinh nguyệt, đau tức vú), nguy cơ tim mạch (kéo dài QT, xoắn đỉnh, rối loạn nhịp thất). CCĐ: trẻ < 12 tuổi, < 35 kg, suy gan vừa–nặng, bệnh tim mạch/QT dài/xoắn đỉnh, rối loạn điện giải, XHTH, tắc ruột cơ học, nôn sau mổ.", "Uống 10–60 mg/ngày, trước bữa ăn 15–30 phút. Không dùng thường xuyên hoặc dài ngày."],
+            ["Metoclopramid (kháng D2 TW & ngoại biên)", "Dễ qua hàng rào máu–não nên phong bế D2 cả trung ương và ngoại biên; ngoại biên tương tự domperidon; thêm tác dụng an thần.", "Ỉa chảy, buồn ngủ, phản ứng ngoại tháp (loạn trương lực cơ cấp, cơn vận nhãn), mệt mỏi, yếu cơ (hay gặp ở trẻ em, nữ trẻ, người rất già). CCĐ: trẻ < 18 tuổi, động kinh, chảy máu tiêu hóa, tắc ruột cơ học, thủng ruột.", "Uống 5–10 mg/lần × 3 lần/ngày. Có thể tiêm (bắp, TM) hoặc truyền TM nếu nặng."],
+            ["Cisaprid (cường phó giao cảm tiêu hóa)", "Kích thích giải phóng acetylcholin ở tận cùng đám rối thần kinh tạng (khu trú ở ruột, tạng); kích thích tất cả phần ống tiêu hóa kể cả thực quản và ruột già.", "Đau bụng, tiêu chảy, tai biến tim mạch, phổi. CCĐ/thận trọng: suy tim, bệnh phổi tắc nghẽn mãn tính.", "Uống 5–20 mg/lần × 2–4 lần/ngày, trước bữa ăn 30 phút."],
+            ["Trimebutin (hệ enkephalinergic)", "Kích thích receptor enkephalinergic tại ruột khi có rối loạn (kích thích cơ giảm vận động, chống co thắt cơ tăng vận động); không tác dụng trên ruột bình thường.", "Chỉ định: GERD, táo bón mạn, liệt ruột sau mổ, IBS, chậm tiêu.", "Uống 100–200 mg/lần × 3 lần/ngày."]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_chong_non_ct",
+      "heading": "4. Thuốc chống nôn & thuốc chống co thắt cơ trơn",
+      "sourcePage": 8,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "6 nhóm thuốc chống nôn (tr.8): (1) Gây tê ngọn dây cảm giác dạ dày: khí CO2, natri citrat, procain; (2) Ức chế phó giao cảm: scopolamin (hyoscin), atropin, benztropin; (3) Kháng histamin H1: cinnarizin, cyclizin, promethazin, diphenhydramin, hydroxyzin; (4) Kháng D2: phenothiazin (clopromazin, perphenazin), butyrophenon (haloperidol, droperidol), benzimidazol (domperidon, metoclopramid); (5) Kháng 5HT3: ondansetron, granisetron, dolasetron mesilat; (6) Nhóm khác: benzodiazepin (lorazepam, alprazolam), corticoid (dexamethason, metylprednisolon), đối kháng NK1 của chất P (aprepitant, fosaprepitant)."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["Thuốc chống co thắt", "Cơ chế & điểm phân biệt", "TDKMM / CCĐ (nguyên văn PDF tr.9)"],
+          "rows": [
+            ["Atropin sulfat (hủy phó giao cảm)", "Đối kháng tranh chấp acetylcholin tại receptor M cả trung ương và ngoại biên.", "Khô miệng, mạch nhanh, bí đái, táo bón, rối loạn điều tiết mắt. CCĐ: glôcôm góc đóng, phì đại tiền liệt tuyến, nhược cơ, tắc liệt ruột, hẹp môn vị, rối loạn chuyển hóa porphyrin."],
+            ["Hyoscin N-butylbromid (hủy phó giao cảm)", "Mang amin bậc 4 nên không vào TKTW, chỉ hủy phó giao cảm ngoại biên.", "Cùng nhóm TDKMM và CCĐ như nhóm hủy phó giao cảm."],
+            ["Papaverin (trực tiếp)", "Alcaloid quả thuốc phiện nhưng không giảm đau/gây ngủ giống morphin; giãn cơ trơn trực tiếp hoặc ức chế phosphodiestase.", "Đỏ bừng mặt, tim nhanh, chóng mặt, nhức đầu, ngủ gà, RLTH, viêm gan. CCĐ: quá mẫn, bloc nhĩ–thất hoàn toàn, phụ nữ có thai."],
+            ["Alverin citrat (trực tiếp)", "Lên cơ trơn tiêu hóa và tử cung; mạnh hơn papaverin 3 lần, độc tính kém 3 lần.", "Buồn nôn, đau đầu, chóng mặt, dị ứng. CCĐ: tắc nghẽn/liệt ruột, mất trương lực ruột kết."],
+            ["Mebeverin (trực tiếp)", "Chống co thắt cơ trơn kiểu papaverin, nhất là khi cơ đã tăng co thắt.", "Dùng được cho người có glocom và u tiền liệt tuyến (xem lưu ý lỗi in ấn PDF bên dưới)."],
+            ["Phloroglucinol (Spasfon) & khác", "Có cả công dụng giãn cơ tử cung, chống dọa sẩy thai; khác: dicycloverin, drotaverin (Nospa)…", "Bài giảng không ghi thêm liều lượng và CCĐ riêng."]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Ghi chú lỗi đánh máy trong PDF gốc (tr.9)",
+          "text": "Tại mục Mebeverin, PDF in tiêu đề “Chống chỉ định - thận trọng:” nhưng 3 gạch đầu dòng ngay bên dưới là “Đau ruột do co thắt”, “Đau đường mật”, “Dùng được cả cho người có glocom và u tiền liệt tuyến.” (nội dung thực chất là chỉ định/ưu điểm, được trích nguyên văn để đảm bảo trung thực tài liệu)."
+        }
+      ]
+    },
+    {
+      "id": "sec_ors",
+      "heading": "5. Thuốc uống bù nước và điện giải (ORS / Oresol)",
+      "sourcePage": 10,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "ORS là thuốc ưu tiên hàng đầu trong điều trị tiêu chảy cấp: bù natri và kali bị mất; glucose hấp thu tích cực ở ruột non kéo theo hấp thu natri và nước (hệ đồng vận chuyển glucose – natri); bicarbonat/citrat khắc phục nhiễm toan chuyển hóa."
+        },
+        {
+          "type": "table",
+          "headers": ["Thành phần", "ORS ALTT cao (g/l)", "ORS ALTT thấp (g/l)", "ORS ALTT cao (mmol/l)", "ORS ALTT thấp (mmol/l)"],
+          "rows": [
+            ["Glucose", "30 g/l", "13,5 g/l", "111 mmol/l", "75 mmol/l"],
+            ["Natri clorua / Na+", "2,5 g/l", "2,6 g/l", "90 mmol/l", "75 mmol/l"],
+            ["Kali clorua / K+", "1,5 g/l", "1,5 g/l", "20 mmol/l", "20 mmol/l"],
+            ["Cl-", "—", "—", "80 mmol/l", "65 mmol/l"],
+            ["Natri bicarbonat / Natri citrat", "2,5 g/l (bicarbonat) hoặc 2,9 g/l (citrat)", "2,9 g/l (ô đầu PDF để trống)", "30 mmol/l (bicarbonat) hoặc 10 mmol/l (citrat)", "10 mmol/l (ô đầu PDF để trống)"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "So sánh lâm sàng (tr.11): ORS ALTT cao có thể gây tăng natri máu và tăng khối lượng phân (nhất là sơ sinh, trẻ nhỏ). ORS ALTT thấp giảm số lượng phân bài tiết, giảm tỷ lệ phải truyền dịch, giảm tần suất nôn — được WHO và UNICEF khuyến cáo ưu tiên đặc biệt trong tiêu chảy cấp ở trẻ em.",
+            "TDKMM (tr.11): nôn nhẹ, tăng natri máu, suy tim do bù nước quá mức. Chỉ định: phòng và điều trị mất nước – điện giải nhẹ và vừa.",
+            "CCĐ – thận trọng (tr.11): giảm niệu/vô niệu do giảm chức năng thận; mất nước nặng (phải truyền TM dung dịch Ringer lactat); nôn nhiều và kéo dài; tắc ruột, liệt ruột.",
+            "Phác đồ A (chưa có biểu hiện mất nước, tr.11): < 2 tuổi uống 50–100 ml sau mỗi lần đi ngoài; 2–10 tuổi uống 100–200 ml sau mỗi lần đi ngoài; > 10 tuổi uống theo nhu cầu.",
+            "Phác đồ B (mất nước vừa và nhẹ, tr.11): uống 75 ml/kg trong 4 giờ đầu, sau đó điều chỉnh theo mức độ khát và đáp ứng điều trị."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_chong_tieu_chay",
+      "heading": "6. Thuốc giảm tiết – nhu động, hấp phụ & vi khuẩn – nấm",
+      "sourcePage": 11,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Nhóm / Thuốc", "Cơ chế & tác dụng nổi bật", "CCĐ / Thận trọng chính", "Chế phẩm & liều dùng (PDF tr.12–13)"],
+          "rows": [
+            ["Loperamid (opioid tổng hợp)", "Ít tác dụng TKTW, chọn lọc đường tiêu hóa: giảm nhu động, kéo dài thời gian vận chuyển, giảm tiết dịch, tăng hấp thu nước–điện giải, tăng trương lực cơ thắt hậu môn.", "CCĐ: quá mẫn, trẻ < 6 tuổi, viêm đại tràng nặng, tổn thương gan, hội chứng lỵ, trướng bụng, khi cần tránh ức chế nhu động.", "Người lớn: đầu tiên 4 mg, sau mỗi lần đi lỏng 2 mg; tối đa 16 mg/ngày, không quá 5 ngày. Trẻ > 6 tuổi (khi thật cần): 2 mg × 2–3 lần/ngày, ngừng nếu không kết quả sau 48 giờ."],
+            ["Racecadotril (Hidrasec)", "Ức chế enkephalinase có hồi phục tại ruột, chỉ giảm tiết dịch và điện giải; không giảm nhu động ruột, không tăng trương lực cơ vòng hậu môn.", "Phạm vi an toàn rộng. CCĐ: quá mẫn, trẻ < 3 tháng tuổi. Được WHO, Hiệp hội Tiêu hóa Thế giới & Nhi khoa VN khuyến cáo cho trẻ em.", "Người lớn & trẻ > 15 tuổi: 100 mg × 3 lần/ngày trước ăn. Trẻ em: 1,5 mg/kg/lần × 3 lần/ngày + bù nước điện giải, không quá 7 ngày."],
+            ["Hấp phụ, bao phủ (Actapulgit, Diosmectit/Smecta)", "Gắn protein niêm mạc tạo màng bảo vệ; hấp phụ độc tố vi khuẩn, khí ruột, cầm máu tại chỗ.", "TDKMM: táo bón, giảm hấp thu dinh dưỡng & thuốc khác. Thận trọng: táo bón, có thai, cho con bú, trẻ < 2 tuổi.", "Actapulgit 3 g/gói và Diosmectit (Smecta) 3 g/gói: 2–3 gói/ngày. Uống xa bữa ăn và các thuốc khác trên 2 giờ."],
+            ["Lactobacillus acidophilus & Bacillus clausii", "Vi khuẩn có lợi tổng hợp vitamin B; lập lại cân bằng giữa VK hủy saccharose và VK hủy protein; tăng IgA và diệt khuẩn.", "Không trộn vào nước/thức ăn nóng, quá lạnh hoặc có rượu.", "Antibio (1 g chứa 100 triệu VK sống L. acidophilus): người lớn 1 gói × 3 lần/ngày; trẻ em 1–2 gói/ngày. Enterogermina (ống 5 ml chứa 2 tỷ bào tử B. clausii): người lớn 2–3 ống/ngày; trẻ em 1–2 ống/ngày."],
+            ["Saccharomyces boulardii (Ultra-levure)", "Nấm men tổng hợp vitamin B, kìm khuẩn, diệt Candida albicans, kích thích miễn dịch không đặc hiệu.", "Không dùng cùng thuốc chống nấm; không trộn nước/thức ăn nóng, quá lạnh, có rượu.", "Ultra-levure viên nang đông khô 56,5 mg: uống 1 viên × 4 lần/ngày."]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_loi_thong_mat",
+      "heading": "7. Thuốc lợi mật và thuốc thông mật",
+      "sourcePage": 13,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Phân loại", "Cơ chế & nguồn gốc", "Chỉ định & Chống chỉ định / Thận trọng", "Chế phẩm / Liều dùng (PDF tr.13–14)"],
+          "rows": [
+            ["Thuốc lợi mật", "Lợi mật nước (secretin, cường phó giao cảm): tăng tiết nước–điện giải, tạo mật loãng. Lợi mật thực thụ: kích thích tế bào gan tiết mật giống mật gan sinh lý. Nguồn gốc: động vật (Bilifluine), thực vật (nghệ, actiso, boldo), tổng hợp (cyclovalon, anéthol trithion).", "Chỉ định: trướng bụng, đầy hơi, ợ hơi, buồn nôn; phụ trợ chống táo bón. CCĐ: tắc mật, suy gan nặng.", "Bài giảng không ghi liều cụ thể."],
+            ["Thuốc thông mật", "Gây co thắt túi mật đồng thời giãn cơ tròn Oddi, giúp mật thoát khỏi túi mật; hầu như qua kích thích bài tiết cholecystokinin pancreatozinin (CCK–PZ) từ tá tràng.", "Chỉ định: đầy bụng, chậm tiêu, ợ hơi, buồn nôn. Thận trọng: sỏi đường mật, tiền sử amip.", "Sorbitol gói bột 5 g: pha 1 gói/lần, uống trước bữa ăn. Magnesi sulfat gói bột 5 g: uống 2–5 g."]
+          ]
+        }
+      ]
+    }
+  ]
+}

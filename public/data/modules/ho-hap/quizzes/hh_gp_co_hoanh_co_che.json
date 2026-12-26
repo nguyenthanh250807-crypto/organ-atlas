@@ -1,0 +1,291 @@
+{
+  "lessonId": "hh_gp_co_hoanh_co_che",
+  "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+  "questions": [
+    {
+      "id": "hh_gp_co_hoanh_co_che_q01",
+      "lessonId": "hh_gp_co_hoanh_co_che",
+      "difficulty": "easy",
+      "question": "Cơ ngang ngực có nguyên ủy bám ở vị trí nào sau đây theo Bài 29?",
+      "options": {
+        "A": "Mặt ngoài tám xương sườn dưới",
+        "B": "Mỏm ngang đốt sống N7 đến N11",
+        "C": "Mặt trong hai xương sườn đầu",
+        "D": "Nửa dưới mặt sau xương ức"
+      },
+      "correctKey": "D",
+      "tags": ["cơ ngang ngực", "nguyên ủy"],
+      "explanation": "Cơ ngang ngực có nguyên ủy ở 1/2 dưới mặt sau xương ức và mỏm mũi kiếm, bám tận mặt sau sụn sườn 2 (hoặc 3) tới sụn sườn 6.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 34,
+      "sourceQuote": "Nguyên ủy : 1/2 dưới mặt sau xương ức và mỏm mũi kiếm.",
+      "targetSectionId": "co-thanh-nguc"
+    },
+    {
+      "id": "hh_gp_co_hoanh_co_che_q02",
+      "lessonId": "hh_gp_co_hoanh_co_che",
+      "difficulty": "easy",
+      "question": "Cơ chéo bụng ngoài xuất phát bởi bao nhiêu trẽ cơ bám vào mặt ngoài các xương sườn dưới?",
+      "options": {
+        "A": "Bốn trẽ cơ",
+        "B": "Tám trẽ cơ",
+        "C": "Sáu trẽ cơ",
+        "D": "Mười trẽ cơ"
+      },
+      "correctKey": "B",
+      "tags": ["cơ chéo bụng ngoài", "nguyên ủy"],
+      "explanation": "Cơ chéo bụng ngoài nằm ở lớp nông nhất, xuất phát bởi tám trẽ cơ bám vào mặt ngoài của tám xương sườn dưới.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 35,
+      "sourceQuote": "xuất phát bởi tám trẽ cơ bám vào mặt ngoài của tám xương sườn dưới.",
+      "targetSectionId": "co-thanh-bung"
+    },
+    {
+      "id": "hh_gp_co_hoanh_co_che_q03",
+      "lessonId": "hh_gp_co_hoanh_co_che",
+      "difficulty": "easy",
+      "question": "Trung tâm gân của cơ hoành có hình ba lá gồm những lá nào?",
+      "options": {
+        "A": "Lá trước, lá phải, lá trái",
+        "B": "Lá trên, lá dưới, lá sau",
+        "C": "Lá trước, lá giữa, lá sau",
+        "D": "Lá trên, lá phải, lá trái"
+      },
+      "correctKey": "A",
+      "tags": ["cơ hoành", "trung tâm gân"],
+      "explanation": "Trung tâm gân cơ hoành là nơi bám tận và có hình ba lá: lá trước, lá phải và lá trái.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 47,
+      "sourceQuote": "Trung tâm có hình ba lá : lá trước, lá phải, lá trái.",
+      "targetSectionId": "co-hoanh-nguyen-uy"
+    },
+    {
+      "id": "hh_gp_co_hoanh_co_che_q04",
+      "lessonId": "hh_gp_co_hoanh_co_che",
+      "difficulty": "easy",
+      "question": "Lỗ tĩnh mạch chủ của cơ hoành nằm ở trung tâm gân ngang mức mốc đốt sống nào?",
+      "options": {
+        "A": "Đốt sống ngực X",
+        "B": "Đốt sống ngực XII",
+        "C": "Đĩa gian sống N8–N9",
+        "D": "Đĩa gian sống L1–L2"
+      },
+      "correctKey": "C",
+      "tags": ["cơ hoành", "lỗ tĩnh mạch chủ"],
+      "explanation": "Lỗ tĩnh mạch chủ nằm ở trung tâm gân giữa lá phải và lá trước, ngang mức đĩa gian sống giữa đốt sống ngực VIII và ngực IX.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 47,
+      "sourceQuote": "Lỗ ở ngang mức đĩa gian sống giữa đốt sống ngực VIII và ngực IX.",
+      "targetSectionId": "lo-khe-doi-chieu"
+    },
+    {
+      "id": "hh_gp_co_hoanh_co_che_q05",
+      "lessonId": "hh_gp_co_hoanh_co_che",
+      "difficulty": "easy",
+      "question": "Lỗ thực quản nằm ở phần cơ của cơ hoành tương ứng với mức đốt sống nào?",
+      "options": {
+        "A": "Đốt sống ngực VIII",
+        "B": "Đốt sống ngực IX",
+        "C": "Đốt sống ngực XII",
+        "D": "Đốt sống ngực X"
+      },
+      "correctKey": "D",
+      "tags": ["cơ hoành", "lỗ thực quản"],
+      "explanation": "Lỗ thực quản nằm ở phần cơ do thớ cơ từ hai cột trụ hợp thành, ngang mức đốt sống ngực X.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 47,
+      "sourceQuote": "Lỗ thực quản ở ngang mức đốt sống ngực X.",
+      "targetSectionId": "lo-khe-doi-chieu"
+    },
+    {
+      "id": "hh_gp_co_hoanh_co_che_q06",
+      "lessonId": "hh_gp_co_hoanh_co_che",
+      "difficulty": "easy",
+      "question": "Lỗ động mạch chủ nằm ngay trước cột sống tương ứng với mức đốt sống nào?",
+      "options": {
+        "A": "Đốt sống ngực XII",
+        "B": "Đốt sống ngực X",
+        "C": "Đốt sống ngực VIII",
+        "D": "Đốt sống thắt lưng II"
+      },
+      "correctKey": "A",
+      "tags": ["cơ hoành", "lỗ động mạch chủ"],
+      "explanation": "Lỗ động mạch chủ nằm ngay trước cột sống ngang mức đốt ngực XII, cho động mạch chủ và ống ngực đi qua.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 47,
+      "sourceQuote": "Nằm ngay trước cột sống, ngang mức đốt ngực XII.",
+      "targetSectionId": "lo-khe-doi-chieu"
+    },
+    {
+      "id": "hh_gp_co_hoanh_co_che_q07",
+      "lessonId": "hh_gp_co_hoanh_co_che",
+      "difficulty": "easy",
+      "question": "Dây thần kinh vận động chính cho mỗi nửa cơ hoành là nhánh của đám rối nào?",
+      "options": {
+        "A": "Đám rối cánh tay",
+        "B": "Đám rối thắt lưng",
+        "C": "Đám rối thần kinh cổ",
+        "D": "Đám rối cùng cụt"
+      },
+      "correctKey": "C",
+      "tags": ["cơ hoành", "thần kinh hoành"],
+      "explanation": "Thần kinh vận động chính của cơ hoành là thần kinh hoành, nhánh của đám rối thần kinh cổ; thêm nhánh của 6 thần kinh gian sườn cuối.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 48,
+      "sourceQuote": "Thần kinh vận động chính là thần kinh hoành, nhánh của đám rối thần kinh cổ.",
+      "targetSectionId": "mach-tk-dong-tac"
+    },
+    {
+      "id": "hh_gp_co_hoanh_co_che_q08",
+      "lessonId": "hh_gp_co_hoanh_co_che",
+      "difficulty": "medium",
+      "question": "Cơ nâng sườn được xếp tương đương lớp cơ nào và có động tác gì trong hô hấp?",
+      "options": {
+        "A": "Cùng lớp cơ ngang ngực; hạ xương sườn lúc thở ra",
+        "B": "Cùng lớp cơ gian sườn ngoài; nâng xương sườn lúc hít vào",
+        "C": "Cùng lớp cơ chéo bụng trong; ép ổ bụng lúc thở ra",
+        "D": "Cùng lớp cơ gian sườn trong; hạ xương sườn lúc hít vào"
+      },
+      "correctKey": "B",
+      "tags": ["cơ nâng sườn", "cơ chế"],
+      "explanation": "Cơ nâng sườn thuộc nhóm cơ lưng nhưng được xem như cùng lớp với cơ gian sườn ngoài và có tác dụng nâng xương sườn lúc hít vào.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 34,
+      "sourceQuote": "cơ này được xem như cùng lớp với cơ gian sườn ngoài và có tác dụng nâng xương sườn lúc hít vào.",
+      "targetSectionId": "co-thanh-nguc"
+    },
+    {
+      "id": "hh_gp_co_hoanh_co_che_q09",
+      "lessonId": "hh_gp_co_hoanh_co_che",
+      "difficulty": "medium",
+      "question": "Tam giác thắt lưng được hợp bởi những cấu trúc nào và có ý nghĩa lâm sàng gì?",
+      "options": {
+        "A": "Cơ thẳng bụng, dây chằng bẹn, xương mu; nơi thoát vị cơ hoành",
+        "B": "Cơ chéo bụng trong, xương sườn 12, cột sống; nơi thoát vị rốn",
+        "C": "Cơ ngang ngực, xương ức, cơ hoành; nơi thoát vị trung thất",
+        "D": "Cơ chéo bụng ngoài, cơ lưng rộng, mào chậu; nơi thoát vị bụng"
+      },
+      "correctKey": "D",
+      "tags": ["tam giác thắt lưng", "lâm sàng"],
+      "explanation": "Bờ sau cơ chéo bụng ngoài hợp với bờ ngoài cơ lưng rộng và mào chậu thành tam giác thắt lưng, nơi có thể xảy ra thoát vị thành bụng.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 35,
+      "sourceQuote": "bờ sau cơ chéo bụng ngoài hợp với bờ ngoài cơ lưng rộng và mào chậu thành một tam giác",
+      "targetSectionId": "co-thanh-bung"
+    },
+    {
+      "id": "hh_gp_co_hoanh_co_che_q10",
+      "lessonId": "hh_gp_co_hoanh_co_che",
+      "difficulty": "medium",
+      "question": "So sánh vị trí bám vào cột sống thắt lưng giữa trụ phải và trụ trái của cơ hoành?",
+      "options": {
+        "A": "Trụ phải bám ba bốn đốt thắt lưng trên; trụ trái cao hơn một đốt",
+        "B": "Trụ trái bám ba bốn đốt thắt lưng trên; trụ phải cao hơn một đốt",
+        "C": "Trụ phải bám hai ba đốt thắt lưng dưới; trụ trái thấp hơn hai đốt",
+        "D": "Trụ phải bám bốn năm đốt thắt lưng trên; trụ trái ngang đốt ngực X"
+      },
+      "correctKey": "A",
+      "tags": ["cơ hoành", "trụ cơ hoành"],
+      "explanation": "Trụ phải bám thân 3 (hay 4) đốt sống thắt lưng trên; trụ trái cao hơn trụ phải một đốt, bám thân và đĩa gian sống 2 (hay 3) đốt thắt lưng trên.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 46,
+      "sourceQuote": "thường bám cao hơn trụ phải một đốt sống, ở thân và các đĩa gian sống của hai (hay ba) đốt sống thắt lưng trên.",
+      "targetSectionId": "co-hoanh-nguyen-uy"
+    },
+    {
+      "id": "hh_gp_co_hoanh_co_che_q11",
+      "lessonId": "hh_gp_co_hoanh_co_che",
+      "difficulty": "medium",
+      "question": "Dây chằng cung trong và dây chằng cung ngoài của cơ hoành bắc ngang trước những cơ nào?",
+      "options": {
+        "A": "Cung trong trước cơ ngang bụng; cung ngoài trước cơ thẳng bụng",
+        "B": "Cung trong trước cơ vuông thắt lưng; cung ngoài trước cơ thắt lưng",
+        "C": "Cung trong trước cơ thắt lưng; cung ngoài trước cơ vuông thắt lưng",
+        "D": "Cung trong trước cơ chéo bụng ngoài; cung ngoài trước cơ lưng rộng"
+      },
+      "correctKey": "C",
+      "tags": ["cơ hoành", "dây chằng cung"],
+      "explanation": "Dây chằng cung trong bắc ngang trước cơ thắt lưng; dây chằng cung ngoài bắc ngang trước cơ vuông thắt lưng.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 46,
+      "sourceQuote": "Dây chằng cung ngoài (lig. arcuatum laterale) bắc ngang trước cơ vuông thắt lưng.",
+      "targetSectionId": "co-hoanh-nguyen-uy"
+    },
+    {
+      "id": "hh_gp_co_hoanh_co_che_q12",
+      "lessonId": "hh_gp_co_hoanh_co_che",
+      "difficulty": "medium",
+      "question": "Khi thiếu thớ cơ ở tam giác thắt lưng – sườn, đáy phổi và màng phổi liên quan gần với tạng nào?",
+      "options": {
+        "A": "Dạ dày và phần đuôi tụy ở bên trái ổ bụng",
+        "B": "Thận và tuyến thượng thận nằm ngay ở phía dưới",
+        "C": "Gan phải và túi mật nằm sát dưới vòm sườn",
+        "D": "Lách và góc đại tràng trái nằm dưới xương sườn"
+      },
+      "correctKey": "B",
+      "tags": ["cơ hoành", "tam giác thắt lưng sườn"],
+      "explanation": "Tam giác thắt lưng – sườn chỉ có mô liên kết che phủ khiến đáy phổi và màng phổi ở trên gần như liên quan trực tiếp với thận và tuyến thượng thận ở dưới.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 47,
+      "sourceQuote": "đáy phổi và màng phổi ở trên gần như liên quan trực tiếp với thận và tuyến thượng thận ở dưới.",
+      "targetSectionId": "co-hoanh-nguyen-uy"
+    },
+    {
+      "id": "hh_gp_co_hoanh_co_che_q13",
+      "lessonId": "hh_gp_co_hoanh_co_che",
+      "difficulty": "medium",
+      "question": "Hai thân thần kinh lang thang trái và phải đi qua lỗ thực quản ở vị trí tương đối nào?",
+      "options": {
+        "A": "Thân trái nằm bên phải và thân phải nằm bên trái",
+        "B": "Thân trái nằm sau thực quản và thân phải nằm trước",
+        "C": "Cả hai thân đều đi sát bờ phải của thực quản",
+        "D": "Thân trái nằm trước thực quản và thân phải nằm sau"
+      },
+      "correctKey": "D",
+      "tags": ["lỗ thực quản", "thần kinh X"],
+      "explanation": "Qua lỗ thực quản có thực quản và hai thân thần kinh lang thang từ ngực xuống: thân trái ở trước thực quản, thân phải ở sau thực quản.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 47,
+      "sourceQuote": "Thân trái ở trước thực quản, thân phải ở sau thực quản.",
+      "targetSectionId": "lo-khe-doi-chieu"
+    },
+    {
+      "id": "hh_gp_co_hoanh_co_che_q14",
+      "lessonId": "hh_gp_co_hoanh_co_che",
+      "difficulty": "medium",
+      "question": "Những thành phần nào đi qua khe phía trong và khe phía ngoài của mỗi trụ cơ hoành?",
+      "options": {
+        "A": "Khe trong có thần kinh tạng; khe ngoài có chuỗi giao cảm",
+        "B": "Khe trong có tĩnh mạch đơn; khe ngoài có thần kinh hoành",
+        "C": "Khe trong có nhánh ống ngực; khe ngoài có thực quản bụng",
+        "D": "Khe trong có bó thượng vị; khe ngoài có thần kinh tạng"
+      },
+      "correctKey": "A",
+      "tags": ["khe cơ hoành", "thần kinh tạng"],
+      "explanation": "Qua khe phía trong có thần kinh tạng lớn và bé; qua khe phía ngoài có chuỗi hạch giao cảm và tĩnh mạch đơn (phải) hoặc bán đơn (trái).",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 47,
+      "sourceQuote": "Qua khe phía trong có thần kinh tạng lớn (n. splanchnicus major) và thần kinh tạng bé",
+      "targetSectionId": "lo-khe-doi-chieu"
+    },
+    {
+      "id": "hh_gp_co_hoanh_co_che_q15",
+      "lessonId": "hh_gp_co_hoanh_co_che",
+      "difficulty": "medium",
+      "question": "Khi cơ hoành co, chuỗi biến đổi nào kéo không khí từ bên ngoài vào trong phổi?",
+      "options": {
+        "A": "Vòm hoành nâng lên, lồng ngực hẹp dọc, áp lực ngực tăng",
+        "B": "Vòm hoành hạ xuống, lồng ngực hẹp ngang, áp lực ngực tăng",
+        "C": "Vòm hoành hạ xuống, lồng ngực giãn dọc, áp lực ngực giảm",
+        "D": "Vòm hoành nâng lên, lồng ngực giãn dọc, áp lực ngực giảm"
+      },
+      "correctKey": "C",
+      "tags": ["cơ hoành", "cơ chế hô hấp"],
+      "explanation": "Khi cơ hoành co, vòm hoành hạ xuống làm lồng ngực giãn to theo chiều dọc, áp lực trong lồng ngực giảm giúp không khí từ ngoài vào phổi.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 48,
+      "sourceQuote": "vòm hoành hạ xuống làm cho lồng ngực dãn to theo chiều dọc, áp lực trong lồng ngực giảm",
+      "targetSectionId": "mach-tk-dong-tac"
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "lessonId": "mh_b1_ong_th",
+  "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+  "questions": [
+    {
+      "id": "mh_b1_ong_th_q01",
+      "lessonId": "mh_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Đám rối thần kinh nào nằm trong tầng dưới niêm mạc của ống tiêu hóa chính thức?",
+      "options": {
+        "A": "Đám rối thần kinh Meissner",
+        "B": "Đám rối thần kinh Auerbach",
+        "C": "Đám rối thần kinh tạng",
+        "D": "Đám rối thần kinh hạ vị"
+      },
+      "correctKey": "A",
+      "tags": ["cấu tạo chung", "thần kinh ruột"],
+      "explanation": "Đám rối thần kinh Meissner nằm ở tầng dưới niêm mạc, còn đám rối Auerbach nằm giữa hai lớp cơ của tầng cơ.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "những sợi thần kinh, những đám rối thần kinh Meissner. Có thể có các tuyến.",
+      "targetSectionId": "cau-tao-chung"
+    },
+    {
+      "id": "mh_b1_ong_th_q02",
+      "lessonId": "mh_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Biểu mô lợp niêm mạc thực quản thuộc loại biểu mô nào sau đây?",
+      "options": {
+        "A": "Biểu mô trụ đơn tiết nhầy",
+        "B": "Biểu mô lát tầng sừng hóa",
+        "C": "Biểu mô lát tầng không sừng hóa",
+        "D": "Biểu mô vuông đơn hấp thu"
+      },
+      "correctKey": "C",
+      "tags": ["thực quản", "biểu mô"],
+      "explanation": "Lớp biểu mô ở niêm mạc thực quản là biểu mô lát tầng không sừng hóa.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "* Lớp biểu mô: lát tầng không sừng hoá",
+      "targetSectionId": "thuc-quan"
+    },
+    {
+      "id": "mh_b1_ong_th_q03",
+      "lessonId": "mh_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Trong tuyến đáy vị dạ dày, tế bào viền chịu trách nhiệm sản xuất chất nào?",
+      "options": {
+        "A": "Tiền chất men propepsin",
+        "B": "Axit HCl dạng ion",
+        "C": "Chất nhầy cổ tuyến",
+        "D": "Nội tiết tố serotonin"
+      },
+      "correctKey": "B",
+      "tags": ["dạ dày", "tuyến đáy vị"],
+      "explanation": "Tế bào viền có bào tương ưa acid, nhiều ti thể và sản xuất HCl dưới dạng Cl- và H+; tế bào chính tiết propepsin.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Tế bào viền sản xuất HCl dưới dạng Cl- và H+ (Hình 5).",
+      "targetSectionId": "da-day"
+    },
+    {
+      "id": "mh_b1_ong_th_q04",
+      "lessonId": "mh_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Độ cao trung bình của mỗi nhung mao ruột non theo bài giảng mô học là bao nhiêu?",
+      "options": {
+        "A": "Từ 20 đến 40 micromet",
+        "B": "Từ 50 đến 100 micromet",
+        "C": "Từ 500 đến 800 micromet",
+        "D": "Từ 200 đến 500 micromet"
+      },
+      "correctKey": "D",
+      "tags": ["ruột non", "nhung mao"],
+      "explanation": "Mỗi nhung mao ruột non cao 200–500 µm; còn tế bào biểu mô dạ dày cao 20–40 µm và niêm mạc thực quản dày 500–800 µm.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "làm cho mặt niêm mạc ruột trông như nhung mao. Mỗi nhung mao cao từ 200- 500",
+      "targetSectionId": "ruot-non"
+    },
+    {
+      "id": "mh_b1_ong_th_q05",
+      "lessonId": "mh_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Mỗi mảng Peyer ở hồi tràng gồm khoảng bao nhiêu nang bạch huyết?",
+      "options": {
+        "A": "Khoảng 30 đến 40 nang",
+        "B": "Khoảng 10 đến 15 nang",
+        "C": "Khoảng 50 đến 60 nang",
+        "D": "Khoảng 80 đến 90 nang"
+      },
+      "correctKey": "A",
+      "tags": ["hồi tràng", "mảng Peyer"],
+      "explanation": "Ở hồi tràng, mỗi mảng Peyer hình bầu dục dài 8–20 mm gồm khoảng 30–40 nang bạch huyết.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "Mỗi mảng Peyer gồm khoảng 30-40 nang bạch huyết (Hình 12).",
+      "targetSectionId": "ruot-non"
+    },
+    {
+      "id": "mh_b1_ong_th_q06",
+      "lessonId": "mh_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Tuyến Brunner là cấu trúc tuyến đặc trưng chỉ có mặt ở đoạn ruột nào?",
+      "options": {
+        "A": "Ở toàn bộ hồi tràng",
+        "B": "Ở đoạn đầu hỗng tràng",
+        "C": "Ở riêng đoạn tá tràng",
+        "D": "Ở dọc theo kết tràng"
+      },
+      "correctKey": "C",
+      "tags": ["tá tràng", "tuyến Brunner"],
+      "explanation": "Tuyến Lieberkuhn có ở mọi đoạn ruột non, riêng tuyến Brunner chỉ có ở tá tràng.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "tuyến Lieberkuhn có ở tất cả các đoạn của ruột non. Tuyến Brunner chỉ có ở tá tràng.",
+      "targetSectionId": "ruot-non"
+    },
+    {
+      "id": "mh_b1_ong_th_q07",
+      "lessonId": "mh_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Tế bào thứ tư có thêm trong biểu mô tuyến Lieberkuhn so với biểu mô mặt nhung mao là gì?",
+      "options": {
+        "A": "Tế bào viền ưa acid",
+        "B": "Tế bào Paneth ở đáy",
+        "C": "Tế bào chính tiết men",
+        "D": "Tế bào cơ biểu mô"
+      },
+      "correctKey": "B",
+      "tags": ["ruột non", "Lieberkuhn", "Paneth"],
+      "explanation": "Biểu mô tuyến Lieberkuhn gồm 4 loại tế bào: tế bào hấp thu, hình đài, ưa bạc và loại thứ tư là tế bào Paneth họp thành đám ở đáy tuyến.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "và loại thứ tư là tế bào Paneth.",
+      "targetSectionId": "ruot-non"
+    },
+    {
+      "id": "mh_b1_ong_th_q08",
+      "lessonId": "mh_b1_ong_th",
+      "difficulty": "medium",
+      "question": "So với bài giảng giải phẫu, bài mô học mô tả tầng cơ vân của thực quản khác biệt ra sao?",
+      "options": {
+        "A": "Bài mô học ghi một phần ba trên cơ vân và hai phần ba dưới cơ trơn",
+        "B": "Bài mô học ghi hai phần ba trên cơ vân và một phần ba dưới cơ trơn",
+        "C": "Bài mô học ghi một phần hai trên cơ vân và một phần hai dưới cơ trơn",
+        "D": "Bài mô học ghi một phần tư trên cơ vân và ba phần tư dưới cơ trơn"
+      },
+      "correctKey": "D",
+      "tags": ["thực quản", "cơ vân", "đối chiếu"],
+      "explanation": "Bài mô học (tr.2) ghi 1/4 trên thực quản là cơ vân và 3/4 dưới là cơ trơn, trong khi bài giải phẫu (gp_b1_ong_th tr.6) ghi 1/3 trên là cơ vân.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "1/4 trên gồm những sợi cơ vân; 3/4 dưới gồm những sợi cơ trơn dần dần thay thế những sợi cơ vân.",
+      "targetSectionId": "thuc-quan"
+    },
+    {
+      "id": "mh_b1_ong_th_q09",
+      "lessonId": "mh_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Tuyến thực quản chính thức nằm ở tầng nào và thuộc loại tuyến nào sau đây?",
+      "options": {
+        "A": "Nằm ở tầng dưới niêm mạc thuộc tuyến ngoại tiết kiểu chùm nho",
+        "B": "Nằm ở tầng lớp đệm thuộc tuyến ống thẳng có chia nhánh",
+        "C": "Nằm ở tầng cơ vòng thuộc tuyến nội tiết tiết gastrine",
+        "D": "Nằm ở tầng vỏ ngoài thuộc tuyến ống cong queo có nhánh"
+      },
+      "correctKey": "A",
+      "tags": ["thực quản", "tuyến"],
+      "explanation": "Tuyến thực quản – vị nằm ở lớp đệm, còn tuyến thực quản chính thức nằm ở tầng dưới niêm mạc và là tuyến ngoại tiết kiểu chùm nho tiết nhầy.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Trong tầng dưới niêm mạc có tuyến thực quản chính thức. Đây là loại tuyến ngoại tiết kiểu chùm nho.",
+      "targetSectionId": "thuc-quan"
+    },
+    {
+      "id": "mh_b1_ong_th_q10",
+      "lessonId": "mh_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Sản phẩm tiết của tế bào ưa bạc ở tuyến môn vị khác với tế bào ưa bạc ở tuyến đáy vị như thế nào?",
+      "options": {
+        "A": "Tuyến môn vị tiết propepsin còn tuyến đáy vị tiết serotonin",
+        "B": "Tuyến môn vị tiết serotonin còn tuyến đáy vị tiết gastrine",
+        "C": "Tuyến môn vị tiết gastrine còn tuyến đáy vị tiết serotonin",
+        "D": "Tuyến môn vị tiết chất nhầy còn tuyến đáy vị tiết HCl"
+      },
+      "correctKey": "C",
+      "tags": ["dạ dày", "tế bào ưa bạc", "gastrine"],
+      "explanation": "Tế bào ưa bạc ở tuyến đáy vị tiết serotonin, còn tế bào ưa bạc ở tuyến môn vị tiết gastrine kích thích tế bào viền bài tiết.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "ở vùng này còn có cả những tế bào ưa bạc tiết ra gastrine (kích thích sự chế tiết của các tế bào viền)",
+      "targetSectionId": "da-day"
+    },
+    {
+      "id": "mh_b1_ong_th_q11",
+      "lessonId": "mh_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Trong tầng cơ dạ dày, thứ tự ba lớp cơ trơn từ trong ra ngoài là gì?",
+      "options": {
+        "A": "Lớp trong dọc, lớp giữa vòng, lớp ngoài chéo",
+        "B": "Lớp trong chéo, lớp giữa vòng, lớp ngoài dọc",
+        "C": "Lớp trong vòng, lớp giữa chéo, lớp ngoài dọc",
+        "D": "Lớp trong chéo, lớp giữa dọc, lớp ngoài vòng"
+      },
+      "correctKey": "B",
+      "tags": ["dạ dày", "tầng cơ"],
+      "explanation": "Tầng cơ dạ dày gồm ba lớp cơ trơn từ trong ra ngoài là lớp trong chéo, lớp giữa vòng và lớp ngoài dọc.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "Gồm ba lớp cơ trơn (lớp trong: chéo, lớp giữa: vòng, lớp ngoài: dọc).",
+      "targetSectionId": "da-day"
+    },
+    {
+      "id": "mh_b1_ong_th_q12",
+      "lessonId": "mh_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Sự phân bố số lượng và chiều cao của van ngang Kerckring thay đổi ra sao dọc ruột non?",
+      "options": {
+        "A": "Cao nhất tại tá tràng rồi giảm dần suốt chiều dài hỗng tràng",
+        "B": "Đồng đều nhau ở cả ba đoạn tá tràng, hỗng tràng và hồi tràng",
+        "C": "Chỉ xuất hiện ở hồi tràng còn tá tràng và hỗng tràng nhẵn",
+        "D": "Chưa có ở tá tràng, cao ở hỗng tràng và giảm nửa dưới hồi tràng"
+      },
+      "correctKey": "D",
+      "tags": ["ruột non", "van Kerckring"],
+      "explanation": "Ở tá tràng chưa có van ngang; từ đầu đến cuối hỗng tràng van nhiều và cao dần; đến nửa dưới hồi tràng số lượng và chiều cao giảm dần.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "Ở tá tràng chưa có van ngang. Từ đoạn đầu đến đoạn cuối hỗng tràng, van nhiều dần và cao dần; đến nửa dưới của hồi tràng số lượng và chiều cao của van ngang giảm dần.",
+      "targetSectionId": "ruot-non"
+    },
+    {
+      "id": "mh_b1_ong_th_q13",
+      "lessonId": "mh_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Trong bệnh sốt thương hàn, tổn thương viêm mạnh tại mảng Peyer có thể dẫn đến biến chứng nào?",
+      "options": {
+        "A": "Gây loét, chảy máu và thủng thành ruột",
+        "B": "Gây hẹp môn vị và phì đại lớp cơ vòng",
+        "C": "Gây giãn tĩnh mạch tạo nên búi trĩ nội",
+        "D": "Gây xơ hóa làm mất lớp cơ niêm liên tục"
+      },
+      "correctKey": "A",
+      "tags": ["hồi tràng", "mảng Peyer", "lâm sàng"],
+      "explanation": "Trong sốt thương hàn, các mảng Peyer là nơi nhiễm trùng và viêm mạnh nên có thể bị loét, chảy máu và thủng.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "những mảng Peyer lại là nơi bị nhiễm trùng và viêm mạnh nên ở đây có thể bị loét, chảy máu và thủng.",
+      "targetSectionId": "ruot-non"
+    },
+    {
+      "id": "mh_b1_ong_th_q14",
+      "lessonId": "mh_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Điểm khác biệt nổi bật ở lớp cơ dọc và cơ niêm của ruột thừa so với ruột già là gì?",
+      "options": {
+        "A": "Ruột thừa có bốn dải cơ dọc và cơ niêm dày hơn nhiều",
+        "B": "Ruột thừa có ba dải cơ dọc nhưng thiếu đám rối Auerbach",
+        "C": "Ruột thừa không có ba dải cơ dọc và cơ niêm không liên tục",
+        "D": "Ruột thừa có cơ vân hướng dọc và lớp đệm không có tuyến"
+      },
+      "correctKey": "C",
+      "tags": ["ruột thừa", "ruột già", "vi thể"],
+      "explanation": "Ở ruột thừa, cơ niêm mỏng mảnh bị ngắt quãng không liên tục và tầng cơ không có 3 dải cơ dọc như ruột già.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "sourcePage": 9,
+      "sourceQuote": "Không có 3 dải cơ dọc như ruột già.",
+      "targetSectionId": "ruot-gia-thua-hm"
+    },
+    {
+      "id": "mh_b1_ong_th_q15",
+      "lessonId": "mh_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Biểu mô của ống hậu môn chuyển đổi như thế nào từ đoạn phía trên đến lỗ hậu môn?",
+      "options": {
+        "A": "Từ trụ đơn tiết nhầy sang lát tầng không sừng hóa",
+        "B": "Từ lát tầng không sừng hóa sang lát tầng sừng hóa",
+        "C": "Từ lát tầng sừng hóa sang lát tầng không sừng hóa",
+        "D": "Từ vuông đơn hấp thu sang trụ đơn có mâm khía"
+      },
+      "correctKey": "B",
+      "tags": ["ống hậu môn", "biểu mô"],
+      "explanation": "Đoạn phía trên ống hậu môn được lợp bởi biểu mô lát tầng không sừng hóa, xuống đến lỗ hậu môn chuyển thành biểu mô lát tầng sừng hóa.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "sourcePage": 10,
+      "sourceQuote": "Phía trên là biểu mô lát tầng không sừng hóa, đến lỗ hậu môn là biểu mô lát tầng sừng hóa.",
+      "targetSectionId": "ruot-gia-thua-hm"
+    }
+  ]
+}

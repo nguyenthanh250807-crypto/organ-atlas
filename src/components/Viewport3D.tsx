@@ -1,22 +1,28 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { forwardRef, useEffect, useImperativeHandle, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
-import { OBJLoader } from 'three/examples/jsm/loaders/OBJLoader.js';
+import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 import type {
   FocusRequest,
+  LayerLevel,
   LookPreset,
   OrganItem,
   QuizStatus,
   ScopeMode,
   StudyMode,
   SystemPayload,
+  TransformTool,
+  ViewportCameraHandle,
 } from '../types/anatomy';
 import { buildEffectiveFilesMap, resolveClickedOrgan } from '../utils/meshMapping';
 
 interface Viewport3DProps {
   loadedSystems: SystemPayload[];
-  bonesPayload: SystemPayload | null;
-  showBones: boolean;
+  visibleSystemIds: string[];
+  bonesLevel: LayerLevel;
+  diaphragmLevel: LayerLevel;
+  abdominalWallLevel: LayerLevel;
   activeSystemId: string;
   scope: ScopeMode;
   regionFilter: string;
@@ -26,16 +32,30 @@ interface Viewport3DProps {
   quizStatuses: Record<string, QuizStatus>;
   xray: boolean;
   peelInside: boolean;
+  isolatedItemId: string | null;
+  hiddenItemIds: string[];
+  highlightedPieceFile: string | null;
+  showEnglish: boolean;
+  modelOpacity: number;
+  explodeFactor: number;
+  explodeBySystem: boolean;
+  autoRotate: boolean;
   focusRequest: FocusRequest | null;
   onSelectOrgan: (item: OrganItem) => void;
+  onUserInteract?: () => void;
 }
 
 const BASE = import.meta.env.BASE_URL;
-const CONCURRENCY = 12;
+const SHARD_CONCURRENCY = 6;
 
-// Module-level geometry cache so toggling systems back on is instant
+// Module-level caches so toggling systems/layers back on is instant
 const geometryCache = new Map<string, THREE.BufferGeometry[]>();
-const objLoader = new OBJLoader();
+const shardLoadedSet = new Set<string>();
+const shardPromiseCache = new Map<string, Promise<void>>();
+const contextGlbCache = new Map<string, THREE.BufferGeometry[]>();
+
+const gltfLoader = new GLTFLoader();
+gltfLoader.setMeshoptDecoder(MeshoptDecoder);
 
 function hashString(input: string): number {
   let h = 2166136261;
@@ -65,124 +85,310 @@ function makeVariantColor(hex: string, seedId: string): THREE.Color {
 const LOOK_VECTORS: Record<LookPreset, THREE.Vector3> = {
   front: new THREE.Vector3(0, 0.06, 1).normalize(),
   back: new THREE.Vector3(0, 0.06, -1).normalize(),
-  left: new THREE.Vector3(1, 0.06, 0).normalize(), // anatomical left = +X in world
-  right: new THREE.Vector3(-1, 0.06, 0).normalize(), // anatomical right = -X in world
+  left: new THREE.Vector3(1, 0.06, 0).normalize(),
+  right: new THREE.Vector3(-1, 0.06, 0).normalize(),
+  top: new THREE.Vector3(0, 1, 0.12).normalize(),
+  bottom: new THREE.Vector3(0, -1, 0.12).normalize(),
+  iso: new THREE.Vector3(0.62, 0.35, 0.72).normalize(),
 };
 
-async function loadObjGeometries(fileName: string): Promise<THREE.BufferGeometry[]> {
-  const cached = geometryCache.get(fileName);
+// Distinct offsets (in BodyParts3D mm space: X=right/left, Y=ant/post, Z=inf/sup)
+// used when "Tách toàn bộ mảnh" (explodeBySystem) is active
+const SYSTEM_EXPLODE_OFFSETS: Record<string, THREE.Vector3> = {
+  skeletal: new THREE.Vector3(0, 260, 0),
+  muscular: new THREE.Vector3(-280, -120, 0),
+  connective: new THREE.Vector3(240, 180, -40),
+  cardiac: new THREE.Vector3(0, -240, 40),
+  arterial: new THREE.Vector3(-220, -220, 60),
+  venous: new THREE.Vector3(220, -220, 60),
+  nervous: new THREE.Vector3(0, 320, 180),
+  respiratory: new THREE.Vector3(0, -320, 160),
+  alimentary: new THREE.Vector3(0, -300, -120),
+  urinary: new THREE.Vector3(-200, 120, -160),
+  endocrine: new THREE.Vector3(160, 80, 120),
+  genital: new THREE.Vector3(0, -180, -320),
+};
+
+export function normalizeLoadedPieceName(rawName: string | undefined | null): string | null {
+  const nm = (rawName ?? '').trim();
+  if (!nm) return null;
+  if (nm.toLowerCase().endsWith('.obj')) return `${nm.slice(0, -4)}.obj`;
+  if (nm.toLowerCase().endsWith('obj') && nm.length > 3) {
+    return `${nm.slice(0, -3)}.obj`;
+  }
+  if (/^FJ/i.test(nm)) return `${nm}.obj`;
+  return null;
+}
+
+function resolvePieceNodeName(obj: THREE.Object3D): string | null {
+  let cur: THREE.Object3D | null = obj;
+  while (cur) {
+    const raw =
+      (typeof cur.userData?.name === 'string' && cur.userData.name) || cur.name;
+    const resolved = normalizeLoadedPieceName(raw);
+    if (resolved) return resolved;
+    cur = cur.parent;
+  }
+  return null;
+}
+
+function cloneBakedFloatGeometry(child: THREE.Mesh): THREE.BufferGeometry {
+  const geo = child.geometry.clone();
+  const posAttr = geo.attributes.position;
+  if (posAttr) {
+    // Convert quantized/normalized Int16/Uint16 positions into Float32 BEFORE applying node matrixWorld
+    // (Three.js BufferGeometry.applyMatrix4 writes back into Int16Array keeping normalized=true, collapsing meshes!)
+    const count = posAttr.count;
+    const out = new Float32Array(count * 3);
+    const v = new THREE.Vector3();
+    for (let i = 0; i < count; i++) {
+      v.fromBufferAttribute(posAttr, i).applyMatrix4(child.matrixWorld);
+      out[i * 3] = v.x;
+      out[i * 3 + 1] = v.y;
+      out[i * 3 + 2] = v.z;
+    }
+    geo.setAttribute('position', new THREE.BufferAttribute(out, 3, false));
+  }
+  if (!geo.attributes.normal) {
+    geo.computeVertexNormals();
+  }
+  geo.computeBoundingBox();
+  geo.computeBoundingSphere();
+  return geo;
+}
+
+async function loadShardIntoCache(shardFile: string): Promise<void> {
+  if (shardLoadedSet.has(shardFile)) return;
+  const inflight = shardPromiseCache.get(shardFile);
+  if (inflight) return inflight;
+
+  const p = (async () => {
+    const gltf = await gltfLoader.loadAsync(`${BASE}models/systems/${shardFile}`);
+    // CRITICAL: bake KHR_mesh_quantization node scale/translation transforms into Float32 geometry
+    gltf.scene.updateMatrixWorld(true);
+    const byPiece = new Map<string, THREE.BufferGeometry[]>();
+
+    gltf.scene.traverse((child) => {
+      if (child instanceof THREE.Mesh && child.geometry) {
+        const pieceName = resolvePieceNodeName(child);
+        if (!pieceName) return;
+        const geo = cloneBakedFloatGeometry(child);
+        const arr = byPiece.get(pieceName);
+        if (arr) arr.push(geo);
+        else byPiece.set(pieceName, [geo]);
+      }
+    });
+
+    for (const [pieceName, geos] of byPiece.entries()) {
+      geometryCache.set(pieceName, geos);
+    }
+    shardLoadedSet.add(shardFile);
+  })();
+
+  shardPromiseCache.set(shardFile, p);
+  try {
+    await p;
+  } catch (err) {
+    shardPromiseCache.delete(shardFile);
+    throw err;
+  }
+}
+
+async function loadGlbGeometries(fileName: string): Promise<THREE.BufferGeometry[]> {
+  const cached = contextGlbCache.get(fileName);
   if (cached) return cached;
 
-  const res = await fetch(`${BASE}models/${fileName}`);
-  if (!res.ok) {
-    throw new Error(`HTTP ${res.status} for ${fileName}`);
-  }
-  const text = await res.text();
-  const group = objLoader.parse(text);
+  const gltf = await gltfLoader.loadAsync(`${BASE}models/${fileName}`);
+  // CRITICAL: bake KHR_mesh_quantization node scale/translation transforms into Float32 geometry
+  gltf.scene.updateMatrixWorld(true);
   const geos: THREE.BufferGeometry[] = [];
-  group.traverse((child) => {
+  gltf.scene.traverse((child) => {
     if (child instanceof THREE.Mesh && child.geometry) {
-      const geo = child.geometry.clone();
-      if (!geo.attributes.normal) {
-        geo.computeVertexNormals();
-      }
-      geos.push(geo);
+      geos.push(cloneBakedFloatGeometry(child));
     }
   });
-  geometryCache.set(fileName, geos);
+  contextGlbCache.set(fileName, geos);
   return geos;
 }
 
-export default function Viewport3D({
-  loadedSystems,
-  bonesPayload,
-  showBones,
-  activeSystemId,
-  scope,
-  regionFilter,
-  mode,
-  selectedItem,
-  currentTargetId,
-  quizStatuses,
-  xray,
-  peelInside,
-  focusRequest,
-  onSelectOrgan,
-}: Viewport3DProps) {
+const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Viewport3D(
+  {
+    loadedSystems,
+    visibleSystemIds,
+    bonesLevel,
+    diaphragmLevel,
+    abdominalWallLevel,
+    activeSystemId,
+    scope,
+    regionFilter,
+    mode,
+    selectedItem,
+    currentTargetId,
+    quizStatuses,
+    xray,
+    peelInside,
+    isolatedItemId,
+    hiddenItemIds,
+    highlightedPieceFile,
+    showEnglish,
+    modelOpacity,
+    explodeFactor,
+    explodeBySystem,
+    autoRotate,
+    focusRequest,
+    onSelectOrgan,
+    onUserInteract,
+  },
+  ref,
+) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const sceneRef = useRef<THREE.Scene | null>(null);
   const anatomyRootRef = useRef<THREE.Group | null>(null);
   const cameraRef = useRef<THREE.PerspectiveCamera | null>(null);
   const controlsRef = useRef<OrbitControls | null>(null);
   const meshGroupsRef = useRef<Map<string, THREE.Group>>(new Map());
+  const meshCentroidsRef = useRef<Map<string, THREE.Vector3>>(new Map());
+  const contextBonesGroupRef = useRef<THREE.Group | null>(null);
+  const contextDiaphragmGroupRef = useRef<THREE.Group | null>(null);
+  const abdominalWallGroupRef = useRef<THREE.Group | null>(null);
   const camGoalRef = useRef<{ pos: THREE.Vector3; target: THREE.Vector3 } | null>(null);
 
   const [meshVersion, setMeshVersion] = useState(0);
+  const [contextVersion, setContextVersion] = useState(0);
+  const [contextLoadingLabel, setContextLoadingLabel] = useState<string | null>(null);
   const [loadProgress, setLoadProgress] = useState<{ done: number; total: number } | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
   const [webglError, setWebglError] = useState<string | null>(null);
   const [hoverInfo, setHoverInfo] = useState<{ label: string; x: number; y: number } | null>(null);
 
-  // Build candidate item lists & disjoint file ownership
-  const { activePoolItems, allLoadedItems, fileOwnerMap, requiredFiles, boneOnlyFiles } = useMemo(() => {
-    const activeSys = loadedSystems.find((s) => s.id === activeSystemId);
-    const activePool = activeSys
-      ? activeSys.items.filter((it) => (scope === 'core' ? it.isCore : true))
-      : [];
+  const visibleSet = useMemo(() => new Set(visibleSystemIds), [visibleSystemIds]);
 
-    const allItems: OrganItem[] = [];
-    const req = new Set<string>();
-    const nonBone = new Set<string>();
+  const fitBoxIntoCamera = (targetBox: THREE.Box3, look?: LookPreset, zoomMult = 1.7) => {
+    const camera = cameraRef.current;
+    const controls = controlsRef.current;
+    if (!camera || !controls || targetBox.isEmpty()) return;
 
-    // Prefer more specific ownership inside each loaded system
-    for (const sys of loadedSystems) {
-      for (const it of sys.items) allItems.push(it);
-      for (const fn of sys.uniqueElementFiles) {
-        req.add(fn);
-        nonBone.add(fn);
-      }
+    const center = targetBox.getCenter(new THREE.Vector3());
+    const size = targetBox.getSize(new THREE.Vector3());
+    const maxDim = Math.max(size.x, size.y, size.z, 0.5);
+
+    let dir: THREE.Vector3;
+    if (look) {
+      dir = LOOK_VECTORS[look].clone();
+    } else {
+      dir = camera.position.clone().sub(controls.target).normalize();
+      if (dir.lengthSq() < 0.001) dir = LOOK_VECTORS.front.clone();
     }
 
-    const boneOnly = new Set<string>();
-    if (showBones && bonesPayload) {
-      for (const fn of bonesPayload.uniqueElementFiles) {
-        req.add(fn);
-        if (!nonBone.has(fn)) boneOnly.add(fn);
-      }
-    }
-
-    // Disjoint file -> owning organ map (active system pool has priority)
-    const owner = new Map<string, { item: OrganItem; systemColor: string }>();
-    for (const sys of loadedSystems) {
-      const pool = sys.items.filter((it) => (scope === 'core' ? it.isCore : true));
-      const eff = buildEffectiveFilesMap(pool);
-      for (const it of pool) {
-        const files = eff.get(it.id) ?? [];
-        for (const fn of files) {
-          if (!owner.has(fn) || sys.id === activeSystemId) {
-            owner.set(fn, { item: it, systemColor: sys.color });
-          }
-        }
-      }
-      // Also attach remaining unowned files of the system to their most specific leaf/all item
-      for (const fn of sys.uniqueElementFiles) {
-        if (!owner.has(fn)) {
-          const resolved = resolveClickedOrgan(fn, sys.items);
-          if (resolved) {
-            owner.set(fn, { item: resolved, systemColor: sys.color });
-          }
-        }
-      }
-    }
-
-    return {
-      activePoolItems: activePool,
-      allLoadedItems: allItems,
-      fileOwnerMap: owner,
-      requiredFiles: Array.from(req),
-      boneOnlyFiles: boneOnly,
+    const distance = Math.max(1.5, maxDim * zoomMult);
+    camGoalRef.current = {
+      target: center,
+      pos: center.clone().addScaledVector(dir, distance),
     };
-  }, [loadedSystems, bonesPayload, showBones, activeSystemId, scope]);
+  };
+
+  useImperativeHandle(ref, () => ({
+    zoomBy(factor: number) {
+      const camera = cameraRef.current;
+      const controls = controlsRef.current;
+      if (!camera || !controls) return;
+      camGoalRef.current = null;
+      const offset = camera.position.clone().sub(controls.target);
+      const nextLen = Math.min(34, Math.max(0.5, offset.length() * factor));
+      offset.normalize().multiplyScalar(nextLen);
+      camera.position.copy(controls.target).add(offset);
+      controls.update();
+    },
+    fitCurrentView() {
+      const box = new THREE.Box3();
+      for (const grp of meshGroupsRef.current.values()) {
+        if (grp.visible) box.expandByObject(grp);
+      }
+      if (box.isEmpty() && contextBonesGroupRef.current?.visible) {
+        box.expandByObject(contextBonesGroupRef.current);
+      }
+      fitBoxIntoCamera(box, undefined, mode !== 'study' ? 2.0 : 1.55);
+    },
+    stepTransform(tool: TransformTool, dx: number, dy: number) {
+      const camera = cameraRef.current;
+      const controls = controlsRef.current;
+      if (!camera || !controls) return;
+      camGoalRef.current = null;
+      onUserInteract?.();
+      if (tool === 'rotate') {
+        const offset = camera.position.clone().sub(controls.target);
+        const spherical = new THREE.Spherical().setFromVector3(offset);
+        spherical.theta -= dx * 0.22;
+        spherical.phi = Math.max(0.12, Math.min(Math.PI - 0.12, spherical.phi - dy * 0.18));
+        offset.setFromSpherical(spherical);
+        camera.position.copy(controls.target).add(offset);
+      } else {
+        const right = new THREE.Vector3().setFromMatrixColumn(camera.matrix, 0);
+        const up = new THREE.Vector3().setFromMatrixColumn(camera.matrix, 1);
+        const dist = camera.position.distanceTo(controls.target);
+        const panScale = Math.max(0.15, dist * 0.08);
+        const delta = right.multiplyScalar(-dx * panScale).add(up.multiplyScalar(dy * panScale));
+        camera.position.add(delta);
+        controls.target.add(delta);
+      }
+      controls.update();
+    },
+  }));
+
+  // Build candidate item lists, disjoint file ownership, and required GLB shards
+  const { activePoolItems, allLoadedItems, fileOwnerMap, requiredFiles, requiredShards } =
+    useMemo(() => {
+      const visibleSystems = loadedSystems.filter((s) => visibleSet.has(s.id));
+      const activeSys = loadedSystems.find((s) => s.id === activeSystemId);
+      const activePool = activeSys
+        ? activeSys.items.filter((it) => (scope === 'core' ? it.isCore : true))
+        : [];
+
+      const allItems: OrganItem[] = [];
+      const reqFiles = new Set<string>();
+      const reqShards = new Set<string>();
+
+      for (const sys of visibleSystems) {
+        for (const it of sys.items) allItems.push(it);
+        const shardMap = sys.pieceShardMap ?? {};
+        for (const fn of sys.uniqueElementFiles) {
+          reqFiles.add(fn);
+          const sf = shardMap[fn];
+          if (sf) reqShards.add(sf);
+        }
+      }
+
+      // Disjoint file -> owning organ map (active system pool has priority)
+      const owner = new Map<string, { item: OrganItem; systemColor: string }>();
+      for (const sys of visibleSystems) {
+        const pool = sys.items.filter((it) => (scope === 'core' ? it.isCore : true));
+        const eff = buildEffectiveFilesMap(pool);
+        for (const it of pool) {
+          const files = eff.get(it.id) ?? [];
+          for (const fn of files) {
+            if (!owner.has(fn) || sys.id === activeSystemId) {
+              owner.set(fn, { item: it, systemColor: sys.color });
+            }
+          }
+        }
+        for (const fn of sys.uniqueElementFiles) {
+          if (!owner.has(fn)) {
+            const resolved = resolveClickedOrgan(fn, sys.items);
+            if (resolved) {
+              owner.set(fn, { item: resolved, systemColor: sys.color });
+            }
+          }
+        }
+      }
+
+      return {
+        activePoolItems: activePool,
+        allLoadedItems: allItems,
+        fileOwnerMap: owner,
+        requiredFiles: Array.from(reqFiles),
+        requiredShards: Array.from(reqShards).sort(),
+      };
+    }, [loadedSystems, visibleSet, activeSystemId, scope]);
 
   // Keep refs fresh for pointer handlers without re-initializing WebGL
   const interactionRef = useRef({
@@ -190,14 +396,18 @@ export default function Viewport3D({
     allLoadedItems,
     mode,
     currentTargetId,
+    showEnglish,
     onSelectOrgan,
+    onUserInteract,
   });
   interactionRef.current = {
     activePoolItems,
     allLoadedItems,
     mode,
     currentTargetId,
+    showEnglish,
     onSelectOrgan,
+    onUserInteract,
   };
 
   // 1) Initialize Three.js scene once
@@ -220,9 +430,9 @@ export default function Viewport3D({
       40,
       Math.max(1, host.clientWidth) / Math.max(1, host.clientHeight),
       0.05,
-      100,
+      120,
     );
-    camera.position.set(0, 0.3, 12.5);
+    camera.position.set(0, 0.3, 14.5);
     cameraRef.current = camera;
 
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
@@ -232,19 +442,19 @@ export default function Viewport3D({
     const controls = new OrbitControls(camera, renderer.domElement);
     controls.enableDamping = true;
     controls.dampingFactor = 0.08;
-    controls.minDistance = 0.6;
-    controls.maxDistance = 30;
+    controls.minDistance = 0.5;
+    controls.maxDistance = 36;
     controls.target.set(0, 0, 0);
     controlsRef.current = controls;
 
-    // Cancel smooth camera flight whenever user manually orbits/zooms
     const stopFlight = () => {
       camGoalRef.current = null;
+      interactionRef.current.onUserInteract?.();
     };
     controls.addEventListener('start', stopFlight);
 
     // Lighting
-    scene.add(new THREE.AmbientLight(0xffffff, 0.75));
+    scene.add(new THREE.AmbientLight(0xffffff, 0.78));
     const keyLight = new THREE.DirectionalLight(0xffffff, 1.15);
     keyLight.position.set(6, 10, 8);
     scene.add(keyLight);
@@ -259,7 +469,7 @@ export default function Viewport3D({
     const anatomyRoot = new THREE.Group();
     anatomyRoot.rotation.x = -Math.PI / 2;
     anatomyRoot.scale.setScalar(0.01);
-    anatomyRoot.position.set(0, -11.0, -1.0);
+    anatomyRoot.position.set(0, -10.5, -1.0);
     scene.add(anatomyRoot);
     anatomyRootRef.current = anatomyRoot;
 
@@ -276,7 +486,6 @@ export default function Viewport3D({
     ring.position.y = -4.2;
     scene.add(ring);
 
-    // Pointer picking & hover tooltip (no name leak in active Practice/Test!)
     const raycaster = new THREE.Raycaster();
     const pointer = new THREE.Vector2();
     let downX = 0;
@@ -294,7 +503,7 @@ export default function Viewport3D({
       for (const group of meshGroupsRef.current.values()) {
         if (!group.visible) continue;
         group.traverse((child) => {
-          if (child instanceof THREE.Mesh && !child.userData.isBone) {
+          if (child instanceof THREE.Mesh && !child.userData.isContextOnly) {
             const mat = child.material as THREE.MeshStandardMaterial;
             if (mat.opacity <= 0.05) return;
             if (!mat.transparent || mat.opacity > 0.7) opaqueTargets.push(child);
@@ -335,8 +544,11 @@ export default function Viewport3D({
     };
 
     const onPointerMove = (e: PointerEvent) => {
-      const { mode: curMode, currentTargetId: curTarget } = interactionRef.current;
-      // Anti-cheat: never show hover labels during active Practice/Test quiz
+      const {
+        mode: curMode,
+        currentTargetId: curTarget,
+        showEnglish: showEn,
+      } = interactionRef.current;
       if (curMode !== 'study' && curTarget !== null) {
         setHoverInfo(null);
         renderer.domElement.style.cursor = 'grab';
@@ -356,8 +568,12 @@ export default function Viewport3D({
       }
       const rect = host.getBoundingClientRect();
       renderer.domElement.style.cursor = 'pointer';
+      const label =
+        showEn && item.nameVi
+          ? `${item.nameVi} · ${item.nameEn}`
+          : item.nameVi ?? item.nameEn;
       setHoverInfo({
-        label: item.nameVi ? `${item.nameVi} · ${item.nameEn}` : item.nameEn,
+        label,
         x: e.clientX - rect.left,
         y: e.clientY - rect.top,
       });
@@ -418,6 +634,20 @@ export default function Viewport3D({
         });
       }
       groupsMap.clear();
+      for (const ctxRef of [
+        contextBonesGroupRef,
+        contextDiaphragmGroupRef,
+        abdominalWallGroupRef,
+      ]) {
+        if (ctxRef.current) {
+          ctxRef.current.traverse((child) => {
+            if (child instanceof THREE.Mesh && child.material instanceof THREE.Material) {
+              child.material.dispose();
+            }
+          });
+          ctxRef.current = null;
+        }
+      }
       ringGeo.dispose();
       ringMat.dispose();
       renderer.dispose();
@@ -427,7 +657,7 @@ export default function Viewport3D({
     };
   }, []);
 
-  // 2) Lazy-load required OBJ files in batches & sync scene graph
+  // 2) Lazy-load required meshopt GLB shards & sync scene graph
   useEffect(() => {
     const root = anatomyRootRef.current;
     if (!root) return;
@@ -435,7 +665,7 @@ export default function Viewport3D({
     let cancelled = false;
     const requiredSet = new Set(requiredFiles);
 
-    // Hide / remove groups no longer required (keep geometries cached)
+    // Remove groups no longer visible (keep decoded geometries cached)
     for (const [fn, grp] of Array.from(meshGroupsRef.current.entries())) {
       if (!requiredSet.has(fn)) {
         root.remove(grp);
@@ -445,30 +675,24 @@ export default function Viewport3D({
           }
         });
         meshGroupsRef.current.delete(fn);
+        meshCentroidsRef.current.delete(fn);
       }
     }
 
-    const toInstantiate = requiredFiles.filter((fn) => !meshGroupsRef.current.has(fn));
-    if (toInstantiate.length === 0) {
+    if (requiredFiles.length === 0) {
+      setLoadProgress(null);
       setMeshVersion((v) => v + 1);
       return;
     }
-
-    const toFetchCount = toInstantiate.filter((fn) => !geometryCache.has(fn)).length;
-    if (toFetchCount > 0) {
-      setLoadProgress({ done: 0, total: toFetchCount });
-    }
-    setLoadError(null);
-
-    let fetchedDone = 0;
-    let firstError: string | null = null;
-    let idx = 0;
 
     const addGroupForFile = (fileName: string, geos: THREE.BufferGeometry[]) => {
       if (cancelled || meshGroupsRef.current.has(fileName)) return;
       const grp = new THREE.Group();
       grp.name = fileName;
+      const localBox = new THREE.Box3();
       for (const geo of geos) {
+        if (!geo.boundingBox) geo.computeBoundingBox();
+        if (geo.boundingBox) localBox.union(geo.boundingBox);
         const mat = new THREE.MeshStandardMaterial({
           color: 0xcbd5e1,
           roughness: 0.48,
@@ -477,39 +701,65 @@ export default function Viewport3D({
         });
         const mesh = new THREE.Mesh(geo, mat);
         mesh.userData.fileName = fileName;
-        mesh.userData.isBone = false;
+        mesh.userData.isContextOnly = false;
         grp.add(mesh);
       }
       root.add(grp);
       meshGroupsRef.current.set(fileName, grp);
+      if (!localBox.isEmpty()) {
+        meshCentroidsRef.current.set(fileName, localBox.getCenter(new THREE.Vector3()));
+      }
     };
 
+    const shardsToFetch = requiredShards.filter((sf) => !shardLoadedSet.has(sf));
+    const mountAllCached = () => {
+      for (const fn of requiredFiles) {
+        if (meshGroupsRef.current.has(fn)) continue;
+        const geos = geometryCache.get(fn);
+        if (geos) addGroupForFile(fn, geos);
+      }
+      setMeshVersion((v) => v + 1);
+    };
+
+    if (shardsToFetch.length === 0) {
+      setLoadProgress(null);
+      mountAllCached();
+      return;
+    }
+
+    setLoadProgress({ done: 0, total: shardsToFetch.length });
+    setLoadError(null);
+    let done = 0;
+    let firstError: string | null = null;
+    let idx = 0;
+
     const run = async () => {
-      const workers = Array.from({ length: Math.min(CONCURRENCY, toInstantiate.length) }, async () => {
-        while (!cancelled) {
-          const myIdx = idx++;
-          if (myIdx >= toInstantiate.length) return;
-          const fileName = toInstantiate[myIdx];
-          const wasCached = geometryCache.has(fileName);
-          try {
-            const geos = await loadObjGeometries(fileName);
-            if (!cancelled) addGroupForFile(fileName, geos);
-          } catch (err) {
-            if (!firstError) firstError = String(err);
-          } finally {
-            if (!wasCached && !cancelled) {
-              fetchedDone++;
-              setLoadProgress({ done: fetchedDone, total: toFetchCount });
+      const workers = Array.from(
+        { length: Math.min(SHARD_CONCURRENCY, shardsToFetch.length) },
+        async () => {
+          while (!cancelled) {
+            const myIdx = idx++;
+            if (myIdx >= shardsToFetch.length) return;
+            const sf = shardsToFetch[myIdx];
+            try {
+              await loadShardIntoCache(sf);
+            } catch (err) {
+              if (!firstError) firstError = `${sf}: ${String(err)}`;
+            } finally {
+              if (!cancelled) {
+                done++;
+                setLoadProgress({ done, total: shardsToFetch.length });
+              }
             }
           }
-        }
-      });
+        },
+      );
 
       await Promise.all(workers);
       if (!cancelled) {
         setLoadProgress(null);
-        if (firstError) setLoadError(`Một số file .obj không nạp được: ${firstError}`);
-        setMeshVersion((v) => v + 1);
+        if (firstError) setLoadError(`Một số shard GLB không nạp được: ${firstError}`);
+        mountAllCached();
       }
     };
 
@@ -518,9 +768,141 @@ export default function Viewport3D({
     return () => {
       cancelled = true;
     };
-  }, [requiredFiles]);
+  }, [requiredFiles, requiredShards]);
 
-  // 3) Update visibility & colors based on study/test state, xray, peel, bones, region
+  // 2b) Lazy-load compact context GLB layers (skeleton, diaphragm, optional external oblique)
+  useEffect(() => {
+    const root = anatomyRootRef.current;
+    if (!root) return;
+    const needBones = bonesLevel > 0 && !visibleSet.has('skeletal');
+    if (!needBones || contextBonesGroupRef.current) return;
+
+    let cancelled = false;
+    setContextLoadingLabel('Đang nạp khung xương 3D...');
+    loadGlbGeometries('context_skeleton.glb')
+      .then((geos) => {
+        if (cancelled || contextBonesGroupRef.current) return;
+        const grp = new THREE.Group();
+        grp.name = 'context_skeleton.glb';
+        for (const geo of geos) {
+          const mat = new THREE.MeshStandardMaterial({
+            color: 0xd6d3d1,
+            roughness: 0.6,
+            metalness: 0.05,
+            side: THREE.DoubleSide,
+            transparent: true,
+            opacity: 0.28,
+            depthWrite: false,
+          });
+          const mesh = new THREE.Mesh(geo, mat);
+          mesh.userData.isContextOnly = true;
+          mesh.renderOrder = 0;
+          grp.add(mesh);
+        }
+        root.add(grp);
+        contextBonesGroupRef.current = grp;
+        setContextVersion((v) => v + 1);
+      })
+      .catch((err: unknown) => {
+        if (!cancelled) setLoadError(`Không nạp được context_skeleton.glb: ${String(err)}`);
+      })
+      .finally(() => {
+        if (!cancelled) setContextLoadingLabel(null);
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [bonesLevel, visibleSet]);
+
+  useEffect(() => {
+    const root = anatomyRootRef.current;
+    if (!root) return;
+    const muscularVisible = visibleSet.has('muscular');
+    if (diaphragmLevel === 0 || muscularVisible || contextDiaphragmGroupRef.current) return;
+
+    let cancelled = false;
+    setContextLoadingLabel('Đang nạp cơ hoành 3D...');
+    loadGlbGeometries('context_diaphragm.glb')
+      .then((geos) => {
+        if (cancelled || contextDiaphragmGroupRef.current) return;
+        const grp = new THREE.Group();
+        grp.name = 'context_diaphragm.glb';
+        for (const geo of geos) {
+          const mat = new THREE.MeshStandardMaterial({
+            color: 0xc95b4b,
+            roughness: 0.58,
+            metalness: 0.04,
+            side: THREE.DoubleSide,
+            transparent: true,
+            opacity: 0.34,
+            depthWrite: false,
+          });
+          const mesh = new THREE.Mesh(geo, mat);
+          mesh.userData.isContextOnly = true;
+          mesh.renderOrder = 0;
+          grp.add(mesh);
+        }
+        root.add(grp);
+        contextDiaphragmGroupRef.current = grp;
+        setContextVersion((v) => v + 1);
+      })
+      .catch((err: unknown) => {
+        if (!cancelled) setLoadError(`Không nạp được context_diaphragm.glb: ${String(err)}`);
+      })
+      .finally(() => {
+        if (!cancelled) setContextLoadingLabel(null);
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [diaphragmLevel, visibleSet]);
+
+  useEffect(() => {
+    const root = anatomyRootRef.current;
+    if (!root) return;
+    if (abdominalWallLevel === 0 || visibleSet.has('muscular') || abdominalWallGroupRef.current) return;
+
+    let cancelled = false;
+    setContextLoadingLabel('Đang nạp cơ thành bụng ngoài...');
+    loadGlbGeometries('abdominal_wall.glb')
+      .then((geos) => {
+        if (cancelled || abdominalWallGroupRef.current) return;
+        const grp = new THREE.Group();
+        grp.name = 'abdominal_wall.glb';
+        for (const geo of geos) {
+          const mat = new THREE.MeshStandardMaterial({
+            color: 0xc26d68,
+            roughness: 0.65,
+            metalness: 0.03,
+            side: THREE.DoubleSide,
+            transparent: true,
+            opacity: 0.2,
+            depthWrite: false,
+          });
+          const mesh = new THREE.Mesh(geo, mat);
+          mesh.userData.isContextOnly = true;
+          mesh.renderOrder = -1;
+          grp.add(mesh);
+        }
+        root.add(grp);
+        abdominalWallGroupRef.current = grp;
+        setContextVersion((v) => v + 1);
+      })
+      .catch((err: unknown) => {
+        if (!cancelled) setLoadError(`Không nạp được abdominal_wall.glb: ${String(err)}`);
+      })
+      .finally(() => {
+        if (!cancelled) setContextLoadingLabel(null);
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [abdominalWallLevel, visibleSet]);
+
+  // 3) Update visibility, colors, explode offsets & piece highlight
   useEffect(() => {
     const activeTargetFiles = new Set<string>();
     const activeSelectedFiles = new Set<string>();
@@ -545,7 +927,6 @@ export default function Viewport3D({
       for (const fn of files) activeSelectedFiles.add(fn);
     }
 
-    // Track per-file highest quiz status inside active pool
     const fileQuizStatus = new Map<string, QuizStatus>();
     const effActive = buildEffectiveFilesMap(activePoolItems);
     for (const it of activePoolItems) {
@@ -556,28 +937,130 @@ export default function Viewport3D({
       }
     }
 
-    // Quiz auto-focus: dim surrounding meshes while a target organ is actively queried
     const isQuizActive = mode !== 'study' && currentTargetId !== null;
 
+    // Context skeleton hidden when full skeletal system is visible
+    if (contextBonesGroupRef.current) {
+      const showCtxBones = bonesLevel > 0 && !visibleSet.has('skeletal');
+      contextBonesGroupRef.current.visible = showCtxBones;
+      if (showCtxBones) {
+        const op =
+          bonesLevel === 2 ? (isQuizActive ? 0.28 : 0.56) : isQuizActive ? 0.16 : 0.26;
+        contextBonesGroupRef.current.traverse((child) => {
+          if (child instanceof THREE.Mesh) {
+            const mat = child.material as THREE.MeshStandardMaterial;
+            mat.opacity = op;
+            mat.depthWrite = false;
+            mat.transparent = true;
+            mat.needsUpdate = true;
+          }
+        });
+      }
+    }
+
+    if (controlsRef.current) {
+      controlsRef.current.autoRotate = autoRotate;
+      controlsRef.current.autoRotateSpeed = 1.4;
+    }
+
+    // Quick diaphragm hidden when full muscular system is visible
+    if (contextDiaphragmGroupRef.current) {
+      const showDiaph = diaphragmLevel > 0 && !visibleSet.has('muscular') && !isolatedItemId;
+      contextDiaphragmGroupRef.current.visible = showDiaph;
+      if (showDiaph) {
+        const op =
+          diaphragmLevel === 2 ? (isQuizActive ? 0.3 : 0.88) : isQuizActive ? 0.16 : 0.32;
+        contextDiaphragmGroupRef.current.traverse((child) => {
+          if (child instanceof THREE.Mesh) {
+            const mat = child.material as THREE.MeshStandardMaterial;
+            mat.opacity = op;
+            mat.depthWrite = diaphragmLevel === 2 && !isQuizActive;
+            mat.transparent = !(diaphragmLevel === 2 && !isQuizActive);
+            mat.needsUpdate = true;
+          }
+        });
+      }
+    }
+
+    if (abdominalWallGroupRef.current) {
+      const showWall = abdominalWallLevel > 0 && !visibleSet.has('muscular') && !peelInside && !isolatedItemId;
+      abdominalWallGroupRef.current.visible = showWall;
+      if (showWall) {
+        const op =
+          abdominalWallLevel === 2 ? (isQuizActive ? 0.2 : 0.45) : isQuizActive ? 0.1 : 0.2;
+        abdominalWallGroupRef.current.traverse((child) => {
+          if (child instanceof THREE.Mesh) {
+            const mat = child.material as THREE.MeshStandardMaterial;
+            mat.opacity = op;
+            mat.depthWrite = false;
+            mat.transparent = true;
+            mat.needsUpdate = true;
+          }
+        });
+      }
+    }
+
+    const sysCentroid = new THREE.Vector3();
+    let centroidCount = 0;
+    if (explodeFactor > 0) {
+      for (const c of meshCentroidsRef.current.values()) {
+        sysCentroid.add(c);
+        centroidCount++;
+      }
+      if (centroidCount > 0) sysCentroid.divideScalar(centroidCount);
+    }
+
+    const hiddenSet = new Set(hiddenItemIds);
+    const isolatedFiles = new Set<string>();
+    if (isolatedItemId && mode === 'study') {
+      const isoItem = allLoadedItems.find((x) => x.id === isolatedItemId);
+      if (isoItem) {
+        for (const fn of isoItem.elementFiles) isolatedFiles.add(fn);
+      }
+    }
+    const isIsolatedActive = isolatedFiles.size > 0 && mode === 'study';
+
     for (const [fileName, grp] of meshGroupsRef.current.entries()) {
-      const isBoneOnly = boneOnlyFiles.has(fileName);
       const ownerInfo = fileOwnerMap.get(fileName);
       const ownerItem = ownerInfo?.item;
 
+      // Apply Explode offsets: per-system separation + radial piece burst
+      const posOffset = new THREE.Vector3(0, 0, 0);
+      if (explodeBySystem && ownerItem) {
+        const sysVec = SYSTEM_EXPLODE_OFFSETS[ownerItem.system];
+        if (sysVec) {
+          posOffset.addScaledVector(sysVec, Math.max(0.55, explodeFactor || 0.7));
+        }
+      }
+      if (explodeFactor > 0 && centroidCount > 0) {
+        const mc = meshCentroidsRef.current.get(fileName);
+        if (mc) {
+          const dir = mc.clone().sub(sysCentroid);
+          if (dir.lengthSq() > 1) {
+            posOffset.addScaledVector(dir.normalize(), explodeFactor * 180);
+          }
+        }
+      }
+      grp.position.copy(posOffset);
+
       const isTarget = activeTargetFiles.has(fileName);
       const isSelected = activeSelectedFiles.has(fileName);
+      const isPieceHighlighted = Boolean(
+        highlightedPieceFile && fileName === highlightedPieceFile && mode === 'study',
+      );
       const qStatus = fileQuizStatus.get(fileName);
 
-      // Peel inside hides superficial meshes of active system (never hide target/selected)
+      const isHiddenByUser =
+        !isTarget && ownerItem !== undefined && hiddenSet.has(ownerItem.id);
+
       const isPeeled =
         peelInside &&
-        !isBoneOnly &&
         !isTarget &&
         !isSelected &&
         ownerItem?.system === activeSystemId &&
         ownerItem.layer === 'superficial';
 
-      grp.visible = !isPeeled;
+      grp.visible = !isPeeled && !isHiddenByUser;
       if (!grp.visible) continue;
 
       let colorHex = 0x94a3b8;
@@ -588,18 +1071,21 @@ export default function Viewport3D({
       let renderOrder = 0;
       let customColor: THREE.Color | null = null;
 
-      if (isBoneOnly) {
-        colorHex = 0xd6d3d1;
-        opacity = isQuizActive ? 0.14 : 0.2;
+      if (isIsolatedActive && !isolatedFiles.has(fileName)) {
+        if (ownerInfo) {
+          customColor = makeVariantColor(ownerInfo.systemColor, ownerInfo.item.id);
+        }
+        opacity = 0.04;
         transparent = true;
         depthWrite = false;
       } else if (isTarget) {
         colorHex = 0xef4444;
         emissiveHex = 0x5c1111;
-        opacity = 1;
-        transparent = false;
-        depthWrite = true;
         renderOrder = 2;
+      } else if (isPieceHighlighted) {
+        colorHex = 0xfbbf24;
+        emissiveHex = 0x78350f;
+        renderOrder = 3;
       } else if (qStatus === 'correct') {
         colorHex = 0x22c55e;
         emissiveHex = 0x052e16;
@@ -619,6 +1105,7 @@ export default function Viewport3D({
       } else if (isSelected) {
         colorHex = 0x38bdf8;
         emissiveHex = 0x0c4a6e;
+        renderOrder = 1;
       } else {
         if (ownerInfo) {
           customColor = makeVariantColor(ownerInfo.systemColor, ownerInfo.item.id);
@@ -632,12 +1119,15 @@ export default function Viewport3D({
           opacity = isQuizActive ? 0.18 : 0.14;
           transparent = true;
           depthWrite = false;
+        } else if (modelOpacity < 0.99) {
+          opacity = modelOpacity;
+          transparent = true;
+          depthWrite = modelOpacity > 0.65;
         }
       }
 
       grp.traverse((child) => {
         if (child instanceof THREE.Mesh) {
-          child.userData.isBone = isBoneOnly;
           child.renderOrder = renderOrder;
           const mat = child.material as THREE.MeshStandardMaterial;
           if (customColor) {
@@ -655,8 +1145,12 @@ export default function Viewport3D({
     }
   }, [
     meshVersion,
+    contextVersion,
     loadedSystems,
-    boneOnlyFiles,
+    visibleSet,
+    bonesLevel,
+    diaphragmLevel,
+    abdominalWallLevel,
     fileOwnerMap,
     activeSystemId,
     activePoolItems,
@@ -668,60 +1162,34 @@ export default function Viewport3D({
     quizStatuses,
     xray,
     peelInside,
+    isolatedItemId,
+    hiddenItemIds,
+    highlightedPieceFile,
+    modelOpacity,
+    explodeFactor,
+    explodeBySystem,
+    autoRotate,
   ]);
 
   // 4) Smooth camera focus / Look from / Reset
   useEffect(() => {
     if (!focusRequest) return;
-    const camera = cameraRef.current;
-    const controls = controlsRef.current;
-    if (!camera || !controls) return;
-
     const targetBox = new THREE.Box3();
     const fileSet = focusRequest.files ? new Set(focusRequest.files) : null;
 
-    const expandMatching = (onlyNonBone: boolean) => {
-      for (const [fn, grp] of meshGroupsRef.current.entries()) {
-        if (!grp.visible) continue;
-        if (onlyNonBone && boneOnlyFiles.has(fn)) continue;
-        if (fileSet && !fileSet.has(fn)) continue;
-        targetBox.expandByObject(grp);
-      }
-    };
-
-    expandMatching(true);
-    if (targetBox.isEmpty() && fileSet) {
-      expandMatching(false);
+    for (const [fn, grp] of meshGroupsRef.current.entries()) {
+      if (!grp.visible) continue;
+      if (fileSet && !fileSet.has(fn)) continue;
+      targetBox.expandByObject(grp);
     }
     if (targetBox.isEmpty()) {
-      for (const [fn, grp] of meshGroupsRef.current.entries()) {
-        if (grp.visible && !boneOnlyFiles.has(fn)) {
-          targetBox.expandByObject(grp);
-        }
+      for (const grp of meshGroupsRef.current.values()) {
+        if (grp.visible) targetBox.expandByObject(grp);
       }
     }
     if (targetBox.isEmpty()) return;
-
-    const center = targetBox.getCenter(new THREE.Vector3());
-    const size = targetBox.getSize(new THREE.Vector3());
-    const maxDim = Math.max(size.x, size.y, size.z, 0.5);
-
-    let dir: THREE.Vector3;
-    if (focusRequest.look) {
-      dir = LOOK_VECTORS[focusRequest.look].clone();
-    } else if (focusRequest.reset) {
-      dir = LOOK_VECTORS.front.clone();
-    } else {
-      dir = camera.position.clone().sub(controls.target).normalize();
-      if (dir.lengthSq() < 0.001) dir = LOOK_VECTORS.front.clone();
-    }
-
-    const distance = Math.max(1.4, maxDim * 1.65);
-    camGoalRef.current = {
-      target: center,
-      pos: center.clone().addScaledVector(dir, distance),
-    };
-  }, [focusRequest, meshVersion, boneOnlyFiles]);
+    fitBoxIntoCamera(targetBox, focusRequest.look, mode !== 'study' ? 2.05 : 1.7);
+  }, [focusRequest, meshVersion, mode]);
 
   return (
     <div
@@ -735,14 +1203,35 @@ export default function Viewport3D({
       )}
 
       {loadProgress && (
-        <div className="pointer-events-none absolute left-4 top-4 z-20 rounded-full border border-sky-400/40 bg-slate-950/85 px-3 py-1.5 text-xs font-medium text-sky-200 backdrop-blur">
-          Đang nạp mesh 3D: {loadProgress.done} / {loadProgress.total}...
+        <div className="pointer-events-none absolute left-4 top-12 z-20 rounded-full border border-sky-400/40 bg-slate-950/85 px-3 py-1.5 text-xs font-medium text-sky-200 backdrop-blur">
+          Đang nạp shard GLB: {loadProgress.done} / {loadProgress.total}...
+        </div>
+      )}
+
+      {!loadProgress && contextLoadingLabel && (
+        <div className="pointer-events-none absolute left-4 top-12 z-20 rounded-full border border-amber-400/40 bg-slate-950/85 px-3 py-1.5 text-xs font-medium text-amber-200 backdrop-blur">
+          {contextLoadingLabel}
         </div>
       )}
 
       {loadError && (
-        <div className="absolute left-4 top-14 z-20 max-w-sm rounded-lg border border-rose-500/40 bg-rose-950/90 px-3 py-2 text-xs text-rose-200">
+        <div className="absolute left-4 top-20 z-20 max-w-sm rounded-lg border border-rose-500/40 bg-rose-950/90 px-3 py-2 text-xs text-rose-200">
           {loadError}
+        </div>
+      )}
+
+      {/* Orientation badge (RASA convention) */}
+      <div className="pointer-events-none absolute left-3 top-3 z-10 hidden rounded-full border border-slate-700/70 bg-slate-950/75 px-3 py-1 text-[10.5px] text-slate-300 backdrop-blur sm:block">
+        Nam trưởng thành · Trái/phải theo cơ thể
+      </div>
+
+      {/* Empty scene notice when user clicked "Ẩn hết" */}
+      {visibleSystemIds.length === 0 && bonesLevel === 0 && diaphragmLevel === 0 && (
+        <div className="pointer-events-none absolute inset-0 flex items-center justify-center p-6 text-center">
+          <div className="rounded-xl border border-slate-700/80 bg-slate-950/85 px-4 py-3 text-xs text-slate-300">
+            0 mảnh đang hiện — hãy bật một hệ ở tab <strong>Các lớp</strong> hoặc chọn cơ quan ở tab{' '}
+            <strong>Tra cứu</strong>.
+          </div>
         </div>
       )}
 
@@ -762,7 +1251,7 @@ export default function Viewport3D({
         </span>
       </div>
 
-      {/* Hover tooltip (Study / Post-quiz inspect only) */}
+      {/* Hover tooltip */}
       {hoverInfo && (
         <div
           className="pointer-events-none absolute z-30 max-w-[260px] rounded-md border border-slate-700 bg-slate-950/92 px-2.5 py-1 text-xs text-slate-100 shadow-lg"
@@ -776,4 +1265,6 @@ export default function Viewport3D({
       )}
     </div>
   );
-}
+});
+
+export default Viewport3D;

@@ -1,0 +1,34 @@
+{
+  "id": "tiet-nieu",
+  "title": "Module Tiết Niệu",
+  "subtitle": "Giải phẫu hệ tiết niệu & sàn chậu — đáy chậu (2 nguồn · 7 phân môn · 30 câu trắc nghiệm)",
+  "institution": "TBUMP (7.2 PDF) & Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+  "theme": "dark",
+  "folderCount": 7,
+  "lessonCount": 2,
+  "questionCount": 30,
+  "difficultyPolicy": {
+    "allowed": ["easy", "medium"],
+    "removedNote": "Đã bỏ độ khó 'hard' theo yêu cầu; mỗi bài gồm 7 câu Dễ + 8 câu Trung bình."
+  },
+  "sources": [
+    {
+      "lessonId": "tn_gp_than_nieu_quan",
+      "folderId": "giai-phau-mo-phoi",
+      "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+      "pageCount": 13
+    },
+    {
+      "lessonId": "tn_gp_bang_quang_day_chau",
+      "folderId": "giai-phau-mo-phoi",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "pageCount": 6
+    }
+  ],
+  "notes": [
+    "Bài tn_gp_than_nieu_quan tổng hợp phần A. Hệ tiết niệu (tr.1–5) của 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf; toàn văn 13 trang (bao gồm phần B. Hệ sinh dục) được giữ nguyên trong text_dump.",
+    "Bài tn_gp_bang_quang_day_chau trích chép trực tiếp từ 6 trang ảnh sách Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền (số trang in 205–206 thuộc Bài 41 và 256–259 thuộc Bài 44; tương ứng ảnh p206–p207 và p257–p260). Các trang tiếp theo (động mạch niệu quản, cơ thắt niệu đạo, đáy chậu nữ và đáy chậu sau) chưa có trong bộ ảnh nguồn.",
+    "Đối chiếu hai nguồn: vị trí niệu quản bắt chéo phía sau động mạch tử cung cách cổ tử cung 0,8 - 1,5 cm (7.2 PDF, tr.3; tr.8 ghi 1,5 cm), tương đương mốc 8 - 15 mm cách cổ tử cung và thành âm đạo trong NQQ Tập 2 (tr.205–206).",
+    "Sáu phân môn Sinh lý, Hóa sinh, Sinh lý bệnh, Giải phẫu bệnh, Dược lý và Chẩn đoán hình ảnh đang chờ bổ sung PDF bài giảng."
+  ]
+}

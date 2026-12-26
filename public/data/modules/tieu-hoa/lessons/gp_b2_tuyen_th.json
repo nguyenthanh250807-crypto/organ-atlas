@@ -1,0 +1,159 @@
+{
+  "id": "gp_b2_tuyen_th",
+  "moduleId": "tieu-hoa",
+  "folderId": "giai-phau-mo-phoi",
+  "title": "Đại cương giải phẫu các tuyến tiêu hóa",
+  "shortTitle": "GP Tuyến tiêu hóa",
+  "sourceFile": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf",
+  "pageCount": 4,
+  "pdfPath": null,
+  "objectives": [
+    "Trình bày được liên quan và hoạt động của tuyến nước bọt, tuyến gan và tuyến tụy.",
+    "Trình bày được đường dẫn mật ngoài gan và các ống tụy.",
+    "Trình bày được phân thùy gan theo đường mạch mật.",
+    "Giải thích được liên quan, các phương tiện cố định gan và các thành phần trong cuống gan."
+  ],
+  "linkedFmaIds": [
+    "FMA59802",
+    "FMA59803",
+    "FMA59804",
+    "FMA59805",
+    "FMA7197",
+    "FMA13362",
+    "FMA13363",
+    "FMA13365",
+    "FMA15809",
+    "FMA15810",
+    "FMA15739",
+    "FMA15741",
+    "FMA15742",
+    "FMA15743",
+    "FMA15744",
+    "FMA15745",
+    "FMA15746",
+    "FMA14665",
+    "FMA14669",
+    "FMA14670",
+    "FMA14668",
+    "FMA14539",
+    "FMA7202",
+    "FMA7198",
+    "FMA63120",
+    "FMA10419",
+    "FMA7206",
+    "FMA14772",
+    "FMA14329",
+    "FMA10951",
+    "FMA3789",
+    "FMA14812",
+    "FMA14749",
+    "FMA14773",
+    "FMA7196",
+    "FMA14647"
+  ],
+  "toc": [
+    { "id": "tuyen-nuoc-bot", "label": "1. Các tuyến nước bọt" },
+    { "id": "gan-phan-thuy", "label": "2. Gan: cố định & phân thùy" },
+    { "id": "duong-mat-ngoai-gan", "label": "3. Đường mật ngoài gan" },
+    { "id": "khoi-ta-tuy", "label": "4. Khối tá tụy" }
+  ],
+  "sections": [
+    {
+      "id": "tuyen-nuoc-bot",
+      "heading": "1. Các tuyến nước bọt",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Tuyến", "Vị trí & liên quan chính", "Ống bài xuất"],
+          "rows": [
+            ["Mang tai (lớn nhất)", "Từ sau ngoài cơ cắn và ngành hàm đến trước lỗ tai ngoài, cơ ức đòn chũm, mỏm chũm. Có 3 mặt, 3 bờ, 2 cực. TK mặt chia tuyến thành phần nông và sâu; ĐM/TM cảnh ngoài ở mặt sau", "Đi trên mặt nông cơ cắn, xuyên khối mỡ má và cơ mút, đổ vào tiền đình miệng đối diện răng cối thứ 2 hàm trên"],
+            ["Dưới hàm", "Tam giác dưới hàm, sát hõm dưới hàm mặt trong xương hàm dưới. Phần lớn nằm mặt nông cơ hàm móng, một mỏm nhỏ vòng bờ sau vào mặt sâu", "Xuất phát từ mỏm sâu, chạy ra trước vào trong đổ vào ổ miệng ở cục dưới lưỡi"],
+            ["Dưới lưỡi (nhỏ nhất)", "Hai bên sàn miệng dưới lưỡi, sát hõm dưới lưỡi xương hàm dưới; nằm trên mặt sâu cơ hàm móng", "Có 5–15 ống tiết nhỏ đổ ở nếp dưới lưỡi; ống lớn nhất đổ ở cục dưới lưỡi cùng ống tuyến dưới hàm"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gan-phan-thuy",
+      "heading": "2. Gan: phương tiện cố định & phân thùy",
+      "sourcePage": 2,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Các phương tiện cố định gan (tr.1): tĩnh mạch chủ dưới, dây chằng hoành gan, dây chằng vành, dây chằng tam giác phải và trái, dây chằng liềm, mạc nối nhỏ, dây chằng tròn, dây chằng tĩnh mạch.",
+            "Hình thể ngoài (4 thùy, tr.1–2): mặt hoành có thùy phải và trái ngăn bởi dây chằng liềm. Mặt tạng có 2 rãnh dọc và 1 rãnh ngang chia 4 thùy: phải, trái, thùy vuông (giữa 2 rãnh dọc, trước rãnh ngang) và thùy đuôi (giữa 2 rãnh dọc, sau rãnh ngang).",
+            "Thần kinh gan (tr.2): thần kinh X trái qua mạc nối nhỏ vào cửa gan; các sợi từ đám rối tạng chạy dọc theo ĐM gan riêng và tĩnh mạch cửa vào rốn gan."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["Phân thùy theo GS. Tôn Thất Tùng (tr.2)", "Ranh giới trên mặt hoành / vị trí", "Hạ phân thùy"],
+          "rows": [
+            ["Phân thùy bên", "Bên trái khe liên thùy trái (dây chằng liềm)", "II và III"],
+            ["Phân thùy giữa", "Giữa khe liên thùy trái và khe giữa (bờ trái TMCD đến khuyết túi mật)", "IV"],
+            ["Phân thùy trước", "Giữa khe giữa và khe phải (bờ phải TMCD, lá trên DC vành, song song bờ phải cách 3 khoát ngón tay)", "V và VIII"],
+            ["Phân thùy sau", "Bên phải khe phải", "VI và VII"],
+            ["Phân thùy đuôi", "Mặt tạng của gan, sau cửa gan", "I"]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Chênh lệch phân thùy gan giữa các bài giảng gốc",
+          "text": "Bài giảng này (gp_b2_tuyen_th, tr.2) tách riêng phân thùy đuôi (hạ phân thùy I) thành phân thùy thứ 5 (5 phân thùy, 8 hạ phân thùy). Trong khi đó bài Siêu âm gan mật (cdha_b1_sieu_am, tr.2) gộp hạ phân thùy I chung với IV vào phân thùy giữa gan trái."
+        }
+      ]
+    },
+    {
+      "id": "duong-mat-ngoai-gan",
+      "heading": "3. Đường mật ngoài gan",
+      "sourcePage": 3,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Ống gan (tr.2): hai ống gan phải và trái hợp lại ở cửa gan thành ống gan chung dài 3 cm, đường kính 5 mm.",
+            "Ống mật chủ (tr.2–3): hình thành tại bờ trên tá tràng từ ống gan chung và ống túi mật; gồm 4 đoạn (trên tá tràng, sau tá tràng, sau tụy, trong thành tá tràng); cùng ống tụy chính đổ vào bóng gan tụy trước khi mở vào nhú tá lớn ở đoạn 2 tá tràng.",
+            "Túi mật (tr.3): nằm trong hố túi mật, hình quả lê, dài khoảng 8 cm, rộng nhất 3 cm; gồm 3 phần (đáy trong khuyết túi mật bờ dưới gan, thân chếch lên trên sang trái, cổ phình thành bể con và hẹp hai đầu).",
+            "Ống túi mật (tr.3): dưới cổ túi mật dẫn mật đến ống mật chủ, dài 3 cm, đường kính 3 mm; niêm mạc có các nếp xoắn hình xoắn ốc."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khoi-ta-tuy",
+      "heading": "4. Khối tá tụy",
+      "sourcePage": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Đoạn tá tràng (chữ C, dài 25 cm, Ø 3–4 cm; tr.3)", "Vị trí & liên quan"],
+          "rows": [
+            ["Phần trên (D1)", "Nằm ngang trước TL1; 2/3 đầu phình to là hành tá tràng (di động); 1/3 cuối cố định, xẻ rãnh ở đầu tụy"],
+            ["Phần xuống (D2)", "Dọc bờ phải TL1–TL3, trước thận phải; dính chặt đầu tụy bởi ống tụy chính và phụ"],
+            ["Phần ngang (D3)", "Vắt ngang TL3–TL4 đè lên ĐM chủ bụng và TM chủ dưới, trước có ĐM mạc treo tràng trên; ôm mỏm móc nhưng không dính"],
+            ["Phần lên (D4)", "Chếch lên trên sang trái tới góc tá hỗng tràng bên trái cột sống; xa dần đầu tụy"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Liên quan phúc mạc (tr.4): mặt sau dính thành bụng sau bởi mạc dính tá tụy; mặt trước có rễ mạc treo đại tràng ngang bám chếch lên trên sang trái dọc bờ dưới thân tụy; mạc treo tiểu tràng dính vào góc tá hỗng tràng.",
+            "Khuyết tụy (tr.4): sau có ĐM chủ bụng và TM cửa; trên có ĐM thân tạng; dưới có ĐM mạc treo tràng trên.",
+            "Thân tụy (tr.4): trước liên quan dạ dày; sau liên quan tuyến thượng thận trái; dưới có rễ mạc treo kết tràng ngang; trên có ĐM lách đi qua.",
+            "Đuôi tụy (tr.4): hướng về rốn lách liên quan cuống lách (đuôi tụy ngắn thì cuống lách dài và ngược lại); chỉ có đuôi tụy di động, đầu và thân tụy cố định.",
+            "Bạch huyết & thần kinh (tr.4): bạch huyết gồm 4 nhóm (trước, sau, phải, trái) hợp chuỗi hạch tụy lách; thần kinh tự chủ tách từ đám rối mạc treo tràng trên."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Cấu trúc chưa có mesh riêng trong mô hình 3D BodyParts3D",
+          "text": "Các cấu trúc nêu trong bài nhưng chưa có mesh riêng trong public/data/alimentary.json gồm: tuyến nước bọt mang tai, ống tuyến mang tai, ống tuyến dưới hàm, thùy vuông gan, dây chằng liềm, dây chằng tròn, dây chằng vành, dây chằng tam giác, dây chằng tĩnh mạch, mạc nối nhỏ, ống mật chủ, bóng gan tụy (bóng Vater) và ống tụy phụ (Santorini)."
+        }
+      ]
+    }
+  ]
+}

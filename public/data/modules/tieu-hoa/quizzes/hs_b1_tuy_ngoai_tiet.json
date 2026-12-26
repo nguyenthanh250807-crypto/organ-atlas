@@ -1,0 +1,336 @@
+{
+  "lessonId": "hs_b1_tuy_ngoai_tiet",
+  "sourceFile": "Hóa_sinh_tụy9.1.pdf",
+  "questions": [
+    {
+      "id": "hs_b1_tuy_ngoai_tiet_q01",
+      "lessonId": "hs_b1_tuy_ngoai_tiet",
+      "difficulty": "easy",
+      "question": "Dịch tụy ngoại tiết đổ vào tá tràng thông qua ống dẫn và cơ vòng nào sau đây?",
+      "options": {
+        "A": "Ống tụy phụ qua van hồi manh tràng",
+        "B": "Ống gan chung qua cơ thắt môn vị",
+        "C": "Ống Wirsung chảy qua cơ vòng Oddi",
+        "D": "Ống túi mật qua cơ thắt tâm vị"
+      },
+      "correctKey": "C",
+      "tags": [
+        "dich-tuy",
+        "giai-phau"
+      ],
+      "explanation": "Dịch tụy chảy qua ống Wirsung, nối với ống mật chủ rồi đổ vào tá tràng qua cơ vòng Oddi.",
+      "sourceFile": "Hóa_sinh_tụy9.1.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "chảy qua ống Wirsung, ống này nối với ống mật chủ và đổ vào tá tràng qua cơ vòng Oddi.",
+      "targetSectionId": "nguon-goc-thanh-phan-dich-tuy"
+    },
+    {
+      "id": "hs_b1_tuy_ngoai_tiet_q02",
+      "lessonId": "hs_b1_tuy_ngoai_tiet",
+      "difficulty": "easy",
+      "question": "Trong hoạt độ amylase huyết thanh bình thường, tỷ lệ amylase có nguồn gốc từ tụy và tuyến nước bọt là bao nhiêu?",
+      "options": {
+        "A": "Khoảng 80% từ tụy và 20% từ tuyến nước bọt",
+        "B": "Khoảng 60% từ tụy và 40% từ tuyến nước bọt",
+        "C": "Khoảng 20% từ tụy và 80% từ tuyến nước bọt",
+        "D": "Khoảng 40% từ tụy và 60% từ tuyến nước bọt"
+      },
+      "correctKey": "D",
+      "tags": [
+        "amylase",
+        "tri-so"
+      ],
+      "explanation": "Amylase huyết thanh bình thường là 53–123 U/l, trong đó khoảng 40% từ tụy và 60% từ tuyến nước bọt.",
+      "sourceFile": "Hóa_sinh_tụy9.1.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "trong đó có khoảng 40% là amylase của tuỵ và 60% amylase của tuyến nước bọt.",
+      "targetSectionId": "xet-nghiem-amylase-lipase"
+    },
+    {
+      "id": "hs_b1_tuy_ngoai_tiet_q03",
+      "lessonId": "hs_b1_tuy_ngoai_tiet",
+      "difficulty": "easy",
+      "question": "Ngưỡng hoạt độ bình thường của lipase huyết thanh theo bài giảng là bao nhiêu?",
+      "options": {
+        "A": "Thấp hơn 60 U/l",
+        "B": "Thấp hơn 123 U/l",
+        "C": "Thấp hơn 375 U/l",
+        "D": "Thấp hơn 460 U/l"
+      },
+      "correctKey": "A",
+      "tags": [
+        "lipase",
+        "tri-so"
+      ],
+      "explanation": "Hoạt độ bình thường của lipase huyết thanh là < 60 U/l.",
+      "sourceFile": "Hóa_sinh_tụy9.1.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Bình thường hoạt độ của lipase huyết thanh < 60 U/l.",
+      "targetSectionId": "xet-nghiem-amylase-lipase"
+    },
+    {
+      "id": "hs_b1_tuy_ngoai_tiet_q04",
+      "lessonId": "hs_b1_tuy_ngoai_tiet",
+      "difficulty": "easy",
+      "question": "Giá trị điện giải Cl- và Na+ trong mồ hôi được xem là dương tính chẩn đoán xơ hóa nang khi ở mức nào?",
+      "options": {
+        "A": "Cao hơn mức 15 mmol/L",
+        "B": "Cao hơn mức 60 mmol/L",
+        "C": "Cao hơn mức 30 mmol/L",
+        "D": "Cao hơn mức 120 mmol/L"
+      },
+      "correctKey": "B",
+      "tags": [
+        "xo-hoa-nang",
+        "mo-hoi"
+      ],
+      "explanation": "Trong chẩn đoán xơ hóa nang (bệnh quánh niêm dịch), nồng độ Cl- và Na+ mồ hôi > 60 mmol/L được xem là dương tính.",
+      "sourceFile": "Hóa_sinh_tụy9.1.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "Giá trị >60 mmol/L được xem là dương tính cho cả hai ion này .",
+      "targetSectionId": "thu-nghiem-chuc-nang-ngoai-tiet"
+    },
+    {
+      "id": "hs_b1_tuy_ngoai_tiet_q05",
+      "lessonId": "hs_b1_tuy_ngoai_tiet",
+      "difficulty": "easy",
+      "question": "Hoạt độ amylase nước tiểu bình thường nằm trong khoảng nào?",
+      "options": {
+        "A": "Từ 0 đến 60 U/l",
+        "B": "Từ 0 đến 123 U/l",
+        "C": "Từ 0 đến 1000 U/l",
+        "D": "Từ 0 đến 375 U/l"
+      },
+      "correctKey": "D",
+      "tags": [
+        "amylase-nieu",
+        "tri-so"
+      ],
+      "explanation": "Bình thường hoạt độ amylase nước tiểu là 0–375 U/l; ở bệnh nhân viêm tụy cấp, mẫu từng giờ có thể tăng hơn 74 U/l/1h.",
+      "sourceFile": "Hóa_sinh_tụy9.1.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "Bình thường hoạt độ của amylase nước tiểu là 0 - 375 U/l",
+      "targetSectionId": "chan-doan-viem-tuy-cap"
+    },
+    {
+      "id": "hs_b1_tuy_ngoai_tiet_q06",
+      "lessonId": "hs_b1_tuy_ngoai_tiet",
+      "difficulty": "easy",
+      "question": "Giá trị bình thường của tỷ số độ thanh lọc amylase trên creatinin là mức nào?",
+      "options": {
+        "A": "Dưới mức 25%",
+        "B": "Dưới mức 15%",
+        "C": "Dưới mức 5%",
+        "D": "Dưới mức 10%"
+      },
+      "correctKey": "C",
+      "tags": [
+        "acr",
+        "viem-tuy-cap"
+      ],
+      "explanation": "Tỷ số độ thanh thải amylase/creatinin (ACR) bình thường là < 5%, tăng > 5% (có khi > 10%) trong viêm tụy cấp.",
+      "sourceFile": "Hóa_sinh_tụy9.1.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "Tỷ số độ thanh thải Amylase/Creatinin (ACR ) < 5%.",
+      "targetSectionId": "chan-doan-viem-tuy-cap"
+    },
+    {
+      "id": "hs_b1_tuy_ngoai_tiet_q07",
+      "lessonId": "hs_b1_tuy_ngoai_tiet",
+      "difficulty": "easy",
+      "question": "Cặp xét nghiệm huyết thanh nào được bài giảng đánh giá là chính xác nhất trong chẩn đoán viêm tụy cấp?",
+      "options": {
+        "A": "Trypsin và elastase",
+        "B": "Glucose và canxi",
+        "C": "GOT và GPT",
+        "D": "Bilirubin và ALP"
+      },
+      "correctKey": "A",
+      "tags": [
+        "viem-tuy-cap",
+        "chan-doan"
+      ],
+      "explanation": "Bài giảng nêu rõ xét nghiệm trypsin/elastase có thể xem là xét nghiệm huyết thanh chính xác nhất trong chẩn đoán viêm tụy cấp.",
+      "sourceFile": "Hóa_sinh_tụy9.1.pdf",
+      "sourcePage": 9,
+      "sourceQuote": "Trypsin/Elastase: Có thể được xem là xét nghiệm huyết thanh chính xác nhất trong chẩn đoán viêm tụy cấp",
+      "targetSectionId": "chan-doan-viem-tuy-cap"
+    },
+    {
+      "id": "hs_b1_tuy_ngoai_tiet_q08",
+      "lessonId": "hs_b1_tuy_ngoai_tiet",
+      "difficulty": "medium",
+      "question": "Hormon secretin và cholecystokinin khác nhau về tín hiệu kích thích và sản phẩm tụy bài tiết như thế nào?",
+      "options": {
+        "A": "CCK đáp ứng tinh bột kích thích tiết insulin",
+        "B": "Secretin đáp ứng mỡ kích thích tiết các men",
+        "C": "CCK đáp ứng acid kích thích tiết bicacbonat",
+        "D": "Secretin đáp ứng acid kích thích tiết bicacbonat"
+      },
+      "correctKey": "D",
+      "tags": [
+        "dieu-hoa",
+        "secretin-cck"
+      ],
+      "explanation": "Secretin tạo ra khi thức ăn acid vào tá tràng để kích thích tiết bicacbonat; CCK tạo ra khi có acid amin và chất béo để giải phóng enzym tụy.",
+      "sourceFile": "Hóa_sinh_tụy9.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Secretin được tạo ra khi khối thức ăn có tính acid từ dạ dày xuống tá tràng . Secretin kích thích bài tiết bicacbonat của dịch tụy",
+      "targetSectionId": "enzym-va-dieu-hoa-dich-tuy"
+    },
+    {
+      "id": "hs_b1_tuy_ngoai_tiet_q09",
+      "lessonId": "hs_b1_tuy_ngoai_tiet",
+      "difficulty": "medium",
+      "question": "Trong dịch tụy, enzym phospholipase A2 tác dụng lên lecithin sẽ tạo thành sản phẩm nào?",
+      "options": {
+        "A": "Cholesterol và acid béo tự do",
+        "B": "Hợp chất lysolecithin hoạt động",
+        "C": "Monoglycerid và acid amin",
+        "D": "Diglycerid và đường maltose"
+      },
+      "correctKey": "B",
+      "tags": [
+        "enzym",
+        "lipid"
+      ],
+      "explanation": "Phospholipase A2 thủy phân lecithin tạo lysolecithin; cholesterol ester hydrolase tạo cholesterol và acid béo.",
+      "sourceFile": "Hóa_sinh_tụy9.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Phospholipase A2: tác dụng lên lecithin tạo lysolecithin.",
+      "targetSectionId": "enzym-va-dieu-hoa-dich-tuy"
+    },
+    {
+      "id": "hs_b1_tuy_ngoai_tiet_q10",
+      "lessonId": "hs_b1_tuy_ngoai_tiet",
+      "difficulty": "medium",
+      "question": "Đặc điểm nào giúp xét nghiệm lipase huyết thanh phân biệt viêm tụy cấp với bệnh quai bị?",
+      "options": {
+        "A": "Lipase máu tăng hơn 25 lần trong quai bị",
+        "B": "Lipase máu giảm mạnh dưới 10 U/l trong quai bị",
+        "C": "Lipase máu luôn bình thường trong bệnh quai bị",
+        "D": "Lipase máu chỉ tăng khi có tắc tuyến nước bọt"
+      },
+      "correctKey": "C",
+      "tags": [
+        "lipase",
+        "quai-bi"
+      ],
+      "explanation": "Lipase là enzym chỉ có ở tụy nên lipase huyết tương luôn bình thường trong bệnh quai bị, khác với amylase có 60% từ tuyến nước bọt.",
+      "sourceFile": "Hóa_sinh_tụy9.1.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Lipase huyết tương luôn bình thường trong bệnh quai bị.",
+      "targetSectionId": "xet-nghiem-amylase-lipase"
+    },
+    {
+      "id": "hs_b1_tuy_ngoai_tiet_q11",
+      "lessonId": "hs_b1_tuy_ngoai_tiet",
+      "difficulty": "medium",
+      "question": "Mức tăng amylase huyết thanh lớn hơn 25 lần giới hạn bình thường thường gợi ý nhóm nguyên nhân nào hơn viêm tụy?",
+      "options": {
+        "A": "Khối u ác tính ở phổi hay tụy",
+        "B": "Dùng thuốc co thắt cơ vòng đơn lẻ",
+        "C": "Chấn thương bụng nhẹ sau bữa ăn",
+        "D": "Bệnh viêm tụy mạn không tiến triển"
+      },
+      "correctKey": "A",
+      "tags": [
+        "amylase",
+        "chan-doan"
+      ],
+      "explanation": "Các u ác tính (phổi, buồng trứng, tụy, vú...) thường làm amylase tăng > 25 lần giới hạn bình thường, điều này hiếm thấy ở viêm tụy.",
+      "sourceFile": "Hóa_sinh_tụy9.1.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Các u ác tính (đặc biệt là u phổi, u buồng trứng, u tụy, u vú...) thường tăng hơn 25 lần so với giới hạn bình thường",
+      "targetSectionId": "xet-nghiem-amylase-lipase"
+    },
+    {
+      "id": "hs_b1_tuy_ngoai_tiet_q12",
+      "lessonId": "hs_b1_tuy_ngoai_tiet",
+      "difficulty": "medium",
+      "question": "Vì sao thử nghiệm hấp thu D-xylose có giá trị phân biệt kém hấp thu do ruột non với suy tụy ngoại tiết?",
+      "options": {
+        "A": "Vì D-xylose cần men amylase tụy cắt liên kết",
+        "B": "Vì D-xylose hấp thu ở hỗng tràng không chuyển hóa",
+        "C": "Vì D-xylose chỉ thải ra phân khi thiếu muối mật",
+        "D": "Vì D-xylose kích thích trực tiếp tế bào tiết insulin"
+      },
+      "correctKey": "B",
+      "tags": [
+        "d-xylose",
+        "chuc-nang"
+      ],
+      "explanation": "D-xylose là pentose thực vật hấp thu qua hỗng tràng, không chuyển hóa và đào thải nguyên vẹn qua nước tiểu nên giúp phân biệt bệnh ruột non với suy tụy ngoại tiết.",
+      "sourceFile": "Hóa_sinh_tụy9.1.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "D-xylose là pentose nguồn gốc thực vật, được hấp thu qua hỗng tràng. D-xylose không bị chuyển hóa trong cơ thể và được đào thải nguyên vẹn trong nước tiểu.",
+      "targetSectionId": "thu-nghiem-chuc-nang-ngoai-tiet"
+    },
+    {
+      "id": "hs_b1_tuy_ngoai_tiet_q13",
+      "lessonId": "hs_b1_tuy_ngoai_tiet",
+      "difficulty": "medium",
+      "question": "Cơ chế gây hạ canxi toàn phần trong máu ở bệnh nhân viêm tụy cấp là gì?",
+      "options": {
+        "A": "Canxi gắn với amylase tụy và thải qua cầu thận",
+        "B": "Canxi ứ đọng trong tuyến tụy tạo sỏi vôi hóa nhanh",
+        "C": "Thiếu hụt insulin làm giảm hấp thu canxi ở đại tràng",
+        "D": "Acid béo tự do kết hợp canxi tạo xà phòng canxi"
+      },
+      "correctKey": "D",
+      "tags": [
+        "viem-tuy-cap",
+        "canxi"
+      ],
+      "explanation": "Lipase tụy giải phóng các acid béo, các chất này kết hợp với canxi tạo nên dạng như xà phòng canxi làm giảm canxi toàn phần.",
+      "sourceFile": "Hóa_sinh_tụy9.1.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "Canxi giảm do lipase tụy tác dụng, các acid béo được giải phóng và kết hợp với canxi tạo nên dạng như xà phòng canxi.",
+      "targetSectionId": "chan-doan-viem-tuy-cap"
+    },
+    {
+      "id": "hs_b1_tuy_ngoai_tiet_q14",
+      "lessonId": "hs_b1_tuy_ngoai_tiet",
+      "difficulty": "medium",
+      "question": "Khi nào xét nghiệm amylase huyết thanh có thể trả về giá trị bình thường ở bệnh nhân viêm tụy cấp?",
+      "options": {
+        "A": "Khi lấy mẫu sớm sau khởi phát khoảng 8 giờ",
+        "B": "Khi có hoại tử tụy nặng kèm tắc ống dẫn tụy",
+        "C": "Khi bệnh liên quan đến rượu hoặc tăng triglycerid",
+        "D": "Khi xét nghiệm đi kèm tỷ số thanh lọc ACR tăng"
+      },
+      "correctKey": "C",
+      "tags": [
+        "viem-tuy-cap",
+        "amylase"
+      ],
+      "explanation": "Giá trị amylase huyết tương bình thường có thể gặp khi quá 2 ngày sau khởi phát, trong viêm tụy cấp liên quan đến rượu hoặc tăng triglycerid.",
+      "sourceFile": "Hóa_sinh_tụy9.1.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "Các giá trị amylase huyết tương bình thường hay gặp trong viêm tụy cấp có liên quan đến rượu.",
+      "targetSectionId": "chan-doan-viem-tuy-cap"
+    },
+    {
+      "id": "hs_b1_tuy_ngoai_tiet_q15",
+      "lessonId": "hs_b1_tuy_ngoai_tiet",
+      "difficulty": "medium",
+      "question": "Tình trạng amylase huyết tương tăng kéo dài từ 7 đến 10 ngày gợi ý biến chứng hoặc bệnh lý nào sau đây?",
+      "options": {
+        "A": "Ung thư tụy kết hợp hoặc nang giả tụy",
+        "B": "Viêm tụy mạn tiến triển xơ hóa ống tụy",
+        "C": "Giảm bài tiết dịch vị do teo niêm mạc",
+        "D": "Suy giảm hấp thu đường D-xylose ở ruột"
+      },
+      "correctKey": "A",
+      "tags": [
+        "viem-tuy-cap",
+        "bien-chung"
+      ],
+      "explanation": "Amylase máu kéo dài 7–10 ngày gợi ý khả năng ung thư tụy kết hợp hoặc nang giả tụy.",
+      "sourceFile": "Hóa_sinh_tụy9.1.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "Amylase huyết tương tăng từ 7 - 10 ngày sẽ gợi ý một ung thư tụy kết hợp hay nang giả tụy.",
+      "targetSectionId": "chan-doan-viem-tuy-cap"
+    }
+  ]
+}

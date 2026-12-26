@@ -1,0 +1,336 @@
+{
+  "lessonId": "gpb_b1_ong_th",
+  "sourceFile": "Handout_GPB_một_số_bệnh_lý_ống_tiêu_hóa2.2_(02.2025).pdf",
+  "questions": [
+    {
+      "id": "gpb_b1_ong_th_q01",
+      "lessonId": "gpb_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Theo định nghĩa giải phẫu bệnh, loét dạ dày là tổn thương mất chất sâu qua lớp nào?",
+      "options": {
+        "A": "Lớp biểu mô phủ",
+        "B": "Lớp mô đệm niêm",
+        "C": "Lớp cơ niêm",
+        "D": "Lớp thanh mạc"
+      },
+      "correctKey": "C",
+      "tags": [
+        "loét dạ dày",
+        "định nghĩa"
+      ],
+      "explanation": "Loét dạ dày là tổn thương viêm mất chất cấp hoặc mạn tính ở thành dạ dày sâu qua lớp cơ niêm.",
+      "sourceFile": "Handout_GPB_một_số_bệnh_lý_ống_tiêu_hóa2.2_(02.2025).pdf",
+      "sourcePage": 1,
+      "sourceQuote": "loét dạdày là tổn thương viêm mất chất cấp hoặc mạn tính ởthành\ndạdày sâu qua lớp cơ niêm",
+      "targetSectionId": "sec-loet-dai-the"
+    },
+    {
+      "id": "gpb_b1_ong_th_q02",
+      "lessonId": "gpb_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Ổ loét dạ dày mạn tính thường gặp nhất ở vị trí giải phẫu nào?",
+      "options": {
+        "A": "Vùng tâm vị sát lỗ thực quản dưới",
+        "B": "Bờ cong lớn thuộc vùng đáy vị",
+        "C": "Mặt trước thuộc vùng phình vị lớn",
+        "D": "Bờ cong nhỏ ranh giới thân hang vị"
+      },
+      "correctKey": "D",
+      "tags": [
+        "loét mạn",
+        "đại thể"
+      ],
+      "explanation": "Loét dạ dày mạn tính thường gặp một ổ tại bờ cong nhỏ, ranh giới giữa thân vị và hang vị.",
+      "sourceFile": "Handout_GPB_một_số_bệnh_lý_ống_tiêu_hóa2.2_(02.2025).pdf",
+      "sourcePage": 1,
+      "sourceQuote": "Vịtrí: thường gặp ởbờcong nhỏ, ranh giới giữa thân vịvà hang vị",
+      "targetSectionId": "sec-loet-dai-the"
+    },
+    {
+      "id": "gpb_b1_ong_th_q03",
+      "lessonId": "gpb_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Trong ung thư dạ dày, nhóm ung thư biểu mô chiếm khoảng bao nhiêu phần trăm?",
+      "options": {
+        "A": "Từ 90 đến 95 phần trăm",
+        "B": "Từ 70 đến 80 phần trăm",
+        "C": "Từ 50 đến 60 phần trăm",
+        "D": "Từ 30 đến 40 phần trăm"
+      },
+      "correctKey": "A",
+      "tags": [
+        "ung thư dạ dày",
+        "dịch tễ"
+      ],
+      "explanation": "Trong ung thư dạ dày, ung thư biểu mô chiếm 90–95%, u lympho chiếm khoảng 4% và u carcinoid chiếm khoảng 3%.",
+      "sourceFile": "Handout_GPB_một_số_bệnh_lý_ống_tiêu_hóa2.2_(02.2025).pdf",
+      "sourcePage": 3,
+      "sourceQuote": "ung thư biểu mô chiếm 90 - 95%, u lympho chiếm khoảng 4%, u\ncarcinoid chiếm khoảng 3%",
+      "targetSectionId": "sec-ut-dai-the"
+    },
+    {
+      "id": "gpb_b1_ong_th_q04",
+      "lessonId": "gpb_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Vị trí nào của dạ dày có tỷ lệ gặp ung thư dạ dày cao nhất?",
+      "options": {
+        "A": "Vùng tâm vị",
+        "B": "Hang môn vị",
+        "C": "Bờ cong nhỏ",
+        "D": "Bờ cong lớn"
+      },
+      "correctKey": "B",
+      "tags": [
+        "ung thư dạ dày",
+        "vị trí"
+      ],
+      "explanation": "Tỷ lệ phân bố ung thư dạ dày: hang môn vị 50–60%, bờ cong nhỏ 20–30%, tâm vị 10–20%, xâm nhập toàn bộ 4–10%, bờ cong lớn 2–5%.",
+      "sourceFile": "Handout_GPB_một_số_bệnh_lý_ống_tiêu_hóa2.2_(02.2025).pdf",
+      "sourcePage": 3,
+      "sourceQuote": "ổloét ởhang môn vịchiếm 50 - 60%, bờcong nhỏ\n20 - 30%, tâm vị10 - 20%",
+      "targetSectionId": "sec-ut-dai-the"
+    },
+    {
+      "id": "gpb_b1_ong_th_q05",
+      "lessonId": "gpb_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Loại đại thể nào gặp nhiều nhất trong ung thư dạ dày giai đoạn sớm?",
+      "options": {
+        "A": "Typ lồi",
+        "B": "Typ loét",
+        "C": "Phẳng lõm",
+        "D": "Phẳng dẹt"
+      },
+      "correctKey": "C",
+      "tags": [
+        "ung thư sớm",
+        "đại thể"
+      ],
+      "explanation": "Trong ung thư dạ dày giai đoạn sớm, typ phẳng lõm gặp nhiều nhất chiếm 30–50%, typ loét 20–40% và typ lồi khoảng 20%.",
+      "sourceFile": "Handout_GPB_một_số_bệnh_lý_ống_tiêu_hóa2.2_(02.2025).pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Phẳng lõm: vùng u hơi lõm thấp hơn niêm mạc dạdày xung quanh, đây là\nloại gặp nhiều nhất chiếm từ30 - 50%",
+      "targetSectionId": "sec-ut-dai-the"
+    },
+    {
+      "id": "gpb_b1_ong_th_q06",
+      "lessonId": "gpb_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Ung thư biểu mô tuyến nhầy dạ dày được định nghĩa có lượng chất nhầy ở mức nào?",
+      "options": {
+        "A": "Trên 10 phần trăm mô u",
+        "B": "Trên 20 phần trăm mô u",
+        "C": "Trên 35 phần trăm mô u",
+        "D": "Trên 50 phần trăm mô u"
+      },
+      "correctKey": "D",
+      "tags": [
+        "WHO 2019",
+        "vi thể"
+      ],
+      "explanation": "Ung thư biểu mô tuyến nhầy có lượng lớn chất nhầy (>50%) cả trong lòng tuyến và mô đệm làm tế bào như bơi trong bể chất nhầy.",
+      "sourceFile": "Handout_GPB_một_số_bệnh_lý_ống_tiêu_hóa2.2_(02.2025).pdf",
+      "sourcePage": 5,
+      "sourceQuote": "Mô ung thư có một lượng lớn chất nhầy (>50%), cảtrong lòng tuyến và mô\nđệm",
+      "targetSectionId": "sec-ut-vi-the"
+    },
+    {
+      "id": "gpb_b1_ong_th_q07",
+      "lessonId": "gpb_b1_ong_th",
+      "difficulty": "easy",
+      "question": "Polyp tăng sản đại tràng thường có đường kính ở mức nào?",
+      "options": {
+        "A": "Dưới 5 mm",
+        "B": "Khoảng 10 mm",
+        "C": "Khoảng 20 mm",
+        "D": "Trên 30 mm"
+      },
+      "correctKey": "A",
+      "tags": [
+        "polyp tăng sản",
+        "đại tràng"
+      ],
+      "explanation": "Polyp tăng sản (giả u) có kích thước nhỏ đường kính dưới 5 mm, bề mặt nhẵn, hơn một nửa ở đại tràng sigma – trực tràng.",
+      "sourceFile": "Handout_GPB_một_số_bệnh_lý_ống_tiêu_hóa2.2_(02.2025).pdf",
+      "sourcePage": 8,
+      "sourceQuote": "polyp thường có kích thước nhỏđường kính dưới 5mm, bềmặt nhẵn",
+      "targetSectionId": "sec-polyp-dai-trang"
+    },
+    {
+      "id": "gpb_b1_ong_th_q08",
+      "lessonId": "gpb_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Đặc điểm đại thể nào phân biệt loét cũ và xơ chai với loét dạ dày chưa biến chứng?",
+      "options": {
+        "A": "Miệng tròn bầu dục với thành mềm mại thoai thoải",
+        "B": "Bờ thấp màu hồng và chưa có nếp gấp quy tụ",
+        "C": "Đáy sâu sạch gồ ghề kèm nếp nhăn quy tụ",
+        "D": "Đáy nông bẩn phủ tơ huyết và ranh giới rõ"
+      },
+      "correctKey": "C",
+      "tags": [
+        "loét mạn",
+        "xơ chai"
+      ],
+      "explanation": "Loét cũ và xơ chai (tài liệu gốc viết xơ trai) có miệng méo mó, bờ cao trắng, thành cứng thẳng đứng, ranh giới không rõ, đáy sâu sạch gồ ghề và nếp gấp niêm mạc quy tụ về ổ loét.",
+      "sourceFile": "Handout_GPB_một_số_bệnh_lý_ống_tiêu_hóa2.2_(02.2025).pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Sâu, sạch, gồghề, có khi có mạch máu\nbịnghẽn lại và lộra",
+      "targetSectionId": "sec-loet-dai-the"
+    },
+    {
+      "id": "gpb_b1_ong_th_q09",
+      "lessonId": "gpb_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Lớp phù dạng tơ huyết ở đáy ổ loét dạ dày mạn tính hình thành do đặc điểm nào?",
+      "options": {
+        "A": "Mô hạt giàu huyết quản tân tạo bị ứ máu nặng",
+        "B": "Bạch cầu đơn nhân tập trung thành đám đặc dày",
+        "C": "Chất nhầy biểu mô đông đặc cùng xác vi khuẩn HP",
+        "D": "Axit HCl tác động thuốc nhuộm trên sợi tạo keo"
+      },
+      "correctKey": "D",
+      "tags": [
+        "loét mạn",
+        "vi thể"
+      ],
+      "explanation": "Lớp phù dạng tơ huyết là tổn thương đặc trưng do axit HCl tác dụng với thuốc nhuộm làm sợi tạo keo bắt màu da cam giống sợi tơ huyết, xâm nhập nhiều bạch cầu đa nhân.",
+      "sourceFile": "Handout_GPB_một_số_bệnh_lý_ống_tiêu_hóa2.2_(02.2025).pdf",
+      "sourcePage": 2,
+      "sourceQuote": "do acid HCl tác dụng với\nthuốc nhuộm làm các sợi tạo keo bắt màu da cam giống như sợi tơ huyết",
+      "targetSectionId": "sec-loet-vi-the"
+    },
+    {
+      "id": "gpb_b1_ong_th_q10",
+      "lessonId": "gpb_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Tiêu chuẩn đại thể – xâm lấn nào xác định ung thư dạ dày giai đoạn sớm?",
+      "options": {
+        "A": "U nhỏ hơn 3 cm và chưa xâm lấn lớp cơ",
+        "B": "U hình đĩa 8 đến 10 cm đã ăn tới thanh mạc",
+        "C": "Thành dạ dày dày 2 đến 3 cm co hình chiếc chai",
+        "D": "Khối sùi hình súp lơ đã xâm nhập rộng và di căn"
+      },
+      "correctKey": "A",
+      "tags": [
+        "ung thư sớm",
+        "phân loại"
+      ],
+      "explanation": "Ung thư dạ dày giai đoạn sớm có kích thước thường nhỏ hơn 3 cm, xâm lấn chủ yếu niêm mạc và dưới niêm mạc, chưa xâm lấn vào lớp cơ và thường chưa di căn.",
+      "sourceFile": "Handout_GPB_một_số_bệnh_lý_ống_tiêu_hóa2.2_(02.2025).pdf",
+      "sourcePage": 3,
+      "sourceQuote": "u thường nhỏhơn 3cm, xâm lấn chủyếu lớp niêm mạc và dưới\nniêm mạc, chưa xâm lấn vào lớp cơ",
+      "targetSectionId": "sec-ut-dai-the"
+    },
+    {
+      "id": "gpb_b1_ong_th_q11",
+      "lessonId": "gpb_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Đặc điểm tế bào học điển hình của ung thư tế bào nhẫn ở dạ dày trên vi thể là gì?",
+      "options": {
+        "A": "Tế bào trụ cao xếp tuyến rộng lòng dễ thấy",
+        "B": "Tế bào căng tròn sáng có nhân lệch một phía",
+        "C": "Tế bào đa giác xếp đám giống thượng bì da",
+        "D": "Tế bào bám quanh trục liên kết giàu mạch máu"
+      },
+      "correctKey": "B",
+      "tags": [
+        "tế bào nhẫn",
+        "vi thể"
+      ],
+      "explanation": "Trong ung thư tế bào nhẫn, các tế bào tách rời nhau trong chất nhầy, có bào tương căng tròn sáng và nhân bị đẩy lệch về một phía như hình chiếc nhẫn.",
+      "sourceFile": "Handout_GPB_một_số_bệnh_lý_ống_tiêu_hóa2.2_(02.2025).pdf",
+      "sourcePage": 5,
+      "sourceQuote": "Tếbào u căng tròn, sáng, nhân lệch vềmột phía như hình chiếc\nnhẫn",
+      "targetSectionId": "sec-ut-vi-the"
+    },
+    {
+      "id": "gpb_b1_ong_th_q12",
+      "lessonId": "gpb_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Hình ảnh đại thể nào đặc trưng cho viêm ruột thừa cấp giai đoạn muộn hóa mủ?",
+      "options": {
+        "A": "Thành đỏ tía với thanh mạc nhẵn còn chấm nhỏ",
+        "B": "Lòng hẹp chứa dịch trong và hạch mạc treo nhỏ",
+        "C": "Sưng hình dùi đục và thanh mạc phủ màng fibrin",
+        "D": "Ruột thừa xẹp teo chắc kèm nhiều dải sẹo xơ"
+      },
+      "correctKey": "C",
+      "tags": [
+        "viêm ruột thừa",
+        "đại thể"
+      ],
+      "explanation": "Ở giai đoạn muộn hóa mủ, ruột thừa sưng to hình dùi đục dính mạc treo, hạch mạc treo to, lòng có nước đục hay đỏ, niêm mạc có chỗ loét và thanh mạc phủ màng mủ fibrin.",
+      "sourceFile": "Handout_GPB_một_số_bệnh_lý_ống_tiêu_hóa2.2_(02.2025).pdf",
+      "sourcePage": 6,
+      "sourceQuote": "ruột thừa sưng to, hình dùi đục dính vào mạc treo, hạch mạc treo\ncũng to",
+      "targetSectionId": "sec-viem-ruot-thua"
+    },
+    {
+      "id": "gpb_b1_ong_th_q13",
+      "lessonId": "gpb_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Đặc điểm nào giúp phân biệt ổ loét đại thể của viêm ruột do trực khuẩn với amip?",
+      "options": {
+        "A": "Đáy ổ loét nhẵn đều ít khi ăn tới lớp cơ",
+        "B": "Tổn thương chỉ khu trú riêng ở đoạn hồi tràng",
+        "C": "Bờ ổ loét đào hầm sâu ngầm dưới lớp niêm mạc",
+        "D": "Bờ ngoằn ngoèo rõ và không đục ngầm phía dưới"
+      },
+      "correctKey": "D",
+      "tags": [
+        "viêm ruột trực khuẩn",
+        "amip"
+      ],
+      "explanation": "Trong giai đoạn toàn phát của viêm ruột do trực khuẩn, ổ loét rộng phủ màng giả dày, bờ ngoằn ngoèo tương đối rõ và không bị đục ngầm phía dưới như viêm ruột do amip.",
+      "sourceFile": "Handout_GPB_một_số_bệnh_lý_ống_tiêu_hóa2.2_(02.2025).pdf",
+      "sourcePage": 7,
+      "sourceQuote": "Những ổloét này không bịđục ngầm phía dưới như\ntrong bệnh viêm ruột do amip",
+      "targetSectionId": "sec-viem-ruot-truc-khuan"
+    },
+    {
+      "id": "gpb_b1_ong_th_q14",
+      "lessonId": "gpb_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Đặc điểm đúng nhất về polyp tuyến nhung mao đại tràng theo bài giảng là gì?",
+      "options": {
+        "A": "Chiếm khoảng 1 phần trăm, lớn và không có cuống",
+        "B": "Chiếm khoảng 90 phần trăm, nhỏ và có cuống dài",
+        "C": "Chiếm từ 5 đến 10 phần trăm, mặt tương đối nhẵn",
+        "D": "Gặp nhiều nhất ở manh tràng và đường kính dưới 5 mm"
+      },
+      "correctKey": "A",
+      "tags": [
+        "polyp tuyến nhung mao",
+        "đại tràng"
+      ],
+      "explanation": "Polyp tuyến nhung mao chiếm khoảng 1%, chủ yếu ở trực tràng và đại tràng sigma, kích thước lớn (có thể tới 10 cm), bề mặt sần sùi như bông cải và không có cuống.",
+      "sourceFile": "Handout_GPB_một_số_bệnh_lý_ống_tiêu_hóa2.2_(02.2025).pdf",
+      "sourcePage": 9,
+      "sourceQuote": "Polyp tuyến nhung mao: chiếm khoảng 1%",
+      "targetSectionId": "sec-polyp-dai-trang"
+    },
+    {
+      "id": "gpb_b1_ong_th_q15",
+      "lessonId": "gpb_b1_ong_th",
+      "difficulty": "medium",
+      "question": "Nhận định nào đúng khi đánh giá nguy cơ ác hóa của các loại polyp tuyến đại tràng?",
+      "options": {
+        "A": "Polyp tuyến ống có nguy cơ ác hóa cao hơn nhung mao",
+        "B": "Polyp tuyến nhung mao nguy cơ ác hóa cao hơn tuyến ống",
+        "C": "Kích thước polyp lớn không làm thay đổi nguy cơ ác hóa",
+        "D": "Mức độ loạn sản biểu mô ít liên quan nguy cơ ung thư"
+      },
+      "correctKey": "B",
+      "tags": [
+        "polyp tuyến",
+        "tiền ung thư"
+      ],
+      "explanation": "Nguy cơ ác hóa của polyp tuyến phụ thuộc 3 yếu tố: kích thước càng lớn nguy cơ càng tăng, loại nhung mao nguy cơ cao hơn tuyến ống, và loạn sản càng nặng nguy cơ càng cao.",
+      "sourceFile": "Handout_GPB_một_số_bệnh_lý_ống_tiêu_hóa2.2_(02.2025).pdf",
+      "sourcePage": 9,
+      "sourceQuote": "polyp tuyến nhung mao có nguy cơ ác tính cao hơn polyp\ntuyến ống",
+      "targetSectionId": "sec-polyp-dai-trang"
+    }
+  ]
+}

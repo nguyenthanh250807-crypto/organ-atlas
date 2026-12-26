@@ -1,0 +1,190 @@
+{
+  "id": "tm_gp_mach_vanh_mach_lon",
+  "moduleId": "tim-mach",
+  "folderId": "giai-phau-mo-phoi",
+  "title": "Tĩnh mạch, bạch mạch, thần kinh tim và trung thất – động mạch chủ ngực",
+  "shortTitle": "GP Mạch tim & Trung thất",
+  "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+  "pageCount": 8,
+  "pdfPath": null,
+  "objectives": [
+    "Liệt kê các tĩnh mạch chính của tim, nơi đổ về xoang tĩnh mạch vành hoặc trực tiếp vào buồng tim, cùng kích thước xoang tĩnh mạch vành.",
+    "Trình bày hai dòng bạch mạch chính của tim và chi phối thần kinh tự chủ của tim (đám rối tim, hạch tim).",
+    "Mô tả giới hạn trung thất, các cách phân khu trung thất, thành phần chính trong từng trung thất, đặc biệt là thực quản và động mạch chủ ngực."
+  ],
+  "linkedFmaIds": [
+    "cardiovascular:FMA50039",
+    "cardiovascular:FMA3802",
+    "cardiovascular:FMA50040",
+    "cardiovascular:FMA3855",
+    "cardiovascular:FMA3734",
+    "cardiovascular:FMA3736",
+    "cardiovascular:FMA3768",
+    "cardiovascular:FMA3784",
+    "cardiovascular:FMA87217",
+    "cardiovascular:FMA3789",
+    "cardiovascular:FMA4058",
+    "cardiovascular:FMA4694",
+    "cardiovascular:FMA4068",
+    "cardiovascular:FMA3969",
+    "cardiovascular:FMA50872",
+    "cardiovascular:FMA50873",
+    "cardiovascular:FMA4149",
+    "cardiovascular:FMA45842"
+  ],
+  "toc": [
+    { "id": "tinh-mach-tim", "label": "1. Tĩnh mạch của tim & xoang vành" },
+    { "id": "bach-mach-than-kinh", "label": "2. Bạch mạch & thần kinh tim" },
+    { "id": "gioi-han-phan-khu-trung-that", "label": "3. Giới hạn & phân khu trung thất" },
+    { "id": "thanh-phan-cac-trung-that", "label": "4. Thành phần 4 khu trung thất" },
+    { "id": "thuc-quan-va-dmc-nguc", "label": "5. Thực quản & động mạch chủ ngực" }
+  ],
+  "sections": [
+    {
+      "id": "tinh-mach-tim",
+      "heading": "1. Tĩnh mạch của tim & xoang tĩnh mạch vành",
+      "sourcePage": 88,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Tĩnh mạch của tim", "Đường đi / đặc điểm", "Nơi đổ vào (tr. PDF 88–89)"],
+          "rows": [
+            ["Tĩnh mạch tim lớn (v. cordis magna)", "Chạy trong rãnh gian thất trước, vòng sang trái vào rãnh vành ở mặt hoành của tim.", "Nối với xoang tĩnh mạch vành."],
+            ["Tĩnh mạch tim giữa (v. cordis media)", "Chạy trong rãnh gian thất sau.", "Xoang tĩnh mạch vành."],
+            ["Tĩnh mạch sau của tâm thất trái (v. posterior ventriculi sinistri)", "Nằm ở thành sau bên của tâm thất trái.", "Đổ trực tiếp vào xoang tĩnh mạch vành."],
+            ["Tĩnh mạch tim nhỏ (v. cordis parva)", "Nhận máu từ tâm nhĩ phải và tâm thất phải, chạy trong rãnh vành ở mặt hoành của tim.", "Xoang tĩnh mạch vành."],
+            ["Tĩnh mạch chếch của tâm nhĩ trái (v. obliqua atrii sinistri)", "Đi chéo từ thành bên tâm nhĩ trái.", "Xoang tĩnh mạch vành."],
+            ["Các tĩnh mạch tim trước (vv. cordis anteriores)", "Rất nhiều nhánh nhỏ ở mặt trước tâm thất phải.", "Thường đổ trực tiếp vào tâm nhĩ phải."],
+            ["Các tĩnh mạch tim cực nhỏ (vv. cordis minimae)", "Các tĩnh mạch nhỏ của thành tim.", "Đổ trực tiếp vào các tâm nhĩ và tâm thất bằng các lỗ tĩnh mạch cực nhỏ."]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Xoang tĩnh mạch vành (sinus coronarius): phần tận cùng của hầu hết các tĩnh mạch tim trước khi đổ vào tâm nhĩ phải ở lỗ xoang tĩnh mạch vành; dài khoảng 2,5 cm, phình to ra và nằm trong rãnh vành ở mặt hoành của tim (tr. PDF 89)."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Lưu ý trang nguồn bị khuyết và câu hỏi sách gốc",
+          "text": "Trang PDF 87 (mục 5.1 Động mạch của tim) không nằm trong bộ ảnh PNG đính kèm của bài học này nên bài chỉ trình bày các chi tiết động mạch có mặt trên Hình 32.14 (tr. PDF 88: cung động mạch chủ, động mạch phổi, động mạch vành phải) và Ảnh XXVIII (tr. PDF 90: tĩnh mạch chủ trên, cung động mạch chủ, động mạch vành phải, động mạch phổi, động mạch vành trái). Các câu hỏi trắc nghiệm 363–370 in ở tr. PDF 89 & 91 không có đáp án kèm theo nên không được dùng làm căn cứ đáp án."
+        }
+      ]
+    },
+    {
+      "id": "bach-mach-than-kinh",
+      "heading": "2. Bạch mạch & thần kinh của tim",
+      "sourcePage": 89,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Hệ thống", "Nhánh / dòng", "Đường đi & nơi tận cùng (tr. PDF 89)"],
+          "rows": [
+            [
+              "Bạch mạch trái",
+              "Chạy song song động mạch vành trái",
+              "Nhận bạch huyết ở phần tim trái rồi đổ vào các hạch khí phế quản."
+            ],
+            [
+              "Bạch mạch phải",
+              "Chạy song song động mạch vành phải",
+              "Nhận bạch huyết ở phần phải của tim rồi đổ vào chuỗi hạch trung thất trước."
+            ],
+            [
+              "Thần kinh tự chủ",
+              "Giao cảm & đối giao cảm",
+              "Sợi giao cảm từ các hạch cổ và hạch ngực trên; sợi đối giao cảm từ dây thần kinh lang thang. Tạo đám rối tim (plexus cardiacus) qua hạch tim (ganglia cardiaca) nằm dưới cung động mạch chủ để vào tim."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gioi-han-phan-khu-trung-that",
+      "heading": "3. Giới hạn & phân khu trung thất",
+      "sourcePage": 94,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Trung thất (mediastinum) là một khoang trong lồng ngực nằm giữa hai ổ màng phổi (cavum pleurae), chứa hầu hết các thành phần quan trọng của lồng ngực trừ hai phổi (tr. PDF 94)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Giới hạn trung thất (tr. PDF 94): trước là mặt sau xương ức và các sụn sườn; sau là mặt trước cột sống ngực; trên là lỗ trên lồng ngực (thông với nền cổ); dưới là cơ hoành; hai bên là màng phổi trung thất.",
+            "Quan niệm cổ điển (tr. PDF 94): chia hai phần là trung thất trước và trung thất sau, lấy mặt phẳng đứng ngang đi qua khí quản và hai phế quản chính làm ranh giới.",
+            "Quan niệm hội nghị quốc tế các nhà giải phẫu (tr. PDF 95): chia bốn khu gồm trung thất trên, trung thất trước, trung thất giữa và trung thất sau. Trung thất trước cổ điển gồm toàn bộ trung thất giữa, trung thất trước và đại bộ phận phía trước trung thất trên; trung thất sau cổ điển gồm trung thất sau và một phần nhỏ phía sau trung thất trên.",
+            "Phân chia theo Susan Standring trong Gray's anatomy ấn bản thứ 40 (tr. PDF 95): chia thành trung thất trên và trung thất dưới; trung thất dưới tiếp tục chia ba khu (trước, giữa, sau). Mặt phẳng chia trên – dưới ở phía trước qua khớp cán và thân xương ức (góc ức), ở phía sau qua mặt dưới đốt sống ngực thứ 4."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Ghi nhận lỗi in trong bản gốc Nguyễn Quang Quyền",
+          "text": "Trên tr. PDF 95 (mục 1.2.2), bản in ghi “ngang mức ở phía sau với khe đốt sống cổ 4 và 5”, trong khi ngay bên dưới (mục 1.2.3 theo Susan Standring) ghi “mặt dưới của đốt sống ngực thứ 4”. Tương tự, trên tr. PDF 96 (mục 4 Trung thất giữa), bản in ghi “phần dưới của tĩnh mạch chủ dưới nhận cung tĩnh mạch đơn ở phía sau” và (mục 5) ghi “đốt sống thắt lưng ngực 12”. Khi đối chiếu và trích dẫn, tài liệu giữ nguyên văn bản in để đảm bảo trung thực và tránh đặt câu hỏi dễ gây hiểu nhầm từ các lỗi in này."
+        }
+      ]
+    },
+    {
+      "id": "thanh-phan-cac-trung-that",
+      "heading": "4. Thành phần của bốn khu trung thất",
+      "sourcePage": 95,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Khu trung thất", "Giới hạn chính", "Thành phần chứa bên trong (tr. PDF 95–96)"],
+          "rows": [
+            [
+              "Trung thất trên",
+              "Giữa cán xương ức và 4 đốt sống ngực trên; trên là lỗ trên lồng ngực; dưới là mặt phẳng phân chia; ngoài là màng phổi trung thất.",
+              "Đầu dưới cơ ức móng, cơ ức giáp, cơ dài cổ; tuyến ức; động mạch và tĩnh mạch ngực trong, tĩnh mạch cánh tay đầu, nửa trên tĩnh mạch chủ trên; thần kinh hoành, thần kinh lang thang phải trái, thần kinh thanh quản quặt ngược trái, thần kinh tim và phần nông đám rối tim; khí quản, thực quản, ống ngực; các hạch bạch huyết khí phế quản, cánh tay đầu và cạnh khí quản."
+            ],
+            [
+              "Trung thất trước",
+              "Giữa thân xương ức và màng ngoài tim (tr. PDF 96).",
+              "Mô liên kết lỏng lẻo, dây chằng ức màng ngoài tim, một vài hạch bạch huyết, các nhánh trung thất của động mạch ngực trong; đôi khi chứa một phần tuyến ức."
+            ],
+            [
+              "Trung thất giữa",
+              "Phần lớn nhất của trung thất dưới (tr. PDF 96).",
+              "Màng ngoài tim, tim, động mạch chủ lên; khí quản chia hai và hai phế quản chính; thân động mạch phổi và động mạch, tĩnh mạch phổi trái và phải; thần kinh hoành trái và phải; phần sau đám rối tim; các hạch bạch huyết khí phế quản (lưu ý bản in ghi “tĩnh mạch chủ dưới nhận cung tĩnh mạch đơn”)."
+            ],
+            [
+              "Trung thất sau",
+              "Trước là khí quản chia đôi, mạch máu phổi, màng ngoài tim, phần sau mặt trên cơ hoành; sau là cột sống ngực từ bờ dưới T4 đến đốt sống 12; hai bên là màng phổi trung thất (tr. PDF 96).",
+              "Động mạch chủ ngực đoạn xuống; tĩnh mạch đơn, bán đơn và bán đơn phụ; chuỗi giao cảm phải và trái, các dây thần kinh tạng và (theo bản in) thần kinh hoành trái và phải; thực quản; ống ngực; các hạch bạch huyết trung thất sau."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thuc-quan-va-dmc-nguc",
+      "heading": "5. Thực quản & động mạch chủ ngực",
+      "sourcePage": 96,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Thực quản (esophagus) (tr. PDF 96–97): ống cơ dài 25cm, dẹt khi không nuốt; tiếp theo hầu ở cổ, qua trung thất trên (sau và hơi lệch trái khí quản) xuống trung thất sau, qua lỗ thực quản cơ hoành nối với dạ dày ở lỗ tâm vị.",
+            "Ba chỗ hẹp của thực quản (tr. PDF 96–97): đầu trên ở cổ ứng với sụn nhẫn; ngang mức cung động mạch chủ và phế quản chính trái (nơi dị vật thường dừng); đầu dưới chỗ nối tâm vị.",
+            "Cấu tạo thực quản (tr. PDF 97): ba lớp (niêm mạc, dưới niêm mạc, cơ dọc nông – vòng sâu). 1/3 trên hoạt động theo ý muốn do sợi vận động của dây X chi phối; 2/3 dưới là cơ trơn do sợi đối giao cảm dây X và giao cảm chi phối.",
+            "Động mạch chủ ngực (aorta thoracica) (tr. PDF 97): tiếp tục động mạch chủ ngang mức đốt sống 4, ban đầu sát bờ trái thân đốt sống rồi vào gần đường giữa, chui qua lỗ động mạch chủ cơ hoành ngang mức bờ dưới đốt sống ngực 12 nối tiếp với động mạch chủ bụng."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["Nhánh của động mạch chủ ngực", "Đặc điểm theo bài giảng (tr. PDF 97)"],
+          "rows": [
+            ["Các động mạch phế quản (a. bronchialis)", "Có hai động mạch và thường đi sau phế quản."],
+            ["Các động mạch trung thất (a. mediastinalis)", "Cấp huyết cho màng tim."],
+            ["Các động mạch thực quản", "Thường có hai hoặc một ngành."],
+            ["Các động mạch hoành trên (aa. phrenicae superiores)", "Cấp huyết cho mặt trên phần sau cơ hoành."],
+            ["9 cặp động mạch gian sườn (a. intercostalis)", "Đi sát cột sống và là thành phần phía sau nhất ở trung thất sau."]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,11 @@
 {
   "FMA7152": {
     "nameVi": "Hệ tiêu hóa",
-    "aliases": ["he tieu hoa", "alimentary system", "digestive system"],
+    "aliases": [
+      "he tieu hoa",
+      "alimentary system",
+      "digestive system"
+    ],
     "hint": "Gồm miệng, ống tiêu hóa và các tuyến tiêu hóa",
     "region": "overview",
     "layer": "superficial",
@@ -11,7 +15,11 @@
   },
   "FMA71132": {
     "nameVi": "Ống tiêu hóa",
-    "aliases": ["ong tieu hoa", "gastrointestinal tract", "gi tract"],
+    "aliases": [
+      "ong tieu hoa",
+      "gastrointestinal tract",
+      "gi tract"
+    ],
     "hint": "Thành gồm 4 lớp từ ngoài vào trong",
     "region": "overview",
     "layer": "middle",
@@ -21,7 +29,10 @@
   },
   "FMA49177": {
     "nameVi": "Đường tiêu hóa trên",
-    "aliases": ["duong tieu hoa tren", "upper gi tract"],
+    "aliases": [
+      "duong tieu hoa tren",
+      "upper gi tract"
+    ],
     "region": "upper_gi",
     "layer": "middle",
     "isCore": false,
@@ -30,7 +41,10 @@
   },
   "FMA49179": {
     "nameVi": "Đường tiêu hóa dưới",
-    "aliases": ["duong tieu hoa duoi", "lower gi tract"],
+    "aliases": [
+      "duong tieu hoa duoi",
+      "lower gi tract"
+    ],
     "region": "small_intestine",
     "layer": "middle",
     "isCore": false,
@@ -39,7 +53,10 @@
   },
   "FMA265228": {
     "nameVi": "Hệ mật - tụy",
-    "aliases": ["he mat tuy", "pancreaticobiliary system"],
+    "aliases": [
+      "he mat tuy",
+      "pancreaticobiliary system"
+    ],
     "region": "hepatobiliary_pancreas",
     "layer": "deep",
     "isCore": false,
@@ -48,7 +65,12 @@
   },
   "FMA49184": {
     "nameVi": "Ổ miệng (Khoang miệng)",
-    "aliases": ["mieng", "o mieng", "khoang mieng", "mouth"],
+    "aliases": [
+      "mieng",
+      "o mieng",
+      "khoang mieng",
+      "mouth"
+    ],
     "hint": "Nơi tiếp nhận, nghiền thức ăn và trộn nước bọt",
     "region": "mouth_pharynx",
     "layer": "superficial",
@@ -58,7 +80,10 @@
   },
   "FMA54640": {
     "nameVi": "Lưỡi",
-    "aliases": ["luoi", "tongue"],
+    "aliases": [
+      "luoi",
+      "tongue"
+    ],
     "hint": "Tham gia đảo lộn thức ăn khi nhai và nuốt",
     "region": "mouth_pharynx",
     "layer": "middle",
@@ -68,26 +93,35 @@
   },
   "FMA55021": {
     "nameVi": "Khẩu cái mềm (Màn hầu)",
-    "aliases": ["khau cai mem", "man hau", "soft palate"],
+    "aliases": [
+      "khau cai mem",
+      "man hau",
+      "soft palate"
+    ],
     "hint": "Thuộc nhóm cơ quan nuốt cùng hầu và thực quản",
     "region": "mouth_pharynx",
     "layer": "middle",
     "isCore": true,
-    "description": "Cùng với hầu và thực quản tạo thành các cơ quan nuốt, giúp vận chuyển thức ăn xuống dạ dày.",
-    "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    "description": "Còn gọi là màn khẩu cái, có mặt trước hướng ổ miệng, mặt sau hướng hầu; bờ sau tự do có lưỡi gà dài 1–1,5 cm. Cấu tạo bởi niêm mạc, cân và 5 cơ (lưỡi gà, nâng màn hầu, căng màn hầu, khẩu cái lưỡi, khẩu cái hầu). Lưu ý: BP3D không có mesh riêng cho khẩu cái cứng.",
+    "descriptionSource": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf (tr.1–2)"
   },
   "FMA55022": {
     "nameVi": "Lưỡi gà",
-    "aliases": ["luoi ga", "uvula"],
+    "aliases": [
+      "luoi ga",
+      "uvula"
+    ],
     "region": "mouth_pharynx",
     "layer": "middle",
     "isCore": false,
-    "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
-    "descriptionSource": null
+    "description": "Cấu trúc nhô ra ở giữa bờ sau tự do của khẩu cái mềm, dài khoảng 1–1,5 cm.",
+    "descriptionSource": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf (tr.1)"
   },
   "FMA46728": {
     "nameVi": "Cơ nâng màn hầu phải",
-    "aliases": ["co nang man hau phai"],
+    "aliases": [
+      "co nang man hau phai"
+    ],
     "region": "mouth_pharynx",
     "layer": "middle",
     "isCore": false,
@@ -96,7 +130,9 @@
   },
   "FMA46729": {
     "nameVi": "Cơ nâng màn hầu trái",
-    "aliases": ["co nang man hau trai"],
+    "aliases": [
+      "co nang man hau trai"
+    ],
     "region": "mouth_pharynx",
     "layer": "middle",
     "isCore": false,
@@ -105,7 +141,9 @@
   },
   "FMA46731": {
     "nameVi": "Cơ căng màn hầu phải",
-    "aliases": ["co cang man hau phai"],
+    "aliases": [
+      "co cang man hau phai"
+    ],
     "region": "mouth_pharynx",
     "layer": "middle",
     "isCore": false,
@@ -114,7 +152,9 @@
   },
   "FMA46732": {
     "nameVi": "Cơ căng màn hầu trái",
-    "aliases": ["co cang man hau trai"],
+    "aliases": [
+      "co cang man hau trai"
+    ],
     "region": "mouth_pharynx",
     "layer": "middle",
     "isCore": false,
@@ -123,7 +163,9 @@
   },
   "FMA46733": {
     "nameVi": "Cơ lưỡi gà",
-    "aliases": ["co luoi ga"],
+    "aliases": [
+      "co luoi ga"
+    ],
     "region": "mouth_pharynx",
     "layer": "middle",
     "isCore": false,
@@ -132,7 +174,10 @@
   },
   "FMA59763": {
     "nameVi": "Lợi hàm trên (Nướu trên)",
-    "aliases": ["loi ham tren", "nuou tren"],
+    "aliases": [
+      "loi ham tren",
+      "nuou tren"
+    ],
     "region": "mouth_pharynx",
     "layer": "superficial",
     "isCore": false,
@@ -141,7 +186,10 @@
   },
   "FMA59764": {
     "nameVi": "Lợi hàm dưới (Nướu dưới)",
-    "aliases": ["loi ham duoi", "nuou duoi"],
+    "aliases": [
+      "loi ham duoi",
+      "nuou duoi"
+    ],
     "region": "mouth_pharynx",
     "layer": "superficial",
     "isCore": false,
@@ -150,7 +198,10 @@
   },
   "FMA59992": {
     "nameVi": "Khẩu hầu (Phần hầu của miệng)",
-    "aliases": ["khau hau", "faucial part of mouth"],
+    "aliases": [
+      "khau hau",
+      "faucial part of mouth"
+    ],
     "region": "mouth_pharynx",
     "layer": "deep",
     "isCore": false,
@@ -159,7 +210,10 @@
   },
   "FMA54397": {
     "nameVi": "Hàm trên",
-    "aliases": ["ham tren", "upper jaw"],
+    "aliases": [
+      "ham tren",
+      "upper jaw"
+    ],
     "region": "mouth_pharynx",
     "layer": "superficial",
     "isCore": false,
@@ -168,7 +222,10 @@
   },
   "FMA54398": {
     "nameVi": "Hàm dưới",
-    "aliases": ["ham duoi", "lower jaw"],
+    "aliases": [
+      "ham duoi",
+      "lower jaw"
+    ],
     "region": "mouth_pharynx",
     "layer": "superficial",
     "isCore": false,
@@ -177,7 +234,11 @@
   },
   "FMA59802": {
     "nameVi": "Tuyến nước bọt dưới hàm phải",
-    "aliases": ["tuyen duoi ham phai", "tuyen nuoc bot duoi ham phai", "right submandibular gland"],
+    "aliases": [
+      "tuyen duoi ham phai",
+      "tuyen nuoc bot duoi ham phai",
+      "right submandibular gland"
+    ],
     "hint": "Ống Wharton đổ vào dưới lưỡi hai bên hãm lưỡi",
     "region": "mouth_pharynx",
     "layer": "middle",
@@ -187,7 +248,11 @@
   },
   "FMA59803": {
     "nameVi": "Tuyến nước bọt dưới hàm trái",
-    "aliases": ["tuyen duoi ham trai", "tuyen nuoc bot duoi ham trai", "left submandibular gland"],
+    "aliases": [
+      "tuyen duoi ham trai",
+      "tuyen nuoc bot duoi ham trai",
+      "left submandibular gland"
+    ],
     "hint": "Ống Wharton đổ vào dưới lưỡi hai bên hãm lưỡi",
     "region": "mouth_pharynx",
     "layer": "middle",
@@ -197,7 +262,11 @@
   },
   "FMA59804": {
     "nameVi": "Tuyến nước bọt dưới lưỡi phải",
-    "aliases": ["tuyen duoi luoi phai", "tuyen nuoc bot duoi luoi phai", "right sublingual gland"],
+    "aliases": [
+      "tuyen duoi luoi phai",
+      "tuyen nuoc bot duoi luoi phai",
+      "right sublingual gland"
+    ],
     "hint": "Nằm ở mặt dưới lưỡi, nhiều ống nhỏ Rivinus",
     "region": "mouth_pharynx",
     "layer": "middle",
@@ -207,7 +276,11 @@
   },
   "FMA59805": {
     "nameVi": "Tuyến nước bọt dưới lưỡi trái",
-    "aliases": ["tuyen duoi luoi trai", "tuyen nuoc bot duoi luoi trai", "left sublingual gland"],
+    "aliases": [
+      "tuyen duoi luoi trai",
+      "tuyen nuoc bot duoi luoi trai",
+      "left sublingual gland"
+    ],
     "hint": "Nằm ở mặt dưới lưỡi, nhiều ống nhỏ Rivinus",
     "region": "mouth_pharynx",
     "layer": "middle",
@@ -217,7 +290,11 @@
   },
   "FMA54877": {
     "nameVi": "Hầu",
-    "aliases": ["hau", "hau hong", "pharynx"],
+    "aliases": [
+      "hau",
+      "hau hong",
+      "pharynx"
+    ],
     "hint": "Cơ quan nuốt nối khoang miệng xuống thực quản",
     "region": "mouth_pharynx",
     "layer": "deep",
@@ -227,7 +304,11 @@
   },
   "FMA7131": {
     "nameVi": "Thực quản",
-    "aliases": ["thuc quan", "esophagus", "oesophagus"],
+    "aliases": [
+      "thuc quan",
+      "esophagus",
+      "oesophagus"
+    ],
     "hint": "Ống cơ dài khoảng 25 cm nối hầu xuống dạ dày",
     "region": "upper_gi",
     "layer": "deep",
@@ -237,7 +318,12 @@
   },
   "FMA7148": {
     "nameVi": "Dạ dày",
-    "aliases": ["da day", "bao tu", "stomach", "gaster"],
+    "aliases": [
+      "da day",
+      "bao tu",
+      "stomach",
+      "gaster"
+    ],
     "hint": "Nằm ở vùng thượng vị và dưới vòm hoành trái",
     "region": "upper_gi",
     "layer": "middle",
@@ -247,7 +333,11 @@
   },
   "FMA7197": {
     "nameVi": "Gan",
-    "aliases": ["gan", "liver", "hepar"],
+    "aliases": [
+      "gan",
+      "liver",
+      "hepar"
+    ],
     "hint": "Tạng to nhất cơ thể ở ô dưới hoành phải",
     "region": "hepatobiliary_pancreas",
     "layer": "superficial",
@@ -257,118 +347,163 @@
   },
   "FMA13362": {
     "nameVi": "Thùy phải gan",
-    "aliases": ["thuy phai gan", "right lobe of liver"],
+    "aliases": [
+      "thuy phai gan",
+      "right lobe of liver"
+    ],
     "hint": "Phần lớn nằm ở ô dưới hoành phải",
     "region": "hepatobiliary_pancreas",
     "layer": "superficial",
     "isCore": true,
-    "description": "Một trong 4 thùy của gan phân chia bởi các rãnh hình chữ H trên mặt tạng và dây chằng liềm trên mặt hoành. Mặt tạng thùy phải có ấn kết tràng, ấn tá tràng và ấn thận.",
-    "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    "description": "Nằm bên phải dây chằng liềm ở mặt hoành và bên phải rãnh dọc phải ở mặt tạng. (Đã ánh xạ lại đúng nhu mô gan thật FJ2409, FJ2821–FJ2824 tương ứng các hạ phân thùy V–VIII.) Theo đường mạch mật, gồm phân thùy trước (V, VIII) và phân thùy sau (VI, VII).",
+    "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf (tr.2); CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf (tr.2)"
   },
   "FMA13363": {
     "nameVi": "Thùy trái gan",
-    "aliases": ["thuy trai gan", "left lobe of liver"],
+    "aliases": [
+      "thuy trai gan",
+      "left lobe of liver"
+    ],
     "hint": "Nằm bên trái dây chằng liềm",
     "region": "hepatobiliary_pancreas",
     "layer": "superficial",
     "isCore": true,
-    "description": "Một trong 4 thùy của gan, ngăn cách với thùy phải ở mặt hoành bởi dây chằng liềm và lấn sang ô dưới hoành trái. Mặt tạng thùy trái có ấn dạ dày.",
-    "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    "description": "Nằm bên trái dây chằng liềm ở mặt hoành và bên trái rãnh dọc trái ở mặt tạng. (Đã ánh xạ lại đúng nhu mô gan thật FJ2818–FJ2820 tương ứng các hạ phân thùy II, III, IV.) Lưu ý: thùy vuông (thuộc IV) không có mesh tách riêng trong BodyParts3D.",
+    "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf (tr.2); CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf (tr.2)"
   },
   "FMA13365": {
-    "nameVi": "Thùy đuôi gan",
-    "aliases": ["thuy duoi gan", "caudate lobe of liver"],
+    "nameVi": "Thùy đuôi gan (Hạ phân thùy I)",
+    "aliases": [
+      "thuy duoi gan",
+      "caudate lobe of liver"
+    ],
     "hint": "Nằm ở phần sau mặt hoành / mặt tạng gan",
     "region": "hepatobiliary_pancreas",
     "layer": "deep",
     "isCore": true,
-    "description": "Một trong 4 thùy của gan, nằm ở phần sau của mặt hoành (vùng không có phúc mạc che phủ) và mặt tạng gan; có mỏm gai và mỏm nhú.",
-    "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    "description": "Nằm ở mặt tạng của gan phía sau cửa gan (rãnh ngang), tương ứng hạ phân thùy I. Ghi chú đối chiếu nguồn: bài Giải phẫu (tr.2) tách phân thùy đuôi (I) làm phân thùy thứ 5 độc lập; bài Siêu âm (tr.2) xếp hạ phân thùy I vào phân thùy giữa gan trái cùng IV.",
+    "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf (tr.2); CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf (tr.2)"
   },
   "FMA15809": {
     "nameVi": "Nửa gan phải",
-    "aliases": ["nua gan phai"],
+    "aliases": [
+      "nua gan phai"
+    ],
     "region": "hepatobiliary_pancreas",
     "layer": "superficial",
     "isCore": false,
-    "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
-    "descriptionSource": null
+    "description": "Gồm phân thùy trước (hạ phân thùy V và VIII) và phân thùy sau (hạ phân thùy VI và VII), ngăn cách với nửa gan trái bởi khe giữa (đường từ bờ trái TM chủ dưới đến khuyết túi mật).",
+    "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf (tr.2); CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf (tr.2)"
   },
   "FMA15810": {
     "nameVi": "Nửa gan trái",
-    "aliases": ["nua gan trai"],
+    "aliases": [
+      "nua gan trai"
+    ],
     "region": "hepatobiliary_pancreas",
     "layer": "superficial",
     "isCore": false,
-    "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
-    "descriptionSource": null
+    "description": "Gồm phân thùy bên (hạ phân thùy II và III) và phân thùy giữa (hạ phân thùy IV; theo bài Siêu âm xếp thêm hạ phân thùy I vào phân thùy giữa gan trái).",
+    "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf (tr.2); CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf (tr.2)"
   },
   "FMA15739": {
     "nameVi": "Hạ phân thùy gan II",
-    "aliases": ["ha phan thuy gan ii", "ha phan thuy ii", "segment ii"],
+    "aliases": [
+      "ha phan thuy gan ii",
+      "ha phan thuy ii",
+      "segment ii"
+    ],
     "region": "hepatobiliary_pancreas",
     "layer": "middle",
     "isCore": false,
-    "description": "Phân thùy gan theo đường mạch mật (hệ thống hạ phân thùy gan I–VIII).",
-    "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    "description": "Thuộc phân thùy bên của gan (bên trái khe liên thùy trái / dây chằng liềm) theo phân chia đường mạch mật GS. Tôn Thất Tùng và siêu âm gan.",
+    "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf (tr.2); CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf (tr.2)"
   },
   "FMA15741": {
     "nameVi": "Hạ phân thùy gan III",
-    "aliases": ["ha phan thuy gan iii", "ha phan thuy iii", "segment iii"],
+    "aliases": [
+      "ha phan thuy gan iii",
+      "ha phan thuy iii",
+      "segment iii"
+    ],
     "region": "hepatobiliary_pancreas",
     "layer": "middle",
     "isCore": false,
-    "description": "Phân thùy gan theo đường mạch mật (hệ thống hạ phân thùy gan I–VIII).",
-    "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    "description": "Thuộc phân thùy bên của gan (bên trái khe liên thùy trái / dây chằng liềm) theo phân chia đường mạch mật GS. Tôn Thất Tùng và siêu âm gan.",
+    "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf (tr.2); CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf (tr.2)"
   },
   "FMA15742": {
     "nameVi": "Hạ phân thùy gan IV",
-    "aliases": ["ha phan thuy gan iv", "ha phan thuy iv", "segment iv"],
+    "aliases": [
+      "ha phan thuy gan iv",
+      "ha phan thuy iv",
+      "segment iv"
+    ],
     "region": "hepatobiliary_pancreas",
     "layer": "middle",
     "isCore": false,
-    "description": "Phân thùy gan theo đường mạch mật (hệ thống hạ phân thùy gan I–VIII).",
-    "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    "description": "Tương ứng phân thùy giữa của gan (giữa khe liên thùy trái và khe giữa). Ở mặt tạng, thùy vuông (nằm giữa 2 rãnh dọc, trước rãnh ngang) thuộc vùng này và không có mesh riêng trong BodyParts3D. Trên siêu âm, túi mật nằm giữa IV (trái) và V (phải).",
+    "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf (tr.2); CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf (tr.2–3)"
   },
   "FMA15743": {
     "nameVi": "Hạ phân thùy gan V",
-    "aliases": ["ha phan thuy gan v", "ha phan thuy v", "segment v"],
+    "aliases": [
+      "ha phan thuy gan v",
+      "ha phan thuy v",
+      "segment v"
+    ],
     "region": "hepatobiliary_pancreas",
     "layer": "middle",
     "isCore": false,
-    "description": "Phân thùy gan theo đường mạch mật (hệ thống hạ phân thùy gan I–VIII).",
-    "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    "description": "Thuộc phân thùy trước của gan phải (giữa khe giữa và khe phải). Trên siêu âm, hố túi mật nằm giữa hạ phân thùy V (bên phải) và hạ phân thùy IV (bên trái).",
+    "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf (tr.2); CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf (tr.2–3)"
   },
   "FMA15744": {
     "nameVi": "Hạ phân thùy gan VI",
-    "aliases": ["ha phan thuy gan vi", "ha phan thuy vi", "segment vi"],
+    "aliases": [
+      "ha phan thuy gan vi",
+      "ha phan thuy vi",
+      "segment vi"
+    ],
     "region": "hepatobiliary_pancreas",
     "layer": "middle",
     "isCore": false,
-    "description": "Phân thùy gan theo đường mạch mật (hệ thống hạ phân thùy gan I–VIII).",
-    "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    "description": "Thuộc phân thùy sau của gan phải (nằm bên phải khe phải) theo phân chia đường mạch mật GS. Tôn Thất Tùng và siêu âm gan.",
+    "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf (tr.2); CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf (tr.2)"
   },
   "FMA15745": {
     "nameVi": "Hạ phân thùy gan VII",
-    "aliases": ["ha phan thuy gan vii", "ha phan thuy vii", "segment vii"],
+    "aliases": [
+      "ha phan thuy gan vii",
+      "ha phan thuy vii",
+      "segment vii"
+    ],
     "region": "hepatobiliary_pancreas",
     "layer": "middle",
     "isCore": false,
-    "description": "Phân thùy gan theo đường mạch mật (hệ thống hạ phân thùy gan I–VIII).",
-    "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    "description": "Thuộc phân thùy sau của gan phải (nằm bên phải khe phải) theo phân chia đường mạch mật GS. Tôn Thất Tùng và siêu âm gan.",
+    "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf (tr.2); CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf (tr.2)"
   },
   "FMA15746": {
     "nameVi": "Hạ phân thùy gan VIII",
-    "aliases": ["ha phan thuy gan viii", "ha phan thuy viii", "segment viii"],
+    "aliases": [
+      "ha phan thuy gan viii",
+      "ha phan thuy viii",
+      "segment viii"
+    ],
     "region": "hepatobiliary_pancreas",
     "layer": "middle",
     "isCore": false,
-    "description": "Phân thùy gan theo đường mạch mật (hệ thống hạ phân thùy gan I–VIII).",
-    "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    "description": "Thuộc phân thùy trước của gan phải (giữa khe giữa và khe phải) theo phân chia đường mạch mật GS. Tôn Thất Tùng và siêu âm gan.",
+    "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf (tr.2); CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf (tr.2)"
   },
   "FMA7202": {
     "nameVi": "Túi mật",
-    "aliases": ["tui mat", "gallbladder", "vesica biliaris"],
+    "aliases": [
+      "tui mat",
+      "gallbladder",
+      "vesica biliaris"
+    ],
     "hint": "Tạng dưới thanh mạc nằm ở hố túi mật mặt tạng gan",
     "region": "hepatobiliary_pancreas",
     "layer": "superficial",
@@ -378,7 +513,11 @@
   },
   "FMA14665": {
     "nameVi": "Cây đường mật",
-    "aliases": ["cay duong mat", "duong dan mat", "biliary tree"],
+    "aliases": [
+      "cay duong mat",
+      "duong dan mat",
+      "biliary tree"
+    ],
     "region": "hepatobiliary_pancreas",
     "layer": "deep",
     "isCore": false,
@@ -387,7 +526,10 @@
   },
   "FMA14539": {
     "nameVi": "Ống túi mật",
-    "aliases": ["ong tui mat", "cystic duct"],
+    "aliases": [
+      "ong tui mat",
+      "cystic duct"
+    ],
     "hint": "Dài khoảng 3 cm nối cổ túi mật",
     "region": "hepatobiliary_pancreas",
     "layer": "deep",
@@ -397,7 +539,10 @@
   },
   "FMA14668": {
     "nameVi": "Ống gan chung",
-    "aliases": ["ong gan chung", "common hepatic duct"],
+    "aliases": [
+      "ong gan chung",
+      "common hepatic duct"
+    ],
     "hint": "Thuộc đường dẫn mật ngoài gan",
     "region": "hepatobiliary_pancreas",
     "layer": "deep",
@@ -407,7 +552,10 @@
   },
   "FMA14669": {
     "nameVi": "Ống gan phải",
-    "aliases": ["ong gan phai", "right hepatic duct"],
+    "aliases": [
+      "ong gan phai",
+      "right hepatic duct"
+    ],
     "region": "hepatobiliary_pancreas",
     "layer": "deep",
     "isCore": false,
@@ -416,7 +564,10 @@
   },
   "FMA14670": {
     "nameVi": "Ống gan trái",
-    "aliases": ["ong gan trai", "left hepatic duct"],
+    "aliases": [
+      "ong gan trai",
+      "left hepatic duct"
+    ],
     "region": "hepatobiliary_pancreas",
     "layer": "deep",
     "isCore": false,
@@ -425,7 +576,11 @@
   },
   "FMA7198": {
     "nameVi": "Tụy",
-    "aliases": ["tuy", "tuyen tuy", "pancreas"],
+    "aliases": [
+      "tuy",
+      "tuyen tuy",
+      "pancreas"
+    ],
     "hint": "Tuyến pha vắt ngang trước cột sống thắt lưng",
     "region": "hepatobiliary_pancreas",
     "layer": "deep",
@@ -435,7 +590,12 @@
   },
   "FMA63120": {
     "nameVi": "Nhu mô tụy (Tuyến tụy)",
-    "aliases": ["tuy", "tuyen tuy", "nhu mo tuy", "pancreas"],
+    "aliases": [
+      "tuy",
+      "tuyen tuy",
+      "nhu mo tuy",
+      "pancreas"
+    ],
     "hint": "Nằm ngang sau dạ dày từ tá tràng tới cuống lách",
     "region": "hepatobiliary_pancreas",
     "layer": "deep",
@@ -445,7 +605,12 @@
   },
   "FMA10419": {
     "nameVi": "Ống tụy chính (Ống Wirsung)",
-    "aliases": ["ong tuy", "ong tuy chinh", "ong wirsung", "pancreatic duct"],
+    "aliases": [
+      "ong tuy",
+      "ong tuy chinh",
+      "ong wirsung",
+      "pancreatic duct"
+    ],
     "hint": "Đổ cùng ống mật chủ vào nhú tá lớn",
     "region": "hepatobiliary_pancreas",
     "layer": "deep",
@@ -455,7 +620,12 @@
   },
   "FMA7196": {
     "nameVi": "Lách (Lá lách)",
-    "aliases": ["lach", "la lach", "spleen", "lien"],
+    "aliases": [
+      "lach",
+      "la lach",
+      "spleen",
+      "lien"
+    ],
     "hint": "Nằm ở tầng trên ổ bụng bên trái, sát đuôi tụy",
     "region": "hepatobiliary_pancreas",
     "layer": "middle",
@@ -465,7 +635,10 @@
   },
   "FMA7200": {
     "nameVi": "Ruột non",
-    "aliases": ["ruot non", "small intestine"],
+    "aliases": [
+      "ruot non",
+      "small intestine"
+    ],
     "hint": "Gồm tá tràng, hỗng tràng và hồi tràng",
     "region": "small_intestine",
     "layer": "middle",
@@ -475,7 +648,10 @@
   },
   "FMA7206": {
     "nameVi": "Tá tràng",
-    "aliases": ["ta trang", "duodenum"],
+    "aliases": [
+      "ta trang",
+      "duodenum"
+    ],
     "hint": "Đoạn đầu ruột non dài ~25 cm ôm lấy đầu tụy",
     "region": "small_intestine",
     "layer": "deep",
@@ -485,27 +661,38 @@
   },
   "FMA7207": {
     "nameVi": "Hỗng tràng",
-    "aliases": ["hong trang", "jejunum"],
+    "aliases": [
+      "hong trang",
+      "jejunum"
+    ],
     "hint": "Chiếm khoảng 4/5 phần hỗng - hồi tràng",
     "region": "small_intestine",
     "layer": "middle",
     "isCore": true,
-    "description": "Tạng trong phúc mạc và di động, chiếm khoảng 4/5 chiều dài phần hỗng - hồi tràng của ruột non; thuộc ruột giữa, cấp máu bởi ĐM mạc treo tràng trên.",
-    "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    "description": "Đoạn di động trong phúc mạc của ruột non, nằm ngang ở phía trên bên trái dưới mạn sườn trái. So với hồi tràng: đường kính lớn hơn (trên X-quang khẩu kính 2–3 cm, nếp niêm mạc mịn sát nhau hình \"lá dương xỉ\"), mô bạch huyết là các nang đơn độc. (Ghi chú: tài liệu PDF cũ ghi 4/5 hỗng–hồi tràng.)",
+    "descriptionSource": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf (tr.10); X_-_QUANG_THƯỜNG_QUY_HỆ_TIÊU_HOÁ9.2.pdf (tr.11)"
   },
   "FMA7208": {
     "nameVi": "Hồi tràng",
-    "aliases": ["hoi trang", "ileum"],
+    "aliases": [
+      "hoi trang",
+      "ileum"
+    ],
     "hint": "Chiếm khoảng 1/5 cuối phần hỗng - hồi tràng",
     "region": "small_intestine",
     "layer": "middle",
     "isCore": true,
-    "description": "Tạng trong phúc mạc và di động, chiếm khoảng 1/5 cuối phần hỗng - hồi tràng của ruột non; thuộc ruột giữa, cấp máu bởi ĐM mạc treo tràng trên.",
-    "descriptionSource": "scribd.pdfdownloaders.com_he-tieu-hoa.pdf"
+    "description": "Đoạn di động tiếp theo của ruột non nằm ở vùng hạ vị và hố chậu phải. So với hỗng tràng: đường kính nhỏ hơn (trên X-quang khẩu kính 1–2 cm, ít nếp niêm mạc hơn), mô bạch huyết tập trung thành các mảng bạch huyết (mảng Peyer). (Ghi chú: tài liệu PDF cũ ghi 1/5 cuối.)",
+    "descriptionSource": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf (tr.10); X_-_QUANG_THƯỜNG_QUY_HỆ_TIÊU_HOÁ9.2.pdf (tr.11)"
   },
   "FMA11338": {
     "nameVi": "Chỗ nối hồi - manh tràng",
-    "aliases": ["goc hoi manh trang", "van hoi manh trang", "cho noi hoi manh trang", "ileocecal junction"],
+    "aliases": [
+      "goc hoi manh trang",
+      "van hoi manh trang",
+      "cho noi hoi manh trang",
+      "ileocecal junction"
+    ],
     "region": "small_intestine",
     "layer": "middle",
     "isCore": false,
@@ -514,7 +701,12 @@
   },
   "FMA7201": {
     "nameVi": "Ruột già (Đại tràng)",
-    "aliases": ["ruot gia", "dai trang", "ket trang", "large intestine"],
+    "aliases": [
+      "ruot gia",
+      "dai trang",
+      "ket trang",
+      "large intestine"
+    ],
     "hint": "Đoạn cuối ống tiêu hóa có 3 dải cơ dọc",
     "region": "large_intestine",
     "layer": "superficial",
@@ -524,7 +716,11 @@
   },
   "FMA14541": {
     "nameVi": "Manh tràng",
-    "aliases": ["manh trang", "cecum", "caecum"],
+    "aliases": [
+      "manh trang",
+      "cecum",
+      "caecum"
+    ],
     "hint": "Đoạn đầu ruột già ở bên phải",
     "region": "large_intestine",
     "layer": "superficial",
@@ -534,7 +730,10 @@
   },
   "FMA14542": {
     "nameVi": "Ruột thừa",
-    "aliases": ["ruot thua", "appendix"],
+    "aliases": [
+      "ruot thua",
+      "appendix"
+    ],
     "hint": "Tạng dưới thanh mạc dễ bóc tách khi viêm",
     "region": "large_intestine",
     "layer": "superficial",
@@ -544,7 +743,11 @@
   },
   "FMA14545": {
     "nameVi": "Kết tràng lên (Đại tràng lên)",
-    "aliases": ["dai trang len", "ket trang len", "ascending colon"],
+    "aliases": [
+      "dai trang len",
+      "ket trang len",
+      "ascending colon"
+    ],
     "hint": "Chạy dọc bên phải ổ bụng",
     "region": "large_intestine",
     "layer": "superficial",
@@ -554,7 +757,11 @@
   },
   "FMA14546": {
     "nameVi": "Kết tràng ngang (Đại tràng ngang)",
-    "aliases": ["dai trang ngang", "ket trang ngang", "transverse colon"],
+    "aliases": [
+      "dai trang ngang",
+      "ket trang ngang",
+      "transverse colon"
+    ],
     "hint": "Vắt ngang ổ bụng qua 2/3 phải và 1/3 trái",
     "region": "large_intestine",
     "layer": "superficial",
@@ -564,7 +771,11 @@
   },
   "FMA14547": {
     "nameVi": "Kết tràng xuống (Đại tràng xuống)",
-    "aliases": ["dai trang xuong", "ket trang xuong", "descending colon"],
+    "aliases": [
+      "dai trang xuong",
+      "ket trang xuong",
+      "descending colon"
+    ],
     "hint": "Chạy dọc bên trái ổ bụng",
     "region": "large_intestine",
     "layer": "superficial",
@@ -574,7 +785,10 @@
   },
   "FMA14544": {
     "nameVi": "Trực tràng",
-    "aliases": ["truc trang", "rectum"],
+    "aliases": [
+      "truc trang",
+      "rectum"
+    ],
     "hint": "Đoạn cuối ruột già không có lớp thanh mạc",
     "region": "large_intestine",
     "layer": "middle",
@@ -584,7 +798,10 @@
   },
   "FMA15042": {
     "nameVi": "Dải mạc treo",
-    "aliases": ["dai mac treo", "taenia mesocolica"],
+    "aliases": [
+      "dai mac treo",
+      "taenia mesocolica"
+    ],
     "region": "large_intestine",
     "layer": "superficial",
     "isCore": false,
@@ -593,7 +810,10 @@
   },
   "FMA15043": {
     "nameVi": "Dải mạc nối",
-    "aliases": ["dai mac noi", "taenia omentalis"],
+    "aliases": [
+      "dai mac noi",
+      "taenia omentalis"
+    ],
     "region": "large_intestine",
     "layer": "superficial",
     "isCore": false,
@@ -602,7 +822,11 @@
   },
   "FMA15044": {
     "nameVi": "Dải tự do (Dải sán)",
-    "aliases": ["dai tu do", "dai san", "taenia libera"],
+    "aliases": [
+      "dai tu do",
+      "dai san",
+      "taenia libera"
+    ],
     "region": "large_intestine",
     "layer": "superficial",
     "isCore": false,
@@ -611,34 +835,47 @@
   },
   "FMA14643": {
     "nameVi": "Mạc treo ruột non",
-    "aliases": ["mac treo ruot non", "mac treo ruot"],
+    "aliases": [
+      "mac treo ruot non",
+      "mac treo ruot"
+    ],
     "region": "peritoneum",
     "layer": "middle",
     "isCore": false,
-    "description": "Chia tầng dưới ổ bụng làm hai ô phải và trái; mặt phải tiếp tuyến với thành ruột trong khi mặt trái tạo thành góc vuông.",
-    "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    "description": "Phần phúc mạc trung gian gắn hỗng–hồi tràng vào thành bụng sau, chứa động–tĩnh mạch mạc treo tràng trên; chia tầng dưới ổ bụng thành hai ô phải và trái (mặt phải tiếp tuyến thành ruột, mặt trái tạo góc vuông).",
+    "descriptionSource": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf (tr.7–8); MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.2–3)"
   },
   "FMA14647": {
     "nameVi": "Mạc treo kết tràng ngang",
-    "aliases": ["mac treo ket trang ngang", "mac treo dai trang ngang", "transverse mesocolon"],
+    "aliases": [
+      "mac treo ket trang ngang",
+      "mac treo dai trang ngang",
+      "transverse mesocolon"
+    ],
     "region": "peritoneum",
     "layer": "middle",
     "isCore": false,
-    "description": "Nằm như một gác lửng chia ổ bụng thành hai tầng: tầng trên (gan, lách, dạ dày) và tầng dưới ổ bụng.",
-    "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
+    "description": "Nằm như một gác lửng chạy ngang từ góc kết tràng phải sang góc kết tràng trái (dọc bờ dưới thân tụy), chia ổ bụng thành tầng trên (gan, lách, dạ dày) và tầng dưới ổ bụng; là giới hạn dưới hậu cung mạc nối.",
+    "descriptionSource": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf (tr.8, 10); ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf (tr.4)"
   },
   "FMA16549": {
     "nameVi": "Mạc treo ruột thừa",
-    "aliases": ["mac treo ruot thua", "mesoappendix"],
+    "aliases": [
+      "mac treo ruot thua",
+      "mesoappendix"
+    ],
     "region": "peritoneum",
     "layer": "superficial",
     "isCore": false,
-    "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
-    "descriptionSource": null
+    "description": "Mạc treo gắn ruột thừa vào hồi tràng; giữa hai lá mạc treo ruột thừa có động mạch ruột thừa (nhánh của ĐM hồi kết tràng) chạy ở bờ tự do.",
+    "descriptionSource": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf (tr.10); MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.3)"
   },
   "FMA7159": {
     "nameVi": "Hệ tiết niệu",
-    "aliases": ["he tiet nieu", "urinary system"],
+    "aliases": [
+      "he tiet nieu",
+      "urinary system"
+    ],
     "hint": "Gồm thận, niệu quản, bàng quang và niệu đạo",
     "region": "overview",
     "layer": "deep",
@@ -648,7 +885,9 @@
   },
   "FMA71102": {
     "nameVi": "Đường tiết niệu trên bên phải",
-    "aliases": ["duong tiet nieu tren phai"],
+    "aliases": [
+      "duong tiet nieu tren phai"
+    ],
     "region": "upper_urinary",
     "layer": "deep",
     "isCore": false,
@@ -657,7 +896,9 @@
   },
   "FMA71103": {
     "nameVi": "Đường tiết niệu trên bên trái",
-    "aliases": ["duong tiet nieu tren trai"],
+    "aliases": [
+      "duong tiet nieu tren trai"
+    ],
     "region": "upper_urinary",
     "layer": "deep",
     "isCore": false,
@@ -666,7 +907,10 @@
   },
   "FMA45659": {
     "nameVi": "Đường tiết niệu dưới",
-    "aliases": ["duong tiet nieu duoi", "lower urinary tract"],
+    "aliases": [
+      "duong tiet nieu duoi",
+      "lower urinary tract"
+    ],
     "region": "lower_urinary",
     "layer": "middle",
     "isCore": false,
@@ -675,7 +919,11 @@
   },
   "FMA7204": {
     "nameVi": "Thận phải",
-    "aliases": ["than phai", "right kidney", "ren dexter"],
+    "aliases": [
+      "than phai",
+      "right kidney",
+      "ren dexter"
+    ],
     "hint": "Tạng sau phúc mạc hình hạt đậu bên phải, thấp hơn thận trái",
     "region": "upper_urinary",
     "layer": "deep",
@@ -685,7 +933,11 @@
   },
   "FMA7205": {
     "nameVi": "Thận trái",
-    "aliases": ["than trai", "left kidney", "ren sinister"],
+    "aliases": [
+      "than trai",
+      "left kidney",
+      "ren sinister"
+    ],
     "hint": "Tạng sau phúc mạc hình hạt đậu bên trái, cao hơn thận phải",
     "region": "upper_urinary",
     "layer": "deep",
@@ -695,7 +947,10 @@
   },
   "FMA15571": {
     "nameVi": "Niệu quản phải",
-    "aliases": ["nieu quan phai", "right ureter"],
+    "aliases": [
+      "nieu quan phai",
+      "right ureter"
+    ],
     "hint": "Dài 25–28 cm từ bể thận phải xuống bàng quang",
     "region": "upper_urinary",
     "layer": "deep",
@@ -705,7 +960,10 @@
   },
   "FMA15572": {
     "nameVi": "Niệu quản trái",
-    "aliases": ["nieu quan trai", "left ureter"],
+    "aliases": [
+      "nieu quan trai",
+      "left ureter"
+    ],
     "hint": "Dài 25–28 cm từ bể thận trái xuống bàng quang",
     "region": "upper_urinary",
     "layer": "deep",
@@ -715,7 +973,11 @@
   },
   "FMA15900": {
     "nameVi": "Bàng quang",
-    "aliases": ["bang quang", "urinary bladder", "vesica urinaria"],
+    "aliases": [
+      "bang quang",
+      "urinary bladder",
+      "vesica urinaria"
+    ],
     "hint": "Túi chứa nước tiểu nằm sau xương mu",
     "region": "lower_urinary",
     "layer": "middle",
@@ -725,7 +987,10 @@
   },
   "FMA19667": {
     "nameVi": "Niệu đạo",
-    "aliases": ["nieu dao", "urethra"],
+    "aliases": [
+      "nieu dao",
+      "urethra"
+    ],
     "hint": "Ống dẫn nước tiểu từ cổ bàng quang ra ngoài",
     "region": "lower_urinary",
     "layer": "middle",
@@ -735,7 +1000,10 @@
   },
   "FMA15629": {
     "nameVi": "Tuyến thượng thận phải",
-    "aliases": ["tuyen thuong than phai", "right adrenal gland"],
+    "aliases": [
+      "tuyen thuong than phai",
+      "right adrenal gland"
+    ],
     "hint": "Nằm trên cực trên thận phải trong mạc thận",
     "region": "adrenal",
     "layer": "deep",
@@ -745,7 +1013,10 @@
   },
   "FMA15630": {
     "nameVi": "Tuyến thượng thận trái",
-    "aliases": ["tuyen thuong than trai", "left adrenal gland"],
+    "aliases": [
+      "tuyen thuong than trai",
+      "left adrenal gland"
+    ],
     "hint": "Nằm trên cực trên thận trái trong mạc thận",
     "region": "adrenal",
     "layer": "deep",
@@ -755,12 +1026,666 @@
   },
   "FMA9600": {
     "nameVi": "Tuyến tiền liệt",
-    "aliases": ["tuyen tien liet", "tien liet tuyen", "prostate"],
+    "aliases": [
+      "tuyen tien liet",
+      "tien liet tuyen",
+      "prostate"
+    ],
     "hint": "Nối tiếp cổ bàng quang ở nam",
     "region": "male",
     "layer": "middle",
     "isCore": true,
     "description": "Tiếp nối ngay dưới cổ bàng quang ở nam giới, gắn chặt vào hoành niệu dục và bao quanh đoạn niệu đạo tiền liệt.",
     "descriptionSource": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf"
+  },
+  "FMA14332": {
+    "nameVi": "Tĩnh mạch mạc treo tràng trên",
+    "aliases": [
+      "tinh mach mac treo trang tren",
+      "smv",
+      "superior mesenteric vein"
+    ],
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Nằm bên phải và hơi phía trước so với động mạch mạc treo tràng trên; nhận máu từ các tĩnh mạch hỗng–hồi tràng, hồi kết tràng, tá tụy, tụy, kết tràng phải, kết tràng giữa và vị mạc nối phải, rồi hợp với tĩnh mạch lách tạo thành tĩnh mạch cửa.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.1–2, 4)"
+  },
+  "FMA14329": {
+    "nameVi": "Thân tĩnh mạch cửa",
+    "aliases": [
+      "than tinh mach cua",
+      "tinh mach cua",
+      "portal vein trunk"
+    ],
+    "region": "liver_segments",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Được hợp bởi tĩnh mạch mạc treo tràng trên và tĩnh mạch lách; nhận thêm TM túi mật, TM vị trái, vị phải, trước môn vị và cạnh rốn. Ở cuống gan nằm phía sau (ĐM gan riêng bên trái, ống mật chủ bên phải) — tạo hình ảnh \"đầu chuột Mickey\" trên siêu âm cắt ngang.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.4); CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf (tr.3)"
+  },
+  "FMA14335": {
+    "nameVi": "Tĩnh mạch thận phải",
+    "aliases": [
+      "tinh mach than phai",
+      "right renal vein"
+    ],
+    "region": "upper_urinary",
+    "layer": "deep",
+    "isCore": false,
+    "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+    "descriptionSource": null
+  },
+  "FMA14336": {
+    "nameVi": "Tĩnh mạch thận trái",
+    "aliases": [
+      "tinh mach than trai",
+      "left renal vein"
+    ],
+    "region": "upper_urinary",
+    "layer": "deep",
+    "isCore": false,
+    "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+    "descriptionSource": null
+  },
+  "FMA14752": {
+    "nameVi": "Động mạch thận phải",
+    "aliases": [
+      "dong mach than phai",
+      "right renal artery"
+    ],
+    "region": "upper_urinary",
+    "layer": "deep",
+    "isCore": false,
+    "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+    "descriptionSource": null
+  },
+  "FMA14753": {
+    "nameVi": "Động mạch thận trái",
+    "aliases": [
+      "dong mach than trai",
+      "left renal artery"
+    ],
+    "region": "upper_urinary",
+    "layer": "deep",
+    "isCore": false,
+    "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+    "descriptionSource": null
+  },
+  "FMA13295": {
+    "nameVi": "Cơ hoành",
+    "aliases": [
+      "co hoanh",
+      "diaphragm"
+    ],
+    "region": "diaphragm_fascia",
+    "layer": "middle",
+    "isCore": true,
+    "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+    "descriptionSource": null
+  },
+  "FMA22342": {
+    "nameVi": "Cơ thắt lưng lớn phải",
+    "aliases": [
+      "co that lung lon phai",
+      "psoas major right"
+    ],
+    "region": "posterior_wall",
+    "layer": "deep",
+    "isCore": true,
+    "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+    "descriptionSource": null
+  },
+  "FMA22343": {
+    "nameVi": "Cơ thắt lưng lớn trái",
+    "aliases": [
+      "co that lung lon trai",
+      "psoas major left"
+    ],
+    "region": "posterior_wall",
+    "layer": "deep",
+    "isCore": true,
+    "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+    "descriptionSource": null
+  },
+  "FMA22322": {
+    "nameVi": "Cơ chậu phải",
+    "aliases": [
+      "co chau phai",
+      "iliacus right"
+    ],
+    "region": "posterior_wall",
+    "layer": "deep",
+    "isCore": true,
+    "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+    "descriptionSource": null
+  },
+  "FMA22323": {
+    "nameVi": "Cơ chậu trái",
+    "aliases": [
+      "co chau trai",
+      "iliacus left"
+    ],
+    "region": "posterior_wall",
+    "layer": "deep",
+    "isCore": true,
+    "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+    "descriptionSource": null
+  },
+  "FMA21930": {
+    "nameVi": "Cơ thắt ngoài hậu môn",
+    "aliases": [
+      "co that ngoai hau mon",
+      "external anal sphincter"
+    ],
+    "region": "pelvic_floor",
+    "layer": "superficial",
+    "isCore": true,
+    "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+    "descriptionSource": null
+  },
+  "FMA79063": {
+    "nameVi": "Hệ mạc sâu",
+    "aliases": [
+      "he mac sau",
+      "mac sau",
+      "deep fascia"
+    ],
+    "region": "diaphragm_fascia",
+    "layer": "superficial",
+    "isCore": true,
+    "description": "[Chưa có mô tả tiếng Việt — xem tên chuẩn EN/Latin]",
+    "descriptionSource": null
+  },
+  "FMA9584": {
+    "nameVi": "Phúc mạc",
+    "aliases": [
+      "phuc mac",
+      "peritoneum"
+    ],
+    "region": "peritoneum",
+    "layer": "superficial",
+    "isCore": false,
+    "description": "Màng thanh mạc lót mặt sâu thành bụng, mặt dưới cơ hoành (phúc mạc thành) và bao bọc các tạng trong ổ phúc mạc (phúc mạc tạng). Diện tích tương đương diện tích da nên hấp thu và trao đổi nhanh; giúp cố định tạng, trượt dễ dàng, khu trú nhiễm trùng và dự trữ mỡ.",
+    "descriptionSource": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf (tr.7–8)"
+  },
+  "FMA9908": {
+    "nameVi": "Túi phúc mạc (Ổ phúc mạc)",
+    "aliases": [
+      "tui phuc mac",
+      "o phuc mac",
+      "peritoneal sac"
+    ],
+    "region": "peritoneum",
+    "layer": "superficial",
+    "isCore": false,
+    "description": "Khoang ảo nằm giữa lá phúc mạc thành và lá phúc mạc tạng (tương tự khoang màng phổi); khi dịch tích tụ gọi là bụng báng. Ở nữ giới thông với bên ngoài qua lỗ bụng vòi tử cung. Các mạc nối chia thành túi mạc nối và ổ phúc mạc lớn.",
+    "descriptionSource": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf (tr.7–8)"
+  },
+  "FMA14703": {
+    "nameVi": "Phúc mạc tạng",
+    "aliases": [
+      "phuc mac tang",
+      "visceral peritoneum"
+    ],
+    "region": "peritoneum",
+    "layer": "middle",
+    "isCore": false,
+    "description": "Lá phúc mạc bao bọc mặt ngoài các tạng thuộc ống tiêu hóa trong ổ phúc mạc (tạo lớp thanh mạc); tiếp nối với mạc treo, mạc dính, mạc nối mang mạch máu và thần kinh vào tạng.",
+    "descriptionSource": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf (tr.7, 10)"
+  },
+  "FMA14812": {
+    "nameVi": "Động mạch thân tạng",
+    "aliases": [
+      "dong mach than tang",
+      "dm than tang",
+      "celiac trunk",
+      "truncus coeliacus"
+    ],
+    "hint": "Tách từ ĐM chủ bụng ngang T12–L1, chia 3 nhánh",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Nhánh của động mạch chủ bụng tách ra ngay dưới cơ hoành, ngang mức giữa đốt sống ngực 12 và đốt sống thắt lưng 1. Ngay sau khi xuất phát chia thành 3 ngành: động mạch vị trái, động mạch lách và động mạch gan chung.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.1)"
+  },
+  "FMA14768": {
+    "nameVi": "Động mạch vị trái",
+    "aliases": [
+      "dong mach vi trai",
+      "dm vi trai",
+      "left gastric artery"
+    ],
+    "hint": "Nhánh ĐM thân tạng cấp máu bờ cong vị nhỏ",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Xuất phát từ động mạch thân tạng, đội lên nếp vị tụy trái đến bờ cong nhỏ dạ dày; ở 1/3 trên chia 2 nhánh trước và sau nối với 2 nhánh động mạch vị phải (đường kính trung bình 2,5 mm), đồng thời cho các nhánh thực quản lên tâm vị và đáy vị.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.1–2)"
+  },
+  "FMA14776": {
+    "nameVi": "Động mạch vị phải",
+    "aliases": [
+      "dong mach vi phai",
+      "dm vi phai",
+      "right gastric artery"
+    ],
+    "hint": "Nhánh ĐM gan riêng tạo vòng mạch bờ cong nhỏ",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Thường xuất phát từ động mạch gan riêng; trong cuống gan nằm ở trước và bên trái, đến bờ cong nhỏ chia làm 2 nhánh đi lên nối với 2 nhánh của động mạch vị trái tạo vòng mạch bờ cong vị bé.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.1)"
+  },
+  "FMA14773": {
+    "nameVi": "Động mạch lách",
+    "aliases": [
+      "dong mach lach",
+      "dm lach",
+      "splenic artery"
+    ],
+    "hint": "Chạy dọc bờ trên thân tụy về rốn lách",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Một trong 3 ngành của động mạch thân tạng, đi ở bờ trên thân tụy hướng về rốn lách. Cho 4 nhánh đến tụy (ĐM lưng tụy, ĐM tụy dưới, ĐM đuôi tụy, ĐM tụy lớn), 5–6 động mạch vị ngắn và động mạch vị mạc nối trái. Lưu ý: BodyParts3D không có mesh riêng cho ĐM vị mạc nối P/T.",
+    "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf (tr.4); MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.1–2, 5)"
+  },
+  "FMA14771": {
+    "nameVi": "Động mạch gan chung",
+    "aliases": [
+      "dong mach gan chung",
+      "dm gan chung",
+      "common hepatic artery"
+    ],
+    "hint": "Chia ĐM vị tá tràng và ĐM gan riêng",
+    "region": "liver_segments",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Một trong 3 ngành của động mạch thân tạng. Khi tới bờ trái của tĩnh mạch cửa gan chia làm 2 nhánh: động mạch vị tá tràng và động mạch gan riêng.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.1, 4)"
+  },
+  "FMA14775": {
+    "nameVi": "Động mạch vị tá tràng",
+    "aliases": [
+      "dong mach vi ta trang",
+      "dm vi ta trang",
+      "gastroduodenal artery"
+    ],
+    "hint": "Nhánh ĐM gan chung cấp máu tá tụy và bờ cong lớn",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Nhánh của động mạch gan chung tại bờ trái tĩnh mạch cửa gan; cho động mạch vị mạc nối phải đi dọc bờ cong lớn và các nhánh tá tụy trên nối với nhánh tá tụy dưới của động mạch mạc treo tràng trên.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.1, 3–4)"
+  },
+  "FMA14749": {
+    "nameVi": "Động mạch mạc treo tràng trên",
+    "aliases": [
+      "dong mach mac treo trang tren",
+      "dm mac treo trang tren",
+      "sma",
+      "superior mesenteric artery"
+    ],
+    "hint": "Tách dưới ĐM thân tạng 1 cm, ngang L1",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Phát sinh từ động mạch chủ bụng phía dưới động mạch thân tạng khoảng 1 cm, ngang mức cột sống TL1; dài khoảng 25 cm, cấp máu cho ruột non, 1 phần tụy và ruột già phải (gồm ĐM tá tụy dưới, 12–20 nhánh hỗng–hồi tràng, ĐM hồi kết tràng, kết tràng phải và kết tràng giữa). Chia 4 đoạn: sau tụy, trên–trước tá tràng, trong rễ mạc treo và trong mạc treo.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.2–3)"
+  },
+  "FMA14815": {
+    "nameVi": "Động mạch hồi kết tràng",
+    "aliases": [
+      "dong mach hoi ket trang",
+      "dm hoi ket trang",
+      "ileocolic artery"
+    ],
+    "hint": "Nhánh bờ phải ĐM mạc treo tràng trên đến manh tràng",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Sinh ra từ bờ phải động mạch mạc treo tràng trên đến vùng manh tràng chia làm 5 nhánh: nhánh lên nối ĐM kết tràng phải, ĐM manh tràng trước, ĐM manh tràng sau, ĐM ruột thừa (đi trong bờ tự do mạc treo ruột thừa) và nhánh nối dọc hồi tràng tạo cung vô mạch.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.3)"
+  },
+  "FMA14811": {
+    "nameVi": "Động mạch kết tràng phải",
+    "aliases": [
+      "dong mach ket trang phai",
+      "dm ket trang phai",
+      "right colic artery"
+    ],
+    "hint": "Đi đến góc phải kết tràng",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Nhánh của động mạch mạc treo tràng trên đi đến góc phải của kết tràng, chia 2 nhánh: nhánh xuống nối nhánh lên của ĐM hồi kết tràng, nhánh lên nối nhánh phải của ĐM kết tràng giữa.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.3)"
+  },
+  "FMA14810": {
+    "nameVi": "Động mạch kết tràng giữa",
+    "aliases": [
+      "dong mach ket trang giua",
+      "dm ket trang giua",
+      "middle colic artery"
+    ],
+    "hint": "Tạo cung mạch song song kết tràng ngang",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Nhánh của động mạch mạc treo tràng trên chia 2 nhánh phải và trái nối với ĐM kết tràng phải và ĐM kết tràng trái (cầu nối SMA–IMA), tạo cung mạch đi song song với kết tràng ngang.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.3)"
+  },
+  "FMA14750": {
+    "nameVi": "Động mạch mạc treo tràng dưới",
+    "aliases": [
+      "dong mach mac treo trang duoi",
+      "dm mac treo trang duoi",
+      "ima",
+      "inferior mesenteric artery"
+    ],
+    "hint": "Tách từ ĐM chủ bụng ngang TL3",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Tách ra từ động mạch chủ bụng ngang mức đốt sống thắt lưng 3, phía trên chỗ phân đôi 5 cm; dài khoảng 4,2 cm, đường kính ~3,3 mm, tận cùng ngang S3. Cho các nhánh: ĐM kết tràng trái, 2–4 ĐM kết tràng xích ma và ĐM trực tràng trên.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.4)"
+  },
+  "FMA14826": {
+    "nameVi": "Động mạch kết tràng trái",
+    "aliases": [
+      "dong mach ket trang trai",
+      "dm ket trang trai",
+      "left colic artery"
+    ],
+    "hint": "Nhánh ĐM mạc treo tràng dưới nối ĐM kết tràng giữa",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Nhánh bên của động mạch mạc treo tràng dưới đi lên trên và sang trái chia 2 nhánh: nhánh lên nối với động mạch kết tràng giữa, nhánh xuống nối với động mạch kết tràng xích ma.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.4)"
+  },
+  "FMA14830": {
+    "nameVi": "Động mạch kết tràng xích ma",
+    "aliases": [
+      "dong mach ket trang xich ma",
+      "dm sigma",
+      "sigmoid artery"
+    ],
+    "hint": "Nhánh ĐM mạc treo tràng dưới (2–4 nhánh)",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Nhánh của động mạch mạc treo tràng dưới, gồm từ 2 đến 4 nhánh nối với nhau cấp máu cho kết tràng xích ma (lưu ý: BodyParts3D không có mesh riêng cho đoạn kết tràng xích ma và mạc treo đại tràng sigma).",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.4)"
+  },
+  "FMA14832": {
+    "nameVi": "Động mạch trực tràng trên",
+    "aliases": [
+      "dong mach truc trang tren",
+      "dm truc trang tren",
+      "superior rectal artery"
+    ],
+    "hint": "Nhánh tận nối với ĐM xích ma và ĐM trực tràng giữa",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Nhánh của động mạch mạc treo tràng dưới, nối với động mạch xích ma và động mạch trực tràng giữa để cấp máu cho trực tràng.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.4)"
+  },
+  "FMA3789": {
+    "nameVi": "Động mạch chủ bụng",
+    "aliases": [
+      "dong mach chu bung",
+      "dm chu bung",
+      "abdominal aorta"
+    ],
+    "hint": "Nguồn tách ĐM thân tạng, ĐM mạc treo tràng trên và dưới",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Đoạn động mạch chủ đi qua khoang bụng phía sau khối tá tụy và phần ngang tá tràng (D3), cho các nhánh chính cấp máu ống tiêu hóa: ĐM thân tạng (T12–L1), ĐM mạc treo tràng trên (L1) và ĐM mạc treo tràng dưới (L3).",
+    "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf (tr.3–4); MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.1–2, 4)"
+  },
+  "FMA10951": {
+    "nameVi": "Tĩnh mạch chủ dưới",
+    "aliases": [
+      "tinh mach chu duoi",
+      "tm chu duoi",
+      "ivc",
+      "inferior vena cava"
+    ],
+    "hint": "Nhận máu từ 3 tĩnh mạch gan, góp phần cố định gan",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Nằm phía sau mặt sau khối tá tụy và phần ngang tá tràng (D3), là một phương tiện cố định gan và nhận máu từ 3 tĩnh mạch gan lớn (phải, giữa, trái). Trên siêu âm trong gan–tim xung huyết, TM chủ dưới không thay đổi theo chu kỳ hô hấp.",
+    "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf (tr.1, 3–4); MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.5); CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf (tr.4)"
+  },
+  "FMA14340": {
+    "nameVi": "Tĩnh mạch gan giữa",
+    "aliases": [
+      "tinh mach gan giua",
+      "tm gan giua",
+      "middle hepatic vein"
+    ],
+    "hint": "Một trong 3 tĩnh mạch gan lớn đổ về TM chủ dưới",
+    "region": "liver_segments",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Một trong 3 tĩnh mạch gan lớn (phải, giữa, trái) chạy ở ranh giới giữa các phân thùy gan, dẫn máu từ các thùy gan đổ về tĩnh mạch chủ dưới.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.5); CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf (tr.2)"
+  },
+  "FMA15399": {
+    "nameVi": "Tĩnh mạch vị trái",
+    "aliases": [
+      "tinh mach vi trai",
+      "tm vi trai",
+      "tm vanh vi",
+      "left gastric vein"
+    ],
+    "hint": "Tạo vòng nối cửa–chủ tại thực quản",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Phát sinh ở vùng tâm vị đi kèm động mạch vị trái và đổ vào các nhánh tĩnh mạch cửa. Nối với tĩnh mạch thực quản tạo vòng nối cửa–chủ thực quản quan trọng.",
+    "descriptionSource": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf (tr.6); MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.1, 4–5)"
+  },
+  "FMA15400": {
+    "nameVi": "Tĩnh mạch vị phải",
+    "aliases": [
+      "tinh mach vi phai",
+      "tm vi phai",
+      "right gastric vein"
+    ],
+    "hint": "Đi kèm ĐM vị phải đổ vào tĩnh mạch cửa",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Đi kèm động mạch vị phải dọc bờ cong nhỏ và đổ trực tiếp vào tĩnh mạch cửa.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.1, 4)"
+  },
+  "FMA15397": {
+    "nameVi": "Tĩnh mạch vị mạc nối phải",
+    "aliases": [
+      "tinh mach vi mac noi phai",
+      "tm vi mac noi phai",
+      "right gastroepiploic vein"
+    ],
+    "hint": "Đổ vào tĩnh mạch mạc treo tràng trên",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Đi kèm động mạch vị mạc nối phải dọc bờ cong lớn; khi đến môn vị uốn lên trước đầu tụy để đổ vào tĩnh mạch mạc treo tràng trên. (Lưu ý: BodyParts3D chỉ có mesh TM vị mạc nối, không có mesh riêng ĐM vị mạc nối.)",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.1)"
+  },
+  "FMA15390": {
+    "nameVi": "Tĩnh mạch vị mạc nối trái",
+    "aliases": [
+      "tinh mach vi mac noi trai",
+      "tm vi mac noi trai",
+      "left gastroepiploic vein"
+    ],
+    "hint": "Đổ vào tĩnh mạch lách",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Đi theo dọc phần trên bờ cong vị lớn và đổ vào tĩnh mạch lách. (Lưu ý: BodyParts3D chỉ có mesh TM vị mạc nối, không có mesh riêng ĐM vị mạc nối.)",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.2)"
+  },
+  "FMA15391": {
+    "nameVi": "Tĩnh mạch mạc treo tràng dưới",
+    "aliases": [
+      "tinh mach mac treo trang duoi",
+      "tm mac treo trang duoi",
+      "imv",
+      "inferior mesenteric vein"
+    ],
+    "hint": "Dẫn máu từ kết tràng xuống và sigma",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Nhận máu từ các đám rối tĩnh mạch của kết tràng xuống và kết tràng xích ma; đoạn sau tụy nằm ở phía bên trái động mạch mạc treo tràng trên trước phúc mạc.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.2, 4)"
+  },
+  "FMA14331": {
+    "nameVi": "Tĩnh mạch lách",
+    "aliases": [
+      "tinh mach lach",
+      "tm lach",
+      "splenic vein"
+    ],
+    "hint": "Hợp với TM mạc treo tràng trên tạo TM cửa",
+    "region": "gi_vessels_walls",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Nhận máu từ tĩnh mạch vị mạc nối trái, tĩnh mạch thân tụy và đuôi tụy; hợp với tĩnh mạch mạc treo tràng trên tạo thành tĩnh mạch cửa.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.2, 4–5)"
+  },
+  "FMA14772": {
+    "nameVi": "Động mạch gan riêng",
+    "aliases": [
+      "dong mach gan rieng",
+      "dm gan rieng",
+      "hepatic artery proper"
+    ],
+    "hint": "Đi trước TM cửa giữa 2 lá mạc nối nhỏ",
+    "region": "liver_segments",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Nhánh của động mạch gan chung chạy ngược lên trước tĩnh mạch cửa giữa 2 lá mạc nối nhỏ; trong cuống gan nằm ở bên trái (trên siêu âm ở trước–trái thân cửa). Đến cửa gan chia ngành phải và ngành trái.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.4); CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf (tr.3)"
+  },
+  "FMA14778": {
+    "nameVi": "Động mạch gan phải",
+    "aliases": [
+      "dong mach gan phai",
+      "dm gan phai",
+      "right hepatic artery"
+    ],
+    "region": "liver_segments",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Ngành cùng phải của động mạch gan riêng (lớn hơn ngành trái), chạy vào gan phải chia các nhánh: ĐM túi mật (không có mesh riêng trong BP3D), ĐM thùy đuôi, ĐM phân thùy trước và ĐM phân thùy sau.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.4)"
+  },
+  "FMA14779": {
+    "nameVi": "Động mạch gan trái",
+    "aliases": [
+      "dong mach gan trai",
+      "dm gan trai",
+      "left hepatic artery"
+    ],
+    "region": "liver_segments",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Ngành cùng trái của động mạch gan riêng chạy vào gan trái, phân nhánh cho phân thùy bên, phân thùy giữa và thùy đuôi.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.4)"
+  },
+  "FMA15414": {
+    "nameVi": "Tĩnh mạch cửa phải",
+    "aliases": [
+      "tinh mach cua phai",
+      "right portal vein"
+    ],
+    "region": "liver_segments",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Một trong 2 ngành cùng của tĩnh mạch cửa tại cửa gan chạy vào nửa gan phải; các nhánh đi vào giữa các hạ phân thùy.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.5); CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf (tr.2)"
+  },
+  "FMA15415": {
+    "nameVi": "Tĩnh mạch cửa trái",
+    "aliases": [
+      "tinh mach cua trai",
+      "left portal vein"
+    ],
+    "region": "liver_segments",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Ngành cùng trái của tĩnh mạch cửa chạy vào gan trái; còn nhận thêm di tích tĩnh mạch rốn (dây chằng tròn) và ống tĩnh mạch (dây chằng tĩnh mạch).",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.5)"
+  },
+  "FMA14338": {
+    "nameVi": "Tĩnh mạch gan phải",
+    "aliases": [
+      "tinh mach gan phai",
+      "tm gan phai",
+      "right hepatic vein"
+    ],
+    "region": "liver_segments",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Một trong 3 tĩnh mạch gan lớn (phải, giữa, trái) chạy ở ranh giới giữa các phân thùy gan, dẫn máu về tĩnh mạch chủ dưới.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.5); CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf (tr.2)"
+  },
+  "FMA14339": {
+    "nameVi": "Tĩnh mạch gan trái",
+    "aliases": [
+      "tinh mach gan trai",
+      "tm gan trai",
+      "left hepatic vein"
+    ],
+    "region": "liver_segments",
+    "layer": "deep",
+    "isCore": false,
+    "description": "Một trong 3 tĩnh mạch gan lớn (phải, giữa, trái) chạy ở ranh giới giữa các phân thùy gan, dẫn máu về tĩnh mạch chủ dưới.",
+    "descriptionSource": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf (tr.5); CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf (tr.2)"
+  },
+  "FMA14615": {
+    "nameVi": "Thành ruột non",
+    "aliases": [
+      "thanh ruot non",
+      "wall of small intestine"
+    ],
+    "region": "gi_vessels_walls",
+    "layer": "middle",
+    "isCore": false,
+    "description": "Theo giải phẫu (tr.10) gồm 5 lớp (thanh mạc, dưới thanh mạc, cơ, dưới niêm mạc, niêm mạc); theo mô học (tr.1, 5–8) gồm 4 tầng đồng tâm (niêm mạc có van ngang Kerckring/nhung mao/vi nhung mao/tuyến Lieberkuhn, dưới niêm mạc có đám rối Meissner, tầng cơ có Auerbach, tầng vỏ ngoài).",
+    "descriptionSource": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf (tr.10); CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf (tr.1, 5–8)"
+  },
+  "FMA14618": {
+    "nameVi": "Thành hồi tràng",
+    "aliases": [
+      "thanh hoi trang",
+      "wall of ileum"
+    ],
+    "region": "gi_vessels_walls",
+    "layer": "middle",
+    "isCore": false,
+    "description": "Đặc trưng mô học là số lượng và chiều cao van ngang giảm dần ở nửa dưới, đồng thời mô bạch huyết tập trung thành các mảng Peyer (dài 8–20 mm, gồm 30–40 nang bạch huyết) ở lớp đệm có thể lan xuống tầng dưới niêm mạc.",
+    "descriptionSource": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf (tr.10); CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf (tr.5, 7)"
+  },
+  "FMA14619": {
+    "nameVi": "Thành ruột già",
+    "aliases": [
+      "thanh ruot gia",
+      "wall of large intestine"
+    ],
+    "region": "gi_vessels_walls",
+    "layer": "middle",
+    "isCore": false,
+    "description": "Niêm mạc nhẵn không có nhung mao và van ngang, chỉ có nếp bán nguyệt; nhiều tế bào hình đài và tuyến Lieberkuhn dài thẳng; lớp cơ dọc tập trung thành 3 dải cơ dọc lồi ra ngoài.",
+    "descriptionSource": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf (tr.10–11); CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf (tr.8–9)"
   }
 }

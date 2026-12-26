@@ -1,0 +1,291 @@
+{
+  "lessonId": "tn_gp_than_nieu_quan",
+  "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+  "questions": [
+    {
+      "id": "tn_gp_than_nieu_quan_q01",
+      "lessonId": "tn_gp_than_nieu_quan",
+      "difficulty": "easy",
+      "question": "Dung tích nước tiểu dự trữ ở bàng quang khi bắt đầu được tống xuất ra ngoài qua niệu đạo là khoảng bao nhiêu?",
+      "options": {
+        "A": "Khoảng 300 đến 500 ml",
+        "B": "Khoảng 100 đến 200 ml",
+        "C": "Khoảng 600 đến 800 ml",
+        "D": "Khoảng 900 đến 1200 ml"
+      },
+      "correctKey": "A",
+      "tags": ["đại cương", "bàng quang", "nước tiểu"],
+      "explanation": "Nước tiểu theo niệu quản xuống bàng quang và khi dự trữ được khoảng 300-500 ml sẽ bị tống xuất ra ngoài qua niệu đạo.",
+      "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "Nước tiểu khi dự trữ được khoảng 300- 500 ml sẽ bị tống xuất ra ngoài qua niệu đạo.",
+      "targetSectionId": "tong-quan-tiet-nieu"
+    },
+    {
+      "id": "tn_gp_than_nieu_quan_q02",
+      "lessonId": "tn_gp_than_nieu_quan",
+      "difficulty": "easy",
+      "question": "Chiều cao, chiều rộng và chiều dày của thận theo bài giảng lần lượt khoảng bao nhiêu?",
+      "options": {
+        "A": "10 cm, 5 cm và 2 cm",
+        "B": "12 cm, 6 cm và 3 cm",
+        "C": "15 cm, 7 cm và 4 cm",
+        "D": "14 cm, 8 cm và 5 cm"
+      },
+      "correctKey": "B",
+      "tags": ["thận", "hình thể ngoài"],
+      "explanation": "Thận hình hạt đậu, màu nâu đỏ, cao khoảng 12 cm, rộng 6 cm, dày 3 cm và mỗi thận nặng khoảng 150 g.",
+      "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "Thận cao khoảng 12cm, rộng 6cm, dày 3cm. Mỗi thận nặng khoảng 150 g",
+      "targetSectionId": "tong-quan-tiet-nieu"
+    },
+    {
+      "id": "tn_gp_than_nieu_quan_q03",
+      "lessonId": "tn_gp_than_nieu_quan",
+      "difficulty": "easy",
+      "question": "Khi đối chiếu lên thành sau cơ thể, rốn thận nằm ngang mức mốc giải phẫu nào?",
+      "options": {
+        "A": "Bờ trên mỏm gai đốt sống ngực XII",
+        "B": "Bờ dưới mỏm gai đốt sống ngực X",
+        "C": "Bờ dưới mỏm gai đốt sống thắt lưng I",
+        "D": "Bờ trên mỏm gai đốt sống thắt lưng III"
+      },
+      "correctKey": "C",
+      "tags": ["thận", "vị trí", "đối chiếu"],
+      "explanation": "Khi đối chiếu lên thành sau, rốn thận ngang mức bờ dưới mỏm gai đốt sống thắt lưng I.",
+      "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "Đối chiếu lên thành sau: Rốn thận ngang mức bờ dưới mỏm gai đốt sống thắt lưng I.",
+      "targetSectionId": "vi-tri-than"
+    },
+    {
+      "id": "tn_gp_than_nieu_quan_q04",
+      "lessonId": "tn_gp_than_nieu_quan",
+      "difficulty": "easy",
+      "question": "Lớp mỡ nằm bên ngoài mạc thận được bài giảng gọi là gì?",
+      "options": {
+        "A": "Lớp mỡ dưới da",
+        "B": "Lớp mỡ quanh thận",
+        "C": "Lớp mỡ dưới thanh mạc",
+        "D": "Lớp mỡ cạnh thận"
+      },
+      "correctKey": "D",
+      "tags": ["mạc thận", "lớp mỡ"],
+      "explanation": "Bao mỡ hay lớp mỡ quanh thận nằm giữa mạc thận và bao xơ của thận, còn lớp mỡ nằm ngoài mạc thận là lớp mỡ cạnh thận.",
+      "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Còn lớp mỡ ngoài mạc thận gọi là lớp mỡ cạnh thận.",
+      "targetSectionId": "mac-than"
+    },
+    {
+      "id": "tn_gp_than_nieu_quan_q05",
+      "lessonId": "tn_gp_than_nieu_quan",
+      "difficulty": "easy",
+      "question": "Chiều dài và đường kính trung bình của niệu quản lần lượt là bao nhiêu?",
+      "options": {
+        "A": "Dài 25 đến 28 cm, đường kính 5 mm",
+        "B": "Dài 14 đến 16 cm, đường kính 3 mm",
+        "C": "Dài 18 đến 22 cm, đường kính 8 mm",
+        "D": "Dài 30 đến 35 cm, đường kính 9 mm"
+      },
+      "correctKey": "A",
+      "tags": ["niệu quản", "kích thước"],
+      "explanation": "Niệu quản đi từ bể thận xuống đổ vào mặt sau dưới bàng quang, dài 25 - 28 cm với đường kính trung bình 5 mm.",
+      "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Niệu quản dài 25 - 28 cm, đường kính trung bình 5 mm.",
+      "targetSectionId": "nieu-quan"
+    },
+    {
+      "id": "tn_gp_than_nieu_quan_q06",
+      "lessonId": "tn_gp_than_nieu_quan",
+      "difficulty": "easy",
+      "question": "Dây chằng rốn giữa treo đỉnh bàng quang vào mặt sau rốn hình thành do cấu trúc nào hóa xơ?",
+      "options": {
+        "A": "Động mạch rốn",
+        "B": "Ống niệu rốn",
+        "C": "Tĩnh mạch rốn",
+        "D": "Ống dẫn tinh"
+      },
+      "correctKey": "B",
+      "tags": ["bàng quang", "dây chằng rốn giữa"],
+      "explanation": "Đỉnh bàng quang có dây chằng rốn giữa do ống niệu rốn hóa xơ và bít tắc tạo thành; còn động mạch rốn hóa xơ tạo dây chằng rốn trong.",
+      "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Ðỉnh bàng quang có dây chằng rốn giữa do ống niệu rốn hóa xơ và bít tắc lại treo đỉnh bàng quang vào mặt sau rốn.",
+      "targetSectionId": "bang-quang-nieu-dao"
+    },
+    {
+      "id": "tn_gp_than_nieu_quan_q07",
+      "lessonId": "tn_gp_than_nieu_quan",
+      "difficulty": "easy",
+      "question": "Theo bài giảng, niệu đạo nữ có chiều dài bao nhiêu và tương ứng với đoạn nào ở nam?",
+      "options": {
+        "A": "Dài 5 cm, tương ứng niệu đạo màng",
+        "B": "Dài 6 cm, tương ứng niệu đạo trước",
+        "C": "Dài 3 cm, tương ứng niệu đạo sau",
+        "D": "Dài 4 cm, tương ứng niệu đạo bìu"
+      },
+      "correctKey": "C",
+      "tags": ["niệu đạo", "nữ"],
+      "explanation": "Niệu đạo nữ cố định, dài 3 cm, tương ứng với niệu đạo sau ở nam và liên quan chặt chẽ với thành trước âm đạo.",
+      "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "4.2. Niệu đạo nữ: cố định, dài 3cm, tương ứng với niệu đạo sau ở nam, liên quan chặt chẽ với thành trước âm đạo.",
+      "targetSectionId": "bang-quang-nieu-dao"
+    },
+    {
+      "id": "tn_gp_than_nieu_quan_q08",
+      "lessonId": "tn_gp_than_nieu_quan",
+      "difficulty": "medium",
+      "question": "Khi đối chiếu lên thành sau, khoảng cách từ cực dưới thận trái và thận phải tới điểm cao nhất mào chậu lần lượt là bao nhiêu?",
+      "options": {
+        "A": "Thận trái cách 3 cm, thận phải cách 5 cm",
+        "B": "Thận trái cách 2,5 cm, thận phải cách 7,5 cm",
+        "C": "Thận trái cách 7,5 cm, thận phải cách 2,5 cm",
+        "D": "Thận trái cách 5 cm, thận phải cách 3 cm"
+      },
+      "correctKey": "D",
+      "tags": ["thận", "đối chiếu", "mào chậu"],
+      "explanation": "Cực trên thận trái cao hơn thận phải nên cực dưới thận trái cách điểm cao nhất mào chậu khoảng 5 cm, còn cực dưới thận phải cách khoảng 3 cm.",
+      "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "Cực dưới thận trái cách điểm cao nhất mào chậu khoảng 5 cm, trong khi cực dưới của thận phải cách mào chậu khoảng 3 cm.",
+      "targetSectionId": "vi-tri-than"
+    },
+    {
+      "id": "tn_gp_than_nieu_quan_q09",
+      "lessonId": "tn_gp_than_nieu_quan",
+      "difficulty": "medium",
+      "question": "Ở phía dưới thận, hai lá trước và sau của mạc thận được sắp xếp như thế nào?",
+      "options": {
+        "A": "Sát nhau nhưng vẫn riêng rồi hòa vào mô ngoài phúc mạc",
+        "B": "Chập vào nhau rồi dính vào lá mạc dưới cơ hoành",
+        "C": "Tách rộng ra rồi bám vào thân các đốt sống thắt lưng",
+        "D": "Bọc kín xuống đáy chậu rồi dính vào màng xương mu"
+      },
+      "correctKey": "A",
+      "tags": ["mạc thận", "liên quan"],
+      "explanation": "Ở phía trên và phía ngoài hai lá mạc thận chập vào nhau, còn ở phía dưới hai lá mạc sát nhau nhưng vẫn riêng rồi hòa lẫn vào lớp mô ngoài phúc mạc.",
+      "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Ở dưới: hai lá mạc sát nhau nhưng vẫn riêng, rồi hòa lẫn vào lớp mô ngoài phúc mạc.",
+      "targetSectionId": "mac-than"
+    },
+    {
+      "id": "tn_gp_than_nieu_quan_q10",
+      "lessonId": "tn_gp_than_nieu_quan",
+      "difficulty": "medium",
+      "question": "Vị trí của thận phải và thận trái so với mạc treo kết tràng ngang khác nhau như thế nào?",
+      "options": {
+        "A": "Thận phải nằm ở tầng dưới, thận trái gần hết tầng trên",
+        "B": "Thận phải gần hết tầng trên, thận trái nửa trên nửa dưới",
+        "C": "Thận phải nửa trên nửa dưới, thận trái gần hết tầng trên",
+        "D": "Thận phải nằm trong phúc mạc, thận trái ngoài phúc mạc"
+      },
+      "correctKey": "B",
+      "tags": ["thận", "liên quan trước", "phúc mạc"],
+      "explanation": "Thận phải nằm gần hết ở tầng trên mạc treo kết tràng ngang (ngoài phúc mạc); thận trái nằm một nửa tầng trên và một nửa tầng dưới, có rễ mạc treo kết tràng ngang bắt chéo phía trước.",
+      "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Thận trái: nằm một nửa ở tầng trên, một nửa ở tầng dưới mạc treo kết tràng ngang, có rễ mạc treo kết tràng ngang nằm bắt chéo phía trước",
+      "targetSectionId": "lien-quan-than"
+    },
+    {
+      "id": "tn_gp_than_nieu_quan_q11",
+      "lessonId": "tn_gp_than_nieu_quan",
+      "difficulty": "medium",
+      "question": "Tại tầng thắt lưng ở mặt sau thận, các cơ liên quan xếp theo thứ tự từ trong ra ngoài là gì?",
+      "options": {
+        "A": "Cơ ngang bụng, cơ vuông thắt lưng và cơ thắt lưng",
+        "B": "Cơ vuông thắt lưng, cơ thắt lưng và cơ ngang bụng",
+        "C": "Cơ thắt lưng, cơ vuông thắt lưng và cơ ngang bụng",
+        "D": "Cơ thắt lưng, cơ ngang bụng và cơ vuông thắt lưng"
+      },
+      "correctKey": "C",
+      "tags": ["thận", "liên quan sau", "tầng thắt lưng"],
+      "explanation": "Ở tầng thắt lưng phía sau thận, từ trong ra ngoài lần lượt có cơ thắt lưng, cơ vuông thắt lưng và cơ ngang bụng.",
+      "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Tầng thắt lưng: từ trong ra ngoài, mặt sau thận ở tầng thắt lưng liên quan đến cơ thắt lưng, cơ vuông thắt lưng và cơ ngang bụng.",
+      "targetSectionId": "lien-quan-than"
+    },
+    {
+      "id": "tn_gp_than_nieu_quan_q12",
+      "lessonId": "tn_gp_than_nieu_quan",
+      "difficulty": "medium",
+      "question": "Ở đoạn bụng, niệu quản trái và niệu quản phải lần lượt bắt chéo với động mạch chậu nào?",
+      "options": {
+        "A": "Niệu quản trái chéo động mạch chậu ngoài, phải chéo chậu chung",
+        "B": "Niệu quản trái chéo động mạch chậu trong, phải chéo chậu ngoài",
+        "C": "Niệu quản trái chéo động mạch chậu chung, phải chéo chậu trong",
+        "D": "Niệu quản trái chéo động mạch chậu chung, phải chéo chậu ngoài"
+      },
+      "correctKey": "D",
+      "tags": ["niệu quản", "đoạn bụng", "động mạch chậu"],
+      "explanation": "Theo bài giảng, ở đoạn bụng niệu quản trái bắt chéo với động mạch chậu chung, còn niệu quản phải bắt chéo với động mạch chậu ngoài.",
+      "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Ngoài ra niệu quản trái còn bắt chéo với động mạch chậu chung và niệu quản phải với động mạch chậu ngoài.",
+      "targetSectionId": "nieu-quan"
+    },
+    {
+      "id": "tn_gp_than_nieu_quan_q13",
+      "lessonId": "tn_gp_than_nieu_quan",
+      "difficulty": "medium",
+      "question": "Trong đoạn chậu trước khi cắm vào bàng quang, niệu quản ở nam và nữ lần lượt bắt chéo phía sau cấu trúc nào?",
+      "options": {
+        "A": "Nam sau ống dẫn tinh, nữ sau động mạch tử cung",
+        "B": "Nam sau túi tinh, nữ sau tĩnh mạch buồng trứng",
+        "C": "Nam sau trực tràng, nữ sau dây chằng rộng tử cung",
+        "D": "Nam sau động mạch chậu trong, nữ sau ống dẫn trứng"
+      },
+      "correctKey": "A",
+      "tags": ["niệu quản", "đoạn chậu", "liên quan"],
+      "explanation": "Ở nam niệu quản bắt chéo sau ống dẫn tinh rồi chạy giữa bàng quang và túi tinh; ở nữ niệu quản chui vào đáy dây chằng rộng và bắt chéo sau động mạch tử cung.",
+      "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Ở nam: trước khi tới bàng quang, niệu quản bắt chéo ở sau ống dẫn tinh, rồi chạy giữa bàng quang và túi tinh để cắm vào bàng quang.",
+      "targetSectionId": "nieu-quan"
+    },
+    {
+      "id": "tn_gp_than_nieu_quan_q14",
+      "lessonId": "tn_gp_than_nieu_quan",
+      "difficulty": "medium",
+      "question": "Phúc mạc phủ phía sau bàng quang tạo nên túi cùng nào ở nữ và ở nam?",
+      "options": {
+        "A": "Nữ là bàng quang trực tràng, nam là bàng quang túi tinh",
+        "B": "Nữ là bàng quang tử cung, nam là bàng quang trực tràng",
+        "C": "Nữ là bàng quang âm đạo, nam là bàng quang tuyến tiền liệt",
+        "D": "Nữ là tử cung trực tràng, nam là bàng quang ống dẫn tinh"
+      },
+      "correctKey": "B",
+      "tags": ["bàng quang", "phúc mạc", "túi cùng"],
+      "explanation": "Phía sau bàng quang, phúc mạc phủ lên tử cung ở nữ tạo túi cùng bàng quang - tử cung và phủ lên túi tinh ở nam tạo túi cùng bàng quang - trực tràng.",
+      "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "phía sau phủ lên tử cung ở nữ hoặc túi tinh ở nam tạo nên túi cùng bàng quang- tử cung ở nữ hoặc túi cùng bàng quang- trực tràng ở nam .",
+      "targetSectionId": "bang-quang-nieu-dao"
+    },
+    {
+      "id": "tn_gp_than_nieu_quan_q15",
+      "lessonId": "tn_gp_than_nieu_quan",
+      "difficulty": "medium",
+      "question": "Khoang sau xương mu nằm trước hai mặt dưới bên của bàng quang có đặc điểm nào sau đây?",
+      "options": {
+        "A": "Trong phúc mạc, hình chữ V mở ra trước, từ đáy chậu đến rốn",
+        "B": "Trong phúc mạc, hình chữ U mở ra sau, từ khớp mu đến rốn",
+        "C": "Ngoài phúc mạc, hình chữ U mở ra sau, từ nền chậu tới rốn",
+        "D": "Ngoài phúc mạc, hình chữ V mở ra trước, từ nền chậu tới rốn"
+      },
+      "correctKey": "C",
+      "tags": ["bàng quang", "khoang sau xương mu"],
+      "explanation": "Khoang sau xương mu là khoang ngoài phúc mạc hình chữ U mở ra sau, trải từ nền chậu tới rốn, chứa mô liên kết thưa, mỡ và mạch thần kinh đến bàng quang.",
+      "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Hai mặt dưới bên: liên quan với khoang sau xương mu là một khoang ngoài phúc mạc có hình chữ U mở ra sau, trải từ nền chậu tới rốn",
+      "targetSectionId": "bang-quang-nieu-dao"
+    }
+  ]
+}

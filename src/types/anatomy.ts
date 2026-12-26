@@ -1,3 +1,9 @@
+export interface ShardMeta {
+  file: string;
+  sizeKB: number;
+  pieceCount: number;
+}
+
 export interface SystemMeta {
   id: string;
   rootId: string;
@@ -5,6 +11,8 @@ export interface SystemMeta {
   nameEn: string;
   color: string;
   isReferenceBones: boolean;
+  legacy?: boolean;
+  overviewVi?: string;
   priority: number;
   conceptCount: number;
   coreCount: number;
@@ -13,6 +21,7 @@ export interface SystemMeta {
   viMappedCount: number;
   descVerifiedCount: number;
   sizeMB: number;
+  shards?: ShardMeta[];
 }
 
 export interface OrganItem {
@@ -34,6 +43,8 @@ export interface OrganItem {
   childrenIds: string[];
   elementFiles: string[];
   ownElementFiles: string[];
+  pieceCount?: number;
+  glbShard?: string;
   source: 'partof' | 'isa';
   description: string;
   descriptionSource: string | null;
@@ -46,15 +57,44 @@ export interface SystemPayload {
   nameEn: string;
   color: string;
   isReferenceBones: boolean;
+  overviewVi?: string;
   uniqueElementFiles: string[];
+  pieceShardMap?: Record<string, string>;
   items: OrganItem[];
+}
+
+export interface SearchIndexEntry {
+  id: string;
+  vi: string;
+  en: string;
+  lat: string | null;
+  sys: string;
+  cnt: number;
+  core: boolean;
+}
+
+export type TransformTool = 'rotate' | 'pan';
+
+export interface AtlasUrlState {
+  systems: string[];
+  view: LookPreset | null;
+  fma: string | null;
+  body: 'male';
+}
+
+export interface ViewportCameraHandle {
+  zoomBy: (factor: number) => void;
+  fitCurrentView: () => void;
+  stepTransform: (tool: TransformTool, dx: number, dy: number) => void;
 }
 
 export type StudyMode = 'study' | 'practice' | 'test' | 'mcq';
 export type McqKind = 'name' | 'function';
 export type ScopeMode = 'core' | 'all';
 export type QuizStatus = 'correct' | 'wrong';
-export type LookPreset = 'front' | 'back' | 'left' | 'right';
+export type LookPreset = 'front' | 'back' | 'left' | 'right' | 'top' | 'bottom' | 'iso';
+export type QuizDockMode = 'side' | 'bottom' | 'float';
+export type LayerLevel = 0 | 1 | 2; // 0 = Tắt, 1 = Mờ, 2 = Rõ
 
 export interface QuizRunSummary {
   timestamp: string;

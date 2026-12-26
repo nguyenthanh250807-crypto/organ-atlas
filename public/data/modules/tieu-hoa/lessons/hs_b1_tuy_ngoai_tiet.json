@@ -1,0 +1,300 @@
+{
+  "id": "hs_b1_tuy_ngoai_tiet",
+  "moduleId": "tieu-hoa",
+  "folderId": "hoa-sinh",
+  "title": "Hóa sinh tuyến tụy ngoại tiết",
+  "shortTitle": "Hóa sinh tụy ngoại tiết",
+  "sourceFile": "Hóa_sinh_tụy9.1.pdf",
+  "pageCount": 10,
+  "pdfPath": null,
+  "objectives": [
+    "Trình bày được nguồn gốc, thành phần và tác dụng của dịch tụy.",
+    "Phân tích được các xét nghiệm dùng để chẩn đoán viêm tụy cấp và đánh giá tổn thương chức năng tuyến tụy."
+  ],
+  "linkedFmaIds": [
+    "FMA7198",
+    "FMA63120",
+    "FMA10419",
+    "FMA265228",
+    "FMA7206",
+    "FMA7207"
+  ],
+  "toc": [
+    {
+      "id": "nguon-goc-thanh-phan-dich-tuy",
+      "label": "1. Nguồn gốc & thành phần dịch tụy"
+    },
+    {
+      "id": "enzym-va-dieu-hoa-dich-tuy",
+      "label": "2. Enzym & điều hòa tiết dịch tụy"
+    },
+    {
+      "id": "xet-nghiem-amylase-lipase",
+      "label": "3. Amylase & lipase huyết thanh"
+    },
+    {
+      "id": "thu-nghiem-chuc-nang-ngoai-tiet",
+      "label": "4. Thử nghiệm chức năng ngoại tiết"
+    },
+    {
+      "id": "chan-doan-viem-tuy-cap",
+      "label": "5. Xét nghiệm viêm tụy cấp"
+    },
+    {
+      "id": "benh-man-tinh-va-nang-gia-tuy",
+      "label": "6. Bệnh mạn tính, nang giả tụy & CĐHA"
+    }
+  ],
+  "sections": [
+    {
+      "id": "nguon-goc-thanh-phan-dich-tuy",
+      "heading": "1. Nguồn gốc, tính chất và thành phần dịch tụy",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Cấu trúc chung: bao liên kết mỏng (lớp ngoài là trung biểu mô phúc mạc) chia tụy thành nhiều tiểu thùy, mỗi tiểu thùy đều có tụy nội tiết (tiểu đảo Langerhans tiết insulin, glucagon) và tụy ngoại tiết (nang chế tiết bài tiết dịch tụy).",
+            "Nguồn gốc dịch tụy: nang tuyến bài tiết men tiêu hóa; ống tuyến bài tiết nhiều sodium carbonate (NaHCO3); chảy qua ống Wirsung nối ống mật chủ đổ vào tá tràng qua cơ vòng Oddi.",
+            "Tính chất: lỏng, nhầy, pH = 7,8 – 8,4; lượng trong 24 giờ khoảng 1,5 – 2,0 lít (nồng độ Na+ và K+ tương tự huyết thanh).",
+            "Thành phần: hơn 98% là nước; muối vô cơ (Na+, K+, Ca++, Mg++, Cl-, HCO3-...); chất hữu cơ chủ yếu là enzym tiêu hóa protid, lipid, glucid cùng protein, hormon tiêu hóa, chất nhầy."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Đối chiếu thể tích dịch tụy",
+          "text": "Bài hóa sinh này ghi 1,5–2,0 lít/24 giờ (tr.1), trong khi bài sinh lý (sl_b2_bai_tiet, tr.7) ghi 1000–1200 ml/ngày."
+        }
+      ]
+    },
+    {
+      "id": "enzym-va-dieu-hoa-dich-tuy",
+      "heading": "2. Các enzym tiêu hóa và điều hòa dịch tụy",
+      "sourcePage": 2,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Nhóm cơ chất",
+            "Enzym (dạng tiết)",
+            "Cơ chế tác dụng & sản phẩm"
+          ],
+          "rows": [
+            [
+              "Protid",
+              "Trypsinogen → Trypsin (nhờ enterokinase)",
+              "Cắt liên kết peptid bên trong có nhóm CO- thuộc acid amin kiềm (lysine, arginin) tạo peptid ngắn; đồng thời hoạt hóa các tiền enzym còn lại."
+            ],
+            [
+              "Protid",
+              "Chymotrypsinogen → Chymotrypsin",
+              "Cắt liên kết peptid bên trong có nhóm CO- thuộc acid amin thơm (tyrosin, phenylalanin) tạo peptid ngắn."
+            ],
+            [
+              "Protid",
+              "Procarboxypeptidase → Carboxypeptidase",
+              "Cắt liên kết peptid có gốc -COOH tận cùng tạo amino acid tự do."
+            ],
+            [
+              "Acid nucleic & elastin",
+              "Ribonuclease, deoxyribonuclease, proelastase → elastase",
+              "Được trypsin hoạt hóa tại tá tràng."
+            ],
+            [
+              "Glucid",
+              "Amylase, maltase",
+              "Amylase thủy phân ngẫu nhiên liên kết 1,4-glucosid (tinh bột, glycogen) tạo dextrin rồi maltose; maltase chuyển maltose thành glucose."
+            ],
+            [
+              "Lipid",
+              "Lipase; cholesterol ester hydrolase; phospholipase A2",
+              "Lipase: mỡ nhũ tương → diglycerid → monoglycerid + acid béo. Cholesterol ester hydrolase → cholesterol + acid béo. Phospholipase A2: lecithin → lysolecithin."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Cơ chế viêm tụy cấp: do ứ trệ, nhiễm trùng, chấn thương, sỏi hoặc giun chui ống mật–tụy làm tiền enzym hoạt hóa ngay trong lòng tụy gây tự tiêu hủy tụy.",
+            "Điều hòa thể dịch: secretin (tiết khi vị trấp acid vào tá tràng) kích thích tiết bicacbonat bảo vệ niêm mạc ruột; cholecystokinin (CCK — tiết khi acid amin và chất béo vào tá tràng) kích thích giải phóng enzym từ tế bào tụy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xet-nghiem-amylase-lipase",
+      "heading": "3. Xét nghiệm amylase và lipase huyết thanh",
+      "sourcePage": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Chỉ số",
+            "Amylase huyết thanh",
+            "Lipase huyết thanh"
+          ],
+          "rows": [
+            [
+              "Nguồn gốc",
+              "Chính là tuyến nước bọt (60%) và tụy ngoại tiết (40%); ngoài ra có ở phổi, vòi trứng, niêm mạc ruột non, mô mỡ, nội mạc tử cung, tuyến sữa tiết sữa.",
+              "Chỉ có ở tụy; thủy phân triglycerid, phospholipid."
+            ],
+            [
+              "Đặc điểm / chất điều chỉnh",
+              "Trọng lượng phân tử nhỏ (50.000), lọc qua cầu thận và tái hấp thu một phần nên có mặt ở nước tiểu.",
+              "Bị ức chế bởi quinin, eserin, diisopropylfluorophosphat; được taurocholat và glycocholat hoạt hóa."
+            ],
+            [
+              "Trị số bình thường",
+              "53 – 123 U/l (bài giảng in 0,88 – 2,05 nKat/l).",
+              "< 60 U/l."
+            ],
+            [
+              "Tăng bệnh lý",
+              "Viêm tụy cấp (đặc biệt hoại tử), đợt cấp viêm tụy mạn, tắc ống tụy (sỏi, u, thuốc co thắt cơ vòng: tăng 2–15 lần), chấn thương tụy, u ác tính phổi/buồng trứng/tụy/vú (> 25 lần), suy thận tiến triển, thủng loét vào tụy, ung thư tụy.",
+              "Viêm tụy cấp (có thể tăng duy trì 14 ngày sau khi amylase máu bình thường); tắc ống tụy (sỏi, thuốc co thắt cơ vòng tăng 12–15 lần); thủng/u đường tiêu hóa; chấn thương mô mỡ; phẫu thuật; một số xơ gan."
+            ],
+            [
+              "Điểm phân biệt & giảm",
+              "Giảm khi tụy hoại tử lan rộng, viêm tụy mạn tiến triển, xơ hóa ống dẫn tụy tiến triển.",
+              "Luôn bình thường trong bệnh quai bị. Bài giảng ghi trong thực tế ít dùng hơn amylase (dù tr.6 nêu nhạy và tăng kéo dài hơn)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thu-nghiem-chuc-nang-ngoai-tiet",
+      "heading": "4. Các thử nghiệm đánh giá chức năng ngoại tiết của tuyến tụy",
+      "sourcePage": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Thử nghiệm",
+            "Quy trình / nguyên lý chính",
+            "Giá trị bình thường & ý nghĩa chẩn đoán"
+          ],
+          "rows": [
+            [
+              "Secretin / CCK",
+              "Nhịn ăn 6 giờ hoặc qua đêm; đặt ống thông dạ dày, tiêm TM secretin 2–3 U/kg rồi CCK; hút dịch tụy sau 30, 60 hoặc 80 phút đo pH, dòng chảy, enzym và HCO3-.",
+              "Bicacbonat TB ~15 mM/h ở nữ; dòng chảy TB 2 ml/kg. Giảm dòng chảy trong tắc ống tụy; giảm HCO3- và enzym trong xơ hóa nang, viêm tụy mạn, calci hóa và phù tụy."
+            ],
+            [
+              "Chất béo trong phân",
+              "4 nguồn gốc (thức ăn không hấp thu, bài tiết qua mật, bong tế bào niêm mạc, chuyển hóa vi khuẩn). Sàng lọc phát hiện tiêu chảy phân mỡ; định lượng quyết định thu thập phân 72 giờ (có thể 5 ngày).",
+              "1–4 g/24h dù chế độ ăn không lipid; không quá 7 g/24h khi ăn giàu béo. Thành phần: 60% acid béo; 30% sterol/alcol cao phân tử/carotenoid; 10% triglycerid. Tăng phần lớn do suy tụy ngoại tiết hoặc bệnh ruột non (cũng tăng trong tắc mật)."
+            ],
+            [
+              "Điện giải trong mồ hôi",
+              "Phân tích nồng độ Cl- và Na+ trong mồ hôi.",
+              "> 60 mmol/L được xem là dương tính cho cả hai ion trong chẩn đoán xơ hóa nang (bệnh quánh niêm dịch)."
+            ],
+            [
+              "Hấp thu D-xylose",
+              "Pentose thực vật, hấp thu ở hỗng tràng, không chuyển hóa, thải nguyên vẹn qua nước tiểu.",
+              "Chẩn đoán phân biệt kém hấp thu do nguyên nhân ruột non với kém hấp thu do suy tụy ngoại tiết."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chan-doan-viem-tuy-cap",
+      "heading": "5. Xét nghiệm chẩn đoán viêm tụy cấp",
+      "sourcePage": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Xét nghiệm",
+            "Giá trị bình thường",
+            "Thay đổi & lưu ý trong viêm tụy cấp"
+          ],
+          "rows": [
+            [
+              "Amylase máu",
+              "53 – 123 U/l",
+              "Mục 3.1 (tr.5): tăng sau 3–6h, > 460 U/l trong 8h ở 75% BN (tăng 30–40 lần), cực đại 20–30h, duy trì 48–72h; > 1000 U/l dấu hiệu VTC. Có thể bình thường sau > 2 ngày, VTC do rượu, tăng triglycerid. Tăng 7–10 ngày gợi ý ung thư tụy hoặc nang giả tụy."
+            ],
+            [
+              "Amylase nước tiểu",
+              "0 – 375 U/l (tr.6 in 0–625 µKat/l)",
+              "Phản ánh thay đổi amylase máu sau 6–10h; tăng kéo dài hơn. Mẫu 24h có thể bình thường trong khi mẫu từng giờ tăng > 74 U/l/1h."
+            ],
+            [
+              "Glucose máu / niệu",
+              "Bình thường",
+              "Glucose máu tăng cao, glucose niệu (+) do thiếu hụt insulin."
+            ],
+            [
+              "Canxi toàn phần",
+              "2,0 – 2,5 mmol/l",
+              "Giảm 1–9 ngày sau khởi phát (xảy ra cả khi amylase, lipase đã về bình thường) do lipase giải phóng acid béo kết hợp canxi tạo dạng xà phòng canxi."
+            ],
+            [
+              "Lipase máu",
+              "< 60 U/l",
+              "Nhạy hơn, tăng chậm hơn nhưng kéo dài hơn amylase (tăng 4–8h, đỉnh 24h, giảm dần 8–12 ngày theo tr.8; có thể duy trì 14 ngày theo tr.4). Sau 3 ngày vẫn còn tăng khi amylase giảm nhanh."
+            ],
+            [
+              "Tỷ số ACR (Ca/Cc)",
+              "< 5%",
+              "ACR = (Ua × Pc) / (Pa × Uc). VTC: > 5% (có khi > 10%, gấp 4–5 lần bình thường); giá trị cao khi BN đến muộn."
+            ],
+            [
+              "Bilirubin, ALP, GOT, GPT",
+              "Bình thường",
+              "Bilirubin có thể tăng khi VTC nguồn gốc ống mật (bình thường trong VTC do rượu); ALP, GOT, GPT tăng song song với bilirubin."
+            ],
+            [
+              "Trypsin / Elastase",
+              "—",
+              "Theo tr.9, được xem là xét nghiệm huyết thanh chính xác nhất trong chẩn đoán viêm tụy cấp."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Lưu ý động học amylase không đồng nhất trong cùng PDF",
+          "text": "Tại tr.5 bài giảng ghi amylase máu tăng sau 3–6h, cực đại 20–30h, duy trì 48–72h; nhưng đoạn tổng kết tr.8 lại ghi bắt đầu tăng sau 12h và đạt đỉnh sau 12–72h. Đồng thời tr.6 in đơn vị quy đổi amylase niệu 0–625 µKat/l."
+        }
+      ]
+    },
+    {
+      "id": "benh-man-tinh-va-nang-gia-tuy",
+      "heading": "6. Bệnh mạn tính tuyến tụy, nang giả tụy và chẩn đoán hình ảnh",
+      "sourcePage": 8,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Bệnh lý",
+            "Tỷ lệ biến đổi cận lâm sàng theo bài giảng"
+          ],
+          "rows": [
+            [
+              "Viêm tụy mạn",
+              "Amylase dịch tiêu hóa tăng: 80% BN. Cả amylase và lipase máu tăng: 10% BN. Nghiệm pháp dung nạp đường máu bất thường: 25% BN."
+            ],
+            [
+              "Nang giả tụy",
+              "Bilirubin trực tiếp tăng hơn 2 lần (bài giảng in > 34,2 mol/l, thiếu ký hiệu µ) ở 10% BN. ALP tăng: ~10% BN. Glucose máu tăng: ~10% BN. Dấu hiệu CLS sớm của VTC thoảng qua, không nhận biết ở 1/3 BN."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Chụp X-quang không chuẩn bị: thường ít giá trị và ít khi dùng.",
+            "Siêu âm: sử dụng rộng rãi, độ tin cậy khá cao nếu người làm có tay nghề tốt, nhưng rất khó khảo sát tụy khi bụng chướng hơi.",
+            "Chụp cắt lớp vi tính (CT): phương pháp rất có giá trị hiện nay, đặc biệt khi chụp có cản quang."
+          ]
+        }
+      ]
+    }
+  ]
+}

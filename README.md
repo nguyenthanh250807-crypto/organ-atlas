@@ -1,12 +1,15 @@
 # 3D Human Organ Atlas (BodyParts3D + TA2)
 
-Ứng dụng web học giải phẫu 3D đa hệ cơ quan người theo phương pháp Active Recall (`Study → Practice → Test → Practise the misses`), chạy trực tiếp trên trình duyệt từ dữ liệu **BodyParts3D** (`1,033` mesh `.obj`) và danh pháp **TA2 (Terminologia Anatomica 2)**.
+Ứng dụng web học giải phẫu 3D đa hệ cơ quan người theo phương pháp Active Recall (`Study → Practice → Test → Practise the misses`), chạy trực tiếp trên trình duyệt từ dữ liệu **BodyParts3D** (`1,053` mesh `.obj` + 2 file GLB tham chiếu) và danh pháp **TA2 (Terminologia Anatomica 2)**.
 
 ## Tính năng chính
 
-* **8 hệ cơ quan 3D thật (lazy-load theo hệ):**
-  * **Ưu tiên Việt hóa kiểm chứng:** **Hệ tiêu hóa** (`145` concepts, `151` mesh `.obj`) và **Hệ tiết niệu** (`10` concepts, `6` mesh `.obj`) — tên tiếng Việt và mô tả ngắn đối chiếu trực tiếp từ giáo trình/PDF học tập của người dùng.
-  * **Các hệ sẵn sàng mở rộng:** Xương (khung tham chiếu `Bones`), Hô hấp, Tim mạch, Thần kinh, Nội tiết, Sinh dục — kèm tên chuẩn **English + Latin (`TA2`)**.
+* **9 hệ cơ quan 3D thật (lazy-load theo hệ):**
+  * **Ưu tiên Việt hóa kiểm chứng:** **Hệ tiêu hóa** (`147` concepts, `152` mesh `.obj`) và **Hệ tiết niệu** (`14` concepts, `19` mesh `.obj`) — tên tiếng Việt và mô tả ngắn đối chiếu trực tiếp từ giáo trình/PDF học tập của người dùng.
+  * **Lớp cơ – mạc bổ sung:** **Cơ – Mạc & Thành bụng** (`muscles_fascia`: cơ hoành, cơ thắt lưng lớn P/T, cơ chậu P/T, cơ thắt ngoài hậu môn, hệ mạc sâu) — có thể chồng trực tiếp lên tiêu hóa / tiết niệu.
+  * **Các hệ sẵn sàng mở rộng:** Xương (sọ, cột sống, xương sườn, ức, đòn, bả vai, chậu, **đùi & cánh tay**), Hô hấp, Tim mạch, Thần kinh, Nội tiết, Sinh dục — kèm tên chuẩn **English + Latin (`TA2`)**.
+* **Khung xương mờ tham chiếu tốc độ cao (không da):** `context_skeleton.glb` (`13.11 MB`, 1 HTTP request) mặc định bật sẵn ở mức **Mờ**; tùy chọn `abdominal_wall.glb` (`4.02 MB`, cơ chéo bụng ngoài) lazy-load khi bật.
+* **Khung `MCQ 2` & `NAME IT` kéo thả / đổi kích thước không che 3D:** Hỗ trợ 3 chế độ **`Cạnh`** (kéo đổi độ rộng), **`Dưới`** (kéo đổi chiều cao), **`Tự do`** (kéo thả & kéo góc đổi cỡ), cùng nút **`Thu gọn`** giữ nguyên trạng thái câu hỏi đang làm.
 * **Chồng nhiều hệ cùng lúc** trên chung hệ tọa độ gốc BodyParts3D (không lệch vị trí giải phẫu).
 * **Luồng học chủ động:**
   * `Study`: bấm vào mô hình 3D để xem tên Việt / Anh / Latin (`TA2`), mã `FMA`, gợi ý, mô tả kèm nguồn, `← / →` chuyển mục, phát âm **Voice** (`vi-VN` / `en-US`), và hàng nút **Luyện nhanh bộ phận này** (`Điền tên` / `MCQ 2 · Tên` / `Chức năng`).
@@ -28,10 +31,11 @@ npm run build    # build production ra dist/
 
 *(Trên Windows PowerShell nếu `npm.ps1` bị chặn ExecutionPolicy, dùng `npm.cmd` thay cho `npm`.)*
 
-Kiểm tra lại toàn vẹn dữ liệu 3D & JSON:
+Kiểm tra lại toàn vẹn dữ liệu 3D, GLB tham chiếu & JSON:
 
 ```bash
 python scripts/build_index.py --verify
+python scripts/build_context_glbs.py --verify
 ```
 
 ## Đưa lên GitHub & Deploy HTTPS miễn phí

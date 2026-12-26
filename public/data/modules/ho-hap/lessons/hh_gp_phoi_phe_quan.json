@@ -1,0 +1,156 @@
+{
+  "id": "hh_gp_phoi_phe_quan",
+  "moduleId": "ho-hap",
+  "folderId": "giai-phau-mo-phoi",
+  "title": "Giải phẫu phổi, cây phế quản, mạch máu và màng phổi",
+  "shortTitle": "GP Phổi, phế quản & màng phổi",
+  "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+  "pageCount": 8,
+  "pdfPath": null,
+  "objectives": [
+    "Mô tả được hình thể ngoài của phổi (đáy, đỉnh, mặt trong – rốn phổi, bờ trước, khuyết tim, các thùy và khe liên thùy).",
+    "Phân biệt được số phân thùy và các biến thể phổi ở người Việt Nam theo Bài 31.",
+    "Trình bày được sự phân chia của động mạch phổi, tĩnh mạch phổi, mạch phế quản, bạch huyết và thần kinh phổi.",
+    "Xác định được cấu tạo màng phổi, mạc nội ngực, dây chằng phổi và mốc chiếu ngách sườn hoành."
+  ],
+  "linkedFmaIds": [
+    "respiratory:FMA7309",
+    "respiratory:FMA7333",
+    "respiratory:FMA7383",
+    "respiratory:FMA7337",
+    "respiratory:FMA7338",
+    "respiratory:FMA7339",
+    "respiratory:FMA7359",
+    "respiratory:FMA7360",
+    "respiratory:FMA7361",
+    "respiratory:FMA7366",
+    "respiratory:FMA7365",
+    "respiratory:FMA7364",
+    "respiratory:FMA7363",
+    "respiratory:FMA7362",
+    "respiratory:FMA26661",
+    "respiratory:FMA26662",
+    "respiratory:FMA7396",
+    "respiratory:FMA67994",
+    "respiratory:FMA68002",
+    "respiratory:FMA68003"
+  ],
+  "toc": [
+    { "id": "hinh-the-ngoai", "label": "1. Hình thể ngoài & đáy, đỉnh phổi" },
+    { "id": "ron-phoi-bo-truoc", "label": "2. Rốn phổi, mặt trong & bờ trước" },
+    { "id": "cay-phe-quan-phan-thuy", "label": "3. Cây phế quản & phân thùy VN" },
+    { "id": "mach-mau-bach-huyet", "label": "4. Mạch máu, bạch huyết & thần kinh" },
+    { "id": "mang-phoi", "label": "5. Màng phổi & ngách sườn hoành" }
+  ],
+  "sections": [
+    {
+      "id": "hinh-the-ngoai",
+      "heading": "1. Đại cương, đáy phổi và đỉnh phổi (Bài 31)",
+      "sourcePage": 61,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Phổi là cơ quan chủ yếu của hệ hô hấp, nơi trao đổi khí giữa máu và không khí; hai phổi nằm trong lồng ngực và ngăn cách nhau bởi trung thất. Mỗi phổi hình nửa nón gồm một đáy, một đỉnh, hai mặt và hai bờ (PDF tr.61 / sách tr.60)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Đáy phổi: có mặt hoành áp sát vòm hoành, qua vòm hoành liên quan các tạng ổ bụng đặc biệt là gan; áp xe mặt trên gan có thể vỡ qua cơ hoành lên phổi gây áp xe phổi.",
+            "Đỉnh phổi (PDF tr.62 / sách tr.61): nhô lên khỏi xương sườn I qua lỗ trên lồng ngực ở nền cổ; ngang mức đầu sau xương sườn I và phía trước cao hơn phần trong xương đòn khoảng 3 cm.",
+            "Phân thùy theo mặt sườn (Hình 31.1 & 31.2): phổi phải có khe ngang và khe chếch chia thành thùy trên, thùy giữa, thùy dưới; phổi trái chỉ có khe chếch chia thành thùy trên (có lưỡi phổi trái) và thùy dưới."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ron-phoi-bo-truoc",
+      "heading": "2. Rốn phổi, mặt trong và bờ trước",
+      "sourcePage": 64,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Rốn phổi: hình vợt bóng bàn, là nơi cuống phổi đi qua gồm phế quản chính, động mạch phổi, hai tĩnh mạch phổi cùng các động mạch – tĩnh mạch phế quản, thần kinh và hạch bạch huyết bọc trong mô liên kết.",
+            "Tương quan động mạch phổi ở rốn phổi: ở phổi phải động mạch phổi nằm phía trước phế quản chính; ở phổi trái động mạch phổi nằm phía trên phế quản chính. Hai tĩnh mạch phổi luôn nằm trước và dưới phế quản chính.",
+            "Ấn/rãnh mặt trong: rãnh động mạch chủ ở phổi trái; rãnh tĩnh mạch đơn ở phổi phải; phía trên rốn phổi có rãnh động mạch dưới đòn và rãnh thân tĩnh mạch cánh tay đầu.",
+            "Bờ trước: ranh giới mặt sườn – mặt trong, chiếu lên thành ngực sát đường giữa từ đỉnh phổi tới đầu trong sụn sườn VI; bên trái bị khuyết ở dưới thành khuyết tim. Phía sau mặt trong nối tiếp mặt sườn nên sách không xem có bờ sau rõ rệt."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cay-phe-quan-phan-thuy",
+      "heading": "3. Cây phế quản và biến thể phân thùy ở người Việt Nam",
+      "sourcePage": 68,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Bên phổi (Hình 31.5, PDF tr.67)", "Phân chia phế quản thùy & số thứ tự phân thùy"],
+          "rows": [
+            ["Phổi phải", "Thùy trên (1, 2, 3) · Thùy giữa (4, 5) · Thùy dưới (6, 7, 8, 9, 10)"],
+            ["Phổi trái", "Thùy trên (1, 2, 3, 4, 5) · Thùy dưới (6, 7, 8, 9, 10)"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Tại tiểu thùy phổi (Hình 31.6, PDF tr.67), đường dẫn khí tiếp nối qua tiểu phế quản hô hấp → ống phế nang → túi phế nang và phế nang, kèm nhánh động mạch và tĩnh mạch phổi."
+        },
+        {
+          "type": "table",
+          "headers": ["Đặc điểm biến thể ở người Việt Nam (PDF tr.68 / sách tr.67)", "Tỷ lệ"],
+          "rows": [
+            ["Khe nông ngăn cách phân thùy 7 với các phân thùy đáy còn lại", "2,2%"],
+            ["Khe không hoàn toàn ngăn cách phân thùy 6 với các phân thùy đáy còn lại", "12%"],
+            ["Phổi phải: phân thùy 6 có thêm phân thùy dưới đỉnh", "34%"],
+            ["Phổi trái: phân thùy 6 có thêm phân thùy dưới đỉnh", "54%"]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Lưu ý nguyên bản in trong sách",
+          "text": "Ở PDF tr.68 (sách tr.67), cột trái ghi 'C. Thùy dưới' (đánh số 6, 6', 7, 8, 9, 10) và cột phải ghi 'B. Thùy dưới' với ký hiệu in là '9'. Phân thùy đáy bên (s. basale laterale)'. Dữ liệu được giữ nguyên để đối chiếu chính xác với tài liệu gốc."
+        }
+      ]
+    },
+    {
+      "id": "mach-mau-bach-huyet",
+      "heading": "4. Động – tĩnh mạch phổi, mạch phế quản, bạch huyết và thần kinh",
+      "sourcePage": 70,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Động mạch phổi trái: ngắn và nhỏ hơn động mạch phổi phải, chạy chếch trái lên trên, bắt chéo mặt trước phế quản chính trái rồi vào rốn phổi ở phía trên phế quản thùy bên trái. Nhánh thùy trên chỉ có một nhánh sau (thay vì hai như bên phải); nhánh tương đương thùy giữa gọi là nhánh lưỡi gồm nhánh lưỡi trên và dưới.",
+            "Tĩnh mạch phổi: mỗi phổi có hai tĩnh mạch đổ vào tâm nhĩ trái. Tĩnh mạch phổi trên nhận khoảng 4–5 tĩnh mạch từ thùy trên (và thùy giữa ở bên phải); tĩnh mạch phổi dưới nhận toàn bộ thùy dưới.",
+            "Ý nghĩa phẫu thuật (PDF tr.71 / sách tr.70): do có các tĩnh mạch đi ở chu vi/ranh giới giữa các đơn vị phổi, tĩnh mạch được dùng làm mốc giới hạn phân thùy trong phẫu thuật cắt phân thùy phổi.",
+            "Mạch phế quản (nuôi dưỡng phổi): động mạch phế quản trái thường tách từ động mạch chủ; bên phải từ động mạch gian sườn sau thứ 3. Tĩnh mạch phế quản đổ về các tĩnh mạch đơn (một số nhánh nhỏ về tĩnh mạch phổi).",
+            "Bạch huyết & thần kinh (PDF tr.71 / sách tr.70): dẫn lưu từ hạch bạch huyết phổi (chỗ chia đôi phế quản) → hạch phế quản phổi (rốn phổi) → hạch khí phế quản trên và dưới (chỗ chia đôi khí quản). Thần kinh do đám rối phổi gồm sợi giao cảm và nhánh dây thần kinh lang thang."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mang-phoi",
+      "heading": "5. Màng phổi và ngách sườn hoành",
+      "sourcePage": 72,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Cấu tạo: màng phổi là thanh mạc gồm màng phổi thành và màng phổi tạng; giữa hai lá là ổ màng phổi.",
+            "Màng phổi tạng và dây chằng phổi: dính sát nhu mô phổi, lách vào khe gian thùy. Ở rốn phổi quặt ra liên tiếp màng phổi thành theo hình vợt bóng bàn cán quay xuống dưới, nơi hai lá áp sát tạo dây chằng phổi.",
+            "Màng phổi thành: gồm màng phổi trung thất, màng phổi sườn (ngăn cách thành ngực bởi mạc nội ngực), màng phổi hoành (ngăn cách cơ hoành bởi mạc hoành – màng phổi) và đỉnh màng phổi (phần mạc nội ngực tương ứng là màng trên màng phổi).",
+            "Ngách sườn hoành: tạo bởi màng phổi sườn gặp màng phổi hoành, chiếu thấp hơn bờ dưới phổi — ngang xương sườn 10 ở đường nách giữa và xương sườn 11 ở cách đường giữa sau 10 cm."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Lưu ý giới hạn mô hình 3D BodyParts3D",
+          "text": "Cấu trúc màng phổi (lá thành, lá tạng, ổ màng phổi, ngách sườn hoành) hiện chưa có mesh tách riêng trong mô hình 3D BodyParts3D (`respiratory.json`). Hệ thống hiển thị phổi phải, các thùy/phân thùy phổi phải và cây khí phế quản làm mốc quan sát lân cận."
+        }
+      ]
+    }
+  ]
+}

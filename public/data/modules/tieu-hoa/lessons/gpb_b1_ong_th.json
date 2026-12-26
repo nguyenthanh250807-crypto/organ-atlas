@@ -1,0 +1,336 @@
+{
+  "id": "gpb_b1_ong_th",
+  "moduleId": "tieu-hoa",
+  "folderId": "giai-phau-benh",
+  "title": "Giải phẫu bệnh một số bệnh lý ống tiêu hóa",
+  "shortTitle": "GPB bệnh lý ống tiêu hóa",
+  "sourceFile": "Handout_GPB_một_số_bệnh_lý_ống_tiêu_hóa2.2_(02.2025).pdf",
+  "pageCount": 9,
+  "pdfPath": null,
+  "objectives": [
+    "Trình bày được các tổn thương giải phẫu bệnh của bệnh dạ dày, ruột.",
+    "Vận dụng được đặc điểm giải phẫu bệnh để giải thích triệu chứng lâm sàng của một số tổn thương ống tiêu hóa."
+  ],
+  "linkedFmaIds": [
+    "FMA7148",
+    "FMA7200",
+    "FMA7208",
+    "FMA14541",
+    "FMA14542",
+    "FMA7201",
+    "FMA14547",
+    "FMA14544"
+  ],
+  "toc": [
+    {
+      "id": "sec-loet-dai-the",
+      "label": "I.1. Loét dạ dày – đại thể & so sánh"
+    },
+    {
+      "id": "sec-loet-vi-the",
+      "label": "I.1.2 & I.1.2.2. Vi thể loét cấp & mạn"
+    },
+    {
+      "id": "sec-ut-dai-the",
+      "label": "I.2.1. Ung thư dạ dày – đại thể"
+    },
+    {
+      "id": "sec-ut-vi-the",
+      "label": "I.2.2. Ung thư dạ dày – vi thể (WHO 2019)"
+    },
+    {
+      "id": "sec-viem-ruot-thua",
+      "label": "II.1. Viêm ruột thừa cấp"
+    },
+    {
+      "id": "sec-viem-ruot-truc-khuan",
+      "label": "II.2. Viêm ruột do trực khuẩn"
+    },
+    {
+      "id": "sec-polyp-dai-trang",
+      "label": "II.3. Polyp đại tràng"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec-loet-dai-the",
+      "heading": "I.1. Loét dạ dày – đặc điểm đại thể",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Loét dạ dày là tổn thương viêm mất chất cấp hoặc mạn tính ở thành dạ dày sâu qua lớp cơ niêm. Loét cấp có thể gặp ở các vị trí khác nhau, thường nhiều ổ nhất là tổn thương do stress, kích thước thường < 1 cm, hình tròn, đáy nâu xám (giáng hóa máu), vùng rìa và đáy mềm mại. Loét mạn thường gặp ở bờ cong nhỏ (ranh giới thân vị – hang vị), thường 1 ổ; kích thước < 2 cm khoảng 50%, < 3 cm gặp 75%, > 4 cm gặp 10%."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Đặc điểm đại thể (tr.2)",
+            "Loét chưa có biến chứng",
+            "Loét cũ và xơ chai (nguyên văn: “xơ trai”)"
+          ],
+          "rows": [
+            [
+              "Miệng ổ loét",
+              "Tròn hoặc bầu dục.",
+              "Méo mó, nhiều góc cạnh."
+            ],
+            [
+              "Bờ",
+              "Chưa cao, màu hồng.",
+              "Cao rõ, màu trắng."
+            ],
+            [
+              "Thành",
+              "Mềm mại, thoai thoải.",
+              "Cứng, thẳng đứng."
+            ],
+            [
+              "Ranh giới",
+              "Khá rõ.",
+              "Không rõ ràng, dễ ung thư hóa."
+            ],
+            [
+              "Đáy",
+              "Nông, bẩn, có chất hoại tử, tơ huyết, nhầy máu.",
+              "Sâu, sạch, gồ ghề, có khi có mạch máu bị nghẽn lại và lộ ra."
+            ],
+            [
+              "Niêm mạc xung quanh",
+              "Hơi nề, sung huyết do viêm, chưa xuất hiện các nếp gấp quy tụ về phía ổ loét.",
+              "Loét cũ: nếp nhăn có xu hướng quy tụ về ổ loét. Loét xơ chai: tổn thương rõ, niêm mạc mỏng, nhăn nhúm, nếp gấp thô cao, quy tụ về phía ổ loét."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-loet-vi-the",
+      "heading": "I.1.1.2 & I.1.2.2. Đặc điểm vi thể loét dạ dày cấp và mạn",
+      "sourcePage": 2,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Cấu trúc",
+            "Loét cấp (tr.1)",
+            "Loét mạn đang hoạt động (tr.2–3)"
+          ],
+          "rows": [
+            [
+              "Đáy ổ loét",
+              "Phủ chất hoại tử có máu lẫn chất nhầy; phía dưới phù nề, sung huyết và mô hạt mỏng.",
+              "4 lớp: (1) Lớp hoại tử (mảnh vụn tế bào thoái hóa, bạch cầu đa nhân, sợi tơ huyết); (2) Lớp phù dạng tơ huyết (đặc trưng do acid HCl tác dụng thuốc nhuộm làm sợi tạo keo bắt màu da cam, nhiều bạch cầu đa nhân); (3) Lớp mô hạt (tế bào xơ non, sợi tạo keo, huyết quản tân tạo, viêm chủ yếu bạch cầu đơn nhân); (4) Lớp xơ hóa (mô tạo keo, huyết quản xơ hóa)."
+            ],
+            [
+              "Bờ ổ loét & niêm mạc",
+              "Phù nề, sung huyết, xâm nhập tế bào viêm cấp tính; biểu mô phủ và tuyến có thể tăng chế tiết nhưng không quá sản hay teo đét.",
+              "Đa số viêm mạn tính; biểu mô phủ và tuyến quá sản hoặc teo đét, tái tạo mạn tính dễ dẫn tới dị sản, loạn sản và ung thư; có tế bào viêm đơn nhân và H. pylori."
+            ],
+            [
+              "Cơ niêm, dưới niêm, tầng cơ",
+              "Tổn thương viêm loét làm cơ niêm đứt đoạn.",
+              "Cơ niêm tăng sinh và khuếch tán thành dải (hoặc teo đét thay bằng xơ). Dưới niêm mạc dày lên (sợi tạo keo, tế bào xơ, tế bào viêm). Tầng cơ: loét chưa biến chứng chưa bị co kéo; loét cũ và xơ chai bị co kéo rõ rệt về phía ổ loét."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-ut-dai-the",
+      "heading": "I.2.1. Ung thư dạ dày – đại thể và phân loại sớm/muộn",
+      "sourcePage": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ung thư dạ dày là sự biến đổi ác tính của tổ chức dạ dày, thường xuất phát từ biểu mô tuyến. Tỷ lệ chung: ung thư biểu mô chiếm 90–95%, u lympho khoảng 4%, u carcinoid khoảng 3%. Đại thể thường gặp 1 ổ (hiếm nhiều ổ). Vị trí: hang môn vị 50–60%, bờ cong nhỏ 20–30%, tâm vị 10–20%, bờ cong lớn 2–5%, xâm nhập toàn bộ dạ dày 4–10%."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Giai đoạn",
+            "Kích thước & mức độ xâm lấn",
+            "Các thể / typ đại thể (tr.3–4)"
+          ],
+          "rows": [
+            [
+              "Giai đoạn sớm (tr.3–4)",
+              "U thường < 3 cm, xâm lấn chủ yếu niêm mạc và dưới niêm mạc, chưa xâm lấn lớp cơ, thường chưa di căn. Mềm, khó thấy trên mẫu tươi nhưng hiện rõ sau cố định formol.",
+              "Typ lồi (~20%: dạng polyp, cục, nhú nhung mao); Typ phẳng (phẳng gồ, phẳng dẹt, phẳng lõm — hay gặp nhất 30–50%); Typ loét (20–40%)."
+            ],
+            [
+              "Giai đoạn muộn (tr.4)",
+              "Khối u thường > 3 cm, đã xâm nhập vào lớp cơ và di căn.",
+              "Thể sùi (dạng polyp, dạng nấm, dạng súp lơ). Thể loét: ung thư loét hóa (lớn, hình đĩa 8–10 cm, bờ gồ cao chắc, đáy có thể tới thanh mạc) và loét ung thư hóa (phát triển trên loét mạn/xơ chai, bờ gồ ghề cục nhỏ chắc trắng xám). Thể xâm nhập: ung thư loét xâm nhập (vừa loét vừa xâm nhập, mất nhu động) và ung thư xơ đét (thành dày 2–3 cm, dạ dày co lại hình chiếc chai hoặc bít tất ngắn)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-ut-vi-the",
+      "heading": "I.2.2. Ung thư dạ dày – phân loại vi thể WHO 2019",
+      "sourcePage": 4,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Ung thư biểu mô tuyến nhú (tr.4–5): cấu trúc nhú chia nhánh vào lòng tuyến chiếm ưu thế, có thể kèm tuyến ống.",
+            "Ung thư biểu mô tuyến ống (tr.5): xếp hình tuyến ống kích thước không đều, lòng tuyến có thể giãn thành nang.",
+            "Ung thư biểu mô tuyến nhầy (tr.5): lượng lớn chất nhầy (>50%) trong lòng tuyến và mô đệm (“bơi trong bể chất nhầy”).",
+            "Ung thư tế bào nhẫn và các UTBM kém liên kết khác (tr.5): tế bào tập trung thành đám nhưng thường tách rời trong chất nhầy, căng tròn sáng, nhân lệch về một phía như hình chiếc nhẫn.",
+            "Ung thư biểu mô tuyến vảy (tr.5): hiếm gặp, gồm mô tuyến (tế bào trụ/vuông) và mô tế bào vảy quây quanh thành nhiều hàng lớp.",
+            "Ung thư biểu mô tế bào vảy (tr.5): rất ít gặp, đám tế bào giống biểu mô lát thượng bì.",
+            "Ung thư biểu mô không biệt hóa (tr.5): không tạo tuyến, xếp đám/ổ/bè hoặc phân tán trong mô đệm xơ phát triển; nhiều nhân quái, nhân chia không điển hình.",
+            "Tổn thương niêm mạc ngoài vùng ung thư (tr.5): hay gặp nhất là viêm mạn tính teo thể hoạt động; dị sản ruột gặp ở 70–80% trường hợp ung thư dạ dày, loạn sản có tỷ lệ tương tự."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Độ biệt hóa UTBM tuyến (tr.5)",
+            "Cấu trúc tuyến",
+            "Hình thái tế bào & nhân"
+          ],
+          "rows": [
+            [
+              "Biệt hóa cao",
+              "Ít khác biệt so với bình thường, lòng tuyến rộng dễ nhận biết.",
+              "Hình vuông hoặc trụ cao; chất màu mịn; hạt nhân to nhỏ không đều; chỉ số nhân chia cao."
+            ],
+            [
+              "Biệt hóa vừa",
+              "Lòng tuyến nhận biết tương đối dễ; thường thể sàng hoặc thể nang.",
+              "Đa hình thái, không đều; nhân lớn, chất màu thô đậm; chỉ số nhân chia tăng rõ."
+            ],
+            [
+              "Biệt hóa thấp",
+              "Không rõ rệt, lòng tuyến hẹp khó nhận biết.",
+              "Tăng sinh lan tỏa thành cụm nhỏ/đảo; nhỏ hoặc đa hình thái; nhân chia chiếm ưu thế và không điển hình."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-viem-ruot-thua",
+      "heading": "II.1. Viêm ruột thừa cấp",
+      "sourcePage": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Giai đoạn (tr.6–7)",
+            "Đại thể",
+            "Vi thể"
+          ],
+          "rows": [
+            [
+              "Giai đoạn sớm (huyết quản – huyết)",
+              "Sưng đỏ, to, dính ít/nhiều xung quanh; thanh mạc rải rác chấm xuất huyết. Lòng hẹp, thành dày đỏ tía, niêm mạc phù nề có nhiều chấm đỏ xuất huyết.",
+              "Niêm mạc phù nề, sung huyết, tăng chế tiết; mô đệm phù nhiều bạch cầu đa nhân; huyết quản giãn rộng đầy hồng cầu; nang bạch huyết tăng sản/giãn; đôi khi xâm nhập bạch cầu dưới thanh mạc."
+            ],
+            [
+              "Giai đoạn muộn (viêm hóa mủ)",
+              "Sưng to hình dùi đục dính mạc treo, hạch mạc treo to; lòng có nước đục hay đỏ; niêm mạc có chỗ loét; thanh mạc phủ màng mủ fibrin.",
+              "Biểu mô phủ hoại tử đứt đoạn long vào lòng ruột thừa cùng bạch cầu đa nhân thoái hóa, đại thực bào, hồng cầu (có thể lấp kín lòng). Tuyến tăng sinh, chỗ còn chỗ mất, lòng nhiều bạch cầu đa nhân trung tính. Nang bạch huyết mất cấu trúc. Lớp cơ xâm nhập nhiều bạch cầu đa nhân trung tính; có thể tạo ổ mủ vỡ gây viêm phúc mạc hoặc abces quanh ruột thừa."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Diễn tiến (tr.7)",
+          "text": "Viêm ruột thừa cấp rất hiếm khi tự phục hồi; cũng có khi chuyển sang viêm mạn tính kèm theo lỗ rò."
+        }
+      ]
+    },
+    {
+      "id": "sec-viem-ruot-truc-khuan",
+      "heading": "II.2. Viêm ruột do trực khuẩn",
+      "sourcePage": 7,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Thường gặp ở niêm mạc ruột già từ van Bauhin đến trực tràng, hay gặp nhất ở đại tràng xuống, đại tràng sigma và trực tràng. Hạch mạc treo to, sung huyết (vỏ phù nề, nang bạch huyết quá sản mạnh); huyết quản có viêm tĩnh mạch; trực khuẩn tiết nội độc tố vào máu gây nhiễm độc nhiều nơi, nhất là nhiễm độc thần kinh."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Giai đoạn",
+            "Đặc điểm chính (tr.7–8)"
+          ],
+          "rows": [
+            [
+              "Đại thể – Khởi phát",
+              "Niêm mạc sưng đỏ, thành ruột dày có thể tới 1 cm, rạch thấy ứ dịch phù và máu; vết loét nông, ít, không lan rộng; chấm xuất huyết nhỏ."
+            ],
+            [
+              "Đại thể – Toàn phát",
+              "Toàn bộ ruột sưng to, thành dày, chảy máu, loét rộng phủ màng giả dày. Bờ ngoằn ngoèo tương đối rõ, KHÔNG đục ngầm như viêm ruột do amip. Đáy không đều (có thể tới cơ/thanh mạc, thủng gây viêm phúc mạc). Hồi tràng đôi khi sưng đỏ, mảng Payer (nguyên văn) dày, cao."
+            ],
+            [
+              "Vi thể 1 – Huyết quản huyết",
+              "Biểu mô phủ có nơi long tróc; lớp đệm phù nề sung huyết tách rời tế bào, xuất huyết nhỏ, nhiều bạch cầu đa nhân."
+            ],
+            [
+              "Vi thể 2 – Trước loét",
+              "Ngoại độc tố trực khuẩn lỵ làm niêm mạc có ổ hoại tử chứa bạch cầu đa nhân trung tính thoái hóa và mảnh hoại tử; xung quanh viêm đơn và đa nhân."
+            ],
+            [
+              "Vi thể 3 – Loét",
+              "Thành ruột phù dày; mô hoại tử mở vào lòng ruột tạo ổ loét nông hoặc sâu nhưng thường không sâu xuống đến lớp cơ; bờ tương đối rõ."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-polyp-dai-trang",
+      "heading": "II.3. Polyp đại tràng",
+      "sourcePage": 8,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Loại polyp",
+            "Tần suất & vị trí",
+            "Đại thể",
+            "Vi thể (tr.8–9)"
+          ],
+          "rows": [
+            [
+              "Polyp tăng sản (giả u)",
+              "Hơn một nửa ở đại tràng sigma – trực tràng.",
+              "Nhỏ (< 5 mm), bề mặt nhẵn, một hoặc nhiều.",
+              "Cấu trúc tuyến giống tuyến bình thường với tế bào hình đài và tế bào hấp thu."
+            ],
+            [
+              "Polyp tuyến ống",
+              "Hay gặp nhất (~90% polyp tuyến); chủ yếu đại tràng.",
+              "Thường nhỏ (ít khi > 2,5 cm), tương đối nhẵn, có cuống.",
+              "Cuống phủ niêm mạc bình thường (mô đệm từ dưới niêm); đầu do biểu mô quá sản/loạn sản tạo ống tuyến méo mó chen chúc, nhân tăng sắc."
+            ],
+            [
+              "Polyp tuyến nhung mao",
+              "Chiếm ~1%; chủ yếu trực tràng và đại tràng sigma.",
+              "Thường lớn (có thể tới 10 cm), sần sùi như bông cải, không có cuống.",
+              "Biểu mô quá sản/loạn sản tạo cấu trúc dạng nhú giống nhung mao ruột; loạn sản mọi mức độ."
+            ],
+            [
+              "Polyp tuyến ống – nhung mao",
+              "Chiếm 5–10%.",
+              "Một hoặc nhiều, kích thước đa dạng, có thể có cuống hoặc không.",
+              "Ống tuyến và nhú, thành phần nhú chiếm khoảng 25–50%."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "3 yếu tố quyết định nguy cơ ác hóa của polyp tuyến (tr.9)",
+          "text": "Polyp tuyến là tổn thương tiền ung thư (loạn sản nhẹ đến nặng, có thể gặp carcinoma tại chỗ). Nguy cơ ác hóa phụ thuộc: (1) kích thước polyp (càng lớn nguy cơ càng tăng); (2) loại polyp tuyến (nhung mao cao hơn tuyến ống); (3) mức độ loạn sản (càng nặng nguy cơ càng cao)."
+        }
+      ]
+    }
+  ]
+}

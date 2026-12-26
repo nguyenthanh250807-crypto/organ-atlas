@@ -1,0 +1,342 @@
+{
+  "id": "sl_b1_co_hoc_hap_thu",
+  "moduleId": "tieu-hoa",
+  "folderId": "sinh-ly",
+  "title": "Hoạt động cơ học và hoạt động hấp thu của hệ tiêu hóa",
+  "shortTitle": "Cơ học & hấp thu tiêu hóa",
+  "sourceFile": "HOẠT_ĐỘNG_CƠ_HỌC,_HOẠT_ĐỘNG_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.1.pdf",
+  "pageCount": 11,
+  "pdfPath": null,
+  "objectives": [
+    "Trình bày được hoạt động cơ học ở các đoạn của ống tiêu hóa.",
+    "Giải thích được cơ chế hấp thu các chất ở ống tiêu hóa."
+  ],
+  "linkedFmaIds": [
+    "FMA49184",
+    "FMA54640",
+    "FMA54877",
+    "FMA7131",
+    "FMA7148",
+    "FMA7200",
+    "FMA7206",
+    "FMA7207",
+    "FMA7208",
+    "FMA7201",
+    "FMA14541",
+    "FMA14544"
+  ],
+  "toc": [
+    {
+      "id": "co-hoc-mieng-thuc-quan",
+      "label": "1. Cơ học miệng & thực quản"
+    },
+    {
+      "id": "co-hoc-da-day",
+      "label": "2. Cơ học dạ dày"
+    },
+    {
+      "id": "co-hoc-ruot-non",
+      "label": "3. Cơ học ruột non"
+    },
+    {
+      "id": "co-hoc-ruot-gia",
+      "label": "4. Cơ học ruột già"
+    },
+    {
+      "id": "hap-thu-mieng-da-day",
+      "label": "5. Hấp thu ở miệng & dạ dày"
+    },
+    {
+      "id": "hap-thu-ruot-non-dinh-duong",
+      "label": "6. Hấp thu dinh dưỡng ruột non"
+    },
+    {
+      "id": "hap-thu-nuoc-khoang-vitamin",
+      "label": "7. Hấp thu nước, khoáng & vitamin"
+    },
+    {
+      "id": "hap-thu-ruot-gia",
+      "label": "8. Hấp thu ở ruột già"
+    }
+  ],
+  "sections": [
+    {
+      "id": "co-hoc-mieng-thuc-quan",
+      "heading": "1. Hoạt động cơ học ở miệng và thực quản",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Động tác nhai: chuyển động tương đối của hàm dưới dời xa rồi ép vào hàm trên nhờ các cơ nhai; răng cửa cắt thức ăn, răng hàm nghiền xé thức ăn, lưỡi đẩy thức ăn vào mặt nhai và tạo viên nuốt đẩy xuống họng.",
+            "Ý nghĩa của nhai: các enzym tiêu hóa chỉ tác dụng trên bề mặt phần tử thức ăn, do đó nghiền nhỏ và trộn với nước bọt làm tăng diện tích tiếp xúc với enzym và giúp vận chuyển dễ dàng không gây tổn thương ống tiêu hóa."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Giai đoạn nuốt",
+            "Tính chất ý thức",
+            "Cơ chế & đặc điểm chính"
+          ],
+          "rows": [
+            [
+              "Giai đoạn miệng",
+              "Có ý thức",
+              "Miệng ngậm lại, nâng lên ép thức ăn vào vòm họng và đẩy viên nuốt xuống họng."
+            ],
+            [
+              "Giai đoạn họng",
+              "Không có ý thức",
+              "Đường lên mũi và đường xuống thanh quản đóng lại, đường xuống thực quản mở ra; cười hoặc nói khi nuốt dễ gây sặc."
+            ],
+            [
+              "Giai đoạn thực quản",
+              "Không có ý thức (nhu động)",
+              "Sóng nhu động đẩy viên nuốt xuống: đoạn có viên nuốt giãn ra, đoạn trên co lại (phản xạ ruột hay quy luật Bayliss–Starling)."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Toàn bộ quá trình nuốt diễn ra rất nhanh; khi tới tâm vị, viên thức ăn đọng lại một thời gian ngắn chờ tâm vị mở để đi vào dạ dày."
+        }
+      ]
+    },
+    {
+      "id": "co-hoc-da-day",
+      "heading": "2. Hoạt động cơ học của dạ dày",
+      "sourcePage": 2,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Mở, đóng tâm vị: khi viên nuốt tới sát cơ thắt tâm vị dạ dày–thực quản, cơ này giãn ra để thức ăn đi xuống. Khi vào dạ dày, thức ăn làm giảm độ acid ngay dưới cơ thắt tâm vị khiến cơ thắt co lại, ngăn trào ngược.",
+            "Liên hệ bệnh lý tâm vị: cơ thắt không giãn gây ứ thức ăn ở thực quản, kéo dài có thể giãn, viêm, loét niêm mạc và vỡ thực quản. Khi viêm/loét dạ dày có độ acid tăng cao làm cơ thắt tâm vị mở gây ợ hơi, ợ chua.",
+            "Chứa đựng thức ăn: thân dạ dày giãn ra tương ứng thể tích viên nuốt nên áp suất dạ dày không tăng. Thức ăn vào trước nằm ngoài sát thành dạ dày, thức ăn vào sau nằm phía trong tạo thành các lớp vòng tròn đồng tâm. Khả năng chứa đựng trung bình ở người trưởng thành khoảng 1,5 lít.",
+            "Nhào trộn thức ăn: khi dạ dày rỗng xuất hiện các co bóp yếu và thưa tăng dần gọi là \"co bóp đói\" (cử động đói, theo Pavlop). Sau khi ăn 15–30 phút xuất hiện chu kỳ co bóp lan từ đáy vị theo hai bờ cong đến hang vị khi môn vị đóng, nhào trộn thức ăn với dịch vị thành vị trấp acid cao.",
+            "Đóng mở môn vị (bơm môn vị): lớp cơ vòng môn vị khỏe và dày gấp đôi vùng hang vị (phát triển quá mạnh ở trẻ sơ sinh gây hẹp môn vị). Lúc rỗng môn vị hé mở cho nước và dịch xuống tá tràng (khiến tá tràng dễ viêm loét hơn dạ dày do dịch vị tấn công thường xuyên). Khi có vị trấp acid cao, nhu động và áp suất hang vị tăng làm mở môn vị tống vị trấp từng đợt."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Loại thức ăn chiếm ưu thế",
+            "Thời gian lưu lại trong dạ dày"
+          ],
+          "rows": [
+            [
+              "Giàu glucid",
+              "2 – 3 giờ"
+            ],
+            [
+              "Nhiều protid",
+              "4 – 5 giờ"
+            ],
+            [
+              "Nhiều lipid",
+              "6 – 7 giờ"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Lưu ý phẫu thuật",
+          "text": "Trong trường hợp cắt 2/3 hoặc 3/4 dạ dày và nối thông phần còn lại với tá tràng sẽ mất cơ chế đóng mở môn vị."
+        }
+      ]
+    },
+    {
+      "id": "co-hoc-ruot-non",
+      "heading": "3. Hoạt động cơ học ở ruột non",
+      "sourcePage": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Hình thức co bóp",
+            "Loại cơ tham gia / đặc điểm",
+            "Tác dụng sinh lý"
+          ],
+          "rows": [
+            [
+              "Cử động quả lắc",
+              "Các cơ dọc thành ruột hai bên thay nhau co, giãn làm đoạn ruột lật qua lại",
+              "Nhào trộn kỹ thức ăn với dịch tiêu hóa."
+            ],
+            [
+              "Co bóp từng đoạn",
+              "Cơ vòng thành ruột co giãn làm thu nhỏ rồi tăng thiết diện từng đoạn ruột",
+              "Cắt nhỏ khối thức ăn và giúp dịch ruột thấm sâu tạo điều kiện cho enzym phân hủy cơ chất."
+            ],
+            [
+              "Co bóp nhu động",
+              "Sóng co thắt lan truyền từ tá tràng xuống dưới",
+              "Vận chuyển thức ăn và tạo điều kiện hấp thu chất dinh dưỡng."
+            ],
+            [
+              "Co bóp phản nhu động",
+              "Sóng co thắt lan truyền ngược chiều nhu động",
+              "Dồn thức ăn ngược trở lại, kéo dài thời gian lưu để tiêu hóa và hấp thu triệt để."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Ghi chú trong bài giảng",
+          "text": "Bài giảng gốc ghi chú tại mục 1.3.4: \"nếu sóng nhu động tăng quá mạnh có thể gây lồng ruột\"."
+        }
+      ]
+    },
+    {
+      "id": "co-hoc-ruot-gia",
+      "heading": "4. Hoạt động cơ học ở ruột già",
+      "sourcePage": 4,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Van hồi manh tràng: phần lồi vào manh tràng; tăng áp suất ở hồi tràng (khi có sóng nhu động) làm van mở đẩy nhũ trấp vào manh tràng, tăng áp suất ở manh tràng làm van đóng lại ngăn thức ăn trào ngược.",
+            "Co bóp phân đoạn: nhào trộn các chất trong lòng ruột và tăng tiếp xúc với niêm mạc ruột già để tăng hấp thu.",
+            "Sóng nhu động và co bóp khối: đẩy thức ăn xuống trực tràng; riêng co bóp khối đẩy phân từ ruột già vào trực tràng.",
+            "Động tác đại tiện (rặn): khi co bóp khối đẩy phân vào trực tràng gây cảm giác mót rặn nhờ phản xạ của trực tràng và cơ thắt hậu môn giúp tống phân ra ngoài."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hap-thu-mieng-da-day",
+      "heading": "5. Hấp thu và kết quả tiêu hóa ở miệng, thực quản và dạ dày",
+      "sourcePage": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Vị trí",
+            "Kết quả cơ học & bài tiết",
+            "Khả năng hấp thu"
+          ],
+          "rows": [
+            [
+              "Miệng & thực quản",
+              "Nghiền nát, trộn nước bọt tạo viên nuốt. Một lượng rất nhỏ amylase nước bọt phân giải tinh bột chín thành maltose; protid và lipid hoàn toàn chưa phân giải.",
+              "Rất kém; chỉ hấp thu một số đường đơn và một số thuốc (như thuốc điều trị cơn đau thắt ngực trinitroglycerid)."
+            ],
+            [
+              "Dạ dày",
+              "Tạo vị trấp acid cao. Phân giải một phần protid thành proteose và pepton; một phần nhỏ tinh bột chín thành maltose (do amylase nước bọt); lipid hầu như chưa phân giải.",
+              "Rất yếu do không có nhung mao và khe hở giữa các tế bào biểu mô hẹp; chỉ hấp thu lượng rất nhỏ chất hòa tan cao trong lipid như rượu hoặc một số thuốc như aspirin."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hap-thu-ruot-non-dinh-duong",
+      "heading": "6. Cấu trúc hấp thu và hấp thu các chất dinh dưỡng ở ruột non",
+      "sourcePage": 6,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ruột non (tá tràng, hỗng tràng, hồi tràng) là nơi hấp thu mạnh mẽ nhất của đường tiêu hóa nhờ cấu trúc làm tăng diện tích tiếp xúc: nếp gấp tạo van ruột, nhung mao (villi) với tế bào biểu mô hình trụ hấp thu, vi nhung mao (microvilli) và siêu vi nhung mao (ultra microvilli)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Nhóm chất",
+            "Vị trí mạnh nhất / dạng hấp thu",
+            "Cơ chế vận chuyển & đường về tuần hoàn"
+          ],
+          "rows": [
+            [
+              "Protid",
+              "Nhanh ở tá tràng và hỗng tràng, chậm ở hồi tràng. Chủ yếu dạng acid amin; lượng nhỏ dipeptid, tripeptid.",
+              "Acid amin: vận chuyển tích cực thứ phát cùng Na+ tại diềm bàn chải (5 loại protein mang đặc hiệu), sau đó khuếch tán tăng cường qua màng đáy bên vào máu. Di/tripeptid & protein: ẩm bào/thực bào rồi bị peptidase cắt thành acid amin, vận chuyển tích cực về tĩnh mạch cửa."
+            ],
+            [
+              "Glucid",
+              "Suốt dọc ruột non, mạnh nhất ở hỗng tràng. Dạng monosacarid (glucose, galactose, fructose; lỗ niêm mạc chỉ cho qua chất tan trong nước < 100.000).",
+              "Fructose: một phần qua chất tải đặc hiệu riêng, phần lớn khuếch tán tăng cường vào tế bào, chuyển thành glucose rồi khuếch tán tăng cường vào máu. Glucose và galactose: đồng vận chuyển tích cực thứ phát cùng Na+ tại diềm bàn chải, sau đó khuếch tán tăng cường qua màng đáy bên vào máu."
+            ],
+            [
+              "Lipid",
+              "Suốt dọc ruột non, mạnh nhất ở tá tràng, thấp nhất ở hồi tràng. Dạng glycerol, acid béo, monoglycerid.",
+              "Glycerol: khuếch tán tăng cường. Acid béo < 10 C (tan trong nước): đi thẳng vào tĩnh mạch cửa về gan. Monoglycerid, acid béo > 10 C & cholesterol: tạo hạt micell (2–3 nm) nhờ muối mật → khuếch tán qua màng → lưới nội bào tương trơn tái tạo triglycerid → tạo hạt chylomicron (100–200 nm) → bạch huyết trung tâm → ống ngực → tĩnh mạch lớn (80–90% mỡ hấp thu dạng chylomicron)."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Hấp thu protid nguyên vẹn và miễn dịch",
+          "text": "Trẻ bú mẹ hấp thu được protid chưa phân giải là kháng thể trong sữa mẹ. Ở trẻ lớn và người lớn, hấp thu protid chưa phân giải (tôm, cua, cá biển...) trở thành kháng nguyên kích thích sinh kháng thể gây dị ứng thức ăn."
+        }
+      ]
+    },
+    {
+      "id": "hap-thu-nuoc-khoang-vitamin",
+      "heading": "7. Hấp thu nước, chất khoáng và vitamin ở ruột non",
+      "sourcePage": 9,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Chất",
+            "Lượng mỗi ngày & đặc điểm số liệu",
+            "Cơ chế hấp thu / vai trò sinh lý"
+          ],
+          "rows": [
+            [
+              "Nước",
+              "8 – 9 lít/ngày (1 – 1,5 L ăn uống + 7 – 8 L dịch tiêu hóa). Hấp thu 99%, thải 1% qua phân.",
+              "Chủ yếu tại ruột non, theo áp suất thẩm thấu do hấp thu Na+ tạo ra."
+            ],
+            [
+              "Na+",
+              "25 – 35 g/ngày (20 – 30 g từ dịch tiêu hóa + 5 – 8 g từ ăn uống). Nồng độ lòng ruột 142 mEq/l; nội bào < 50 mEq/l.",
+              "Bơm natri–kali màng đáy bên bơm Na+ ra dịch kẽ tạo bậc thang nồng độ kéo Na+ từ lòng ruột vào. Ba vai trò: kéo nước thẩm thấu, động lực hấp thu glucose/acid amin, kéo Cl- trung hòa điện tích. Mất nhiều Na+ (nôn, tiêu chảy nặng) có thể gây tử vong."
+            ],
+            [
+              "HCO3-",
+              "Cân bằng acid–base; tỷ lệ 1 H+ bài tiết : 1 HCO3- tái hấp thu.",
+              "Hấp thu gián tiếp qua CO2: H+ bài tiết vào lòng ruột kết hợp HCO3- → H2CO3 → CO2 + H2O; CO2 khuếch tán vào tế bào kết hợp H2O → H2CO3 → H+ + HCO3- (HCO3- khuếch tán ra dịch kẽ)."
+            ],
+            [
+              "Ca++, Mg++, Fe++",
+              "Theo nhu cầu cơ thể.",
+              "Điều hòa hấp thu theo nhu cầu sinh lý."
+            ],
+            [
+              "Vitamin tan trong nước",
+              "Hầu hết ở tá tràng và hỗng tràng.",
+              "Hấp thu nhanh theo phase của nước."
+            ],
+            [
+              "Vitamin tan trong dầu (A, D, E, K)",
+              "Hầu hết ở tá tràng và hỗng tràng.",
+              "Phụ thuộc hấp thu lipid; giảm khi thiếu men dịch tụy hoặc thiếu dịch mật (tắc ống dẫn mật)."
+            ],
+            [
+              "Vitamin B12",
+              "Hấp thu tại hồi tràng.",
+              "Gắn yếu tố nội từ dạ dày để không bị phân hủy; thiếu yếu tố nội gây giảm hấp thu B12 và thiếu máu hồng cầu to chất lượng kém."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hap-thu-ruot-gia",
+      "heading": "8. Hấp thu ở ruột già",
+      "sourcePage": 10,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Khả năng hấp thu ở ruột già rất ít, chủ yếu đoạn đầu có khả năng hấp thu nước giúp phân được cô đặc. Ngoài ra ruột già hấp thu một lượng rất nhỏ glucose, acid amin, vitamin và một số thuốc để hoàn tất quá trình tạo phân."
+        }
+      ]
+    }
+  ]
+}

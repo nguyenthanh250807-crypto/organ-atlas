@@ -1,0 +1,141 @@
+{
+  "id": "mh_b1_ong_th",
+  "moduleId": "tieu-hoa",
+  "folderId": "giai-phau-mo-phoi",
+  "title": "Cấu trúc vi thể của ống tiêu hóa",
+  "shortTitle": "MH Ống tiêu hóa",
+  "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+  "pageCount": 11,
+  "pdfPath": null,
+  "objectives": [
+    "Trình bày được cấu tạo chung của ống tiêu hóa chính thức.",
+    "Trình bày được cấu tạo riêng của các đoạn trong ống tiêu hóa chính thức.",
+    "Nhận biết được hình ảnh cấu tạo vi thể của các đoạn trong ống tiêu hóa chính thức."
+  ],
+  "linkedFmaIds": [
+    "FMA71132",
+    "FMA7131",
+    "FMA7148",
+    "FMA7200",
+    "FMA7206",
+    "FMA7207",
+    "FMA7208",
+    "FMA7201",
+    "FMA14541",
+    "FMA14542",
+    "FMA14544",
+    "FMA11338",
+    "FMA14615",
+    "FMA14619",
+    "FMA14971"
+  ],
+  "toc": [
+    { "id": "cau-tao-chung", "label": "1. Cấu tạo chung 4 tầng" },
+    { "id": "thuc-quan", "label": "2. Thực quản" },
+    { "id": "da-day", "label": "3. Dạ dày" },
+    { "id": "ruot-non", "label": "4. Ruột non" },
+    { "id": "ruot-gia-thua-hm", "label": "5. Ruột già, ruột thừa & ống hậu môn" }
+  ],
+  "sections": [
+    {
+      "id": "cau-tao-chung",
+      "heading": "1. Cấu tạo chung của ống tiêu hóa chính thức",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Tầng áo (trong → ngoài)", "Thành phần chính"],
+          "rows": [
+            ["Tầng niêm mạc (3 lớp)", "Biểu mô (lát tầng không sừng ở thực quản, hậu môn; trụ đơn ở ruột), lớp đệm (mô liên kết thưa, mô lympho phát triển dần xuống dưới) và cơ niêm (2 lớp cơ trơn mỏng: trong vòng, ngoài dọc)"],
+            ["Tầng dưới niêm mạc (tr.2)", "Mô liên kết thưa nhiều sợi chun, mạch máu, bạch huyết, đám rối thần kinh Meissner; có thể có tuyến"],
+            ["Tầng cơ (tr.2)", "Cơ trơn (trừ 1/4 trên thực quản là cơ vân): trong vòng, ngoài dọc, giữa có đám rối Auerbach; riêng dạ dày có thêm lớp cơ chéo ở phía trong cùng"],
+            ["Tầng vỏ ngoài (tr.2)", "Màng mô liên kết thưa"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thuc-quan",
+      "heading": "2. Thực quản",
+      "sourcePage": 2,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Dài khoảng 25 cm (một đoạn trong lồng ngực, một đoạn 2–4 cm dưới cơ hoành).",
+            "Tầng niêm mạc: dày 500–800 µm; biểu mô lát tầng không sừng hóa; lớp đệm có nhú và tuyến thực quản – vị; cơ niêm rất dày, đứng thành đám/bó.",
+            "Tầng dưới niêm mạc: chứa tuyến thực quản chính thức (ngoại tiết kiểu chùm nho, phần chế tiết do tế bào nhầy tạo thành).",
+            "Tầng cơ: dày 0,5–2,2 mm; 1/4 trên là cơ vân, 3/4 dưới là cơ trơn thay thế dần; giữa hai lớp có đám rối thần kinh Auerbach.",
+            "Tầng vỏ ngoài: mô liên kết thưa."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Đối chiếu chênh lệch với bài Giải phẫu",
+          "text": "Bài Mô học này (mh_b1_ong_th, tr.2) ghi đoạn cơ vân ở tầng cơ thực quản là 1/4 trên (3/4 dưới là cơ trơn). Trong khi đó bài Giải phẫu (gp_b1_ong_th, tr.6) ghi 1/3 trên là cơ vân (2/3 dưới là cơ trơn)."
+        }
+      ]
+    },
+    {
+      "id": "da-day",
+      "heading": "3. Dạ dày",
+      "sourcePage": 4,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mặt trong có các tiểu thùy dạ dày đường kính 2–4 mm và các phễu dạ dày (tr.3). Dạ dày người có khoảng 15 triệu tuyến và 3,5 triệu rãnh. Biểu mô lợp là biểu mô trụ đơn cao 20–40 µm có khả năng tiết nhầy (tr.3)."
+        },
+        {
+          "type": "table",
+          "headers": ["Loại tuyến dạ dày", "Cấu tạo & tế bào chính"],
+          "rows": [
+            ["Tuyến đáy vị (vùng thân & đáy)", "Tuyến ống thẳng chia nhánh gồm 4 loại TB: TB chính (hình khối vuông, 1/2–1/3 dưới, hạt 1–3 µm chứa propepsin), TB viền (Ø khoảng 25 µm, ưa acid, nhiều ti thể, tiết HCl dạng Cl⁻ và H⁺), TB nhầy cổ tuyến và TB ưa bạc (tiết serotonin)"],
+            ["Tuyến môn vị", "Tuyến ống cong queo chia nhánh; TB nhầy hình khối vuông và TB ưa bạc tiết gastrine kích thích TB viền"],
+            ["Tuyến tâm vị", "Cấu tạo giống tuyến môn vị, cũng có thể có tế bào ưa bạc"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Cơ niêm tạo dải phẳng liên tục; dưới niêm mạc có nhiều tế bào mỡ, dưỡng bào, lympho tự do, bạch cầu hạt trung tính (tr.4–5).",
+            "Tầng cơ gồm 3 lớp cơ trơn (trong chéo, giữa vòng, ngoài dọc); giữa vòng và dọc có tùng Auerbach; ở môn vị có cơ thắt môn vị hướng vòng (tr.5).",
+            "Tầng vỏ ngoài phủ bởi trung biểu mô (tr.5)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ruot-non",
+      "heading": "4. Ruột non",
+      "sourcePage": 7,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Chiều dài 4–6 m (tr.5). Ba hình thức tăng diện tích hấp thu: (1) van ngang Kerckring (cao 8–10 mm, rộng 3–4 mm, dài 2–5 cm; tá tràng chưa có, giảm ở nửa dưới hồi tràng); (2) nhung mao ruột (cao 200–500 µm); (3) vi nhung mao trên bề mặt tế bào hấp thu (tr.5–6).",
+            "Biểu mô trụ đơn gồm 3 loại tế bào (tr.6–7): tế bào hấp thu/mâm khía (cao 20–26 µm), tế bào hình đài và tế bào ưa bạc (ưa chrom, tiết serotonin).",
+            "Lớp đệm (tr.7–8): có mảng Peyer ở hồi tràng (hình bầu dục dài 8–20 mm, mỗi mảng 30–40 nang bạch huyết; trong sốt thương hàn viêm mạnh gây loét, chảy máu, thủng); mạch dưỡng trấp trung tâm; cơ Brucke.",
+            "Tuyến Lieberkuhn (tr.7–8): có ở mọi đoạn ruột non, thêm tế bào Paneth ở đáy tuyến. Tuyến Brunner (tr.8): chỉ có ở tá tràng, nằm ở lớp đệm và tầng dưới niêm mạc, đổ vào ruột qua tuyến Lieberkuhn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ruot-gia-thua-hm",
+      "heading": "5. Ruột già, ruột thừa & ống hậu môn",
+      "sourcePage": 9,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Đoạn ruột", "Đặc điểm vi thể phân biệt"],
+          "rows": [
+            ["Ruột già (tr.8–9)", "Niêm mạc nhẵn, không nhung mao và van; biểu mô trụ đơn nhiều TB hình đài hơn ruột non; tuyến Lieberkuhn dài thẳng (nhiều TB hình đài, ít TB ưa bạc và Paneth); lớp cơ dọc dày thành 3 dải cơ"],
+            ["Ruột thừa (tr.9)", "Dài 5 cm, lòng hẹp hình khế không có phân; mô bạch huyết phát triển mạnh tạo lympho bào; cơ niêm không liên tục; không có 3 dải cơ dọc"],
+            ["Ống hậu môn (tr.10)", "Có cột Mocganhi; trên lát tầng không sừng hóa, đến lỗ hậu môn lát tầng sừng hóa; đám rối tĩnh mạch lớn (giãn gây trĩ); cơ thắt gồm cơ trơn và cơ vân, cơ nâng hậu môn là cơ vân hướng dọc"]
+          ]
+        }
+      ]
+    }
+  ]
+}

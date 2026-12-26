@@ -1,0 +1,291 @@
+{
+  "lessonId": "tn_gp_bang_quang_day_chau",
+  "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+  "questions": [
+    {
+      "id": "tn_gp_bang_quang_day_chau_q01",
+      "lessonId": "tn_gp_bang_quang_day_chau",
+      "difficulty": "easy",
+      "question": "Tại mặt sau bàng quang ở nam, niệu quản bắt chéo với ống dẫn tinh theo vị trí nào?",
+      "options": {
+        "A": "Niệu quản đi ở phía trước ống dẫn tinh",
+        "B": "Ống dẫn tinh đi ở trước niệu quản",
+        "C": "Ống dẫn tinh đi ở phía dưới niệu quản",
+        "D": "Niệu quản đi ở phía ngoài ống dẫn tinh"
+      },
+      "correctKey": "B",
+      "tags": ["niệu quản", "ống dẫn tinh", "nam"],
+      "explanation": "Ở mặt sau bàng quang nam giới, niệu quản bắt chéo với ống dẫn tinh và ống dẫn tinh nằm ở trước niệu quản.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 205,
+      "sourceQuote": "Ở đây, niệu quản bắt chéo với ống dẫn tinh (ống dẫn tinh ở trước niệu quản) (H.41.5).",
+      "targetSectionId": "nieu-quan-chau-hong"
+    },
+    {
+      "id": "tn_gp_bang_quang_day_chau_q02",
+      "lessonId": "tn_gp_bang_quang_day_chau",
+      "difficulty": "easy",
+      "question": "Đoạn niệu quản nội thành chạy chếch trong thành bàng quang dài khoảng bao nhiêu?",
+      "options": {
+        "A": "Khoảng 2 cm",
+        "B": "Khoảng 5 cm",
+        "C": "Khoảng 1 cm",
+        "D": "Khoảng 4 cm"
+      },
+      "correctKey": "A",
+      "tags": ["niệu quản", "đoạn nội thành"],
+      "explanation": "Khi vào thành bàng quang, niệu quản chạy chếch vào trong, ra trước và xuống dưới với chiều dài đoạn nội thành khoảng 2 cm.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 206,
+      "sourceQuote": "Đoạn niệu quản nội thành này dài khoảng 2 cm.",
+      "targetSectionId": "nieu-quan-noi-thanh-cau-truc"
+    },
+    {
+      "id": "tn_gp_bang_quang_day_chau_q03",
+      "lessonId": "tn_gp_bang_quang_day_chau",
+      "difficulty": "easy",
+      "question": "Theo Nguyễn Quang Quyền Tập 2, thành niệu quản có độ dày và số lớp cấu tạo như thế nào?",
+      "options": {
+        "A": "Dày khoảng 2 mm, gồm bốn lớp",
+        "B": "Dày khoảng 3 mm, gồm ba lớp",
+        "C": "Dày khoảng 1 mm, gồm ba lớp",
+        "D": "Dày khoảng 1 mm, gồm hai lớp"
+      },
+      "correctKey": "C",
+      "tags": ["niệu quản", "cấu trúc"],
+      "explanation": "Thành niệu quản dày khoảng 1 mm và gồm ba lớp là niêm mạc, lớp cơ và lớp bao ngoài.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 206,
+      "sourceQuote": "Thành niệu quản dầy khoảng 1 mm được cấu tạo gồm ba lớp :",
+      "targetSectionId": "nieu-quan-noi-thanh-cau-truc"
+    },
+    {
+      "id": "tn_gp_bang_quang_day_chau_q04",
+      "lessonId": "tn_gp_bang_quang_day_chau",
+      "difficulty": "easy",
+      "question": "Đáy chậu được chia thành phần trước và phần sau bởi đường mốc nào sau đây?",
+      "options": {
+        "A": "Đường dọc nối từ khớp mu tới xương cụt",
+        "B": "Đường ngang đi qua ngay phía sau hai ụ ngồi",
+        "C": "Đường ngang đi qua ngay phía trên khớp mu",
+        "D": "Đường ngang đi qua ngay phía trước hai ụ ngồi"
+      },
+      "correctKey": "D",
+      "tags": ["đáy chậu", "phân chia"],
+      "explanation": "Một đường ngang đi qua ngay phía trước hai ụ ngồi chia đáy chậu thành đáy chậu trước có hoành niệu-dục và đáy chậu sau có hoành chậu.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 256,
+      "sourceQuote": "Đáy chậu được chia làm hai phần bởi một đường ngang đi qua ngay phía trước hai ụ ngồi",
+      "targetSectionId": "dai-cuong-day-chau"
+    },
+    {
+      "id": "tn_gp_bang_quang_day_chau_q05",
+      "lessonId": "tn_gp_bang_quang_day_chau",
+      "difficulty": "easy",
+      "question": "Cơ ngang đáy chậu nông ở nam bám tận vào cấu trúc nào?",
+      "options": {
+        "A": "Mặt trong của vật hang",
+        "B": "Mạc sâu của dương vật",
+        "C": "Bờ sau hoành niệu dục",
+        "D": "Trung tâm gân đáy chậu"
+      },
+      "correctKey": "D",
+      "tags": ["đáy chậu nông", "cơ ngang đáy chậu nông"],
+      "explanation": "Cơ ngang đáy chậu nông có nguyên ủy ở phần dưới mặt trong ngành xương ngồi và bám tận vào trung tâm gân đáy chậu.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 258,
+      "sourceQuote": "Bám tận : trung tâm gân đáy chậu.",
+      "targetSectionId": "mac-khoang-nong"
+    },
+    {
+      "id": "tn_gp_bang_quang_day_chau_q06",
+      "lessonId": "tn_gp_bang_quang_day_chau",
+      "difficulty": "easy",
+      "question": "Nhánh thần kinh nào vận động cả ba cơ nằm trong khoang nông của vùng niệu dục nam?",
+      "options": {
+        "A": "Thần kinh lưng dương vật",
+        "B": "Nhánh đáy chậu thần kinh thẹn",
+        "C": "Thần kinh trực tràng dưới",
+        "D": "Thần kinh sinh dục đùi"
+      },
+      "correctKey": "B",
+      "tags": ["đáy chậu nông", "thần kinh thẹn"],
+      "explanation": "Cả ba cơ trong ngăn đáy chậu nông gồm cơ ngang đáy chậu nông, cơ ngồi hang và cơ hành xốp đều do nhánh đáy chậu của thần kinh thẹn vận động.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 259,
+      "sourceQuote": "Thần kinh vận động các cơ này là nhánh đáy chậu của thần kinh thẹn.",
+      "targetSectionId": "mac-khoang-nong"
+    },
+    {
+      "id": "tn_gp_bang_quang_day_chau_q07",
+      "lessonId": "tn_gp_bang_quang_day_chau",
+      "difficulty": "easy",
+      "question": "Theo bài giảng, hoành niệu dục ở nam gồm cơ thắt niệu đạo và thành phần nào sau đây?",
+      "options": {
+        "A": "Hai cơ ngang đáy chậu sâu",
+        "B": "Hai cơ ngang đáy chậu nông",
+        "C": "Hai cơ ngồi hang hai bên",
+        "D": "Hai cơ hành xốp hai bên"
+      },
+      "correctKey": "A",
+      "tags": ["đáy chậu sâu", "hoành niệu dục"],
+      "explanation": "Chiếm trọn khoang đáy chậu sâu là hoành niệu - dục gồm hai cơ ngang đáy chậu sâu và cơ thắt niệu đạo.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 259,
+      "sourceQuote": "Chiếm trọn ngăn này là hoành niệu - dục gồm hai cơ ngang đáy chậu sâu và cơ thắt niệu đạo (H.44.3A).",
+      "targetSectionId": "khoang-day-chau-sau"
+    },
+    {
+      "id": "tn_gp_bang_quang_day_chau_q08",
+      "lessonId": "tn_gp_bang_quang_day_chau",
+      "difficulty": "medium",
+      "question": "Ở nữ khi tới phần giữa dây chằng rộng, niệu quản bắt chéo động mạch tử cung ở vị trí và khoảng cách nào?",
+      "options": {
+        "A": "Trước động mạch, cách cổ tử cung khoảng 2 đến 3 cm",
+        "B": "Sau động mạch, cách cổ tử cung khoảng 2 đến 3 cm",
+        "C": "Sau động mạch, cách cổ tử cung khoảng 8 đến 15 mm",
+        "D": "Trước động mạch, cách cổ tử cung khoảng 8 đến 15 mm"
+      },
+      "correctKey": "C",
+      "tags": ["niệu quản", "động mạch tử cung", "nữ"],
+      "explanation": "Niệu quản chui vào đáy dây chằng rộng và tại phần giữa dây chằng rộng bắt chéo phía sau động mạch tử cung, cách cổ tử cung và thành âm đạo khoảng 8 - 15 mm.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 205,
+      "sourceQuote": "Khi tới phần giữa dây chằng rộng, niệu quản bắt chéo ở phía sau động mạch tử cung, chỗ bắt chéo này cách cổ tử cung và thành âm đạo khoảng 8 - 15 mm.",
+      "targetSectionId": "nieu-quan-chau-hong"
+    },
+    {
+      "id": "tn_gp_bang_quang_day_chau_q09",
+      "lessonId": "tn_gp_bang_quang_day_chau",
+      "difficulty": "medium",
+      "question": "Khoảng cách giữa hai lỗ niệu quản trong lòng bàng quang thay đổi như thế nào từ lúc bàng quang rỗng sang đầy?",
+      "options": {
+        "A": "Giảm từ 5 cm xuống còn 2,5 cm",
+        "B": "Tăng từ 2 cm lên khoảng 4 cm",
+        "C": "Giữ nguyên khoảng cách 5 cm mọi lúc",
+        "D": "Tăng từ 2,5 cm lên khoảng 5 cm"
+      },
+      "correctKey": "D",
+      "tags": ["lỗ niệu quản", "bàng quang"],
+      "explanation": "Khi tới cắm vào thành bàng quang hai niệu quản cách nhau khoảng 5 cm lúc rỗng, còn hai lỗ niệu quản cách nhau 2,5 cm khi rỗng và tăng lên 5 cm khi đầy.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 206,
+      "sourceQuote": "Hai lỗ niệu quản cách xa nhau 2,5 cm khi bàng quang rỗng và 5 cm khi bàng quang đầy.",
+      "targetSectionId": "nieu-quan-noi-thanh-cau-truc"
+    },
+    {
+      "id": "tn_gp_bang_quang_day_chau_q10",
+      "lessonId": "tn_gp_bang_quang_day_chau",
+      "difficulty": "medium",
+      "question": "Dù lỗ niệu quản không có van, nước tiểu không trào ngược từ bàng quang lên niệu quản nhờ phối hợp yếu tố nào?",
+      "options": {
+        "A": "Sóng nhu động ngược chiều kèm áp lực âm trong bể thận",
+        "B": "Đoạn nội thành dài, chạy chếch kèm cơ bàng quang co thắt",
+        "C": "Vòng cơ dày lớp ngoài cùng ép sát quanh hai lỗ niệu quản",
+        "D": "Nếp niêm mạc hình phễu che kín lỗ niệu quản suốt chu kỳ"
+      },
+      "correctKey": "B",
+      "tags": ["niệu quản", "chống trào ngược"],
+      "explanation": "Đường đi dài và chếch của đoạn niệu quản nội thành kèm sự co thắt của cơ bàng quang có tác dụng như một van ngăn nước tiểu trào ngược lên niệu quản.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 206,
+      "sourceQuote": "Lỗ niệu quản không có van, nhưng do đường đi của đoạn niệu quản nội thành khá dài và chếch kèm theo sự co thắt của cơ bàng quang (các yếu tố này có tác dụng như một van) nên nước tiểu không trào ngược từ bàng quang lên niệu quản được.",
+      "targetSectionId": "nieu-quan-noi-thanh-cau-truc"
+    },
+    {
+      "id": "tn_gp_bang_quang_day_chau_q11",
+      "lessonId": "tn_gp_bang_quang_day_chau",
+      "difficulty": "medium",
+      "question": "Các tầng sợi trong lớp cơ thành niệu quản được sắp xếp theo thứ tự từ trong ra ngoài như thế nào?",
+      "options": {
+        "A": "Trong cơ vòng, giữa cơ dọc, ngoài vài bó cơ vòng",
+        "B": "Trong cơ chéo, giữa cơ vòng, ngoài vài bó cơ dọc",
+        "C": "Trong cơ dọc, giữa cơ vòng, ngoài vài bó cơ dọc",
+        "D": "Trong cơ dọc, giữa cơ dọc, ngoài dày các bó vòng"
+      },
+      "correctKey": "C",
+      "tags": ["niệu quản", "lớp cơ"],
+      "explanation": "Lớp cơ của thành niệu quản gồm ba lớp: lớp trong cơ dọc, lớp giữa cơ vòng và lớp ngoài thô sơ chỉ gồm vài bó cơ dọc.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 206,
+      "sourceQuote": "Lớp cơ (tunica muscularis) gồm ba lớp : Lớp trong cơ dọc, lớp giữa cơ vòng, lớp ngoài thô sơ và chỉ gồm vài bó cơ dọc.",
+      "targetSectionId": "nieu-quan-noi-thanh-cau-truc"
+    },
+    {
+      "id": "tn_gp_bang_quang_day_chau_q12",
+      "lessonId": "tn_gp_bang_quang_day_chau",
+      "difficulty": "medium",
+      "question": "Theo thứ tự từ nông vào sâu ở đáy chậu trước nam, lớp nằm ngay dưới khoang đáy chậu sâu là lớp nào?",
+      "options": {
+        "A": "Mạc hoành niệu dục dưới",
+        "B": "Mạc hoành niệu dục trên",
+        "C": "Lớp mạc đáy chậu nông",
+        "D": "Cơ nâng của hoành chậu"
+      },
+      "correctKey": "A",
+      "tags": ["đáy chậu trước", "các lớp mạc"],
+      "explanation": "Thứ tự từ nông vào sâu là da, mạc đáy chậu nông, khoang đáy chậu nông, mạc hoành niệu dục dưới, khoang đáy chậu sâu, mạc hoành niệu-dục trên và hoành chậu hông.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 257,
+      "sourceQuote": "Da, mạc đáy chậu nông, khoang đáy chậu nông, mạc hoành niệu dục dưới, khoang đáy chậu sâu, mạc hoành niệu-dục trên và hoành chậu hông.",
+      "targetSectionId": "dai-cuong-day-chau"
+    },
+    {
+      "id": "tn_gp_bang_quang_day_chau_q13",
+      "lessonId": "tn_gp_bang_quang_day_chau",
+      "difficulty": "medium",
+      "question": "Lớp mạc ở sâu của mạc đáy chậu nông ở nam bám tận ở phía sau và hai bên vào những cấu trúc nào?",
+      "options": {
+        "A": "Sau bám vào xương cụt, hai bên bám vào hai ụ ngồi",
+        "B": "Sau bám dây chằng cùng, hai bên bám ngành dưới xương mu",
+        "C": "Sau bám hoành chậu hông, hai bên bám bờ dưới xương chậu",
+        "D": "Sau bám bờ sau hoành niệu dục, hai bên ngành ngồi mu"
+      },
+      "correctKey": "D",
+      "tags": ["mạc đáy chậu nông", "giới hạn"],
+      "explanation": "Ở phía sau lớp mạc vòng lên bám vào bờ sau hoành niệu dục và trung tâm gân đáy chậu; ở hai bên lớp mạc bám vào ngành ngồi-mu của xương chậu.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 257,
+      "sourceQuote": "bám vào bờ sau của hoành niệu dục (diaphragma urogenitale) và đồng thời cũng bám vào trung tâm gân đáy chậu. Ở hai bên, lớp mạc bám vào ngành ngồi-mu của xương chậu.",
+      "targetSectionId": "mac-khoang-nong"
+    },
+    {
+      "id": "tn_gp_bang_quang_day_chau_q14",
+      "lessonId": "tn_gp_bang_quang_day_chau",
+      "difficulty": "medium",
+      "question": "So sánh tác dụng giữa cơ hành xốp và cơ ngồi hang ở nam, nhận định nào đúng?",
+      "options": {
+        "A": "Cơ ngồi hang tống giọt nước tiểu cuối, cơ hành xốp làm cương",
+        "B": "Cơ hành xốp tống giọt nước tiểu cuối, cơ ngồi hang làm cương",
+        "C": "Cơ ngồi hang co bóp tuyến hành niệu đạo, cơ hành xốp không",
+        "D": "Cơ hành xốp ép niệu đạo màng, cơ ngồi hang cố định"
+      },
+      "correctKey": "B",
+      "tags": ["cơ hành xốp", "cơ ngồi hang"],
+      "explanation": "Cơ ngồi hang chỉ làm cương dương vật do đè ép vật hang; hai cơ hành xốp cùng co vừa làm cương dương vật vừa tống những giọt nước tiểu hay tinh dịch cuối cùng ra khỏi niệu đạo.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 259,
+      "sourceQuote": "Chức năng : hai cơ ở hai bên cùng co sẽ gây ra các động tác : • Làm cương dương vật. • Tống những giọt nước tiểu hay tinh dịch cuối cùng ra khỏi niệu đạo.",
+      "targetSectionId": "mac-khoang-nong"
+    },
+    {
+      "id": "tn_gp_bang_quang_day_chau_q15",
+      "lessonId": "tn_gp_bang_quang_day_chau",
+      "difficulty": "medium",
+      "question": "Thần kinh chi phối và tuyến nằm trong cơ ngang đáy chậu sâu lần lượt là gì?",
+      "options": {
+        "A": "Nhánh đáy chậu thần kinh thẹn, có các tuyến tiền liệt",
+        "B": "Nhánh đáy chậu thần kinh thẹn, có hành của vật xốp",
+        "C": "Thần kinh lưng dương vật, có các tuyến hành niệu đạo",
+        "D": "Thần kinh trực tràng dưới, có các bó cơ nâng hậu môn"
+      },
+      "correctKey": "C",
+      "tags": ["cơ ngang đáy chậu sâu", "tuyến hành niệu đạo"],
+      "explanation": "Cơ ngang đáy chậu sâu chứa các tuyến hành niệu đạo ở bên trong và do thần kinh lưng dương vật (một nhánh của thần kinh thẹn) chi phối.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 259,
+      "sourceQuote": "Trong cơ có các tuyến hành niệu đạo. Thần kinh : thần kinh lưng dương vật, một nhánh của thần kinh thẹn.",
+      "targetSectionId": "khoang-day-chau-sau"
+    }
+  ]
+}

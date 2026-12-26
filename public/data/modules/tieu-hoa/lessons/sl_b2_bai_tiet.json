@@ -1,0 +1,353 @@
+{
+  "id": "sl_b2_bai_tiet",
+  "moduleId": "tieu-hoa",
+  "folderId": "sinh-ly",
+  "title": "Hoạt động bài tiết và điều hòa bài tiết của hệ tiêu hóa",
+  "shortTitle": "Bài tiết & điều hòa tiêu hóa",
+  "sourceFile": "HOẠT_ĐỘNG_BÀI_TIẾT_VÀ_ĐIỀU_HÒA_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.1.pdf",
+  "pageCount": 13,
+  "pdfPath": null,
+  "objectives": [
+    "Trình bày được hoạt động bài tiết, điều hòa bài tiết của các tuyến tiêu hóa.",
+    "Vận dụng kiến thức sinh lý để giải thích được một số bệnh lý tiêu hóa."
+  ],
+  "linkedFmaIds": [
+    "FMA49184",
+    "FMA59802",
+    "FMA59803",
+    "FMA59804",
+    "FMA59805",
+    "FMA7148",
+    "FMA7198",
+    "FMA10419",
+    "FMA7197",
+    "FMA7202",
+    "FMA7200",
+    "FMA7206",
+    "FMA7201"
+  ],
+  "toc": [
+    {
+      "id": "tong-quan-cac-dich",
+      "label": "1. Tổng quan so sánh các dịch"
+    },
+    {
+      "id": "bai-tiet-mieng",
+      "label": "2. Bài tiết nước bọt"
+    },
+    {
+      "id": "bai-tiet-da-day-thanh-phan",
+      "label": "3. Thành phần dịch vị"
+    },
+    {
+      "id": "dieu-hoa-bai-tiet-da-day",
+      "label": "4. Điều hòa & giai đoạn dịch vị"
+    },
+    {
+      "id": "bai-tiet-dich-tuy",
+      "label": "5. Dịch tụy ngoại tiết"
+    },
+    {
+      "id": "bai-tiet-dich-mat",
+      "label": "6. Dịch mật"
+    },
+    {
+      "id": "bai-tiet-dich-ruot-va-ruot-gia",
+      "label": "7. Dịch ruột & ruột già"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tong-quan-cac-dich",
+      "heading": "1. Bảng so sánh tính chất chung các dịch tiêu hóa",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Loại dịch",
+            "Thể tích / ngày",
+            "pH",
+            "Tỷ lệ nước",
+            "Đặc điểm cảm quan / nguồn gốc"
+          ],
+          "rows": [
+            [
+              "Nước bọt",
+              "800 – 1500 ml",
+              "6 – 7,4",
+              "98 – 99%",
+              "Không màu, hơi nhầy."
+            ],
+            [
+              "Dịch vị",
+              "3000 ml",
+              "1",
+              "98 – 99%",
+              "Không màu, hơi quánh."
+            ],
+            [
+              "Dịch tụy ngoại tiết",
+              "1000 – 1200 ml",
+              "7,8 – 8,4",
+              "98%",
+              "Không màu; nang tụy → ống tụy chính → tá tràng."
+            ],
+            [
+              "Dịch mật",
+              "Không nêu trong bài này",
+              "7 – 7,7",
+              "Không nêu trong bài này",
+              "Trong suốt, màu xanh đến vàng tùy mức độ cô đặc."
+            ],
+            [
+              "Dịch ruột",
+              "1500 – 2000 ml",
+              "7,5 – 8",
+              "98 – 99%",
+              "Lỏng, quánh, đục."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Đối chiếu số liệu dịch tụy giữa 2 bài",
+          "text": "Bài sinh lý này ghi lượng dịch tụy 1000–1200 ml/ngày (tr.7), trong khi bài hóa sinh tụy (hs_b1_tuy_ngoai_tiet, tr.1) ghi khoảng 1,5–2,0 lít/24 giờ."
+        }
+      ]
+    },
+    {
+      "id": "bai-tiet-mieng",
+      "heading": "2. Hoạt động bài tiết ở miệng và thực quản",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Thành phần vô cơ: ion K+, Na+, Ca++, lượng nhỏ muối phosphat và bicarbonat (khi độ kiềm tăng cao, các muối kết tủa bám chân răng gây cao răng).",
+            "Thành phần hữu cơ: enzym amylase (bài giảng in \"pyalin\", pH tối ưu 6,5, thủy phân tinh bột chín thành maltose tạo vị ngọt khi nhai kỹ), enzym lyzozym (khử trùng giúp miệng không bị hôi) và chất nhầy muxin (bao bọc, bôi trơn viên thức ăn).",
+            "Chức năng khác: thấm ướt niêm mạc miệng, giúp phát âm, dễ nuốt và trung hòa một số chất toan, kiềm, kích thích mạnh (chua, cay, đắng).",
+            "Điều hòa thần kinh: bài tiết liên tục nhưng tăng mạnh trong bữa ăn nhờ phản xạ không điều kiện (thức ăn chạm niêm mạc lưỡi, miệng, răng) và phản xạ có điều kiện (nhìn, ngửi, nghĩ đến thức ăn từng ăn).",
+            "Điều hòa thể dịch: khi hoạt động, tuyến nước bọt tiết kallikrein vào máu biến kalinogen thành bradykinin hoạt động gây giãn mạch và tăng bài tiết nước bọt."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bai-tiet-da-day-thanh-phan",
+      "heading": "3. Thành phần và tác dụng của dịch vị",
+      "sourcePage": 2,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Thành phần",
+            "pH / nguồn gốc",
+            "Tác dụng & ý nghĩa lâm sàng"
+          ],
+          "rows": [
+            [
+              "Pepsin",
+              "pH 1,6 – 3,2",
+              "Phân giải 10–20% protid thức ăn thành chuỗi polypeptid (10–12 acid amin)."
+            ],
+            [
+              "Lipase dịch vị",
+              "pH 6",
+              "Hoạt động rất yếu, phân giải phần rất nhỏ lipid thành acid béo và monoglycerid."
+            ],
+            [
+              "Enzym tiêu glucid",
+              "Không có riêng",
+              "Dịch vị không có enzym tiêu glucid; chỉ có lượng nhỏ amylase từ miệng xuống phân giải tinh bột chín thành maltose."
+            ],
+            [
+              "HCl",
+              "Tế bào viền (tạo qua CA và bơm H+–K+–ATPase)",
+              "6 tác dụng: hoạt hóa pepsinogen thành pepsin; tạo pH cho pepsin; tham gia đóng mở môn vị; sát khuẩn chống lên men; làm trương protein, phá vỡ mô liên kết thịt; thủy phân cellulose thực vật non."
+            ],
+            [
+              "Chất nhầy",
+              "Glycoprotein & mucopolysaccarid (tế bào phụ, biểu mô)",
+              "Tạo màng dai có tính kiềm bao phủ niêm mạc, chống ăn mòn của HCl/pepsin và bôi trơn. Giảm tiết gây viêm loét dạ dày–tá tràng."
+            ],
+            [
+              "Yếu tố nội (IF)",
+              "Mucoprotein do tế bào viền bài tiết",
+              "Gắn vitamin B12 thành phức hợp B12–IF giúp hấp thu 80% vitamin B12 ở hồi tràng. Teo niêm mạc dạ dày thiếu IF gây thiếu máu ác tính."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Cơ chế tạo HCl tại tế bào viền: CO2 từ dịch ngoại bào vào bào tương kết hợp H2O nhờ enzym carbonic anhydrase (CA) tạo H2CO3 phân ly thành H+ và HCO3-. Ion H+ được bơm proton H+–K+–ATPase vận chuyển vào lòng kênh tế bào viền; Cl- được vận chuyển tích cực vào bào tương rồi khuếch tán ra lòng kênh kết hợp H+ tạo HCl; HCO3- trao đổi ngược chiều với Cl- ra dịch ngoại bào; Na+ trong bào tương đổi chỗ cho K+."
+        }
+      ]
+    },
+    {
+      "id": "dieu-hoa-bai-tiet-da-day",
+      "heading": "4. Điều hòa và các giai đoạn bài tiết dịch vị",
+      "sourcePage": 5,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Cơ chế thần kinh: dây thần kinh X (phế vị) có sợi vận động kích thích trực tiếp tuyến dạ dày, gián tiếp qua đám rối Meissner, và kích thích tế bào G (tiết gastrin) cùng tế bào H (tiết histamin) ở hang vị. Sợi cảm giác nhận sức căng, tác dụng hóa học, pH, cho nhánh vào đám rối và tế bào G, H.",
+            "Cơ chế thể dịch kích thích: gastrin (polypeptid do tế bào G hang vị tiết → tăng HCl và pepsinogen ở thân/đáy); histamin (do tế bào H tiết → tăng tác dụng gastrin và acetylcholin kích thích HCl; ứng dụng thuốc ức chế histamin trong điều trị viêm loét); corticoid vỏ thượng thận (tăng HCl, pepsinogen nhưng giảm chất nhầy nên không dùng cortisol cho người loét dạ dày–tá tràng).",
+            "Cơ chế thể dịch ức chế: adrenalin và noradrenalin (tủy thượng thận) làm giảm tiết dịch vị; các hormon peptid ức chế gồm secretin tá tràng, somatostatin và cholecystokinin."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Giai đoạn",
+            "Tỷ lệ dịch / bữa ăn",
+            "Cơ chế chính"
+          ],
+          "rows": [
+            [
+              "Giai đoạn đầu (thần kinh)",
+              "1/5 lượng dịch",
+              "Kích thích nghe, ngửi, nhìn, nghĩ tới thức ăn (dịch vị tâm lý) và khi thức ăn trong miệng chưa xuống dạ dày. Sợ hãi/lo âu làm giảm tiết; cáu giận làm tăng tiết."
+            ],
+            [
+              "Giai đoạn dạ dày",
+              "2/3 lượng dịch",
+              "Thức ăn trong dạ dày kích thích tiết gastrin (vùng hang), phản xạ thần kinh ruột tại chỗ và dây X; tiết liên tục khi thức ăn còn lưu lại."
+            ],
+            [
+              "Giai đoạn ruột",
+              "Số lượng ít",
+              "Thức ăn làm căng tá tràng, sản phẩm tiêu hóa protein và HCl kích thích tá tràng tiết lượng nhỏ gastrin."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Lưu ý sai khác nội tại trong bài giảng gốc",
+          "text": "Ở trang 2 (phần nước bọt), nhìn/ngửi/nghĩ đến thức ăn được gọi là phản xạ có điều kiện; còn ở trang 6 (phần dịch vị), tài liệu gốc lại in nhãn \"Phản xạ không điều kiện\" cho nghe/ngửi/nhìn/nghĩ và \"Phản xạ có điều kiện\" cho khi thức ăn vào miệng."
+        }
+      ]
+    },
+    {
+      "id": "bai-tiet-dich-tuy",
+      "heading": "5. Dịch tụy ngoại tiết và điều hòa bài tiết",
+      "sourcePage": 7,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Nhóm enzym",
+            "Enzym / tiền men",
+            "pH tối ưu",
+            "Cơ chế hoạt hóa & tác dụng"
+          ],
+          "rows": [
+            [
+              "Tiêu protid",
+              "Trypsinogen → Trypsin",
+              "7,9 (hoạt hóa); 8 (hoạt động)",
+              "Hoạt hóa nhờ enterokinase (dịch ruột) hoặc tự hoạt hóa bởi trypsin. Cắt liên kết peptid có nhóm -CO của acid amin kiềm (lysine, arginin) thành polypeptid."
+            ],
+            [
+              "Tiêu protid",
+              "Chymotrypsinogen → Chymotrypsin",
+              "8",
+              "Hoạt hóa nhờ trypsin. Cắt liên kết peptid có nhóm -CO của acid amin nhân thơm thành polypeptid."
+            ],
+            [
+              "Tiêu protid",
+              "Procarboxypeptidase → Carboxypeptidase",
+              "8",
+              "Hoạt hóa nhờ trypsin. Cắt acid amin ở đầu C chuỗi polypeptid thành acid amin tự do."
+            ],
+            [
+              "Tiêu lipid",
+              "Lipase, phospholipase, cholesterol-esterase",
+              "8",
+              "Cần muối mật nhũ tương hóa lipid trước; phân giải thành acid béo, glycerol và monoglycerid."
+            ],
+            [
+              "Tiêu glucid",
+              "Amylase",
+              "7,1",
+              "Phân giải tinh bột sống và tinh bột chín thành maltose."
+            ],
+            [
+              "Tiêu glucid",
+              "Maltase",
+              "5,8 – 6,2",
+              "Phân giải maltose thành glucose."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Bảo vệ tuyến tụy: trypsin được tiết dưới dạng trypsinogen không hoạt động nên không tự tiêu hủy ống tuyến và nhu mô tụy. Khi dịch ruột tràn vào ống tụy hoặc ứ đọng dịch tụy khiến trypsinogen hoạt hóa ngay tại tụy sẽ gây viêm tụy cấp.",
+            "Vai trò NaHCO3: chất vô cơ quan trọng nhất, trung hòa HCl từ dạ dày xuống và tạo pH thích hợp cho enzym dịch tụy hoạt động (bài tiết qua cơ chế trao đổi ion từ máu qua tế bào ống tuyến tụy).",
+            "Điều hòa thần kinh: nhánh ruột dây X kích thích đám rối Meissner giải phóng acetylcholin làm tế bào nang và ống tuyến tăng tiết dịch tụy.",
+            "Điều hòa thể dịch: gastrin và cholecystokinin (CCK — do tá tràng và phần trên hỗng tràng tiết khi có thức ăn) kích thích nang tụy tiết enzym; secretin (do tá tràng và phần trên hỗng tràng tiết khi HCl vị trấp vào tá tràng) kích thích tiết nhiều HCO3- và rất ít enzym."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bai-tiet-dich-mat",
+      "heading": "6. Dịch mật",
+      "sourcePage": 10,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Nguồn gốc & tính chất: do tế bào gan bài tiết đổ vào ống mật chủ xuống tá tràng; chất lỏng trong suốt, màu từ xanh sang vàng tùy mức độ cô đặc và thành phần sắc tố; pH = 7–7,7.",
+            "Thành phần chính: muối mật, sắc tố mật, điện giải và lecithin.",
+            "Muối mật (thành phần duy nhất có tác dụng tiêu hóa): nhũ tương hóa lipid làm tăng tác dụng của lipase và enzym khác; hỗ trợ hấp thu lipid qua hạt micell và hấp thu vitamin tan trong mỡ A, D, E, K (suy gan gây tăng lipid trong phân).",
+            "Sắc tố mật: sản phẩm thoái hóa của hemoglobin, nhuộm vàng dịch và phân. Khi tắc ống dẫn mật hoặc xơ gan, sắc tố mật không xuống ruột mà ứ lại trong máu gây vàng da, vàng niêm mạc và phân màu trắng."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bai-tiet-dich-ruot-va-ruot-gia",
+      "heading": "7. Dịch ruột và hoạt động bài tiết ở ruột già",
+      "sourcePage": 11,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Nhóm enzym dịch ruột",
+            "Các enzym chính",
+            "Sản phẩm / tác dụng"
+          ],
+          "rows": [
+            [
+              "Tiêu protid",
+              "Aminopeptidase, iminopeptidase",
+              "Phân giải protid thành acid amin."
+            ],
+            [
+              "Tiêu lipid",
+              "Lipase, phospholipase, cholesterol-esterase",
+              "Phân giải lipid thành acid béo, glycerol và monoglycerid."
+            ],
+            [
+              "Tiêu glucid",
+              "Amylase, maltase, sucrase, lactase",
+              "Amylase: tinh bột chín/sống → maltose; maltase: maltose → glucose; sucrase: sucarose → glucose + fructose; lactase: lactose → glucose + galactose."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Điều hòa dịch ruột: phối hợp cơ chế thần kinh (phản xạ thần kinh ruột tại chỗ phụ thuộc lượng nhũ trấp) và thể dịch (secretin và cholecystokinin kích thích tăng tiết).",
+            "Hoạt động bài tiết ở ruột già: hầu như không bài tiết enzym tiêu hóa, chỉ tiêu hóa nốt phần nhỏ thức ăn nhờ enzym từ ruột non đổ xuống và tiết ít dịch nhầy bảo vệ niêm mạc ruột."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "lessonId": "dl_b1_thuoc_loet",
+  "sourceFile": "Handout_-_thuốc_dạ_dày_tá_tràng4.1.pdf",
+  "questions": [
+    {
+      "id": "dl_b1_thuoc_loet_q01",
+      "lessonId": "dl_b1_thuoc_loet",
+      "difficulty": "easy",
+      "question": "Theo tài liệu, tỷ lệ nhiễm xoắn khuẩn Helicobacter pylori ở người bệnh loét tá tràng là bao nhiêu?",
+      "options": {
+        "A": "Khoảng 95% người bệnh loét tá tràng",
+        "B": "Khoảng 50% người bệnh loét tá tràng",
+        "C": "Khoảng 70% người bệnh loét tá tràng",
+        "D": "Khoảng 20% người bệnh loét tá tràng"
+      },
+      "correctKey": "A",
+      "tags": ["dai-cuong", "h-pylori"],
+      "explanation": "Bài giảng nêu khoảng 95% người loét tá tràng và 70–80% người loét dạ dày có xoắn khuẩn Helicobacter pylori.",
+      "sourceFile": "Handout_-_thuốc_dạ_dày_tá_tràng4.1.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "khoảng 95% người loét tá tràng và 70- 80% người loét dạ dày có vi khuẩn này",
+      "targetSectionId": "sec_dai_cuong"
+    },
+    {
+      "id": "dl_b1_thuoc_loet_q02",
+      "lessonId": "dl_b1_thuoc_loet",
+      "difficulty": "easy",
+      "question": "Loại tế bào nào của tuyến dạ dày đảm nhiệm việc tiết pepsinogen?",
+      "options": {
+        "A": "Tế bào thành hay tế bào viền",
+        "B": "Tế bào chính ở lớp tuyến vị",
+        "C": "Tế bào G sản xuất nội tiết",
+        "D": "Tế bào nhày biểu mô nông"
+      },
+      "correctKey": "B",
+      "tags": ["sinh-ly", "bai-tiet"],
+      "explanation": "Tuyến tiết dạ dày gồm 4 loại tế bào: tế bào thành tiết HCl và yếu tố nội tại, tế bào chính tiết pepsinogen, tế bào G tiết gastrin, tế bào nhày tiết chất nhày.",
+      "sourceFile": "Handout_-_thuốc_dạ_dày_tá_tràng4.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Tế bào chính tiết pepsinogen.",
+      "targetSectionId": "sec_dai_cuong"
+    },
+    {
+      "id": "dl_b1_thuoc_loet_q03",
+      "lessonId": "dl_b1_thuoc_loet",
+      "difficulty": "easy",
+      "question": "Các thuốc kháng acid làm giảm hoạt tính pepsin và bị bất hoạt hoàn toàn khi pH dạ dày đạt mốc nào?",
+      "options": {
+        "A": "Khi pH dịch vị đạt tới mức 1,3",
+        "B": "Khi pH dịch vị đạt tới mức 2,0",
+        "C": "Khi pH dịch vị đạt tới mức 5,0",
+        "D": "Khi pH dịch vị đạt tới mức 3,5"
+      },
+      "correctKey": "C",
+      "tags": ["khang-acid", "co-che"],
+      "explanation": "Hoạt tính pepsin phụ thuộc vào pH dịch vị: ở pH = 2 hoạt tính mạnh hơn 4 lần pH = 1,3, sau đó tăng pH thì giảm dần và tới pH = 5 pepsin bị bất hoạt.",
+      "sourceFile": "Handout_-_thuốc_dạ_dày_tá_tràng4.1.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "khi pH đạt tới 5 thì pepsin hoàn toàn bị bất hoạt.",
+      "targetSectionId": "sec_khang_acid"
+    },
+    {
+      "id": "dl_b1_thuoc_loet_q04",
+      "lessonId": "dl_b1_thuoc_loet",
+      "difficulty": "easy",
+      "question": "Khi dùng đồng thời thuốc kháng acid tại chỗ với thuốc khác, cần uống cách xa nhau tối thiểu bao lâu?",
+      "options": {
+        "A": "Cách xa ít nhất khoảng 30 phút",
+        "B": "Cách xa ít nhất khoảng 60 phút",
+        "C": "Cách xa ít nhất khoảng 6 giờ",
+        "D": "Cách xa ít nhất khoảng 2 giờ"
+      },
+      "correctKey": "D",
+      "tags": ["khang-acid", "tuong-tac"],
+      "explanation": "Thuốc kháng acid tác dụng tại chỗ làm giảm hấp thu nhiều thuốc khác nên phải uống cách xa các thuốc khác ít nhất 2 giờ.",
+      "sourceFile": "Handout_-_thuốc_dạ_dày_tá_tràng4.1.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "phải uống cách xa các thuốc khác ít nhất 2 giờ.",
+      "targetSectionId": "sec_khang_acid"
+    },
+    {
+      "id": "dl_b1_thuoc_loet_q05",
+      "lessonId": "dl_b1_thuoc_loet",
+      "difficulty": "easy",
+      "question": "Trong nhóm thuốc kháng histamin H2, hoạt chất nào có tác dụng mạnh hơn cimetidin khoảng 30 lần?",
+      "options": {
+        "A": "Famotidin",
+        "B": "Ranitidin",
+        "C": "Nizatidin",
+        "D": "Proglumid"
+      },
+      "correctKey": "A",
+      "tags": ["khang-h2", "famotidin"],
+      "explanation": "Famotidin có tác dụng mạnh hơn cimetidin 30 lần và không ức chế CytP450; ranitidin mạnh hơn 4–10 lần, nizatidin tương tự ranitidin.",
+      "sourceFile": "Handout_-_thuốc_dạ_dày_tá_tràng4.1.pdf",
+      "sourcePage": 8,
+      "sourceQuote": "Tác dụng mạnh hơn cimetidin 30 lần.",
+      "targetSectionId": "sec_khang_h2"
+    },
+    {
+      "id": "dl_b1_thuoc_loet_q06",
+      "lessonId": "dl_b1_thuoc_loet",
+      "difficulty": "easy",
+      "question": "Dùng một liều thuốc ức chế bơm proton có thể ức chế bài tiết acid dạ dày kéo dài trong bao lâu?",
+      "options": {
+        "A": "Kéo dài khoảng 4 đến 6 giờ",
+        "B": "Kéo dài khoảng 24 đến 48 giờ",
+        "C": "Kéo dài tối đa khoảng 12 giờ",
+        "D": "Kéo dài khoảng 6 đến 8 giờ"
+      },
+      "correctKey": "B",
+      "tags": ["ppi", "tac-dung"],
+      "explanation": "Một liều PPI ức chế bài tiết acid kéo dài từ 24–48 giờ, vượt trội so với thuốc kháng histamin H2 tối đa chỉ 12 giờ.",
+      "sourceFile": "Handout_-_thuốc_dạ_dày_tá_tràng4.1.pdf",
+      "sourcePage": 8,
+      "sourceQuote": "bài tiết acid ở dạ dày bị ức chế kéo dài từ 24 – 48 giờ",
+      "targetSectionId": "sec_ppi"
+    },
+    {
+      "id": "dl_b1_thuoc_loet_q07",
+      "lessonId": "dl_b1_thuoc_loet",
+      "difficulty": "easy",
+      "question": "Thuốc bảo vệ niêm mạc nào là dẫn xuất prostaglandin tổng hợp chống chỉ định cho phụ nữ mang thai?",
+      "options": {
+        "A": "Sucralfat",
+        "B": "Bismuth subsalicylat",
+        "C": "Misoprostol",
+        "D": "Pirenzepin"
+      },
+      "correctKey": "C",
+      "tags": ["bao-ve-niem-mac", "misoprostol"],
+      "explanation": "Misoprostol là prostaglandin tổng hợp, kích thích bảo vệ niêm mạc và giảm tiết acid, chống chỉ định phụ nữ có thai vì có thể gây sẩy thai.",
+      "sourceFile": "Handout_-_thuốc_dạ_dày_tá_tràng4.1.pdf",
+      "sourcePage": 12,
+      "sourceQuote": "Là prostaglandin tổng hợp.",
+      "targetSectionId": "sec_khac_bao_ve"
+    },
+    {
+      "id": "dl_b1_thuoc_loet_q08",
+      "lessonId": "dl_b1_thuoc_loet",
+      "difficulty": "medium",
+      "question": "Tại sao hiện nay natribicarbonat và calcicarbonat hầu như không còn được chọn làm thuốc kháng acid?",
+      "options": {
+        "A": "Ức chế mạnh enzym gan gây tăng độc tính thuốc khác",
+        "B": "Tạo muối phosphat không tan làm giảm hấp thu xương",
+        "C": "Bị phân hủy nhanh bởi acid trước khi xuống tá tràng",
+        "D": "Sinh khí gây căng dạ dày và gây base máu hồi ứng"
+      },
+      "correctKey": "D",
+      "tags": ["khang-acid", "toan-than"],
+      "explanation": "NaHCO3 và CaCO3 hấp thu vào máu, giải phóng nhanh CO2 làm căng dạ dày dễ thủng ổ loét, gây base máu khi dùng lâu, giữ Na+ hoặc tăng Ca2+ máu và gây tăng tiết acid hồi ứng.",
+      "sourceFile": "Handout_-_thuốc_dạ_dày_tá_tràng4.1.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Giải phóng nhanh CO2, làm căng dạ dày, dễ gây thủng ổ loét.",
+      "targetSectionId": "sec_khang_acid"
+    },
+    {
+      "id": "dl_b1_thuoc_loet_q09",
+      "lessonId": "dl_b1_thuoc_loet",
+      "difficulty": "medium",
+      "question": "Mục đích chính của việc phối hợp nhôm hydroxyd và magnesi hydroxyd trong chế phẩm kháng acid tại chỗ là gì?",
+      "options": {
+        "A": "Cân bằng tác dụng táo bón với tác dụng tẩy tràng",
+        "B": "Ngăn tạo khí CO2 nhanh làm căng giãn thành dạ dày",
+        "C": "Tăng tỷ lệ hấp thu thuốc qua ruột vào tuần hoàn",
+        "D": "Ức chế không hồi phục bơm proton tại tế bào thành"
+      },
+      "correctKey": "A",
+      "tags": ["khang-acid", "phoi-hop"],
+      "explanation": "Mg(OH)2 dùng lâu có tác dụng tẩy tràng do Mg2+ giữ nước, còn Al(OH)3 giảm nhu động tiêu hóa gây táo bón nên thực tế thường dùng chế phẩm phối hợp hai chất.",
+      "sourceFile": "Handout_-_thuốc_dạ_dày_tá_tràng4.1.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "Cho nên trong thực tế thường dùng chế phẩm kết hợp magnesi hydroxyd và nhôm hydroxyd.",
+      "targetSectionId": "sec_khang_acid"
+    },
+    {
+      "id": "dl_b1_thuoc_loet_q10",
+      "lessonId": "dl_b1_thuoc_loet",
+      "difficulty": "medium",
+      "question": "Cơ chế nào giải thích hiện tượng chứng vú to ở nam giới khi dùng cimetidin liều cao kéo dài?",
+      "options": {
+        "A": "Kích thích tiết gastrin kéo dài qua tế bào G dạ dày",
+        "B": "Gắn receptor androgen và làm tăng giải phóng prolactin",
+        "C": "Ức chế tổng hợp prostaglandin tại biểu mô niêm mạc",
+        "D": "Tăng hấp thu calci tại ruột gây rối loạn nội tiết"
+      },
+      "correctKey": "B",
+      "tags": ["khang-h2", "tdkmm"],
+      "explanation": "Dùng cimetidin liều cao kéo dài có thể gặp thiểu năng tình dục, chứng vú to ở nam giới do thuốc gắn vào receptor androgen và làm tăng tiết prolactin.",
+      "sourceFile": "Handout_-_thuốc_dạ_dày_tá_tràng4.1.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "thuốc gắn vào receptor androgen và do tăng tiết prolactin",
+      "targetSectionId": "sec_khang_h2"
+    },
+    {
+      "id": "dl_b1_thuoc_loet_q11",
+      "lessonId": "dl_b1_thuoc_loet",
+      "difficulty": "medium",
+      "question": "Tương tác nào xảy ra khi phối hợp clarithromycin cùng omeprazol trong điều trị tiệt trừ vi khuẩn?",
+      "options": {
+        "A": "Tăng thải trừ omeprazol qua thận làm giảm hiệu quả",
+        "B": "Giảm hấp thu omeprazol do tăng mạnh độ pH dịch vị",
+        "C": "Ức chế chuyển hóa làm nồng độ omeprazol tăng gấp đôi",
+        "D": "Gây kết tủa bất hoạt thuốc ngay trong lòng dạ dày"
+      },
+      "correctKey": "C",
+      "tags": ["ppi", "tuong-tac"],
+      "explanation": "Clarithromycin ức chế chuyển hóa của omeprazol, làm tăng nồng độ omeprazol trong máu lên gấp hai lần.",
+      "sourceFile": "Handout_-_thuốc_dạ_dày_tá_tràng4.1.pdf",
+      "sourcePage": 9,
+      "sourceQuote": "Clarithromycin ức chế chuyển hóa của omeprazol, làm tăng nồng độ omeprazol trong máu lên gấp hai lần.",
+      "targetSectionId": "sec_ppi"
+    },
+    {
+      "id": "dl_b1_thuoc_loet_q12",
+      "lessonId": "dl_b1_thuoc_loet",
+      "difficulty": "medium",
+      "question": "Hướng dẫn dùng viên bao tan trong ruột của thuốc ức chế bơm proton nào phù hợp với bài giảng?",
+      "options": {
+        "A": "Nhai kỹ viên thuốc cùng với 30 ml nước sau ăn",
+        "B": "Nghiền mịn viên thuốc pha nước uống ngay trước ngủ",
+        "C": "Hòa tan viên thuốc vào sữa uống trong bữa ăn trưa",
+        "D": "Nuốt nguyên cả viên trước bữa ăn 30 đến 60 phút"
+      },
+      "correctKey": "D",
+      "tags": ["ppi", "cach-dung"],
+      "explanation": "PPI bị phá hủy trong môi trường acid nên phải dùng dạng viên bao tan trong ruột, nuốt nguyên viên với nước, không nhai hoặc nghiền, uống trước bữa ăn 30 phút – 1 giờ.",
+      "sourceFile": "Handout_-_thuốc_dạ_dày_tá_tràng4.1.pdf",
+      "sourcePage": 10,
+      "sourceQuote": "Khi uống phải nuốt nguyên cả viên với nước (không nhai, nghiền) và nên uống trước bữa ăn 30 phút – 1 giờ.",
+      "targetSectionId": "sec_ppi"
+    },
+    {
+      "id": "dl_b1_thuoc_loet_q13",
+      "lessonId": "dl_b1_thuoc_loet",
+      "difficulty": "medium",
+      "question": "Vì sao người bệnh dùng muối bismuth đường uống có thể xuất hiện tình trạng đi ngoài phân đen?",
+      "options": {
+        "A": "Bismuth phản ứng với H2S vi khuẩn tạo bismuth sulfit",
+        "B": "Thuốc kích thích xuất huyết kín đáo tại niêm mạc ruột",
+        "C": "Bismuth gắn chặt với acid mật tạo phức hợp màu sẫm",
+        "D": "Thuốc chuyển hóa qua gan tạo sắc tố thải theo phân"
+      },
+      "correctKey": "A",
+      "tags": ["bismuth", "tdkmm"],
+      "explanation": "Bismuth hấp thu đường uống chỉ khoảng 1%; phần lớn phản ứng với H2S của vi khuẩn tạo thành bismuth sulfit làm đen phân.",
+      "sourceFile": "Handout_-_thuốc_dạ_dày_tá_tràng4.1.pdf",
+      "sourcePage": 11,
+      "sourceQuote": "Bismuth phản ứng với H2S của vi khuẩn tạo thành bismuth sulfit làm đen phân.",
+      "targetSectionId": "sec_khac_bao_ve"
+    },
+    {
+      "id": "dl_b1_thuoc_loet_q14",
+      "lessonId": "dl_b1_thuoc_loet",
+      "difficulty": "medium",
+      "question": "Điều gì giải thích lý do chống chỉ định sucralfat ở người bệnh suy thận nặng?",
+      "options": {
+        "A": "Thuốc tích lũy magnesi làm tăng nguy cơ rối loạn nhịp",
+        "B": "Nguy cơ tăng nồng độ nhôm máu khi thận giảm thải trừ",
+        "C": "Thuốc gây co mạch thận mạnh dẫn tới vô niệu kéo dài",
+        "D": "Gây tăng bài tiết calci niệu tạo sỏi đường tiết niệu"
+      },
+      "correctKey": "B",
+      "tags": ["sucralfat", "chong-chi-dinh"],
+      "explanation": "Sucralfat là phức hợp của nhôm hydroxyd và sulfat sucrose; tài liệu chống chỉ định ở suy thận nặng do nguy cơ tăng nồng độ nhôm trong máu.",
+      "sourceFile": "Handout_-_thuốc_dạ_dày_tá_tràng4.1.pdf",
+      "sourcePage": 12,
+      "sourceQuote": "Suy thận nặng (do nguy cơ tăng nồng độ nhôm trong máu).",
+      "targetSectionId": "sec_khac_bao_ve"
+    },
+    {
+      "id": "dl_b1_thuoc_loet_q15",
+      "lessonId": "dl_b1_thuoc_loet",
+      "difficulty": "medium",
+      "question": "Phác đồ 3 thuốc diệt Helicobacter pylori phổ biến nhất trong bài giảng gồm thành phần và hiệu quả nào?",
+      "options": {
+        "A": "Kháng H2 phối hợp 2 kháng sinh trong 4 tuần, đạt 60%",
+        "B": "Bismuth phối hợp 2 kháng sinh trong 6 tuần, đạt 80%",
+        "C": "PPI phối hợp 2 kháng sinh trong 1 đến 2 tuần, đạt 85–90%",
+        "D": "Sucralfat phối hợp 2 kháng sinh trong 2 tuần, đạt 70%"
+      },
+      "correctKey": "C",
+      "tags": ["h-pylori", "phac-do"],
+      "explanation": "Phác đồ phổ biến nhất là 3 thuốc dùng trong 1–2 tuần gồm một PPI và 2 kháng sinh (amoxicilin, clarithromycin hoặc metronidazol theo cặp), hiệu quả đạt 85%–90%.",
+      "sourceFile": "Handout_-_thuốc_dạ_dày_tá_tràng4.1.pdf",
+      "sourcePage": 13,
+      "sourceQuote": "phác đồ dùng 3 thuốc trong 1 tuần – 2 tuần, gồm một thuốc ức chế bơm proton và 2 kháng sinh",
+      "targetSectionId": "sec_h_pylori"
+    }
+  ]
+}

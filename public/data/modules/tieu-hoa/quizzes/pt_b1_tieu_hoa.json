@@ -1,0 +1,291 @@
+{
+  "lessonId": "pt_b1_tieu_hoa",
+  "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+  "questions": [
+    {
+      "id": "pt_b1_tieu_hoa_q01",
+      "lessonId": "pt_b1_tieu_hoa",
+      "difficulty": "easy",
+      "question": "Ống ruột nguyên thủy được lợp bởi lá phôi nào và chia thành mấy đoạn theo hướng đầu – đuôi?",
+      "options": {
+        "A": "Nội bì và chia thành ba đoạn",
+        "B": "Trung bì và chia thành hai đoạn",
+        "C": "Ngoại bì và chia thành ba đoạn",
+        "D": "Nội bì và chia thành bốn đoạn"
+      },
+      "correctKey": "A",
+      "tags": ["ống ruột nguyên thủy", "nội bì"],
+      "explanation": "Ống ruột nguyên thủy được lợp bởi nội bì và chia thành 3 đoạn theo hướng đầu – đuôi: ruột trước, ruột giữa và ruột sau.",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "Ống ruột nguyên thủy là một ống kín 2 đầu, chia làm 3 đoạn theo hướng đầu - đuôi là: ruột trước, ruột giữa và ruột sau.",
+      "targetSectionId": "ong-ruot-nguyen-thuy"
+    },
+    {
+      "id": "pt_b1_tieu_hoa_q02",
+      "lessonId": "pt_b1_tieu_hoa",
+      "difficulty": "easy",
+      "question": "Dạ dày bắt đầu xuất hiện dưới dạng đoạn nở rộng hình thoi vào khoảng tuần lễ nào?",
+      "options": {
+        "A": "Khoảng tuần thứ ba",
+        "B": "Khoảng tuần thứ tư",
+        "C": "Khoảng tuần thứ năm",
+        "D": "Khoảng tuần thứ bảy"
+      },
+      "correctKey": "C",
+      "tags": ["dạ dày", "phôi thai"],
+      "explanation": "Dạ dày xuất hiện khoảng tuần thứ 5 của phôi; mầm gan xuất hiện giữa tuần thứ 3 và mầm tụy khoảng tuần thứ 4.",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Dạ dày xuất hiện khoảng tuần thứ 5 của quá trình phát triển phôi dưới dạng một đoạn nở rộng hình thoi",
+      "targetSectionId": "ruot-truoc"
+    },
+    {
+      "id": "pt_b1_tieu_hoa_q03",
+      "lessonId": "pt_b1_tieu_hoa",
+      "difficulty": "easy",
+      "question": "Mầm gan nguyên thủy bắt đầu hình thành vào thời điểm nào của quá trình phát triển phôi?",
+      "options": {
+        "A": "Vào khoảng tuần thứ năm",
+        "B": "Vào khoảng giữa tuần thứ ba",
+        "C": "Vào khoảng tuần thứ sáu",
+        "D": "Vào khoảng tuần thứ bảy"
+      },
+      "correctKey": "B",
+      "tags": ["gan", "mầm gan"],
+      "explanation": "Vào khoảng giữa tuần thứ 3, nội bì đoạn xa ruột trước dày lên tạo mầm gan nguyên thủy.",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Vào khoảng giữa tuần thứ 3, nội bì ở đoạn xa của ruột trước dày lên tạo thành một mầm trước gọi là mầm gan nguyên thủy.",
+      "targetSectionId": "ruot-truoc"
+    },
+    {
+      "id": "pt_b1_tieu_hoa_q04",
+      "lessonId": "pt_b1_tieu_hoa",
+      "difficulty": "easy",
+      "question": "Mô liên kết của gan có nguồn gốc phát sinh từ cấu trúc phôi thai nào?",
+      "options": {
+        "A": "Từ nội bì đoạn ruột giữa",
+        "B": "Từ tĩnh mạch noãn hoàng",
+        "C": "Từ trung mô màng nhớp",
+        "D": "Từ trung mô vách ngang"
+      },
+      "correctKey": "D",
+      "tags": ["gan", "vách ngang"],
+      "explanation": "Dây tế bào gan phát sinh từ nội bì mầm gan, xoang máu từ tĩnh mạch noãn hoàng và tĩnh mạch rốn, còn mô liên kết gan phát sinh từ trung mô vách ngang.",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Còn mô liên kết của gan phát sinh từ trung mô vách ngang.",
+      "targetSectionId": "ruot-truoc"
+    },
+    {
+      "id": "pt_b1_tieu_hoa_q05",
+      "lessonId": "pt_b1_tieu_hoa",
+      "difficulty": "easy",
+      "question": "Hiện tượng thoát vị sinh lý của các quai ruột giữa vào dây rốn xảy ra vào tuần nào?",
+      "options": {
+        "A": "Vào khoảng tuần thứ sáu",
+        "B": "Vào khoảng tuần thứ ba",
+        "C": "Vào khoảng tuần thứ tư",
+        "D": "Vào khoảng tuần thứ chín"
+      },
+      "correctKey": "A",
+      "tags": ["ruột giữa", "thoát vị sinh lý"],
+      "explanation": "Do khoang bụng chật hẹp, các quai ruột giữa tiến vào dây rốn gây thoát vị sinh lý vào khoảng tuần thứ 6.",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "nằm trong dây rốn và gây thoát vị sinh lý (vào khoảng tuần thứ 6)",
+      "targetSectionId": "ruot-giua"
+    },
+    {
+      "id": "pt_b1_tieu_hoa_q06",
+      "lessonId": "pt_b1_tieu_hoa",
+      "difficulty": "easy",
+      "question": "Các quai ruột thoát vị sinh lý thụt trở lại khoang màng bụng vào thời điểm nào?",
+      "options": {
+        "A": "Khoảng cuối tháng thứ hai",
+        "B": "Khoảng cuối tháng thứ tư",
+        "C": "Khoảng cuối tháng thứ ba",
+        "D": "Khoảng cuối tháng thứ năm"
+      },
+      "correctKey": "C",
+      "tags": ["ruột giữa", "thụt về ổ bụng"],
+      "explanation": "Khoảng cuối tháng thứ 3 của đời sống trong bụng mẹ, các quai ruột thoát vị sẽ thụt vào khoang màng bụng.",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "Khoảng cuối tháng thứ 3 của đời sống trong bụng mẹ, các quai ruột thoát vị sẽ thụt vào trong khoang màng bụng",
+      "targetSectionId": "ruot-giua"
+    },
+    {
+      "id": "pt_b1_tieu_hoa_q07",
+      "lessonId": "pt_b1_tieu_hoa",
+      "difficulty": "easy",
+      "question": "Theo bài giảng phôi thai học, tỷ lệ trẻ ra đời có dị tật túi thừa Merkel là bao nhiêu?",
+      "options": {
+        "A": "Khoảng 0,5 đến 1 phần trăm",
+        "B": "Khoảng 2 đến 4 phần trăm",
+        "C": "Khoảng 6 đến 8 phần trăm",
+        "D": "Khoảng 10 đến 12 phần trăm"
+      },
+      "correctKey": "B",
+      "tags": ["dị tật", "túi thừa Merkel"],
+      "explanation": "PDF ghi nguyên văn \"túi thừa Merkel\" (tương ứng túi thừa Meckel) gặp ở khoảng 2–4% trẻ ra đời do còn sót một phần cuống noãn hoàng.",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "sourcePage": 8,
+      "sourceQuote": "Túi thừa Merkel: khoảng 2 - 4% trẻ ra đời có tật này, do một phần của cuống noãn hoàng còn sót lại",
+      "targetSectionId": "di-tat"
+    },
+    {
+      "id": "pt_b1_tieu_hoa_q08",
+      "lessonId": "pt_b1_tieu_hoa",
+      "difficulty": "medium",
+      "question": "Khi dạ dày xoay quanh trục dọc 90° theo chiều kim đồng hồ, sự biến đổi vị trí nào xảy ra?",
+      "options": {
+        "A": "Mặt phải trở thành mặt trước còn bờ trước thành bờ cong lớn",
+        "B": "Mặt trước trở thành bờ trái còn bờ sau thành bờ cong nhỏ",
+        "C": "Mặt trái trở thành mặt trước còn bờ sau thành bờ cong lớn",
+        "D": "Mặt sau trở thành mặt trước còn bờ trái thành bờ cong nhỏ"
+      },
+      "correctKey": "C",
+      "tags": ["dạ dày", "xoay trục dọc"],
+      "explanation": "Khi dạ dày xoay 90° theo chiều kim đồng hồ quanh trục dọc, mặt trái thành mặt trước, mặt phải thành mặt sau, bờ sau phát triển nhanh thành bờ cong lớn và bờ trước thành bờ cong nhỏ.",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "dạ dày xoay 1 góc 90º theo chiều kim đồng hồ, do đó mặt trái của nó trở thành mặt trước, mặt phải thành mặt sau.",
+      "targetSectionId": "ruot-truoc"
+    },
+    {
+      "id": "pt_b1_tieu_hoa_q09",
+      "lessonId": "pt_b1_tieu_hoa",
+      "difficulty": "medium",
+      "question": "Hai mầm tụy bụng và lưng phát sinh từ nội bì lần lượt tạo nên những ống tụy nào?",
+      "options": {
+        "A": "Mầm bụng tạo ống Wirsung còn mầm lưng tạo ống Santorini",
+        "B": "Mầm bụng tạo ống Santorini còn mầm lưng tạo ống Wirsung",
+        "C": "Mầm bụng tạo ống túi mật còn mầm lưng tạo ống mật chủ",
+        "D": "Mầm bụng tạo ống gan chung còn mầm lưng tạo ống Wirsung"
+      },
+      "correctKey": "A",
+      "tags": ["tụy", "mầm tụy", "Wirsung", "Santorini"],
+      "explanation": "Cuống mầm tụy bụng tạo ống tụy chính (Wirsung); cuống mầm tụy lưng tạo ống tụy phụ (Santorini).",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Mầm tụy bụng sẽ tạo ra đầu tụy và cuống của nó sẽ tạo thành ống tụy chính (ống Wirsung).",
+      "targetSectionId": "ruot-truoc"
+    },
+    {
+      "id": "pt_b1_tieu_hoa_q10",
+      "lessonId": "pt_b1_tieu_hoa",
+      "difficulty": "medium",
+      "question": "Góc xoay, chiều xoay và trục xoay của quai ruột nguyên thủy trong ruột giữa là gì?",
+      "options": {
+        "A": "Xoay 90 độ theo chiều kim đồng hồ quanh động mạch thân tạng",
+        "B": "Xoay 270 độ theo chiều kim đồng hồ quanh tĩnh mạch rốn",
+        "C": "Xoay 180 độ ngược chiều kim đồng hồ quanh tĩnh mạch cửa",
+        "D": "Xoay 270 độ ngược chiều kim đồng hồ quanh động mạch mạc treo trên"
+      },
+      "correctKey": "D",
+      "tags": ["ruột giữa", "xoay ruột"],
+      "explanation": "Quai ruột nguyên thủy xoay khoảng 270° (bản in PDF ghi 2700) ngược chiều kim đồng hồ xung quanh trục động mạch mạc treo ruột trên.",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "xung quanh trục của động mạch mạc treo ruột trên, theo hướng ngược chiều kim đồng hồ.",
+      "targetSectionId": "ruot-giua"
+    },
+    {
+      "id": "pt_b1_tieu_hoa_q11",
+      "lessonId": "pt_b1_tieu_hoa",
+      "difficulty": "medium",
+      "question": "Đoạn nào của ống tiêu hóa được hình thành từ phần ruột sau của ống ruột nguyên thủy?",
+      "options": {
+        "A": "Đoạn hai phần ba gần đại tràng ngang và toàn bộ đại tràng lên",
+        "B": "Đoạn một phần ba xa đại tràng ngang đến trên ống hậu môn",
+        "C": "Đoạn xa tá tràng, hỗng tràng và phần đầu của hồi tràng",
+        "D": "Đoạn dưới hồi tràng, manh tràng, ruột thừa và đại tràng lên"
+      },
+      "correctKey": "B",
+      "tags": ["ruột sau", "phôi thai"],
+      "explanation": "Ruột sau tạo 1/3 xa đại tràng ngang, đại tràng xuống, đại tràng xích ma, trực tràng và đoạn trên ống hậu môn.",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "sẽ tạo ra đoạn 1/3 xa của đại tràng ngang, đại tràng xuống, đại tràng xích - ma, trực tràng và đoạn trên ống hậu môn",
+      "targetSectionId": "ruot-sau"
+    },
+    {
+      "id": "pt_b1_tieu_hoa_q12",
+      "lessonId": "pt_b1_tieu_hoa",
+      "difficulty": "medium",
+      "question": "Vì sao biểu mô phần trên và phần dưới ống hậu môn lại có nguồn gốc lá phôi khác nhau?",
+      "options": {
+        "A": "Do phần trên xuất phát từ trung bì còn phần dưới từ nội bì",
+        "B": "Do phần trên xuất phát từ ngoại bì còn phần dưới từ nội bì",
+        "C": "Do phần trên xuất phát từ nội bì còn phần dưới từ ngoại bì",
+        "D": "Do phần trên xuất phát từ ngoại bì còn phần dưới từ trung bì"
+      },
+      "correctKey": "C",
+      "tags": ["ống hậu môn", "màng hậu môn"],
+      "explanation": "Khoảng tuần thứ 9 màng hậu môn nằm ở đáy lõm hậu môn ngoại bì rồi rách, nên phần trên ống hậu môn có nguồn gốc nội bì và phần dưới có nguồn gốc ngoại bì.",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "phần trên của ống hậu môn được phủ bởi biểu mô có nguồn gốc nội bì và phần dưới được phủ bởi biểu mô có nguồn gốc ngoại bì.",
+      "targetSectionId": "ruot-sau"
+    },
+    {
+      "id": "pt_b1_tieu_hoa_q13",
+      "lessonId": "pt_b1_tieu_hoa",
+      "difficulty": "medium",
+      "question": "Cơ chế phôi thai học nào trực tiếp gây ra dị tật tịt túi mật và đường dẫn mật?",
+      "options": {
+        "A": "Không xảy ra quá trình không bào hóa các dây tế bào đặc",
+        "B": "Do sự di chuyển tự phát vách khí thanh quản ra phía sau",
+        "C": "Do thành bụng trước không khép lại phía đuôi phôi thai",
+        "D": "Do lớp cơ vòng vùng môn vị bị phì đại sớm khi còn thai"
+      },
+      "correctKey": "A",
+      "tags": ["dị tật", "đường dẫn mật"],
+      "explanation": "PDF ghi nguyên nhân tịt túi mật và đường dẫn mật là không xảy ra quá trình không bào hóa (bản in gốc: không bào háo) của các dây tế bào biểu mô đặc.",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "của các dây tế bào biểu mô đặc đẻ tạo lòng túi mật và các đường dẫn mật.",
+      "targetSectionId": "di-tat"
+    },
+    {
+      "id": "pt_b1_tieu_hoa_q14",
+      "lessonId": "pt_b1_tieu_hoa",
+      "difficulty": "medium",
+      "question": "Bất thường di chuyển nào trong phát triển tụy dẫn đến tật tụy hình vòng?",
+      "options": {
+        "A": "Mầm tụy lưng di chuyển ra trước rồi bao bọc quanh dạ dày",
+        "B": "Rối loạn di chuyển mầm tụy bụng làm mô tụy bao quanh tá tràng",
+        "C": "Tiểu đảo tụy nội tiết tách sớm rồi dính vào đoạn cuối hồi tràng",
+        "D": "Ống tụy phụ không sáp nhập nên nằm rời ở mặt trước thân tụy"
+      },
+      "correctKey": "B",
+      "tags": ["dị tật", "tụy hình vòng"],
+      "explanation": "Tật tụy hình vòng do rối loạn sự di chuyển của mầm tụy bụng khi đến sáp nhập với mầm tụy lưng, khiến mô tụy bao quanh tá tràng.",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "do rối loạn sự di chuyển của mầm tụy bụng, mầm tụy bụng đến sát nhập với mầm tụy lưng, kết quả là mô tụy bao xung quanh tá tràng",
+      "targetSectionId": "di-tat"
+    },
+    {
+      "id": "pt_b1_tieu_hoa_q15",
+      "lessonId": "pt_b1_tieu_hoa",
+      "difficulty": "medium",
+      "question": "Sự kiện bất thường nào ở ruột sau gây ra dị tật không thủng hậu môn?",
+      "options": {
+        "A": "Do cuống noãn hoàng không biến mất vào tuần thứ sáu",
+        "B": "Do các quai ruột không thụt hết về khoang màng bụng",
+        "C": "Do vách khí thanh quản phân chia ruột trước không đều",
+        "D": "Do màng hậu môn không rách tạo vách ngăn nội ngoại bì"
+      },
+      "correctKey": "D",
+      "tags": ["dị tật", "ruột sau", "không thủng hậu môn"],
+      "explanation": "Không thủng hậu môn xảy ra khi màng hậu môn không rách, tạo ra một vách ngăn giữa phần nội bì và phần ngoại bì của ống hậu môn.",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "sourcePage": 8,
+      "sourceQuote": "Không thủng hậu môn: Do màng hậu môn không rách, tạo ra một vách ngăn giữa phần nội bì và phần ngoại bì của ống hậu môn.",
+      "targetSectionId": "di-tat"
+    }
+  ]
+}

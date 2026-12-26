@@ -1,0 +1,39 @@
+{
+  "id": "ho-hap",
+  "title": "Module Hô Hấp",
+  "subtitle": "Giải phẫu đường hô hấp, phổi – màng phổi và cơ chế thông khí (NQQ Tập 1–2) · Chờ bổ sung 6 phân môn",
+  "institution": "ĐH Y Dược TP.HCM (Bài giảng Giải phẫu học — Nguyễn Quang Quyền)",
+  "theme": "dark",
+  "folderCount": 7,
+  "lessonCount": 3,
+  "questionCount": 45,
+  "difficultyPolicy": {
+    "allowed": ["easy", "medium"],
+    "removedNote": "Đã bỏ độ khó 'hard' theo yêu cầu; mỗi bài gồm 7 câu Dễ + 8 câu Trung bình."
+  },
+  "sources": [
+    {
+      "lessonId": "hh_gp_duong_ho_hap_tren",
+      "folderId": "giai-phau-mo-phoi",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 1 — Nguyễn Quang Quyền",
+      "pageCount": 8
+    },
+    {
+      "lessonId": "hh_gp_phoi_phe_quan",
+      "folderId": "giai-phau-mo-phoi",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "pageCount": 8
+    },
+    {
+      "lessonId": "hh_gp_co_hoanh_co_che",
+      "folderId": "giai-phau-mo-phoi",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "pageCount": 8
+    }
+  ],
+  "notes": [
+    "Nội dung tóm tắt, bảng biểu, số liệu và trích dẫn được đối chiếu trực tiếp từ ảnh trang quét sách Bài giảng Giải phẫu học Tập 1 và Tập 2 — Nguyễn Quang Quyền (số trang sourcePage ghi theo số trang PDF p*.png; số trang in trên sách nhỏ hơn 1).",
+    "Lưu ý đối chiếu nguyên bản: ở hh_gp_phoi_phe_quan (p068, tr.67), sách in cột trái 'C. Thùy dưới' và cột phải 'B. Thùy dưới' kèm ký hiệu '9'. Phân thùy đáy bên'; ở hh_gp_co_hoanh_co_che (p048, tr.47), sách ghi 'ba nguồn mạch chính' nhưng liệt kê 4 gạch đầu dòng. Các bài học giữ nguyên thông tin từ tài liệu gốc.",
+    "Một số cấu trúc chưa có mesh tách riêng trong mô hình 3D BodyParts3D (thanh quản, mũi, màng phổi, cơ thẳng bụng, cơ chéo bụng trong, cơ ngang bụng, cơ vuông thắt lưng) đã được ghi chú rõ trong từng bài."
+  ]
+}

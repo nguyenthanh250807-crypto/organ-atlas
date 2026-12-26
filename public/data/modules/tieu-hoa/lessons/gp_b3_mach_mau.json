@@ -1,0 +1,172 @@
+{
+  "id": "gp_b3_mach_mau",
+  "moduleId": "tieu-hoa",
+  "folderId": "giai-phau-mo-phoi",
+  "title": "Mạch máu của ống tiêu hóa và tuyến tiêu hóa",
+  "shortTitle": "GP Mạch máu tiêu hóa",
+  "sourceFile": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf",
+  "pageCount": 6,
+  "pdfPath": null,
+  "objectives": [
+    "Trình bày được động mạch cấp máu cho thực quản, dạ dày, tá tụy, ruột non và ruột già.",
+    "Trình bày được tĩnh mạch của thực quản, dạ dày, tĩnh mạch mạc treo tràng trên và dưới.",
+    "Trình bày được cấu tạo, đường đi, liên quan và các vòng nối của tĩnh mạch cửa cùng các tĩnh mạch gan.",
+    "Phân tích được nguyên ủy, đường đi, liên quan và phân nhánh của động mạch thân tạng."
+  ],
+  "linkedFmaIds": [
+    "FMA3789",
+    "FMA14812",
+    "FMA14768",
+    "FMA14776",
+    "FMA14773",
+    "FMA14771",
+    "FMA14775",
+    "FMA14772",
+    "FMA14778",
+    "FMA14779",
+    "FMA14749",
+    "FMA14815",
+    "FMA14811",
+    "FMA14810",
+    "FMA14750",
+    "FMA14826",
+    "FMA14830",
+    "FMA14832",
+    "FMA14329",
+    "FMA15414",
+    "FMA15415",
+    "FMA14332",
+    "FMA15391",
+    "FMA14331",
+    "FMA15399",
+    "FMA15400",
+    "FMA15397",
+    "FMA15390",
+    "FMA14338",
+    "FMA14340",
+    "FMA14339",
+    "FMA10951",
+    "FMA7148",
+    "FMA7197",
+    "FMA7198",
+    "FMA7196",
+    "FMA7206"
+  ],
+  "toc": [
+    { "id": "mach-da-day", "label": "1. Mạch máu dạ dày & ĐM thân tạng" },
+    { "id": "mttt", "label": "2. ĐM & TM mạc treo tràng trên" },
+    { "id": "mttd", "label": "3. ĐM & TM mạc treo tràng dưới" },
+    { "id": "gan-tm-cua", "label": "4. ĐM gan, TM cửa & TM gan" },
+    { "id": "mach-ta-tuy", "label": "5. Mạch máu khối tá tụy" }
+  ],
+  "sections": [
+    {
+      "id": "mach-da-day",
+      "heading": "1. Động mạch thân tạng & mạch máu dạ dày",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Động mạch thân tạng tách từ động mạch chủ bụng ngay dưới cơ hoành, ngang mức giữa đốt sống N12 và TL1, rồi chia 3 ngành: động mạch vị trái, động mạch lách và động mạch gan chung."
+        },
+        {
+          "type": "table",
+          "headers": ["Vòng mạch / nhóm mạch", "Nguyên ủy động mạch", "Đổ về tĩnh mạch"],
+          "rows": [
+            ["Bó mạch vị phải (bờ cong nhỏ)", "Thường từ ĐM gan riêng", "Tĩnh mạch cửa"],
+            ["Bó mạch vị trái (bờ cong nhỏ)", "ĐM thân tạng (đường kính TB 2,5 mm; có thể cho nhánh thùy gan trái)", "Các nhánh tĩnh mạch cửa"],
+            ["Bó mạch vị mạc nối phải (bờ cong lớn)", "ĐM vị tá tràng", "TM mạc treo tràng trên"],
+            ["Bó mạch vị mạc nối trái (bờ cong lớn; tr.2)", "ĐM lách hoặc nhánh ĐM vị ngắn", "Tĩnh mạch lách"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Động mạch vị ngắn (tr.2): 5–6 nhánh từ ĐM lách qua mạc nối vị lách cấp máu phần trên bờ cong lớn.",
+            "Vùng đáy vị và tâm vị (tr.2): nhánh thực quản từ ĐM vị trái; ĐM sau lách từ ĐM lách trong dây chằng vị hoành; các ĐM hoành dưới trái cho mặt sau tâm vị."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mttt",
+      "heading": "2. Động mạch & tĩnh mạch mạc treo tràng trên",
+      "sourcePage": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "ĐM mạc treo tràng trên tách từ ĐM chủ bụng dưới ĐM thân tạng khoảng 1 cm, ngang mức TL1, dài khoảng 25 cm, nằm phía trái và hơi sau TM mạc treo tràng trên (tr.2)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "4 đoạn (tr.2–3): (1) đoạn sau tụy (dài 4–5 cm, trong tứ giác tĩnh mạch: sau PM có TMCD bên phải, TM thận trái ở dưới; trước PM có TM MTTD bên trái, thân TM lách ở trên); (2) đoạn trên và trước tá tràng; (3) đoạn trong rễ mạc treo; (4) đoạn trong mạc treo (rất di động).",
+            "Các nhánh bên (tr.3): ĐM tá tụy dưới; 12–20 ĐM hỗng tràng và hồi tràng (quai đầu chỉ 1 cung mạch, ĐM thẳng dài và to; quai giữa 1–5 cung mạch; quai cuối ít cung mạch, ĐM thẳng ngắn và mảnh); ĐM hồi kết tràng (bờ phải, 5 nhánh gồm nhánh lên, manh tràng trước, manh tràng sau, ruột thừa và nhánh hồi tràng tạo cung vô mạch — tài liệu gốc ghi lặp cụm từ \"động mạch ruột thừa\"); ĐM kết tràng phải; ĐM kết tràng giữa.",
+            "Các vòng nối (tr.3): nối với ĐM thân tạng (qua tá tụy dưới – tá tụy trên thuộc ĐM vị tá tràng) và nối với ĐM mạc treo tràng dưới (qua ĐM kết tràng giữa – ĐM kết tràng trái).",
+            "Tĩnh mạch mạc treo tràng trên (tr.4): nhận máu từ các TM hỗng–hồi tràng, hồi kết tràng, tá tụy, tụy, kết tràng phải và kết tràng giữa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mttd",
+      "heading": "3. Động mạch & tĩnh mạch mạc treo tràng dưới",
+      "sourcePage": 4,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Nguyên ủy & kích thước: tách từ ĐM chủ bụng ngang mức TL3, phía trên chỗ phân đôi ĐM chủ bụng 5 cm; tận cùng ngang mức S3. Dài khoảng 4,2 cm (đến chỗ phân nhánh đầu tiên), đường kính khoảng 3,3 mm.",
+            "Nhánh bên: ĐM kết tràng trái (nhánh lên nối ĐM kết tràng giữa, nhánh xuống nối ĐM kết tràng xích ma), 2–4 ĐM kết tràng xích ma, ĐM trực tràng trên (nối ĐM xích ma và ĐM trực tràng giữa).",
+            "Tĩnh mạch mạc treo tràng dưới: nhận máu từ kết tràng xuống và kết tràng xích ma qua các đám rối tĩnh mạch. (Ghi chú: PDF tr.4 có in kèm câu kết tràng phải đổ về TM mạc treo tràng trên trong cùng mục 4.2.)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gan-tm-cua",
+      "heading": "4. Động mạch gan, tĩnh mạch cửa & tĩnh mạch gan",
+      "sourcePage": 5,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Động mạch gan (tr.4): ĐM gan chung đến bờ trái TM cửa chia ĐM vị tá tràng và ĐM gan riêng. ĐM gan riêng chia ngành phải (ĐM túi mật, ĐM thùy đuôi, ĐM phân thùy trước và sau) và ngành trái (phân thùy bên, giữa và thùy đuôi).",
+            "Tĩnh mạch cửa (tr.4–5): hợp bởi TM mạc treo tràng trên và TM lách; còn nhận TM túi mật, vị trái, vị phải, trước môn vị, cạnh rốn. Trong cuống gan: ĐM gan riêng ở bên trái, ống mật chủ bên phải, TM cửa ở sau. Ngành trái nhận thêm 2 tĩnh mạch đã tắc (TM rốn → dây chằng tròn; ống tĩnh mạch → dây chằng tĩnh mạch).",
+            "3 tĩnh mạch gan (tr.5): TM gan phải, giữa và trái dẫn máu từ các thùy gan về tĩnh mạch chủ dưới."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["Vòng nối cửa – chủ (tr.5)", "Các tĩnh mạch tham gia nối"],
+          "rows": [
+            ["Vòng nối thực quản", "TM thực quản và TM vành vị"],
+            ["Vòng nối trực tràng", "TM trực tràng trên và TM trực tràng dưới"],
+            ["Vòng nối quanh rốn", "TM thượng vị (trên, dưới) và TM rốn"],
+            ["Vòng nối qua phúc mạc", "Các tĩnh mạch ruột với tĩnh mạch chủ dưới"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mach-ta-tuy",
+      "heading": "5. Mạch máu khối tá tụy",
+      "sourcePage": 5,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Động mạch: ĐM tá tụy trước trên, ĐM tá tụy sau trên, ĐM sau tá tràng, ĐM tá tụy trước dưới và 4 nhánh từ ĐM lách (ĐM lưng tụy, ĐM tụy dưới, ĐM đuôi tụy, ĐM tụy lớn).",
+            "Tĩnh mạch (đều đổ về hệ TM cửa): TM trên tá tràng trên và TM sau tá tràng đổ về TM cửa; TM tụy dưới đổ vào TM mạc treo tràng trên; TM thân tụy và đuôi tụy đổ vào TM lách."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Cấu trúc chưa có mesh riêng trong mô hình 3D BodyParts3D",
+          "text": "Các mạch máu và cấu trúc nêu trong bài nhưng chưa có mesh riêng trong public/data/alimentary.json gồm: ĐM vị mạc nối phải và trái (chỉ có TM vị mạc nối phải và trái), ĐM túi mật, các ĐM tá tụy, ĐM vị ngắn, các ĐM hỗng – hồi tràng, ĐM ruột thừa, ống mật chủ, dây chằng tròn, dây chằng tĩnh mạch, mạc nối lớn và mạc nối nhỏ."
+        }
+      ]
+    }
+  ]
+}

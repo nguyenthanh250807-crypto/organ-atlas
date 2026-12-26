@@ -1,0 +1,496 @@
+{
+  "id": "hs_b2_gan_mat",
+  "moduleId": "tieu-hoa",
+  "folderId": "hoa-sinh",
+  "title": "Hóa sinh gan – mật",
+  "shortTitle": "Hóa sinh gan – mật",
+  "sourceFile": "HÓA_SINH_GAN8.pdf",
+  "pageCount": 18,
+  "pdfPath": null,
+  "objectives": [
+    "Trình bày được các chức phận hóa sinh của gan.",
+    "Phân tích các xét nghiệm hóa sinh dùng để đánh giá sự hủy hoại tế bào gan."
+  ],
+  "linkedFmaIds": [
+    "FMA7197",
+    "FMA13362",
+    "FMA13363",
+    "FMA7202",
+    "FMA14665",
+    "FMA14668",
+    "FMA14539",
+    "FMA14329"
+  ],
+  "toc": [
+    {
+      "id": "chuc-nang-thanh-phan-gan",
+      "label": "1. Chức năng & thành phần nhu mô gan"
+    },
+    {
+      "id": "chuyen-hoa-glucid-lipid",
+      "label": "2. Chuyển hóa glucid & lipid"
+    },
+    {
+      "id": "chuyen-hoa-protid",
+      "label": "3. Chuyển hóa protid & protein"
+    },
+    {
+      "id": "tao-mat-va-so-sanh-mat",
+      "label": "4. Tạo mật: Mật gan vs túi mật"
+    },
+    {
+      "id": "chuc-nang-khu-doc",
+      "label": "5. Chức năng khử độc"
+    },
+    {
+      "id": "phan-loai-phan-bo-enzym-gan",
+      "label": "6. Phân loại & phân bố enzym gan"
+    },
+    {
+      "id": "xet-nghiem-huy-te-bao-gan",
+      "label": "7. Xét nghiệm hủy tế bào gan"
+    },
+    {
+      "id": "xet-nghiem-tac-mat",
+      "label": "8. Xét nghiệm tắc mật"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chuc-nang-thanh-phan-gan",
+      "heading": "1. Chức năng chính và thành phần hóa học nhu mô gan",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Đặc điểm chung: cơ quan lớn nhất cơ thể, nặng trung bình 2 kg (~3% trọng lượng cơ thể).",
+            "5 chức năng chính: (1) chuyển hóa glucid, lipid, protid và vô cơ; (2) khử độc và bảo vệ (nội sinh/ngoại sinh, tế bào Kupffer thực bào vật lạ, virus, vi khuẩn); (3) bài tiết mật (tr.1 ghi 800–1000 ml/ngày; tr.5 ghi khoảng 1000 ml/ngày); (4) tạo máu bào thai và tạo hầu hết yếu tố đông máu; (5) tuần hoàn (chuyển máu từ hệ tĩnh mạch cửa sang tuần hoàn chung, điều hòa thể tích máu)."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Thành phần nhu mô gan",
+            "Tỷ lệ / hàm lượng",
+            "Chi tiết nổi bật"
+          ],
+          "rows": [
+            [
+              "Nước / Chất khô",
+              "70% nước / 30% chất khô",
+              "Thay đổi tùy điều kiện sinh hoạt và trạng thái hoạt động."
+            ],
+            [
+              "Protid",
+              "~50% trọng lượng khô",
+              "Albumin, globulin, collagen, ferritin, ít nucleoprotein, nhiều acid amin tự do (nhiều nhất là glutamat)."
+            ],
+            [
+              "Glucid",
+              "2 – 10% trọng lượng khô",
+              "Chủ yếu là glycogen; người trưởng thành khi no có 150–200 g."
+            ],
+            [
+              "Lipid",
+              "~5% trọng lượng khô",
+              "50% phospholipid, 40% lipid trung tính, 10% cholesterol."
+            ],
+            [
+              "Enzym, vitamin & kim loại",
+              "Phong phú",
+              "Vitamin A, D, K, nhóm B, C; kim loại Fe, Na, K, Mg, Cu, Zn."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chuyen-hoa-glucid-lipid",
+      "heading": "2. Đặc điểm chuyển hóa glucid và lipid ở gan",
+      "sourcePage": 2,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Đặc điểm",
+            "Glycogen ở gan",
+            "Glycogen ở cơ"
+          ],
+          "rows": [
+            [
+              "Nồng độ",
+              "7 – 10%",
+              "2 – 3%"
+            ],
+            [
+              "Phạm vi dự trữ",
+              "Dự trữ cho cả cơ thể",
+              "Chỉ dự trữ cho cơ"
+            ],
+            [
+              "Cơ chất tổng hợp",
+              "Từ glucose và các chất trung gian (lactat, pyruvat, acetyl-CoA)",
+              "Chỉ từ glucose"
+            ],
+            [
+              "Phân ly thành glucose tự do",
+              "Có (nhờ enzym glucose-6-phosphatase)",
+              "Không có khả năng này"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Con đường đặc hiệu ở gan: con đường acid uronic chỉ xảy ra ở gan; galactose và fructose chỉ chuyển hóa ở gan. Phân ly glycogen ở gan có phosphorylase và cả amylase, maltase. Khi cạn glycogen, gan tân tạo glucose từ chất không phải glucid.",
+            "Đánh giá chức năng glucid gan: nghiệm pháp galactose niệu chính xác hơn nghiệm pháp gây tăng đường máu (ít đặc hiệu do tụy và thượng thận ảnh hưởng). Gan còn tổng hợp chất chống đông tự nhiên heparin (polysaccarid).",
+            "Chuyển hóa lipid: nơi duy nhất tạo dịch mật nhũ tương hóa lipid; β-oxy hóa acid béo tạo phần lớn acetyl-CoA chuyển thành thể cetonic cung cấp năng lượng cho tổ chức khác (đặc biệt não, thận); tổng hợp phospholipid tạo lipoprotein vận chuyển lipid trung tính và cholesterol ra khỏi gan tránh ứ mỡ gan; cholesterol este chiếm 60–70% cholesterol toàn phần (tỷ lệ này giảm khi suy gan)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chuyen-hoa-protid",
+      "heading": "3. Đặc điểm chuyển hóa protid và protein huyết tương",
+      "sourcePage": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Protein toàn phần huyết tương là 65–85 g/l. Gan tổng hợp toàn bộ albumin, phần lớn globulin, ferritin (dự trữ sắt), transferrin (vận chuyển sắt), fibrinogen, prothrombin và phần lớn yếu tố đông máu. Khi suy gan, tỷ lệ albumin/globulin giảm và gây rối loạn đông máu."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Protein huyết tương",
+            "Cấu tạo / trọng lượng phân tử",
+            "Nồng độ / bán hủy",
+            "Chức năng & đặc điểm chính"
+          ],
+          "rows": [
+            [
+              "Fibrinogen (yếu tố I)",
+              "Glycoprotein hòa tan (bài giảng in MW 34000)",
+              "2,5–4,0 g/l (7,3–11,7 mmol/l), 4–6% protein huyết tương",
+              "Chuyển thành fibrin không tan dưới tác dụng của thrombin; là protein phản ứng pha cấp."
+            ],
+            [
+              "Albumin",
+              "66,3 kDa; 1 chuỗi 580 acid amin, 17 cầu disulfua; không gắn glucid",
+              "Chiếm > 1/2 protein TP; t1/2 = 15–19 ngày",
+              "Duy trì áp suất keo; vận chuyển Ca, Fe, bilirubin, acid béo, steroid, kháng sinh, vitamin tan trong lipid; cung cấp acid amin; chống oxy hóa và hệ đệm. Cytokine viêm làm giảm tổng hợp."
+            ],
+            [
+              "Transferrin",
+              "79,6 kDa; 5,5% carbohydrat; 2 vị trí gắn Fe+++",
+              "t1/2 = 8–10 ngày",
+              "Vận chuyển Fe+++ tới gan và mô tạo hồng cầu (cần ceruloplasmin oxy hóa Fe++ thành Fe+++). Tăng khi thiếu sắt, về bình thường khi bổ sung đủ."
+            ],
+            [
+              "CRP",
+              "5 chuỗi polypeptid giống hệt nhau, không glycosyl hóa",
+              "Pha cấp tăng tới 2000 lần; nhiễm khuẩn tăng sau 6–12h, tối đa ~48h",
+              "Bảo vệ không đặc hiệu chống viêm, đặc biệt nhiễm khuẩn (tăng cao hơn nhiễm virus); mức tăng tỷ lệ thuận tổn thương mô."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Gan còn tổng hợp nhiều acid amin không cần thiết từ acid cetonic, chứa nhiều transaminase và GLDH ở ty thể, và tổng hợp ure rất mạnh (cắt 2/3 gan nồng độ ure máu vẫn bình thường)."
+        }
+      ]
+    },
+    {
+      "id": "tao-mat-va-so-sanh-mat",
+      "heading": "4. Chức năng tạo mật và so sánh mật gan với mật túi mật",
+      "sourcePage": 5,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "4 acid mật chính: acid mật tiên phát gồm acid cholic (gắn 3 nhóm OH tại C3, C7, C12) và acid chenodeoxycholic (2 nhóm OH tại C3, C7); acid mật thứ phát (tạo bởi vi khuẩn đại tràng) gồm acid deoxycholic và acid litocholic.",
+            "4 phản ứng tạo acid mật tiên phát từ cholesterol: (1) đổi OH từ đồng phân β sang α; (2) bão hòa nối đôi; (3) gắn OH vào C3/C7/C12 hoặc C3/C7 ở đồng phân α; (4) cắt mạch nhánh giữa C24–C25, oxy hóa C24 giải phóng acid propionic.",
+            "Liên hợp & chu trình gan–ruột: acid mật tiên phát liên hợp glycin/taurin (glycocholic, taurocholic, glycochenodeoxycholic, taurochenodeoxycholic). Ở ruột non được khử liên hợp, 80–90% tái hấp thu theo tĩnh mạch cửa về gan. Nhu cầu hằng ngày 16–32 g trong khi gan chỉ tạo 2–3 g/ngày.",
+            "Tạo sắc tố mật: tế bào Kupffer thoái hóa Hb tạo bilirubin tự do, gan liên hợp với glucuronic tạo bilirubin liên hợp; gan còn tái tạo bilirubin từ urobilinogen và stercobilinogen hấp thu từ ruột.",
+            "Tác dụng mật: nhũ tương hóa lipid & hoạt hóa lipase, hấp thu vitamin A/D/E/K, tăng nhu động ruột, đào thải độc chất và cholesterol (acid mật vừa là dung môi hòa tan vừa là sản phẩm thoái hóa của cholesterol)."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Thành phần / đặc tính (Bảng 3.1)",
+            "Mật trong gan",
+            "Mật ở túi mật"
+          ],
+          "rows": [
+            [
+              "Tỷ trọng",
+              "1,009 – 1,013",
+              "1,026 – 1,048"
+            ],
+            [
+              "pH",
+              "7,5",
+              "6,8"
+            ],
+            [
+              "Nước",
+              "97,6%",
+              "86%"
+            ],
+            [
+              "Chất khô",
+              "2,4%",
+              "14%"
+            ],
+            [
+              "Ion vô cơ",
+              "0,7%",
+              "0,8%"
+            ],
+            [
+              "Muối mật",
+              "0,6%",
+              "7%"
+            ],
+            [
+              "Muxin, sắc tố mật",
+              "0,5%",
+              "4,1%"
+            ],
+            [
+              "Lipid trung tính",
+              "0,3%",
+              "1,9%"
+            ],
+            [
+              "Cholesterol",
+              "0,15%",
+              "0,6%"
+            ],
+            [
+              "Acid béo",
+              "0,08%",
+              "0,1%"
+            ],
+            [
+              "Phospholipid",
+              "0,05%",
+              "0,2%"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chuc-nang-khu-doc",
+      "heading": "5. Chức năng khử độc của gan",
+      "sourcePage": 8,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Cố định và thải trừ: giữ lại và thải nguyên vẹn qua đường mật (muối kim loại nặng như đồng, chì; chất màu). Ứng dụng nghiệm pháp BSP (bromosulfophtalein).",
+            "Khử độc hóa học cơ bản: tổng hợp ure từ NH3 (đặc biệt độc với não) và phân hủy H2O2 nhờ enzym catalase."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Loại phản ứng khử độc",
+            "Hệ enzym / bào quan",
+            "Ví dụ / chất liên hợp"
+          ],
+          "rows": [
+            [
+              "Oxy hóa (hydroxy hóa)",
+              "Hệ cytochrom P450 (microsom: cyt P450, flavoprotein reductase, phospholipid; NADPH); oxidoreductase/aldehyd oxidase (bào tương, ty thể)",
+              "Toluen → p-cresol; ethanol → acetaldehyd → acid acetic; hexobarbital → hydroxyhexobarbital."
+            ],
+            [
+              "Khử",
+              "Azoreductase, nitroreductase (microsom); aldehyd/cetonreductase",
+              "Nitrobenzen → anilin; aldehyd/ceton → alcol."
+            ],
+            [
+              "Thủy phân",
+              "Esterase (amidase)",
+              "Acetanilit, procain, xylocain, este đơn giản."
+            ],
+            [
+              "Liên hợp glucuronic",
+              "UDP-glucuronyltransferase (lưới nội bào)",
+              "Nhóm OH, carboxyl, amin, sulfhydryl; con đường chính chuyển hóa thuốc."
+            ],
+            [
+              "Liên hợp sulfat",
+              "Sulfotransferase (bào tương), chất cho PAPS",
+              "Hợp chất OH phenolic/alcoholic (vd: β-naphtol)."
+            ],
+            [
+              "Liên hợp khác",
+              "N-acetyltransferase; liên hợp glutamin, glycin, cystein",
+              "Phenylacetat + glutamin; sulfonamid + acetyl-CoA; acid benzoic (benzoyl-CoA) + glycin → acid hippuric."
+            ],
+            [
+              "Methyl hóa & disulfide",
+              "Methyltransferase (SAM); thiotransferase (GSH/NADPH)",
+              "COMT methyl hóa noradrenalin, adrenalin, dopamin, DOPA; H2S; khử hợp chất disulfide thành nhóm SH."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phan-loai-phan-bo-enzym-gan",
+      "heading": "6. Phân loại, phân bố và ý nghĩa enzym gan",
+      "sourcePage": 13,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Vị trí / nhóm",
+            "Enzym tiêu biểu",
+            "Ý nghĩa lâm sàng",
+            "Rối loạn bệnh lý"
+          ],
+          "rows": [
+            [
+              "Ngoại bào",
+              "Cholinesterase",
+              "Khả năng tổng hợp của gan",
+              "Tổn thương gan, ngộ độc phospho hữu cơ (thuốc trừ sâu)."
+            ],
+            [
+              "Nội bào (hủy tế bào)",
+              "ALAT (GPT), ASAT (GOT), LDH, GLDH, MDH",
+              "Mức độ hủy tế bào gan",
+              "Bệnh lý hủy hoại tế bào gan."
+            ],
+            [
+              "Nội bào (tắc mật)",
+              "ALP, GGT",
+              "Tình trạng lưu thông mật",
+              "Bệnh lý tắc mật."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Enzym nội bào",
+            "Bào tương",
+            "Ty thể",
+            "Hoạt tính gan so với huyết thanh (= 1)"
+          ],
+          "rows": [
+            [
+              "GPT (ALAT)",
+              "+",
+              "0",
+              "2750 (tim: 444; thận: 1188; cơ xương: 300)"
+            ],
+            [
+              "GOT (ASAT)",
+              "+ (30%)",
+              "+ (70%)",
+              "7100 (tim: 7800; cơ xương: 4950; thận: 4550)"
+            ],
+            [
+              "LDH",
+              "+",
+              "+",
+              "Không nêu bảng riêng trong bài"
+            ],
+            [
+              "MDH",
+              "+",
+              "+",
+              "Không nêu bảng riêng trong bài"
+            ],
+            [
+              "GLDH",
+              "0",
+              "+",
+              "Không nêu bảng riêng trong bài"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "4 nguyên nhân tăng enzym huyết thanh: (1) phá hủy tế bào; (2) tế bào tổn thương tăng tính thấm màng; (3) rối loạn chuyển hóa ảnh hưởng tính thấm màng; (4) cảm ứng tăng sinh tổng hợp enzym (rượu, thuốc, tắc mật). Lâm sàng thường tầm soát GOT, GPT, GGT, ALP; khảo sát đủ 6 enzym (GOT, GPT, GGT, GLDH, ALP, cholinesterase) giúp khẳng định 100% có bệnh gan–mật theo bài giảng."
+        }
+      ]
+    },
+    {
+      "id": "xet-nghiem-huy-te-bao-gan",
+      "heading": "7. Các xét nghiệm đánh giá hủy hoại tế bào gan",
+      "sourcePage": 16,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Xét nghiệm",
+            "Trị số bình thường (Nam / Nữ)",
+            "Ý nghĩa lâm sàng chính"
+          ],
+          "rows": [
+            [
+              "GOT và GPT",
+              "Nam: 10–50 U/l | Nữ: 10–35 U/l",
+              "Đánh giá diện rộng/hẹp và độ nông/sâu. Viêm gan cấp tăng > 7–8 tuần gợi ý chuyển mạn tính hoặc xơ gan. GPT cao chứng tỏ hủy diện rộng; GOT và nhất là GLDH cao chứng tỏ vỡ cả màng ty thể."
+            ],
+            [
+              "LDH",
+              "Nam: 135–225 U/l | Nữ: 134–215 U/l",
+              "Không đặc hiệu cơ quan. 5 isozym LDH1–LDH5; LDH5 nhiều nhất ở gan và cơ xương, tăng nhẹ trong vàng da/đường mật, tăng vừa viêm gan cấp virus/xơ gan, tăng cao đặc biệt LDH5 trong ung thư gan."
+            ],
+            [
+              "GLDH",
+              "Nam: 9–40 U/l | Nữ: 9–35 U/l",
+              "Có nhiều ở ty thể tế bào gan; tăng nhẹ khi tổn thương nhẹ (tuần đầu viêm gan cấp, viêm gan mạn/xơ gan) và tăng cao khi tổn thương nặng, mức độ sâu."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Lỗi in ấn trong bài giảng gốc",
+          "text": "Ở đoạn mô tả GLDH (tr.16), tài liệu gốc in nhầm cụm \"LDH là enzym có nhiều ở ty thể của tế bào gan, tim, thận\" trước khi kết luận \"dẫn tới GLDH tăng cao trong huyết thanh\"."
+        }
+      ]
+    },
+    {
+      "id": "xet-nghiem-tac-mat",
+      "heading": "8. Các xét nghiệm đánh giá tình trạng tắc mật",
+      "sourcePage": 17,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Xét nghiệm",
+            "Trị số bình thường",
+            "Ý nghĩa lâm sàng chính"
+          ],
+          "rows": [
+            [
+              "GGT",
+              "Nam: 9–40 U/l | Nữ: 9–35 U/l",
+              "Nguồn gốc gan (màng tế bào, ống mật), thận, tụy. Nhạy nhưng không đặc hiệu; không phân biệt tắc mật với bệnh tế bào gan. Tăng rõ và sớm trong ứ mật; cảm ứng bởi rượu và một số thuốc (chống trầm cảm, động kinh, tiểu đường, ngừa thai) nên dùng theo dõi nghiện/cai rượu."
+            ],
+            [
+              "ALP (Phosphatase kiềm)",
+              "30 – 90 U/l",
+              "Nguồn gốc chủ yếu ở xương (tạo cốt bào) và gan; tăng sinh lý ở 3 tháng cuối thai kỳ và trẻ em đang lớn. Tăng trước khi vàng da. Vàng da + ALP > 3 lần → 90% do ứ mật (chắc chắn hơn khi GGT tăng, GPT tăng ít). Vàng da + ALP và GPT bình thường → 95% loại bỏ ứ mật."
+            ],
+            [
+              "Bilirubin huyết thanh",
+              "Toàn phần < 17 µmol/l (chủ yếu tự do)",
+              "Bilirubin liên hợp gọi là tăng khi > 50% BTP (gốc còn ghi \"sự tăng bilirubin xảy ra khi mà nó chiếm hơn 80% BTP\"). Ứ mật tại/sau gan: bilirubin liên hợp tăng cao trong máu, xuất hiện sắc tố mật và muối mật trong nước tiểu."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

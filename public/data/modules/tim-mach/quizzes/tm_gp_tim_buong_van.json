@@ -1,0 +1,291 @@
+{
+  "lessonId": "tm_gp_tim_buong_van",
+  "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+  "questions": [
+    {
+      "id": "tm_gp_tim_buong_van_q01",
+      "lessonId": "tm_gp_tim_buong_van",
+      "difficulty": "easy",
+      "question": "Cân nặng trung bình của tim ở người trưởng thành nam và nữ theo bài giảng là bao nhiêu?",
+      "options": {
+        "A": "280gr ở nam và 250gr ở nữ",
+        "B": "270gr ở nam và 260gr ở nữ",
+        "C": "260gr ở nam và 240gr ở nữ",
+        "D": "290gr ở nam và 270gr ở nữ"
+      },
+      "correctKey": "B",
+      "tags": ["đại cương tim", "kích thước tim"],
+      "explanation": "Theo bài giảng, cân nặng trung bình của tim ở người trưởng thành là 270gr ở nam và 260gr ở nữ, thể tích to bằng nắm tay người lớn.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 76,
+      "sourceQuote": "Cân nặng trung bình ở người trưởng thành là 270gr ở nam và 260gr ở nữ.",
+      "targetSectionId": "dai-cuong-hinh-the-ngoai"
+    },
+    {
+      "id": "tm_gp_tim_buong_van_q02",
+      "lessonId": "tm_gp_tim_buong_van",
+      "difficulty": "easy",
+      "question": "Trục lớn từ đáy tới đỉnh và bề ngang của tim người trưởng thành lần lượt khoảng bao nhiêu?",
+      "options": {
+        "A": "Trục lớn 14cm và bề ngang 9cm",
+        "B": "Trục lớn 10cm và bề ngang 6cm",
+        "C": "Trục lớn 11cm và bề ngang 9cm",
+        "D": "Trục lớn 12cm và bề ngang 8cm"
+      },
+      "correctKey": "D",
+      "tags": ["đại cương tim", "kích thước tim"],
+      "explanation": "Tim có trục lớn từ đáy tới đỉnh khoảng 12cm và bề ngang khoảng 8cm.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 76,
+      "sourceQuote": "Trục lớn từ đáy tới đỉnh khoảng 12cm và bề ngang khoảng 8cm.",
+      "targetSectionId": "dai-cuong-hinh-the-ngoai"
+    },
+    {
+      "id": "tm_gp_tim_buong_van_q03",
+      "lessonId": "tm_gp_tim_buong_van",
+      "difficulty": "easy",
+      "question": "Tĩnh mạch nào chạy trong rãnh gian thất trước cùng với nhánh gian thất trước của động mạch vành trái?",
+      "options": {
+        "A": "Tĩnh mạch tim lớn",
+        "B": "Tĩnh mạch tim giữa",
+        "C": "Tĩnh mạch tim nhỏ",
+        "D": "Xoang tĩnh mạch vành"
+      },
+      "correctKey": "A",
+      "tags": ["hình thể ngoài", "mặt ức sườn"],
+      "explanation": "Ở phần tâm thất mặt ức sườn có rãnh gian thất trước chứa nhánh gian thất trước của động mạch vành trái và tĩnh mạch tim lớn.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 77,
+      "sourceQuote": "Trong rãnh có nhánh gian thất trước của động mạch vành trái (a. coronaris sinistra) và tĩnh mạch tim lớn (v. cordis magna).",
+      "targetSectionId": "dai-cuong-hinh-the-ngoai"
+    },
+    {
+      "id": "tm_gp_tim_buong_van_q04",
+      "lessonId": "tm_gp_tim_buong_van",
+      "difficulty": "easy",
+      "question": "Lỗ tĩnh mạch nào đổ vào tâm nhĩ phải được mô tả là không có van?",
+      "options": {
+        "A": "Lỗ tĩnh mạch chủ dưới",
+        "B": "Lỗ xoang tĩnh mạch vành",
+        "C": "Lỗ tĩnh mạch chủ trên",
+        "D": "Lỗ tĩnh mạch phổi trái"
+      },
+      "correctKey": "C",
+      "tags": ["tâm nhĩ phải", "buồng tim"],
+      "explanation": "Phía trên tâm nhĩ phải có lỗ tĩnh mạch chủ trên không có van; ngược lại lỗ tĩnh mạch chủ dưới và lỗ xoang tĩnh mạch vành đều có van.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 81,
+      "sourceQuote": "Phía trên có lỗ tĩnh mạch chủ trên (ostium venae cavae superior) không có van.",
+      "targetSectionId": "cac-tam-nhi"
+    },
+    {
+      "id": "tm_gp_tim_buong_van_q05",
+      "lessonId": "tm_gp_tim_buong_van",
+      "difficulty": "easy",
+      "question": "Có bao nhiêu lỗ tĩnh mạch phổi đổ vào buồng tâm nhĩ trái?",
+      "options": {
+        "A": "Hai lỗ",
+        "B": "Bốn lỗ",
+        "C": "Ba lỗ",
+        "D": "Năm lỗ"
+      },
+      "correctKey": "B",
+      "tags": ["tâm nhĩ trái", "buồng tim"],
+      "explanation": "Tâm nhĩ trái có bốn lỗ tĩnh mạch phổi (ostia venarum pulmonalium) đổ vào.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 82,
+      "sourceQuote": "Có bốn lỗ tĩnh mạch phổi (ostia venarum pulmonalium) đổ vào tâm nhĩ trái.",
+      "targetSectionId": "cac-tam-nhi"
+    },
+    {
+      "id": "tm_gp_tim_buong_van_q06",
+      "lessonId": "tm_gp_tim_buong_van",
+      "difficulty": "easy",
+      "question": "Ba lá của van nhĩ thất phải tức van ba lá gồm những lá nào?",
+      "options": {
+        "A": "Lá trước, lá sau và lá vách",
+        "B": "Lá trước, lá phải và lá trái",
+        "C": "Lá sau, lá phải và lá trái",
+        "D": "Lá trên, lá dưới và lá vách"
+      },
+      "correctKey": "A",
+      "tags": ["van tim", "van ba lá"],
+      "explanation": "Van ba lá gồm lá trước, lá sau và lá vách (còn gọi là lá trong vì dính vào vách phía trong), mỗi lá ứng với một thành tâm thất phải.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 82,
+      "sourceQuote": "vì có ba lá là : lá trước (cuspis anterior), lá sau (cuspis posterior) và lá vách (cuspis septalis) còn gọi là lá trong vì dính vào vách ở phía trong.",
+      "targetSectionId": "tam-that-va-van-tim"
+    },
+    {
+      "id": "tm_gp_tim_buong_van_q07",
+      "lessonId": "tm_gp_tim_buong_van",
+      "difficulty": "easy",
+      "question": "Nút xoang nhĩ nằm ở vị trí giải phẫu nào trên thành tim?",
+      "options": {
+        "A": "Thành trái tâm nhĩ trái phía trên lỗ tĩnh mạch phổi",
+        "B": "Thành trong tâm nhĩ phải cạnh bờ dưới hố bầu dục",
+        "C": "Thành sau tâm nhĩ phải sát ngay lỗ tĩnh mạch chủ dưới",
+        "D": "Thành phải tâm nhĩ phải phía ngoài lỗ tĩnh mạch chủ trên"
+      },
+      "correctKey": "D",
+      "tags": ["hệ dẫn truyền", "nút xoang nhĩ"],
+      "explanation": "Nút xoang nhĩ (nodus sinuatrialis) nằm ở thành phải của tâm nhĩ phải, phía ngoài lỗ tĩnh mạch chủ trên.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 86,
+      "sourceQuote": "Nút xoang nhĩ (nodus sinuatrialis) nằm ở thành phải của tâm nhĩ phải phía ngoài lỗ tĩnh mạch chủ trên.",
+      "targetSectionId": "co-tim-dan-truyen"
+    },
+    {
+      "id": "tm_gp_tim_buong_van_q08",
+      "lessonId": "tm_gp_tim_buong_van",
+      "difficulty": "medium",
+      "question": "Trong bệnh suy tim, vì sao tâm nhĩ trái phình to có thể gây đè ép vào thực quản?",
+      "options": {
+        "A": "Tâm nhĩ trái nằm ngay sau xương ức cạnh thực quản",
+        "B": "Tâm nhĩ trái quay ra trước nằm sát khí quản ngực",
+        "C": "Tâm nhĩ trái quay ra sau và liên quan thực quản",
+        "D": "Tâm nhĩ trái lệch sang phải tiếp giáp màng phổi phải"
+      },
+      "correctKey": "C",
+      "tags": ["đáy tim", "liên quan giải phẫu"],
+      "explanation": "Ở đáy tim, bên trái rãnh gian nhĩ là tâm nhĩ trái hoàn toàn quay ra phía sau, có tĩnh mạch phổi đổ vào và liên quan trực tiếp với thực quản.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 77,
+      "sourceQuote": "Bên trái rãnh gian nhĩ là tâm nhĩ trái hoàn toàn quay ra phía sau, có tĩnh mạch phổi đổ vào và liên quan với thực quản. Trong bệnh suy tim nếu tâm nhĩ trái phình to có thể đè vào thực quản.",
+      "targetSectionId": "dai-cuong-hinh-the-ngoai"
+    },
+    {
+      "id": "tm_gp_tim_buong_van_q09",
+      "lessonId": "tm_gp_tim_buong_van",
+      "difficulty": "medium",
+      "question": "Khi chiếu mặt ức sườn của tim lên thành ngực theo hình tứ giác, góc dưới trái ứng với mốc nào?",
+      "options": {
+        "A": "Khoang gian sườn V ngay dưới núm vú trái khoảng 1 cm",
+        "B": "Khoang gian sườn II nằm sát cạnh bờ trái của xương ức",
+        "C": "Khoang gian sườn V nằm sát cạnh bờ phải của xương ức",
+        "D": "Khoang gian sườn IV ngay dưới núm vú phải khoảng 2 cm"
+      },
+      "correctKey": "A",
+      "tags": ["đối chiếu thành ngực", "mặt ức sườn"],
+      "explanation": "Góc dưới trái hình chiếu tứ giác mặt ức sườn nằm ở khoang gian sườn V, ngay dưới núm vú trái khoảng 1 cm.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 77,
+      "sourceQuote": "góc dưới trái ở khoang gian sườn V, ngay dưới núm vú trái khoảng 1 cm và góc dưới phải ở khoang gian sườn V cạnh bờ phải xương ức",
+      "targetSectionId": "dai-cuong-hinh-the-ngoai"
+    },
+    {
+      "id": "tm_gp_tim_buong_van_q10",
+      "lessonId": "tm_gp_tim_buong_van",
+      "difficulty": "medium",
+      "question": "So sánh cấu tạo các van bán nguyệt giữa van thân động mạch phổi và van động mạch chủ, điểm khác biệt là gì?",
+      "options": {
+        "A": "Van phổi có van bán nguyệt sau còn van chủ có van trước",
+        "B": "Van phổi có van bán nguyệt trước còn van chủ có van sau",
+        "C": "Van phổi có hai van bán nguyệt còn van chủ có ba van",
+        "D": "Van phổi thiếu cục van bán nguyệt còn van chủ có đủ cục"
+      },
+      "correctKey": "B",
+      "tags": ["van bán nguyệt", "so sánh van tim"],
+      "explanation": "Cả hai van đều có ba van bán nguyệt và đều có cục van bán nguyệt; tuy nhiên van thân động mạch phổi gồm van trước, phải, trái, còn van động mạch chủ gồm van sau, phải, trái.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 83,
+      "sourceQuote": "Giống van thân động mạch phổi, van động mạch chủ cũng gồm ba van nhỏ hợp lại là van bán nguyệt sau (valvula semilunaris posterior), van bán nguyệt phải (valvula semilunaris dextra) và van bán nguyệt trái (valvula semilunaris sinistra).",
+      "targetSectionId": "tam-that-va-van-tim"
+    },
+    {
+      "id": "tm_gp_tim_buong_van_q11",
+      "lessonId": "tm_gp_tim_buong_van",
+      "difficulty": "medium",
+      "question": "Trong tâm thất phải, gờ cơ nổi lên phân cách nón động mạch hay phễu với phần còn lại của buồng thất là gì?",
+      "options": {
+        "A": "Mào tận cùng",
+        "B": "Bè vách viền",
+        "C": "Cơ nhú vách",
+        "D": "Mào trên tâm thất"
+      },
+      "correctKey": "D",
+      "tags": ["tâm thất phải", "nón động mạch"],
+      "explanation": "Giữa nón động mạch (phễu) và phần còn lại của tâm thất phải nổi lên một gờ gọi là mào trên tâm thất (crista supraventricularis).",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 82,
+      "sourceQuote": "Giữa nón động mạch và phần còn lại của tâm thất nổi lên một gờ gọi là mào trên tâm thất (crista supraventricularis).",
+      "targetSectionId": "tam-that-va-van-tim"
+    },
+    {
+      "id": "tm_gp_tim_buong_van_q12",
+      "lessonId": "tm_gp_tim_buong_van",
+      "difficulty": "medium",
+      "question": "Bè vách viền trong tâm thất phải nối giữa những mốc nào và chứa thành phần dẫn truyền nào?",
+      "options": {
+        "A": "Nối thành trước tới cơ nhú sau và chứa trụ trái bó nhĩ thất",
+        "B": "Nối thành sau tới cơ nhú vách và chứa nút nhĩ thất tim phải",
+        "C": "Nối thành vách tới cơ nhú trước và chứa trụ phải bó nhĩ thất",
+        "D": "Nối nón động mạch tới lá vách và chứa nhánh nút xoang nhĩ"
+      },
+      "correctKey": "C",
+      "tags": ["bè vách viền", "hệ dẫn truyền"],
+      "explanation": "Bè vách viền (trabecula septomarginalis) nối từ thành vách tâm thất phải tới cơ nhú trước và bên trong chứa trụ phải của bó nhĩ thất.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 83,
+      "sourceQuote": "bè vách viền (trabecula septomarginalis) nối từ thành vách của tâm thất phải tới cơ nhú trước. Trong bè có trụ phải của bó nhĩ thất.",
+      "targetSectionId": "tam-that-va-van-tim"
+    },
+    {
+      "id": "tm_gp_tim_buong_van_q13",
+      "lessonId": "tm_gp_tim_buong_van",
+      "difficulty": "medium",
+      "question": "Xoang ngang ngoại tâm mạc ở đáy tim là khoang nằm giữa hai bao mạch máu nào?",
+      "options": {
+        "A": "Phía sau động mạch chủ cùng thân động mạch phổi và phía trước các tĩnh mạch",
+        "B": "Phía trước động mạch chủ cùng thân động mạch phổi và phía sau các tĩnh mạch",
+        "C": "Phía giữa hai tĩnh mạch phổi phải và hai tĩnh mạch phổi trái sau tâm nhĩ",
+        "D": "Phía giữa bao sợi ngoại tâm mạc ở ngoài và lá thành thanh mạc ở phía trong"
+      },
+      "correctKey": "A",
+      "tags": ["ngoại tâm mạc", "xoang ngang"],
+      "explanation": "Bao động mạch ở phía trước bọc động mạch chủ và thân động mạch phổi; bao tĩnh mạch ở phía sau bọc các tĩnh mạch phổi và tĩnh mạch chủ trên; giữa hai bao là xoang ngang ngoại tâm mạc.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 84,
+      "sourceQuote": "bao động mạch ở phía trước bọc lấy động mạch chủ và thân động mạch phổi và bao tĩnh mạch ở phía sau bọc các tĩnh mạch phổi và tĩnh mạch chủ trên. Giữa hai bao là xoang ngang ngoại tâm mạc (sinus transversus pericardii).",
+      "targetSectionId": "ngoai-tam-mac"
+    },
+    {
+      "id": "tm_gp_tim_buong_van_q14",
+      "lessonId": "tm_gp_tim_buong_van",
+      "difficulty": "medium",
+      "question": "Trong hệ thống vòng sợi làm cốt cho cơ tim bám vào, phần được gọi là các tam giác sợi nằm ở đâu?",
+      "options": {
+        "A": "Giáp giới giữa lỗ thân động mạch phổi với hai lỗ nhĩ thất",
+        "B": "Giáp giới giữa lỗ động mạch chủ với lỗ thân động mạch phổi",
+        "C": "Giáp giới giữa lỗ động mạch chủ với hai lỗ nhĩ thất tim",
+        "D": "Giáp giới giữa hai vòng sợi của lỗ nhĩ thất phải và trái"
+      },
+      "correctKey": "C",
+      "tags": ["cơ tim", "vòng sợi"],
+      "explanation": "Phần sợi giáp giới giữa lỗ động mạch chủ với hai lỗ nhĩ thất đặc biệt dày và chắc được gọi là các tam giác sợi (trigona fibrosa).",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 85,
+      "sourceQuote": "Phần sợi giáp giới giữa lỗ động mạch chủ với hai lỗ nhĩ thất đặc biệt dày và chắc được gọi là các tam giác sợi (trigona fibrosa).",
+      "targetSectionId": "co-tim-dan-truyen"
+    },
+    {
+      "id": "tm_gp_tim_buong_van_q15",
+      "lessonId": "tm_gp_tim_buong_van",
+      "difficulty": "medium",
+      "question": "Nút nhĩ thất nằm giữa hai mốc giải phẫu nào trong thành của tâm nhĩ phải?",
+      "options": {
+        "A": "Giữa hố bầu dục ở vách gian nhĩ và lỗ tĩnh mạch chủ trên",
+        "B": "Giữa lá trong của van ba lá và lỗ xoang tĩnh mạch vành",
+        "C": "Giữa lỗ tĩnh mạch chủ dưới và phần trên của mào tận cùng",
+        "D": "Giữa tiểu nhĩ phải phía trước và lỗ tĩnh mạch chủ trên ở sau"
+      },
+      "correctKey": "B",
+      "tags": ["hệ dẫn truyền", "nút nhĩ thất"],
+      "explanation": "Nút nhĩ thất (nodus atrioventricularis) nằm trong thành tâm nhĩ phải, giữa lá trong của van ba lá và lỗ xoang tĩnh mạch vành.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 86,
+      "sourceQuote": "Nút nhĩ thất (nodus atrioventricularis) nằm trong thành của tâm nhĩ phải giữa lá trong của van ba lá và lỗ xoang tĩnh mạch vành.",
+      "targetSectionId": "co-tim-dan-truyen"
+    }
+  ]
+}

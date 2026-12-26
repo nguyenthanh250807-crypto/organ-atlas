@@ -1,0 +1,336 @@
+{
+  "lessonId": "sl_b1_co_hoc_hap_thu",
+  "sourceFile": "HOẠT_ĐỘNG_CƠ_HỌC,_HOẠT_ĐỘNG_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.1.pdf",
+  "questions": [
+    {
+      "id": "sl_b1_co_hoc_hap_thu_q01",
+      "lessonId": "sl_b1_co_hoc_hap_thu",
+      "difficulty": "easy",
+      "question": "Quy luật Bayliss–Starling mô tả hiện tượng nào trong quá trình nuốt thức ăn?",
+      "options": {
+        "A": "Đoạn có viên nuốt giãn ra, đoạn trên co lại",
+        "B": "Đường lên mũi đóng lại, đường thanh quản mở ra",
+        "C": "Cơ thắt tâm vị đóng chặt, hang vị co bóp mạnh",
+        "D": "Lưỡi nâng sát vòm họng, răng hàm nghiền xé nhỏ"
+      },
+      "correctKey": "A",
+      "tags": [
+        "co-hoc",
+        "thuc-quan"
+      ],
+      "explanation": "Trong giai đoạn thực quản, khi viên nuốt tới đoạn nào thì đoạn đó giãn ra còn đoạn trên co lại tạo áp lực đẩy viên nuốt xuống; đây là phản xạ ruột hay quy luật Bayliss–Starling.",
+      "sourceFile": "HOẠT_ĐỘNG_CƠ_HỌC,_HOẠT_ĐỘNG_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "viên nuốt đến đoạn nào làm cho đoạn đó giãn ra, đoạn trên co lại tạo ra một áp lực đẩy viên nuốt từ trên xuống dưới. Đây là phản xạ ruột hay còn gọi là quy luật Bayliss - Starling.",
+      "targetSectionId": "co-hoc-mieng-thuc-quan"
+    },
+    {
+      "id": "sl_b1_co_hoc_hap_thu_q02",
+      "lessonId": "sl_b1_co_hoc_hap_thu",
+      "difficulty": "easy",
+      "question": "Khả năng chứa đựng thức ăn trung bình của dạ dày người trưởng thành là khoảng bao nhiêu?",
+      "options": {
+        "A": "Khoảng 0,5 lít",
+        "B": "Khoảng 3,0 lít",
+        "C": "Khoảng 1,5 lít",
+        "D": "Khoảng 4,5 lít"
+      },
+      "correctKey": "C",
+      "tags": [
+        "co-hoc",
+        "da-day"
+      ],
+      "explanation": "Theo bài giảng, khả năng chứa đựng của dạ dày ở người trưởng thành trung bình khoảng 1,5 lít.",
+      "sourceFile": "HOẠT_ĐỘNG_CƠ_HỌC,_HOẠT_ĐỘNG_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Khả năng chứa đựng của dạ dày ở người trưởng thành trung bình khoảng 1,5 lít.",
+      "targetSectionId": "co-hoc-da-day"
+    },
+    {
+      "id": "sl_b1_co_hoc_hap_thu_q03",
+      "lessonId": "sl_b1_co_hoc_hap_thu",
+      "difficulty": "easy",
+      "question": "Thức ăn giàu lipid lưu lại trong dạ dày trong khoảng thời gian bao lâu?",
+      "options": {
+        "A": "Từ 1 đến 2 giờ",
+        "B": "Từ 6 đến 7 giờ",
+        "C": "Từ 4 đến 5 giờ",
+        "D": "Từ 2 đến 3 giờ"
+      },
+      "correctKey": "B",
+      "tags": [
+        "co-hoc",
+        "mon-vi"
+      ],
+      "explanation": "Thời gian lưu tại dạ dày của thức ăn giàu glucid là 2–3 giờ, nhiều protid là 4–5 giờ và nhiều lipid là 6–7 giờ.",
+      "sourceFile": "HOẠT_ĐỘNG_CƠ_HỌC,_HOẠT_ĐỘNG_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.1.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "thức ăn giầu glucid, chúng sẽ lưu lại ở dạ dày từ 2 - 3 giờ, nhiều protid là 4 - 5 giờ, và nhiều lipid là 6 -7 giờ",
+      "targetSectionId": "co-hoc-da-day"
+    },
+    {
+      "id": "sl_b1_co_hoc_hap_thu_q04",
+      "lessonId": "sl_b1_co_hoc_hap_thu",
+      "difficulty": "easy",
+      "question": "Đoạn nào của ruột non hấp thu mạnh nhất các đường đơn glucid?",
+      "options": {
+        "A": "Tá tràng",
+        "B": "Manh tràng",
+        "C": "Hồi tràng",
+        "D": "Hỗng tràng"
+      },
+      "correctKey": "D",
+      "tags": [
+        "hap-thu",
+        "glucid"
+      ],
+      "explanation": "Glucid được hấp thu dọc chiều dài ruột non nhưng mạnh nhất ở hỗng tràng, còn lipid mạnh nhất ở tá tràng.",
+      "sourceFile": "HOẠT_ĐỘNG_CƠ_HỌC,_HOẠT_ĐỘNG_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.1.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "Glucid được hấp thu suốt dọc chiều dài của ruột non, tuy nhiên mạnh nhất là ở hỗng tràng.",
+      "targetSectionId": "hap-thu-ruot-non-dinh-duong"
+    },
+    {
+      "id": "sl_b1_co_hoc_hap_thu_q05",
+      "lessonId": "sl_b1_co_hoc_hap_thu",
+      "difficulty": "easy",
+      "question": "Hạt chylomicron được tạo thành trong mạng nội bào tương trơn có đường kính khoảng bao nhiêu?",
+      "options": {
+        "A": "Từ 100 đến 200 nm",
+        "B": "Từ 10 đến 20 nm",
+        "C": "Từ 2 đến 3 nm",
+        "D": "Từ 500 đến 800 nm"
+      },
+      "correctKey": "A",
+      "tags": [
+        "hap-thu",
+        "lipid"
+      ],
+      "explanation": "Hạt micell có đường kính 2–3 nm, còn hạt chylomicron kết tụ từ triglycerid, cholesterol và phospholipid có đường kính từ 100 đến 200 nm.",
+      "sourceFile": "HOẠT_ĐỘNG_CƠ_HỌC,_HOẠT_ĐỘNG_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.1.pdf",
+      "sourcePage": 8,
+      "sourceQuote": "đó là chylomicron có đường kính từ 100 đến 200 nm.",
+      "targetSectionId": "hap-thu-ruot-non-dinh-duong"
+    },
+    {
+      "id": "sl_b1_co_hoc_hap_thu_q06",
+      "lessonId": "sl_b1_co_hoc_hap_thu",
+      "difficulty": "easy",
+      "question": "Mỗi ngày ống tiêu hóa hấp thu khoảng bao nhiêu phần trăm tổng lượng nước đưa vào lòng ruột?",
+      "options": {
+        "A": "Khoảng 75% tổng lượng nước",
+        "B": "Khoảng 99% tổng lượng nước",
+        "C": "Khoảng 50% tổng lượng nước",
+        "D": "Khoảng 25% tổng lượng nước"
+      },
+      "correctKey": "B",
+      "tags": [
+        "hap-thu",
+        "nuoc"
+      ],
+      "explanation": "Trong 8–9 lít nước đưa vào ống tiêu hóa mỗi ngày, ống tiêu hóa hấp thu tới 99% và chỉ khoảng 1% đào thải theo phân.",
+      "sourceFile": "HOẠT_ĐỘNG_CƠ_HỌC,_HOẠT_ĐỘNG_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.1.pdf",
+      "sourcePage": 9,
+      "sourceQuote": "Ống tiếu hoá hấp thu tới 99% lượng nước trên, trong đó chủ yếu là ruột non còn lại khoảng 1% nước đào thải ra ngoài qua phân.",
+      "targetSectionId": "hap-thu-nuoc-khoang-vitamin"
+    },
+    {
+      "id": "sl_b1_co_hoc_hap_thu_q07",
+      "lessonId": "sl_b1_co_hoc_hap_thu",
+      "difficulty": "easy",
+      "question": "Vitamin B12 sau khi gắn với yếu tố nội của dạ dày sẽ được hấp thu tại đoạn nào?",
+      "options": {
+        "A": "Dạ dày",
+        "B": "Tá tràng",
+        "C": "Hỗng tràng",
+        "D": "Hồi tràng"
+      },
+      "correctKey": "D",
+      "tags": [
+        "hap-thu",
+        "vitamin"
+      ],
+      "explanation": "Vitamin B12 gắn yếu tố nội từ dạ dày để tránh bị phân hủy và được hấp thu khi tới hồi tràng.",
+      "sourceFile": "HOẠT_ĐỘNG_CƠ_HỌC,_HOẠT_ĐỘNG_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.1.pdf",
+      "sourcePage": 10,
+      "sourceQuote": "Khi tới hồi tràng, vitamin B12 sẽ được hấp thu.",
+      "targetSectionId": "hap-thu-nuoc-khoang-vitamin"
+    },
+    {
+      "id": "sl_b1_co_hoc_hap_thu_q08",
+      "lessonId": "sl_b1_co_hoc_hap_thu",
+      "difficulty": "medium",
+      "question": "Khi thức ăn từ thực quản đi xuống dạ dày, yếu tố nào làm cơ thắt tâm vị co lại để ngăn trào ngược?",
+      "options": {
+        "A": "Độ acid dạ dày ngay dưới tâm vị tăng vọt lên",
+        "B": "Cơ vòng hang vị tăng áp suất đẩy ngược lên trên",
+        "C": "Thức ăn làm môi trường trong dạ dày bớt acid hơn",
+        "D": "Áp suất tại thực quản giảm mạnh dưới mức khí quyển"
+      },
+      "correctKey": "C",
+      "tags": [
+        "co-hoc",
+        "tam-vi"
+      ],
+      "explanation": "Thức ăn xuống dạ dày làm môi trường bớt acid, tạo kích thích ngay dưới cơ thắt tâm vị làm cơ thắt co lại ngăn trào ngược.",
+      "sourceFile": "HOẠT_ĐỘNG_CƠ_HỌC,_HOẠT_ĐỘNG_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "thức ăn làm cho môi trường trong dạ dày bớt acid, tạo nên kích thích ở dạ dày ngay dưới cơ thắt tâm vị làm cho cơ thắt co lại.",
+      "targetSectionId": "co-hoc-da-day"
+    },
+    {
+      "id": "sl_b1_co_hoc_hap_thu_q09",
+      "lessonId": "sl_b1_co_hoc_hap_thu",
+      "difficulty": "medium",
+      "question": "Vì sao tá tràng dễ bị viêm loét hơn dạ dày theo giải thích về cơ học môn vị trong bài giảng?",
+      "options": {
+        "A": "Vì lúc đói tâm vị mở rộng làm trào ngược mật lên",
+        "B": "Vì lúc rỗng môn vị hé mở khiến dịch vị chảy xuống",
+        "C": "Vì lớp cơ dọc tá tràng mỏng hơn nhiều so với hang vị",
+        "D": "Vì sóng phản nhu động đẩy liên tục acid từ hồi tràng"
+      },
+      "correctKey": "B",
+      "tags": [
+        "co-hoc",
+        "mon-vi"
+      ],
+      "explanation": "Khi dạ dày không có thức ăn, cơ thắt môn vị hé mở để nước và dịch xuống tá tràng nên tá tràng dễ bị viêm loét hơn do dịch vị thường xuyên tấn công.",
+      "sourceFile": "HOẠT_ĐỘNG_CƠ_HỌC,_HOẠT_ĐỘNG_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.1.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "khi không có thức ăn ở trong dạ dày cơ này hé mở để nước và các dịch  đưa xuống tá tràng (tá tràng dễ bị viêm, loét hơn dạ dày do dịch vị thường xuyên tấn công).",
+      "targetSectionId": "co-hoc-da-day"
+    },
+    {
+      "id": "sl_b1_co_hoc_hap_thu_q10",
+      "lessonId": "sl_b1_co_hoc_hap_thu",
+      "difficulty": "medium",
+      "question": "Cơ chế nào giúp cơ vòng ở ruột non cắt nhỏ khối thức ăn và làm dịch ruột thấm sâu vào cơ chất?",
+      "options": {
+        "A": "Co bóp từng đoạn làm thu nhỏ rồi giãn rộng lòng ruột",
+        "B": "Co bóp nhu động truyền làn sóng từ tá tràng xuống",
+        "C": "Cử động quả lắc do hai bên cơ dọc thay nhau co",
+        "D": "Co bóp khối đẩy nhanh toàn bộ nhũ trấp xuống trực tràng"
+      },
+      "correctKey": "A",
+      "tags": [
+        "co-hoc",
+        "ruot-non"
+      ],
+      "explanation": "Co bóp từng đoạn do cơ vòng thành ruột co giãn làm thay đổi thiết diện từng đoạn, cắt nhỏ thức ăn và giúp dịch ruột thấm sâu.",
+      "sourceFile": "HOẠT_ĐỘNG_CƠ_HỌC,_HOẠT_ĐỘNG_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.1.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "từng đoạn ruột co thắt lại có tác dụng cắt nhỏ khối thức ăn trong ruột và làm cho dịch ruột thấm sâu vào khối thức ăn",
+      "targetSectionId": "co-hoc-ruot-non"
+    },
+    {
+      "id": "sl_b1_co_hoc_hap_thu_q11",
+      "lessonId": "sl_b1_co_hoc_hap_thu",
+      "difficulty": "medium",
+      "question": "Hoạt động hấp thu tại dạ dày rất yếu do những đặc điểm cấu trúc nào của niêm mạc?",
+      "options": {
+        "A": "Lớp cơ vòng rất dày và độ acid quá thấp",
+        "B": "Thiếu protein mang và thiếu enzym lipase nước bọt",
+        "C": "Diện tích tiếp xúc rộng và nhiều siêu vi nhung mao",
+        "D": "Không có nhung mao và khe tế bào biểu mô hẹp"
+      },
+      "correctKey": "D",
+      "tags": [
+        "hap-thu",
+        "da-day"
+      ],
+      "explanation": "Dạ dày không có nhung mao và khe hở giữa các tế bào biểu mô hẹp nên chỉ hấp thu lượng rất nhỏ chất tan mạnh trong lipid như rượu, aspirin.",
+      "sourceFile": "HOẠT_ĐỘNG_CƠ_HỌC,_HOẠT_ĐỘNG_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.1.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "dạ dày không có nhung mao và khe hở giữa các tế bào biểu mô hẹp.",
+      "targetSectionId": "hap-thu-mieng-da-day"
+    },
+    {
+      "id": "sl_b1_co_hoc_hap_thu_q12",
+      "lessonId": "sl_b1_co_hoc_hap_thu",
+      "difficulty": "medium",
+      "question": "Đường đơn fructose khác glucose ở bước đi qua diềm bàn chải vào tế bào biểu mô ruột theo cơ chế nào?",
+      "options": {
+        "A": "Vận chuyển tích cực tiên phát nhờ bơm natri–kali",
+        "B": "Ẩm bào trực tiếp qua màng rồi vào mạch bạch huyết",
+        "C": "Khuếch tán tăng cường rồi chuyển hóa thành glucose",
+        "D": "Đồng vận chuyển tích cực thứ phát cùng với ion Na+"
+      },
+      "correctKey": "C",
+      "tags": [
+        "hap-thu",
+        "glucid"
+      ],
+      "explanation": "Glucose và galactose đồng vận chuyển tích cực thứ phát với Na+, trong khi phần lớn fructose khuếch tán tăng cường vào tế bào rồi chuyển thành glucose.",
+      "sourceFile": "HOẠT_ĐỘNG_CƠ_HỌC,_HOẠT_ĐỘNG_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.1.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "từ lòng ruột fructose được vận chuyển vào tế bào biểu mô theo cơ chế khuyếch tán tăng cường. Vào trong tế bào biểu mô ruột fructose được chuyển thành glucose.",
+      "targetSectionId": "hap-thu-ruot-non-dinh-duong"
+    },
+    {
+      "id": "sl_b1_co_hoc_hap_thu_q13",
+      "lessonId": "sl_b1_co_hoc_hap_thu",
+      "difficulty": "medium",
+      "question": "Acid béo có mạch ngắn dưới 10 carbon sau khi qua niêm mạc ruột non sẽ đi theo đường nào?",
+      "options": {
+        "A": "Tạo hạt chylomicron rồi đi vào ống bạch huyết trung tâm",
+        "B": "Đi thẳng vào máu tĩnh mạch cửa rồi đưa về gan",
+        "C": "Tạo hạt micell bền vững rồi đào thải thẳng theo phân",
+        "D": "Kết tụ thành triglycerid rồi dự trữ tại tế bào nhung mao"
+      },
+      "correctKey": "B",
+      "tags": [
+        "hap-thu",
+        "lipid"
+      ],
+      "explanation": "Acid béo dưới 10 carbon tan trong nước được hấp thu như các chất tan trong nước và chuyển thẳng vào tĩnh mạch cửa về gan.",
+      "sourceFile": "HOẠT_ĐỘNG_CƠ_HỌC,_HOẠT_ĐỘNG_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.1.pdf",
+      "sourcePage": 8,
+      "sourceQuote": "Acid béo dưới 10 carbon tan trong nước được hấp thu theo cơ chế như các chất hoà tan trong nước và được chuyển thẳng vào máu tĩnh mạch cửa rồi về gan.",
+      "targetSectionId": "hap-thu-ruot-non-dinh-duong"
+    },
+    {
+      "id": "sl_b1_co_hoc_hap_thu_q14",
+      "lessonId": "sl_b1_co_hoc_hap_thu",
+      "difficulty": "medium",
+      "question": "Bơm natri–kali ở màng đáy bên tế bào biểu mô ruột duy trì nồng độ Na+ nội bào ở mức nào để tạo lực khuếch tán?",
+      "options": {
+        "A": "Khoảng dưới 50 mEq/l so với 142 mEq/l lòng ruột",
+        "B": "Khoảng trên 142 mEq/l so với 50 mEq/l lòng ruột",
+        "C": "Khoảng dưới 10 mEq/l so với 250 mEq/l lòng ruột",
+        "D": "Khoảng bằng 100 mEq/l so với 100 mEq/l lòng ruột"
+      },
+      "correctKey": "A",
+      "tags": [
+        "hap-thu",
+        "dien-giai"
+      ],
+      "explanation": "Bơm Na+–K+ ở màng đáy bên giữ nồng độ Na+ nội bào dưới 50 mEq/l trong khi lòng ruột là 142 mEq/l, tạo chênh lệch để Na+ khuếch tán vào tế bào.",
+      "sourceFile": "HOẠT_ĐỘNG_CƠ_HỌC,_HOẠT_ĐỘNG_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.1.pdf",
+      "sourcePage": 9,
+      "sourceQuote": "làm nồng độ Na+ bên trong tế bào rất thấp, khoảng dưới 50 mEq/l trong khi đó nồng độ Na+ ở lòng ruột luôn với nồng độ cao 142 mEq/l",
+      "targetSectionId": "hap-thu-nuoc-khoang-vitamin"
+    },
+    {
+      "id": "sl_b1_co_hoc_hap_thu_q15",
+      "lessonId": "sl_b1_co_hoc_hap_thu",
+      "difficulty": "medium",
+      "question": "Trong cơ chế tái hấp thu HCO3- gián tiếp qua CO2 ở ruột non, tỷ lệ giữa ion H+ bài tiết và HCO3- tái hấp thu là bao nhiêu?",
+      "options": {
+        "A": "Hai ion H+ bài tiết đổi một ion HCO3- vào máu",
+        "B": "Một ion H+ bài tiết đổi hai ion HCO3- vào máu",
+        "C": "Một ion H+ bài tiết đổi một ion HCO3- vào máu",
+        "D": "Ba ion H+ bài tiết đổi một ion HCO3- vào máu"
+      },
+      "correctKey": "C",
+      "tags": [
+        "hap-thu",
+        "dien-giai"
+      ],
+      "explanation": "Trong lòng ruột H+ kết hợp HCO3- tạo H2CO3 phân ly thành CO2 và H2O; CO2 khuếch tán vào tế bào tái tạo HCO3- nên cứ 1 H+ bài tiết thì 1 HCO3- được tái hấp thu.",
+      "sourceFile": "HOẠT_ĐỘNG_CƠ_HỌC,_HOẠT_ĐỘNG_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.1.pdf",
+      "sourcePage": 10,
+      "sourceQuote": "Như vậy, cứ một ion H+ được bài tiết sẽ có một ion HCO3- được tái hấp thu.",
+      "targetSectionId": "hap-thu-nuoc-khoang-vitamin"
+    }
+  ]
+}

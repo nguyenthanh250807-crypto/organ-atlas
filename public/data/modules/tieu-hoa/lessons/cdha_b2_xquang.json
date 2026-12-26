@@ -1,0 +1,201 @@
+{
+  "id": "cdha_b2_xquang",
+  "moduleId": "tieu-hoa",
+  "folderId": "chan-doan-hinh-anh",
+  "title": "X-quang thường quy hệ tiêu hoá",
+  "shortTitle": "X-quang tiêu hóa",
+  "sourceFile": "X_-_QUANG_THƯỜNG_QUY_HỆ_TIÊU_HOÁ9.2.pdf",
+  "pageCount": 16,
+  "pdfPath": null,
+  "objectives": [
+    "Phân tích được vai trò của các phương pháp chẩn đoán hình ảnh đối với hệ tiêu hoá.",
+    "Trình bày được hình ảnh cơ bản của các loại tổn thương ở bộ máy tiêu hóa."
+  ],
+  "linkedFmaIds": [
+    "FMA71132",
+    "FMA7131",
+    "FMA7148",
+    "FMA7206",
+    "FMA7200",
+    "FMA7207",
+    "FMA7208",
+    "FMA7201",
+    "FMA14541",
+    "FMA14545",
+    "FMA14546",
+    "FMA14547",
+    "FMA14544",
+    "FMA11338"
+  ],
+  "toc": [
+    { "id": "sec_thuc_quan", "label": "1. X-quang thực quản" },
+    { "id": "sec_da_day_bt", "label": "2. Dạ dày bình thường" },
+    { "id": "sec_loet_k_dd", "label": "3. Loét dạ dày (Vespignani) & ung thư dạ dày" },
+    { "id": "sec_ta_trang", "label": "4. X-quang hành tá tràng – tá tràng" },
+    { "id": "sec_tieu_trang", "label": "5. X-quang tiểu tràng (hỗng tràng vs hồi tràng)" },
+    { "id": "sec_dai_trang_bt", "label": "6. Đại tràng bình thường" },
+    { "id": "sec_dai_trang_bl", "label": "7. Bệnh lý đại tràng trên X-quang" }
+  ],
+  "sections": [
+    {
+      "id": "sec_thuc_quan",
+      "heading": "1. Hình ảnh X-quang thực quản",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Kỹ thuật (tr.1): uống dịch treo baryte hoặc cản quang chứa Iod tan trong nước; uống từng ngụm để chụp từng đoạn, nhiều tư thế rồi toàn bộ thực quản.",
+            "Bình thường (tr.1): bờ rõ nét, nếp niêm mạc chạy song song; 3 đoạn: đoạn cổ ngắn; đoạn ngực dài nhất (sát bờ sau tim, có 2 dấu ấn của động mạch chủ và phế quản gốc trái); đoạn bụng rất ngắn (qua lỗ hoành, kết thúc tại tâm vị, tạo góc nhọn His với phình vị lớn giúp chống trào ngược DD–TQ).",
+            "Rối loạn vận động (tr.1, PDF đánh số 3.3): phản nhu động (sóng thứ cấp từ dưới thực quản ngực đi ngược lên cao) và sóng nhiều tầng (nhiều tầng nhu động gặp nhau tạo chỗ lõm sâu)."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["Tổn thương thực thể", "Đặc điểm X-quang (tr.1–2)"],
+          "rows": [
+            ["Hẹp ác tính", "Hình sợi chỉ, lệch trục, bờ không đều, chỗ nối tổn thương và vùng lành chuyển đổi đột ngột."],
+            ["Hẹp lành tính", "Thẳng trục, bờ đều, chỗ nối tổn thương và vùng lành chuyển đổi từ từ."],
+            ["Hình khuyết", "Xâm nhập vào lòng hoặc đè ép từ ngoài tạo hình khuyết sáng bờ đều (lành) hoặc nham nhở (ác)."],
+            ["Hình ổ loét", "Hình lồi đục khoét ra thành thực quản tạo ổ đọng thuốc (nhìn thẳng/nghiêng dạng hình thấu kính)."]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_da_day_bt",
+      "heading": "2. Hình ảnh X-quang dạ dày bình thường",
+      "sourcePage": 3,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Hình thể theo tư thế (tr.3): đứng chụp thẳng có hình chữ J (túi hơi trên cùng, mức baryte nằm ngang); nằm ngửa giống giải phẫu hoàn toàn; nằm sấp giống chiếc giày.",
+            "Trương lực (chịu ảnh hưởng dây X là chủ yếu, tr.3–4): bình thường hình chữ J; tăng trương lực ngắn hình sừng bò; giảm trương lực dài thòng hình bít tất; mất trương lực giãn to hình đáy chậu. Phụ thuộc thêm thể tạng (béo phì, thai kỳ), độ căng thành bụng và tạng lân cận.",
+            "Nhu động & bài xuất (tr.4): sóng khởi đầu giữa bờ cong lớn (nông) rồi sâu dần tới hang tiền môn vị; thường 2–3 sóng liền nhau cách nhau khoảng 1/10 giây. Bình thường sau 2 giờ kể từ khi ăn xong dạ dày bài xuất hết baryte.",
+            "Niêm mạc theo vùng (tr.4–5): phình vị không đều, thô, ngắn, có xoang; tâm vị dọc bờ cong nhỏ mịn, song song tới môn vị; hai mặt to hơn song song (hang vị có nếp bắt chéo); bờ cong lớn thô, thẳng góc bờ tạo hình răng cưa; môn vị ít nếp, nối song song tới tá tràng. Niêm mạc không đổi theo nhu động nhưng đổi theo trương lực (tăng → dẹt, không rõ; giảm → rõ, nếp sâu)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_loet_k_dd",
+      "heading": "3. Loét dạ dày (tiêu chuẩn Vespignani) & ung thư dạ dày",
+      "sourcePage": 5,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Hình ảnh trực tiếp loét (tr.5): chụp ở bờ thấy hình lồi ra ngoài thành, chụp bề mặt thấy ổ đọng thuốc (gai hồng, trái dâu, nửa quả cầu, nấm, ngón tay, mũi mác, khổng lồ). Thường gặp nhất ở bờ cong nhỏ; loét bờ cong lớn rất hiếm (nhiều khả năng ác tính). Theo Gutmann: loét phần đứng hai bờ đều lành tính; loét phần ngang có thể ác tính (cần nội soi sinh thiết chắc chắn).",
+            "Hình ảnh gián tiếp (tr.6–7): chỉ hàng thứ yếu; mất nhu động một phần/nhiễm cứng giới hạn bờ cong nhỏ; ngấn lõm đối diện bờ cong lớn (“ngón tay chỉ”); co thắt ống môn vị; tăng nhu động rồi mệt → chậm bài xuất; dịch cặn tiết; đau khi ấn; gập góc, kéo dài, lệch trục ống môn vị – hành tá tràng.",
+            "Biến chứng loét dạ dày (tr.7): dạ dày thắt hai túi; thủng dạ dày thể nhiễm cứng; co rút góc bờ cong nhỏ (hình ốc sên); hẹp môn vị (dạ dày hình đáy chậu có hình ảnh tuyết rơi)."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["Tiêu chí phân biệt (PDF tr.7)", "Ổ loét lành tính", "Ổ loét ác tính"],
+          "rows": [
+            ["Tỷ lệ", "Khoảng 95%", "Khoảng 5%"],
+            ["Vị trí so với đường thành", "Nằm ngoài đường thành", "Nằm trong đường thành"],
+            ["Kích thước (rộng / sâu)", "Chiều rộng < chiều sâu", "Chiều rộng > chiều sâu"],
+            ["Bờ & nếp niêm mạc", "Bờ mềm mại, không chuyển đột ngột các nếp niêm mạc", "Bờ nham nhở, thô, chuyển đột ngột hoặc gián đoạn nếp niêm mạc (dấu hiệu Vespignani)"],
+            ["Thành dạ dày & nhu động", "Thành mềm mại, còn sóng nhu động", "Thành hai bên cứng, không còn sóng nhu động"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ung thư dạ dày (chủ yếu Adenocarcinoma, tr.7–8): giai đoạn sớm khu trú niêm mạc rất khó thấy; giai đoạn tiến triển xâm lấn cơ niêm gồm 4 thể — thể nhiễm cứng (mất sóng nhu động; toàn phát gọi Linite gastrique), thể sùi (hình khuyết bờ nham nhở; hang vị hẹp “hình lõi táo”), thể loét (hình lồi chân nhiễm cứng, đáy nham nhở, hình thấu kính) và thể hỗn hợp."
+        }
+      ]
+    },
+    {
+      "id": "sec_ta_trang",
+      "heading": "4. Hình ảnh X-quang hành tá tràng – tá tràng",
+      "sourcePage": 9,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Giải phẫu X-quang bình thường (tr.9): D1 (hành tá tràng) thường trên L2, hình tròn/ngọn nến; D2 thẳng đứng; D3 và D4 cong ôm đầu tụy, kết thúc tại góc Treitz (cao bằng hoặc hơn 1/2 thân đốt sống so với hành tá tràng).",
+            "Nếp niêm mạc tá tràng (tr.9): bình thường giống lá cây dương xỉ (feuille de fougière); viêm tạo hình đàn xếp, mai rùa; loét tá tràng tạo hình hạt ngọc xâu chỉ.",
+            "Loét hành tá tràng trực tiếp (tr.9–10): loét mặt (mặt trước hay gặp hơn mặt sau, ổ đọng thuốc khoảng 3–5 mm); loét bờ (hình lồi nhọn, tròn, có cuống).",
+            "Hình ảnh phối hợp ở hành tá tràng (tr.10): chưa biến dạng (viền sáng phù nề “hình bia tập bắn”, niêm mạc hội tụ khi viêm mạn có xơ); biến dạng (ngấn lõm đuôi én; hình thắt 2 túi / cánh chuồn / mũ Mexico; giãn góc ngoài tạo túi Cole; co kéo; loét xơ teo kèm hẹp môn vị)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_tieu_trang",
+      "heading": "5. Hình ảnh X-quang tiểu tràng (hỗng tràng vs hồi tràng)",
+      "sourcePage": 11,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Kỹ thuật cổ điển (tr.11): nhịn ăn sáng, uống baryte từng ngụm đặc 15–25 ml; chiếu – chụp cách nhau 30 phút kết hợp ép nắn cho đến khi tới manh tràng (thường sau 6–8 giờ).",
+            "Chụp qua ống thông tá tràng (tr.11): bơm baryte dưới áp lực máy bơm qua ống thông tá tràng, theo dõi lưu thông tới hồi – manh tràng."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["Đặc điểm bình thường (PDF tr.11)", "Hỗng tràng", "Hồi tràng"],
+          "rows": [
+            ["Định khu trên phim", "Cuộn dưới mạn sườn trái, dưới bờ cong lớn dạ dày", "Vùng hạ vị và hố chậu phải"],
+            ["Khẩu kính", "2 – 3 cm", "1 – 2 cm"],
+            ["Nếp niêm mạc", "Xếp rất sát nhau và rất mịn, tạo hình “lá dương xỉ”", "Nhỏ hơn, các nếp niêm mạc ít hơn"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Bất thường tiểu tràng (tr.12): dính phúc mạc/dây chằng (các quai hội tụ điểm co kéo, quai giãn – quai xẹp); u trong lòng (hình khuyết, gây lồng ruột); loét/u thâm nhiễm (đoạn hẹp ngắn lệch trục ở hỗng tràng trong u thượng bì, giả túi thừa hoặc polyp lan rộng hồi tràng trong lymphosarcome); bệnh Crohn / viêm đoạn cuối hồi tràng (hẹp quai ruột, bờ có gai, cứng mất nhu động từng đoạn, biến chứng abces và dò)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_dai_trang_bt",
+      "heading": "6. Hình ảnh X-quang đại tràng bình thường",
+      "sourcePage": 12,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Đoạn khung đại tràng (dài 1,2–1,5 m)", "Kích thước & đặc điểm mốc trên X-quang (PDF tr.12–13)"],
+          "rows": [
+            ["Manh tràng", "Túi cao 6 cm, di động ở hố chậu phải; trên lỗ ruột thừa 2 cm là lỗ hồi tràng khép bởi van Bauhin."],
+            ["Đại tràng lên", "Cố định bởi mạc treo phải, dài 8–15 cm tới góc phải (góc gan)."],
+            ["Đại tràng ngang", "Dài 40–70 cm (phần phải ngắn cố định, phần trái dài di động); góc lách rất nhọn, sâu và cao hơn góc gan, cố định bởi dây chằng hoành đại tràng."],
+            ["Đại tràng xuống", "Đại tràng lưng chậu dài khoảng 20 cm (góc lách → eo trên); đại tràng chậu / sigma di động cuộn ở hố chậu trái và chậu."],
+            ["Trực tràng & ống hậu môn", "Từ mặt trước S3 tới hậu môn (bóng trực tràng phần chậu và phần tầng sinh môn); ống hậu môn dài và rộng khoảng 3 cm, giới hạn bởi ngấn gọi là van Houston."],
+            ["Ngấn Haustra", "Cách nhau 1 cm, sâu 0,5 cm, nối bởi 3 dải niêm mạc dọc; nhiều và sâu hơn ở bên phải và đại tràng ngang (hình đàn gió) so với bên trái và sigma."]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_dai_trang_bl",
+      "heading": "7. Các bệnh lý đại tràng thường gặp trên X-quang",
+      "sourcePage": 13,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Bệnh lý đại tràng", "Dấu hiệu X-quang điển hình (PDF tr.13–15)"],
+          "rows": [
+            ["Dị dạng xoay (tr.13)", "Quai ruột nguyên thủy tuần 5 → tuần 9 quay ngược kim đồng hồ 90° (text dump in “900”) → trước tuần 12 quay thêm 180° (text dump in “1800”). Dừng ở giai đoạn 1: mạc treo chung (tiểu tràng bên phải; đại tràng lên–ngang quai đôi hạ sườn trái). Quay không hết giai đoạn 2: manh tràng dưới gan dính bởi dây chằng Ladd đè tá tràng gây 2 mức hơi nước lệch nhau (dạ dày trên, tá tràng dưới)."],
+            ["Phình đại tràng (tr.13–14)", "Bẩm sinh (Hirschprung): chụp baryte xác định đoạn hẹp (có/không, dài/ngắn). Thứ phát (người lớn/thiếu niên): sigma giãn rất to, thụt tháo sạch thì trở lại bình thường rồi vài ngày sau giãn lại."],
+            ["U lành tính / Polyp (tr.14)", "U tuyến, mỡ, cơ, xơ, Schwannome…: hình khuyết sáng tròn/bầu dục, bờ đều rõ nét. Polyp hay ở trực tràng–sigma; đối quang kép tạo hình khuyết rải rác hoặc chùm nho có viền baryte."],
+            ["Ung thư đại tràng (tr.14)", "Thường K biểu mô tuyến; 70–75% ở trực tràng và đại tràng sigma. Thể sùi (hình khuyết bờ không đều, đáy rộng cứng); thể thâm nhiễm (nhiễm cứng nham nhỡ, hẹp lệch trục đột ngột); thể loét (sớm, hình loét thấu kính)."],
+            ["Viêm đại tràng (tr.14)", "3 hình ảnh: đại tràng hình ống (mất ngấn Haustra, bờ mờ); ổ loét (hình gai, răng cưa, ngấm thuốc chỗ đậm chỗ nhạt); giả polyp (hình khuyết dạng giun/ngón tay, biểu hiện viêm mạn xơ sẹo)."],
+            ["Túi thừa đại tràng (tr.15)", "Hay gặp ở châu Âu (VN ít hơn), người già, đại tràng sigma; hình lồi có ổ đọng thuốc, kích thước thay đổi; biến chứng viêm, abces hóa, thủng, xuất huyết."]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Ghi chú trích xuất PDF gốc",
+          "text": "Ở tr.13, phần văn bản trích từ PDF ghi góc xoay “900” và “1800” do mất ký hiệu độ (°) khi chuyển PDF sang chữ (tương ứng 90° và 180°). Tr.16 của PDF không có văn bản."
+        }
+      ]
+    }
+  ]
+}

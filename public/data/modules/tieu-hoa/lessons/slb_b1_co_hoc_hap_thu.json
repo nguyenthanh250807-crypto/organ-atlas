@@ -1,0 +1,347 @@
+{
+  "id": "slb_b1_co_hoc_hap_thu",
+  "moduleId": "tieu-hoa",
+  "folderId": "sinh-ly-benh",
+  "title": "Rối loạn hoạt động cơ học và hấp thu của hệ tiêu hóa",
+  "shortTitle": "RL cơ học & hấp thu tiêu hóa",
+  "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_CƠ_HỌC_VÀ_HẤP_THU_CỦA_HỆ_TIÊU_HÓA3.2.pdf",
+  "pageCount": 9,
+  "pdfPath": null,
+  "objectives": [
+    "Phân tích được rối loạn co bóp của dạ dày: nguyên nhân, hậu quả.",
+    "Giải thích được nguyên nhân, cơ chế bệnh sinh, hậu quả của rối loạn co bóp ruột (ỉa lỏng, tắc ruột, táo bón).",
+    "Giải thích được nguyên nhân, hậu quả của rối loạn hấp thu ruột."
+  ],
+  "linkedFmaIds": [
+    "FMA49184",
+    "FMA7131",
+    "FMA7148",
+    "FMA7206",
+    "FMA7200",
+    "FMA7208",
+    "FMA7201",
+    "FMA14541",
+    "FMA14544",
+    "FMA7197",
+    "FMA7198",
+    "FMA14749",
+    "FMA14329"
+  ],
+  "toc": [
+    {
+      "id": "sec-dd-co-bop",
+      "label": "1. Rối loạn co bóp tại dạ dày"
+    },
+    {
+      "id": "sec-tieu-chay",
+      "label": "2.1. Hội chứng tiêu chảy"
+    },
+    {
+      "id": "sec-tac-ruot",
+      "label": "2.2. Hội chứng tắc ruột"
+    },
+    {
+      "id": "sec-tao-bon",
+      "label": "2.3. Hội chứng táo bón"
+    },
+    {
+      "id": "sec-hap-thu-doan",
+      "label": "2.4. Sinh lý hấp thu theo đoạn ống tiêu hóa"
+    },
+    {
+      "id": "sec-rlht-nguyen-nhan",
+      "label": "2.4.1–2.4.2. Nguyên nhân & hậu quả rối loạn hấp thu"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec-dd-co-bop",
+      "heading": "1. Rối loạn hoạt động cơ học tại dạ dày",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Dạ dày là đoạn phình to nhất của ống tiêu hóa, đảm nhiệm chứa đựng thức ăn để tiêu dần. Trong 4 chức năng, tại dạ dày có 2 chức năng chủ yếu là co bóp và tiết dịch; do đó rối loạn 2 chức năng này quan trọng hơn cả. Co bóp dạ dày giúp nhào trộn và chuyển thức ăn xuống tá tràng, thường rối loạn theo hai hướng: tăng co bóp hoặc giảm co bóp."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Đặc điểm",
+            "Tăng co bóp dạ dày (tr.1)",
+            "Giảm co bóp dạ dày (tr.1–2)"
+          ],
+          "rows": [
+            [
+              "Nguyên nhân thức ăn / tâm lý",
+              "Thức ăn có chất kích thích: rượu, axit lactic, thức ăn nhiễm khuẩn, nhiễm độc, ôi thiu.",
+              "Tâm lý lo lắng, sợ hãi (vai trò thần kinh giao cảm gây ức chế nhu động dạ dày, ruột)."
+            ],
+            [
+              "Nguyên nhân tại dạ dày – tá tràng",
+              "Viêm dạ dày (đặc biệt giai đoạn mới bị viêm); tắc môn vị giai đoạn sớm (tăng co bóp để thắng sức cản).",
+              "Cản trở cơ học kéo dài (u, sẹo, dị vật, hẹp môn vị lâu ngày gây liệt cơ dạ dày); phản xạ mở môn vị từ tá tràng lên quá chậm (loét dạ dày – tá tràng, axit dịch vị tăng cao → giảm nhu động nhưng chưa giảm trương lực)."
+            ],
+            [
+              "Rối loạn TKTV & thuốc",
+              "Cường phó giao cảm (kích thích dây X) hoặc ức chế giao cảm; thuốc kích thích như Histamin, Cholin…",
+              "Ức chế phó giao cảm, cường giao cảm; sau cắt dây TK X hoặc phẫu thuật lớn ổ bụng tác động đến TK X gây liệt ruột, liệt dạ dày cơ năng."
+            ],
+            [
+              "Hậu quả & hình ảnh",
+              "Tăng trương lực và nhu động làm vách dạ dày áp chặt, tăng áp túi hơi → ợ hơi, ợ chua, đau tức, nóng rát, nặng có thể buồn nôn hoặc nôn; đẩy nhanh thức ăn xuống tá tràng → ỉa lỏng. X-quang: dạ dày ngắn lại, nằm ngang.",
+              "Trương lực và nhu động đều giảm → dạ dày giãn ra, cơ dạ dày yếu, dễ sa xuống thấp, thức ăn dễ bị ứ đọng, lên men."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-tieu-chay",
+      "heading": "2.1. Hội chứng tiêu chảy",
+      "sourcePage": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Trung bình sau ăn 1,5–3 giờ thức ăn đến ruột non và nằm tại đó đến giờ thứ 6–7 thì xuống đại tràng; ở đại tràng chất cặn bã nằm lại khoảng 24 giờ sau bữa ăn rồi tống ra ngoài. Hằng ngày ống tiêu hóa nhận khoảng 2 lít từ ăn uống và khoảng 7–8 lít dịch từ các tuyến tiêu hóa và cơ quan khác đưa vào ruột; ruột hấp thu gần hết, chỉ để lại khoảng 100–150 ml để phân tạo khuôn. Rối loạn tiêu hóa ở ruột dẫn tới 4 hậu quả chủ yếu: tiêu chảy, tắc ruột, táo bón và rối loạn hấp thu."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Định nghĩa tiêu chảy (tr.2)",
+          "text": "Tiêu chảy là đi ỉa nhanh, nhiều lần, trong phân có nhiều nước do ruột tăng cường co bóp và tiết dịch."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Tổn thương thực thể tế bào niêm mạc ruột: viêm (ký sinh trùng, vi khuẩn, độc tố vi khuẩn, rối loạn cân bằng vi khuẩn đại tràng), độc chất và dị ứng tại ruột làm tăng co bóp đẩy phân nhanh xuống đại tràng.",
+            "Thiếu dịch và enzym tiêu hóa (tr.3): thiếu axit (vô toan dạ dày), thiếu enzym tụy (viêm tụy mạn, tắc ống dẫn tụy), thiếu muối mật (suy gan, tắc mật), thiếu dịch ruột (viêm teo niêm mạc ruột, cắt đoạn ruột dài), thiếu bẩm sinh một số enzym tiêu hóa (ít gặp) → thức ăn không tiêu, phân lổn nhổn, phân “sống”.",
+            "Nguyên nhân khác tăng nhu động ruột: u manh tràng, ung thư ruột dạng carcinoid (tiết nhiều serotonin làm tăng co bóp ruột), viêm ruột thừa, viêm phúc mạc."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Cơ chế bệnh sinh (tr.3)",
+            "Bối cảnh / Tác nhân điển hình",
+            "Diễn biến chính"
+          ],
+          "rows": [
+            [
+              "Tăng tiết dịch",
+              "Viêm ruột (thường do tả, virus), ngộ độc thức ăn, hóa chất (asenic, nấm độc), thức ăn không tiêu.",
+              "Nước từ niêm mạc ruột tiết ra có thể gấp hàng chục lần bình thường; áp lực thẩm thấu tăng kéo nước vào lòng ruột → mất nước cấp, ỉa lỏng."
+            ],
+            [
+              "Tăng co bóp",
+              "Viêm/nhiễm khuẩn ruột, vô toan dạ dày, rối loạn vi khuẩn chí, thiếu dịch tiêu hóa, u ruột; thuốc tẩy (dầu thầu dầu, parafin).",
+              "Thức ăn qua ruột nhanh khi chưa kịp tiêu hóa/hấp thu (dạng thô), tăng áp lực thẩm thấu → sôi bụng, phân sống, lổn nhổn (“ăn gì, đi ra ngoài thứ đó”)."
+            ],
+            [
+              "Giảm hấp thu",
+              "Viêm ruột, cắt đoạn ruột dài, thiếu enzym tiêu hóa, rối loạn cân bằng vi khuẩn.",
+              "Khả năng hấp thu thức ăn giảm làm lượng nước thải theo phân tăng lên."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Tiêu chí",
+            "Tiêu chảy cấp (tr.3–4)",
+            "Tiêu chảy mạn (tr.4)"
+          ],
+          "rows": [
+            [
+              "Biểu hiện phân",
+              "Phân nhiều nước, đại tiện nhanh, nhiều lần liên tiếp.",
+              "Phân nhão, kéo dài trong nhiều tuần, nhiều tháng."
+            ],
+            [
+              "Hậu quả chính",
+              "Mất nước qua phân → máu cô, khối lượng tuần hoàn giảm → giảm HA, trụy tim mạch. Mất muối kiềm của dịch tụy, mật, ruột + rối loạn chuyển hóa yếm khí + thận ngừng đào thải nước tiểu → nhiễm toan, nhiễm độc thần kinh, giãn mạch làm rối loạn huyết động nặng thêm.",
+              "Không gây mất nước nhưng kéo dài gây rối loạn hấp thu, giảm tiêu hóa → thiếu protein, vitamin, Fe, Ca²⁺ → thiếu máu, còi xương, suy dinh dưỡng."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Ghi chú thuật ngữ trong tài liệu gốc (tr.4)",
+          "text": "Ở mục tiêu chảy cấp, tài liệu gốc có viết tắt “VXBL nặng thêm” nhưng không giải thích nghĩa đầy đủ trong văn bản."
+        }
+      ]
+    },
+    {
+      "id": "sec-tac-ruot",
+      "heading": "2.2. Hội chứng tắc ruột",
+      "sourcePage": 5,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tắc ruột là tình trạng một đoạn ruột bị tắc không lưu thông được khiến phần trên chỗ tắc bị căng dãn do ứ trệ thức ăn và chất dịch. Nguyên nhân gồm cơ học (lồng ruột, thắt, xoắn ruột, thoát vị, búi giun, dính ruột, u chèn ép, dây chằng, sẹo…) và cơ năng (cường phó giao cảm, liệt ruột)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Cơ chế bệnh sinh: phần trên chỗ tắc tăng co bóp (dấu hiệu “rắn bò”, đau từng cơn dữ dội, nôn), phần dưới giảm co bóp.",
+            "Tiếp theo ruột chướng hơi do nuốt khí và lên men vi khuẩn (thức ăn thối rữa sinh nhiều chất độc) dẫn đến liệt ruột (ghi chú gốc: “liết ruột”) do co bóp kéo dài, giảm hấp thu nước điện giải và tăng tiết dịch vào lòng ruột → giảm thể tích dịch ngoại bào gây sốc.",
+            "Nếu không điều trị kịp thời có thể tử vong do 3 yếu tố: mất nước, nhiễm độc và yếu tố thần kinh (đau đớn) do ruột căng gây ra."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Vị trí tắc ruột (tr.5)",
+            "Biểu hiện & rối loạn nổi trội"
+          ],
+          "rows": [
+            [
+              "Tắc ở cao (tá tràng, ruột non)",
+              "Hậu quả đầu tiên là mất muối, mất nước do nôn nhiều."
+            ],
+            [
+              "— Tắc ở môn vị",
+              "Nôn rất nhiều dẫn đến mất axit dịch vị (nhiễm kiềm)."
+            ],
+            [
+              "— Tắc ở tá tràng",
+              "Nôn ra dịch ruột (kiềm) dẫn đến mất nước và nhiễm axit."
+            ],
+            [
+              "Tắc ở thấp (trực tràng, đại tràng)",
+              "Nhiễm độc sớm hơn, nặng hơn so với tình trạng mất nước (nôn ít, bụng chướng)."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Nguyên tắc điều trị nêu trong bài giảng (tr.5)",
+          "text": "Mất nước: bồi phụ bằng NaCl 9%0 (nguyên văn tài liệu), KCl. Nhiễm độc: hút dạ dày bỏ chất độc liên tục, dùng kháng sinh phổ rộng. Tắc ruột cơ học: phẫu thuật."
+        }
+      ]
+    },
+    {
+      "id": "sec-tao-bon",
+      "heading": "2.3. Hội chứng táo bón",
+      "sourcePage": 6,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Táo bón là tình trạng khó hoặc không đại tiện được do khối phân rắn chắc, nằm lâu trong đại tràng không được tống ra làm phân bị khô, thành từng cục theo khuôn ruột. Thành phần chủ yếu của phân là chất xơ, xác vi khuẩn và nước. Phân càng tồn tại lâu trong đại tràng càng bị hấp thu nước và cứng chắc; khi khối phân lớn và rắn nằm lâu ở trực tràng, độ nhạy cảm thụ quan cơ học giảm khiến cảm giác mót đại tiện chỉ xuất hiện khi phân đã quá lớn và quá rắn."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Nhóm nội dung",
+            "Chi tiết theo tài liệu (tr.6)"
+          ],
+          "rows": [
+            [
+              "Nguyên nhân & cơ chế",
+              "Cản trở cơ học đại tràng (u, sẹo, co thắt kéo dài do cường phế vị); giảm trương lực ruột già (người béo, người già, thiếu vitamin B1, Ca²⁺, K⁺, rối loạn thần kinh, ngồi lâu); giảm tính cảm thụ cơ học mất cảm giác mót đại tiện; chế độ ăn ít rau, nhiều thịt (ít chất xơ), nhiều đường; dùng nhiều thuốc chống tiêu lỏng theo cơ chế hấp thu nước."
+            ],
+            [
+              "Hậu quả",
+              "Rặn làm phồng tĩnh mạch quanh hậu môn trực tràng gây trĩ; thiếu máu do mất máu; nhiễm khuẩn từ búi trĩ vỡ; thay đổi tính tình (cáu gắt, dễ tức giận, đau buồn); chất độc vào máu (ngứa, mẩn); sa trực tràng; nứt kẽ hậu môn."
+            ],
+            [
+              "Dự phòng",
+              "Tạo thói quen đại tiện đúng thời gian hằng ngày; chế độ ăn nhiều chất xơ; vận động cơ thể thường xuyên."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-hap-thu-doan",
+      "heading": "2.4. Hội chứng rối loạn hấp thu – phân bố hấp thu theo đoạn",
+      "sourcePage": 7,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Rối loạn hấp thu được coi như tình trạng thiểu năng tiêu hóa. Hấp thu là chức năng quan trọng nhất của ruột và toàn hệ tiêu hóa, xảy ra chủ yếu ở ruột. Để hấp thu tốt cần hoàn thành chức năng co bóp và tiết dịch, thức ăn chuyển hóa đầy đủ thành dạng hấp thu được, niêm mạc hấp thu toàn vẹn, đủ rộng và cấp máu đầy đủ."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Đoạn ống tiêu hóa",
+            "Khả năng & chất hấp thu (tr.7)"
+          ],
+          "rows": [
+            [
+              "Miệng",
+              "Hấp thu vài chất: Morphin, Adrenalin, steroid."
+            ],
+            [
+              "Thực quản",
+              "Không có sự hấp thu."
+            ],
+            [
+              "Dạ dày",
+              "Hấp thu hạn chế: nước, muối, đường đơn, rượu."
+            ],
+            [
+              "Ruột non",
+              "Hấp thu mạnh nhất: nước, các chất hòa tan, axit amin và dipeptid, axit béo, monoglycerid, monosacharid (glucose, fructose), triglycerid ở dạng nhũ tương."
+            ],
+            [
+              "Ruột già",
+              "Chủ yếu hấp thu nước và một số sản phẩm chuyển hóa của vi khuẩn, NH3, vitamin K, Indol."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-rlht-nguyen-nhan",
+      "heading": "2.4.1–2.4.2. Nguyên nhân và hậu quả của rối loạn hấp thu",
+      "sourcePage": 7,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Nhóm nguyên nhân",
+            "Cơ chế & ví dụ cụ thể (tr.7–8)"
+          ],
+          "rows": [
+            [
+              "Nhiễm khuẩn tại ống tiêu hóa (tr.7)",
+              "Tăng sinh vi khuẩn gây viêm ruột mạn, rối loạn cân bằng vi khuẩn hoặc ký sinh trùng. Bình thường đoạn đầu ruột non vô trùng nhờ 3 yếu tố: sóng nhu động ruột non (quan trọng nhất), pH axit dạ dày, kháng thể tiết vào lòng ruột. Vi khuẩn (đặc biệt yếm khí Gram dương) phân hủy muối mật kết hợp thành muối mật tự do dễ hấp thu sớm ở đoạn đầu ruột non thay vì hồi tràng → giảm nồng độ muối mật, suy yếu tạo nhũ tương và micelle → phân mỡ."
+            ],
+            [
+              "Dạ dày giảm co bóp / tiết dịch (tr.7)",
+              "Cắt đoạn dạ dày gây hội chứng dạ dày nhỏ (dumping) hoặc vô toan: thức ăn thô chuyển nhanh xuống ruột kích thích tăng co bóp, tăng tiết → tiêu chảy kéo dài, rối loạn hấp thu."
+            ],
+            [
+              "Bệnh lý gan (tr.8)",
+              "Gan bài tiết không đủ dịch mật gây rối loạn hấp thu mỡ."
+            ],
+            [
+              "Bệnh lý tụy (tr.8)",
+              "Viêm tụy mạn, ung thư tụy, cắt tụy làm giảm trypsin, chymotrypsin, amylase, lipase → chủ yếu rối loạn tiêu hóa mỡ (vì enzym tiêu glucid, protid còn có ở nơi khác ngoài tụy)."
+            ],
+            [
+              "Giảm diện hấp thu (tr.8)",
+              "Cắt đoạn ruột dài; rối loạn tuần hoàn tại ruột (suy tim, tăng áp lực tĩnh mạch cửa, tắc động mạch mạc treo tràng trên…)."
+            ],
+            [
+              "Nhiễm độc & giảm/thiếu enzym (tr.8)",
+              "Rượu, thuốc tẩy, PAS (chữa lao) tác động trực tiếp niêm mạc hoặc chất độc đào thải qua tiêu hóa tăng thải nước. Teo niêm mạc/ức chế tiết enzym. Thiếu bẩm sinh: disacharidase, polypeptidase, lactose (nguyên văn tài liệu)."
+            ],
+            [
+              "Ngoài ống tiêu hóa (tr.8)",
+              "Nội tiết: thiểu năng tuyến cận giáp, tuyến thượng thận (giảm Ca huyết → tăng co bóp ruột); hội chứng Zollinger-Elison (u tụy tăng tiết Gastrin làm tổn thương niêm mạc ruột). Tuần hoàn: suy tim, tắc lưu thông máu/bạch huyết. Cắt thần kinh X (giảm nhu động, dễ nhiễm khuẩn). Thiếu máu ác tính Biermer (thiếu vitamin B12 cần chuyển pyrin/pyrimidin thành nucleozid tổng hợp AND và ARN → không hấp thu axit amin được)."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Hậu quả của rối loạn hấp thu (tr.9)",
+          "text": "Tùy mức độ thiếu chất sẽ gây hậu quả tương ứng: suy dinh dưỡng nếu thiếu calo (lipid, glucid, protein) và thiếu các nguyên tố vi lượng."
+        }
+      ]
+    }
+  ]
+}

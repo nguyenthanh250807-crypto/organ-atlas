@@ -1,0 +1,149 @@
+{
+  "id": "tn_gp_bang_quang_day_chau",
+  "moduleId": "tiet-nieu",
+  "folderId": "giai-phau-mo-phoi",
+  "title": "Liên quan, cấu trúc niệu quản – bàng quang và giải phẫu đáy chậu trước nam",
+  "shortTitle": "GP Niệu quản – BQ & Đáy chậu",
+  "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+  "pageCount": 6,
+  "pdfPath": null,
+  "objectives": [
+    "Mô tả liên quan niệu quản đoạn chậu hông ở nam, nữ, đoạn niệu quản nội thành, cơ chế chống trào ngược và cấu tạo 3 lớp thành niệu quản (Bài 41, tr.205–206).",
+    "Xác định vị trí, giới hạn, sự phân chia đáy chậu và thứ tự các lớp từ nông vào sâu ở đáy chậu trước nam (Bài 44, tr.256–257).",
+    "Mô tả mạc đáy chậu nông, khoang đáy chậu nông cùng 3 cơ trong khoang và mạch thần kinh chi phối (tr.257–259).",
+    "Mô tả giới hạn khoang đáy chậu sâu, thành phần hoành niệu dục và cơ ngang đáy chậu sâu (tr.259)."
+  ],
+  "linkedFmaIds": [
+    "urinary:FMA15900",
+    "urinary:FMA15571",
+    "urinary:FMA15572",
+    "urinary:FMA19667",
+    "urinary:FMA45659",
+    "muscles_fascia:FMA19089",
+    "muscles_fascia:FMA45854",
+    "muscles_fascia:FMA45855",
+    "muscles_fascia:FMA45858",
+    "muscles_fascia:FMA45859",
+    "muscles_fascia:FMA46443",
+    "muscles_fascia:FMA46444",
+    "muscles_fascia:FMA19728",
+    "muscles_fascia:FMA21930"
+  ],
+  "toc": [
+    { "id": "nieu-quan-chau-hong", "label": "1. Liên quan niệu quản chậu hông" },
+    { "id": "nieu-quan-noi-thanh-cau-truc", "label": "2. Đoạn nội thành & cấu trúc niệu quản" },
+    { "id": "dai-cuong-day-chau", "label": "3. Đại cương & phân chia đáy chậu" },
+    { "id": "mac-khoang-nong", "label": "4. Mạc & khoang đáy chậu nông" },
+    { "id": "khoang-day-chau-sau", "label": "5. Khoang đáy chậu sâu" }
+  ],
+  "sections": [
+    {
+      "id": "nieu-quan-chau-hong",
+      "heading": "1. Liên quan niệu quản đoạn chậu hông (tr.205)",
+      "sourcePage": 205,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Ở nam (Hình 41.5): tại mặt sau bàng quang, niệu quản bắt chéo với ống dẫn tinh, trong đó ống dẫn tinh nằm ở trước niệu quản.",
+            "Ở nữ (Hình 41.6): khi rời thành chậu, niệu quản chui vào đáy dây chằng rộng. Khi tới phần giữa dây chằng rộng, niệu quản bắt chéo ở phía sau động mạch tử cung; chỗ bắt chéo cách cổ tử cung và thành âm đạo khoảng 8 - 15 mm (tr.205–206).",
+            "Hướng đi của động mạch tử cung (tr.206): lúc đầu ở ngoài và sau niệu quản, tại chỗ bắt chéo đi vào trong và bắt chéo trước niệu quản."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nieu-quan-noi-thanh-cau-truc",
+      "heading": "2. Đoạn niệu quản nội thành & cấu trúc 3 lớp (tr.206)",
+      "sourcePage": 206,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Đặc điểm", "Giá trị theo NQQ Tập 2 (tr.206)"],
+          "rows": [
+            ["Khoảng cách hai niệu quản khi tới cắm vào bàng quang", "Khoảng 5 cm lúc bàng quang rỗng"],
+            ["Hướng đi & chiều dài đoạn niệu quản nội thành", "Chạy thật chếch vào trong, ra trước và xuống dưới; dài khoảng 2 cm"],
+            ["Tên lỗ mở vào lòng bàng quang", "Lỗ niệu quản (sách in: ostitum ureteris)"],
+            ["Khoảng cách giữa hai lỗ niệu quản", "2,5 cm khi bàng quang rỗng; 5 cm khi bàng quang đầy"],
+            ["Nhịp phun nước tiểu & thời gian mở lỗ", "Phun thành dòng ngắn mỗi 10 - 30 giây nhờ sóng nhu động từ bể thận; lỗ mở khoảng 2-3 giây rồi khép lại"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Cơ chế chống trào ngược: lỗ niệu quản không có van, nhưng đường đi khá dài và chếch của đoạn niệu quản nội thành kèm sự co thắt của cơ bàng quang có tác dụng như một van giúp nước tiểu không trào ngược từ bàng quang lên niệu quản.",
+            "Cấu trúc thành niệu quản (dày khoảng 1 mm, 3 lớp): (1) lớp niêm mạc (tunica mucosa) liên tục với niêm mạc bể thận ở trên và bàng quang ở dưới; (2) lớp cơ (tunica muscularis) gồm lớp trong cơ dọc, lớp giữa cơ vòng và lớp ngoài thô sơ chỉ gồm vài bó cơ dọc; (3) lớp bao ngoài (tunica adventitia)."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Đối chiếu với 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+          "text": "Bài giảng 7.2 PDF (tr.3) ghi chỗ niệu quản bắt chéo phía sau động mạch tử cung cách cổ tử cung 0,8 - 1,5 cm (tr.8 ghi 1,5 cm), còn NQQ Tập 2 (tr.205–206) ghi 8 - 15 mm và nêu thêm mốc thành âm đạo. Đoạn 5.1 (Động mạch nuôi niệu quản) bắt đầu ở cuối tr.206 và tiếp tục sang trang sau chưa có trong bộ ảnh nguồn."
+        }
+      ]
+    },
+    {
+      "id": "dai-cuong-day-chau",
+      "heading": "3. Đại cương, giới hạn & phân chia đáy chậu (tr.256–257)",
+      "sourcePage": 256,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Định nghĩa: đáy chậu (perineum) là thành dưới của ổ bụng.",
+            "Giới hạn: ở trên là hoành chậu hông (cơ nâng hậu môn và cơ cụt); phía trước là xương mu; phía sau là xương cụt; hai bên là ụ ngồi, ngành dưới xương mu và các dây chằng cùng-ụ ngồi (lig. sacrotuberale).",
+            "Phân chia: một đường ngang đi qua ngay phía trước hai ụ ngồi chia thành đáy chậu trước (tam giác niệu dục, có hoành niệu-dục) và đáy chậu sau (tam giác hậu môn, có hoành chậu). Cấu trúc đáy chậu nam và nữ khác nhau chủ yếu ở đáy chậu trước.",
+            "Đáy chậu trước nam (vùng niệu dục, regio urogenitalis) có niệu đạo xuyên qua; thứ tự từ nông vào sâu (tr.257): da → mạc đáy chậu nông → khoang đáy chậu nông → mạc hoành niệu dục dưới → khoang đáy chậu sâu → mạc hoành niệu-dục trên → hoành chậu hông."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mac-khoang-nong",
+      "heading": "4. Mạc đáy chậu nông & khoang đáy chậu nông (tr.257–259)",
+      "sourcePage": 257,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Mạc đáy chậu nông (tr.257): lớp mô dưới da gồm 2 lớp. Lớp mỡ nông có một số sợi cơ trơn (phía sau tiếp nối lớp cơ tương tự ở đáy chậu sau; phía trước khi tới bìu lớp mỡ mất dần và được thay thế bởi lớp cơ trơn bám da bìu). Lớp mạc ở sâu phía sau vòng lên trên sau các tạng cương bám vào bờ sau hoành niệu dục và trung tâm gân đáy chậu; hai bên bám vào ngành ngồi-mu; phía trước liên tiếp lớp cơ bám da bìu.",
+            "Giới hạn khoang đáy chậu nông (spatium perinei superficiale, tr.257): ở dưới là lớp mạc của mạc đáy chậu nông; ở trên là mạc hoành-niệu-dục dưới (fascia diaphragmatis urogenitalis inferior).",
+            "Thành phần trong khoang (tr.258): gốc các tạng cương của dương vật, cơ ngang đáy chậu nông, cơ ngồi hang, cơ hành xốp cùng mạch máu và thần kinh. Vận động chung các cơ là nhánh đáy chậu của thần kinh thẹn; cấp máu bởi động mạch đáy chậu (nhánh của động mạch thẹn trong, tr.259)."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["Cơ khoang nông (tr.258–259)", "Nguyên ủy", "Bám tận", "Chức năng"],
+          "rows": [
+            ["Cơ ngang đáy chậu nông (m. transversus perinei superficialis; thường ít phát triển, có khi không có)", "Phần dưới mặt trong ngành xương ngồi", "Trung tâm gân đáy chậu", "Không đáng kể"],
+            ["Cơ ngồi hang (m. ischiocavernosus)", "Mặt trong ngành xương ngồi, bao bọc xung quanh vật hang", "Mặt trong và mặt dưới vật hang", "Làm cương dương vật do đè ép vật hang làm máu trở về chậm lại"],
+            ["Cơ hành xốp (m. bulbospongiosus)", "Trung tâm gân đáy chậu và đường giữa", "Bao quanh hành vật xốp; sợi bám mạc hoành niệu dục dưới, vật xốp, bó riêng vòng lên trên dương vật hòa lẫn cơ đối diện và mạc sâu dương vật", "Hai bên cùng co: làm cương dương vật; tống những giọt nước tiểu hay tinh dịch cuối cùng ra khỏi niệu đạo"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khoang-day-chau-sau",
+      "heading": "5. Khoang đáy chậu sâu & cơ ngang đáy chậu sâu (tr.259)",
+      "sourcePage": 259,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Giới hạn khoang đáy chậu sâu (spatium perinei profundum): ở trên là mạc hoành niệu - dục trên (f. diaphragmatis urogenitalis sup.); ở dưới là mạc hoành niệu - dục dưới (f. diaphragmatis urogenitalis inf.).",
+            "Thành phần: hoành niệu - dục chiếm trọn ngăn này, gồm hai cơ ngang đáy chậu sâu và cơ thắt niệu đạo.",
+            "Cơ ngang đáy chậu sâu (m. transversus perinei profundus): nguyên ủy mặt trong ngành xương ngồi; bám tận trung tâm gân đáy chậu (trong cơ có các tuyến hành niệu đạo); thần kinh vận động là thần kinh lưng dương vật (một nhánh của thần kinh thẹn).",
+            "Chức năng cơ ngang đáy chậu sâu: giúp cố định trung tâm gân đáy chậu; co thắt niệu đạo màng; co bóp tuyến hành niệu đạo."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Giới hạn bộ ảnh nguồn & đối chiếu mesh 3D",
+          "text": "Bộ ảnh nguồn hiện chỉ gồm tr.205–206 và tr.256–259 (6 trang ảnh PDF p206–p207 và p257–p260); chưa có mô tả chi tiết cơ thắt niệu đạo, đáy chậu nữ, đáy chậu sau hay hoành chậu hông. Trong public/data/muscles_fascia.json hiện đã có mesh cho cơ nâng hậu môn, cơ mu cụt, cơ chậu cụt, cơ cụt, cơ tầng sinh môn nông và cơ thắt ngoài hậu môn; riêng cơ ngồi hang, cơ hành xốp, cơ ngang đáy chậu nông/sâu, cơ thắt niệu đạo, trung tâm gân đáy chậu và các mạc hoành niệu dục chưa có mesh riêng."
+        }
+      ]
+    }
+  ]
+}

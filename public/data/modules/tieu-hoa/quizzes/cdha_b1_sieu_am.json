@@ -1,0 +1,291 @@
+{
+  "lessonId": "cdha_b1_sieu_am",
+  "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+  "questions": [
+    {
+      "id": "cdha_b1_sieu_am_q01",
+      "lessonId": "cdha_b1_sieu_am",
+      "difficulty": "easy",
+      "question": "Tần số đầu dò siêu âm bụng thường chọn cho trẻ em hoặc người gầy theo bài giảng là bao nhiêu?",
+      "options": {
+        "A": "Đầu dò tần số 3.5 MHZ",
+        "B": "Đầu dò tần số 1.5 MHZ",
+        "C": "Đầu dò tần số 5 MHZ",
+        "D": "Đầu dò tần số 10 MHZ"
+      },
+      "correctKey": "C",
+      "tags": ["ky-thuat", "dau-do"],
+      "explanation": "Bài giảng quy định chọn đầu dò 3.5 MHZ cho người lớn và 5 MHZ cho trẻ em hoặc người gầy.",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "Loại 3.5 MHZ cho người lớn và 5 MHZ cho trẻ em hoặc người gầy",
+      "targetSectionId": "sec_ky_thuat"
+    },
+    {
+      "id": "cdha_b1_sieu_am_q02",
+      "lessonId": "cdha_b1_sieu_am",
+      "difficulty": "easy",
+      "question": "Theo bài siêu âm gan mật, các hạ phân thùy thuộc phân thùy sau của gan phải gồm cặp nào?",
+      "options": {
+        "A": "Hạ phân thùy II và III",
+        "B": "Hạ phân thùy V và VIII",
+        "C": "Hạ phân thùy IV và I",
+        "D": "Hạ phân thùy VI và VII"
+      },
+      "correctKey": "D",
+      "tags": ["giai-phau-sieu-am", "gan"],
+      "explanation": "Ở gan phải, phân thùy trước gồm hạ phân thùy V và VIII, phân thùy sau gồm hạ phân thùy VI và VII.",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Phân thùy sau : hạ phân thùy VI và hạ phân thùy VII.",
+      "targetSectionId": "sec_gan_bt"
+    },
+    {
+      "id": "cdha_b1_sieu_am_q03",
+      "lessonId": "cdha_b1_sieu_am",
+      "difficulty": "easy",
+      "question": "Đường mật trong gan bình thường không nhìn thấy trên siêu âm vì đường kính ống nhỏ hơn mốc nào?",
+      "options": {
+        "A": "Nhỏ hơn mốc 3 mm",
+        "B": "Nhỏ hơn mốc 6 mm",
+        "C": "Nhỏ hơn mốc 8 mm",
+        "D": "Nhỏ hơn mốc 10 mm"
+      },
+      "correctKey": "A",
+      "tags": ["duong-mat", "sieu-am-bt"],
+      "explanation": "Đường mật trong gan bình thường không thấy trên siêu âm vì bình thường ống mật nhỏ hơn 3 mm.",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "vì bình thường ống mật nhỏ hơn 3 mm.",
+      "targetSectionId": "sec_duong_mat_bt"
+    },
+    {
+      "id": "cdha_b1_sieu_am_q04",
+      "lessonId": "cdha_b1_sieu_am",
+      "difficulty": "easy",
+      "question": "Kích thước túi mật bình thường khi căng đầy trên siêu âm được mô tả trong bài giảng là bao nhiêu?",
+      "options": {
+        "A": "Dài 3 đến 5 cm, rộng 1 cm",
+        "B": "Dài 6 đến 8 cm, rộng 3 cm",
+        "C": "Dài 10 đến 12 cm, rộng 5 cm",
+        "D": "Dài 4 đến 6 cm, rộng 4 cm"
+      },
+      "correctKey": "B",
+      "tags": ["tui-mat", "sieu-am-bt"],
+      "explanation": "Túi mật là túi trống âm thường hình quả lê; kích thước thay đổi, dài 6–8 cm, rộng 3 cm khi căng đầy.",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "dài 6 - 8cm, rộng 3 cm khi căng đầy.",
+      "targetSectionId": "sec_duong_mat_bt"
+    },
+    {
+      "id": "cdha_b1_sieu_am_q05",
+      "lessonId": "cdha_b1_sieu_am",
+      "difficulty": "easy",
+      "question": "Dấu hiệu dịch cổ chướng quanh gan trong xơ gan cổ chướng được bài giảng ví như hình ảnh nào?",
+      "options": {
+        "A": "Hình mắt bò quanh nhu mô",
+        "B": "Hình vỏ sò có bóng lưng",
+        "C": "Hình tảng băng trôi quanh gan",
+        "D": "Hình đầu chuột tại rốn gan"
+      },
+      "correctKey": "C",
+      "tags": ["xo-gan", "dau-hieu"],
+      "explanation": "Xơ gan cổ chướng có gan nhỏ bờ không đều, tăng âm, tái lập tĩnh mạch rốn và dịch cổ chướng quanh gan gọi là “hình tảng băng trôi”.",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Dịch cổ chướng quanh gan, \" hình tảng băng trôi \".",
+      "targetSectionId": "sec_benh_ly_gan"
+    },
+    {
+      "id": "cdha_b1_sieu_am_q06",
+      "lessonId": "cdha_b1_sieu_am",
+      "difficulty": "easy",
+      "question": "Đa số u máu lành tính ở gan được phát hiện tình cờ có kích thước nằm dưới ngưỡng nào?",
+      "options": {
+        "A": "Đường kính nhỏ hơn 1 cm",
+        "B": "Đường kính nhỏ hơn 2 cm",
+        "C": "Đường kính nhỏ hơn 8 cm",
+        "D": "Đường kính nhỏ hơn 4 cm"
+      },
+      "correctKey": "D",
+      "tags": ["u-mau-gan", "sieu-am"],
+      "explanation": "Đa số u máu ở gan nhỏ hơn 4 cm, không có triệu chứng và phát hiện tình cờ; thể hỗn hợp thường gặp ở u lớn trên 4 cm.",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "đa số thường nhỏ < 4 cm, không có triệu chứng",
+      "targetSectionId": "sec_u_gan_soi"
+    },
+    {
+      "id": "cdha_b1_sieu_am_q07",
+      "lessonId": "cdha_b1_sieu_am",
+      "difficulty": "easy",
+      "question": "Dấu hiệu trực tiếp điển hình của sỏi mật trên siêu âm theo bài giảng là gì?",
+      "options": {
+        "A": "Viền tăng âm vỏ sò kèm bóng lưng sau",
+        "B": "Ổ giảm âm bờ không đều tăng âm sau",
+        "C": "Nốt giảm âm đồng nhất không viền quanh",
+        "D": "Hồi âm lợn cợn tự do trong dịch mật"
+      },
+      "correctKey": "A",
+      "tags": ["soi-mat", "sieu-am"],
+      "explanation": "Dấu hiệu trực tiếp của sỏi mật là viền tăng âm hình “vỏ sò” và phía sau có bóng lưng; hồi âm lợn cợn là bùn mật.",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "sourcePage": 8,
+      "sourceQuote": "Dấu hiệu trực tiếp là viền tăng âm hình “vỏ sò”, phía sau có bóng lưng.",
+      "targetSectionId": "sec_u_gan_soi"
+    },
+    {
+      "id": "cdha_b1_sieu_am_q08",
+      "lessonId": "cdha_b1_sieu_am",
+      "difficulty": "medium",
+      "question": "Trong siêu âm ổ bụng, sự khác biệt công dụng giữa đầu dò rẽ quạt và đầu dò phẳng là gì?",
+      "options": {
+        "A": "Đầu dò phẳng khảo sát gan mật, rẽ quạt xem phần nông",
+        "B": "Đầu dò rẽ quạt xem tổng quát, phẳng khảo sát phần nông",
+        "C": "Cả hai đều chỉ dành cho siêu âm dạ dày khi uống nước",
+        "D": "Đầu dò rẽ quạt chỉ dùng cho trẻ em và người thể gầy"
+      },
+      "correctKey": "B",
+      "tags": ["ky-thuat", "dau-do"],
+      "explanation": "Đầu dò rẽ quạt (sector) dùng đánh giá tổng quát, gan mật; đầu dò phẳng (linear) dùng đánh giá phần nông và ống tiêu hóa.",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "đầu dò rẽ quạt (sector ) để đánh giá tổng quát, gan mật; hoặc đầu dò phẳng (linear) để đánh giá phần nông, ống tiêu hoá.",
+      "targetSectionId": "sec_ky_thuat"
+    },
+    {
+      "id": "cdha_b1_sieu_am_q09",
+      "lessonId": "cdha_b1_sieu_am",
+      "difficulty": "medium",
+      "question": "Cách xếp hạ phân thùy I trong bài siêu âm khác với bài giải phẫu tuyến tiêu hóa như thế nào?",
+      "options": {
+        "A": "Bài siêu âm xếp vào gan phải, bài giải phẫu xếp gan trái",
+        "B": "Bài siêu âm tách riêng thành thùy, bài giải phẫu gộp IV",
+        "C": "Bài siêu âm gộp cùng IV, bài giải phẫu tách phân thùy đuôi",
+        "D": "Bài siêu âm gộp cùng V, bài giải phẫu gộp cùng II và III"
+      },
+      "correctKey": "C",
+      "tags": ["phan-thuy-gan", "doi-chieu"],
+      "explanation": "Bài cdha_b1_sieu_am (tr.2) xếp hạ phân thùy I chung với IV ở phân thùy giữa gan trái, còn bài gp_b2_tuyen_th (tr.2) tách riêng phân thùy đuôi I (5 phân thùy).",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Phân thùy giữa : hạ phân thùy IV và hạ phân thùy I.",
+      "targetSectionId": "sec_gan_bt"
+    },
+    {
+      "id": "cdha_b1_sieu_am_q10",
+      "lessonId": "cdha_b1_sieu_am",
+      "difficulty": "medium",
+      "question": "Trên mặt cắt ngang trục tại cuống gan tạo hình đầu chuột Mickey, ba thành phần phân bố vị trí như thế nào?",
+      "options": {
+        "A": "Thân cửa trước phải, động mạch sau, đường mật trước trái",
+        "B": "Thân cửa trước trái, đường mật sau, động mạch trước phải",
+        "C": "Thân cửa sau, đường mật trước trái, động mạch trước phải",
+        "D": "Thân cửa sau, động mạch trước trái, đường mật trước phải"
+      },
+      "correctKey": "D",
+      "tags": ["cuong-gan", "dau-chuot-mickey"],
+      "explanation": "Hình ảnh “đầu chuột Mickey” tại cuống gan trên mặt cắt ngang trục gồm thân cửa ở sau, động mạch gan ở trước và trái, đường dẫn mật chính ở trước và phải.",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "thân cửa ở sau, động mạch gan ở trước và trái, đường dẫn mật chính ở trước và phải.",
+      "targetSectionId": "sec_duong_mat_bt"
+    },
+    {
+      "id": "cdha_b1_sieu_am_q11",
+      "lessonId": "cdha_b1_sieu_am",
+      "difficulty": "medium",
+      "question": "Cách nhận biết mốc giải phẫu giúp phân biệt tĩnh mạch cửa và tĩnh mạch gan trên siêu âm là gì?",
+      "options": {
+        "A": "Tĩnh mạch cửa giữa hạ phân thùy, tĩnh mạch gan giữa phân thùy",
+        "B": "Tĩnh mạch cửa giữa phân thùy, tĩnh mạch gan giữa hạ phân thùy",
+        "C": "Tĩnh mạch cửa đổ về chủ dưới, tĩnh mạch gan đi vào rốn gan",
+        "D": "Tĩnh mạch cửa luôn giãn rộng, tĩnh mạch gan không đổi hô hấp"
+      },
+      "correctKey": "A",
+      "tags": ["gan-bt", "mach-mau"],
+      "explanation": "Các nhánh tĩnh mạch cửa đi từ cuống/rốn gan vào giữa các hạ phân thùy, còn tĩnh mạch gan chạy ở ranh giới giữa các phân thùy đổ về tĩnh mạch chủ dưới.",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "đi vào giữa các hạ phân thuỳ, còn tĩnh mạch gan (còn gọi là trên gan) chạy ở ranh giới giữa các phân thùy",
+      "targetSectionId": "sec_gan_bt"
+    },
+    {
+      "id": "cdha_b1_sieu_am_q12",
+      "lessonId": "cdha_b1_sieu_am",
+      "difficulty": "medium",
+      "question": "Tập hợp dấu hiệu nào gợi ý gan – tim xung huyết trên hình ảnh siêu âm?",
+      "options": {
+        "A": "Gan nhỏ bờ không đều kèm tái lập tĩnh mạch rốn",
+        "B": "Gan lớn, tĩnh mạch gan dãn, chủ dưới không đổi hô hấp",
+        "C": "Gan cấu trúc giảm âm lan tỏa không kèm dãn mạch",
+        "D": "Nhiều ổ tăng âm bờ rõ nằm sát ngoại vi nhu mô"
+      },
+      "correctKey": "B",
+      "tags": ["gan-tim", "benh-ly-gan"],
+      "explanation": "Gan–tim xung huyết biểu hiện cấu trúc gan không đổi, gan lớn, tĩnh mạch gan dãn, tĩnh mạch chủ dưới không thay đổi theo chu kỳ hô hấp, có thể tràn dịch màng phổi.",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Tĩnh mạch chủ dưới không thay đổi theo chu kỳ hô hấp.",
+      "targetSectionId": "sec_benh_ly_gan"
+    },
+    {
+      "id": "cdha_b1_sieu_am_q13",
+      "lessonId": "cdha_b1_sieu_am",
+      "difficulty": "medium",
+      "question": "Tổn thương áp-xe gan ở giai đoạn hoại tử hoàn toàn có biểu hiện siêu âm như thế nào?",
+      "options": {
+        "A": "Khối tăng âm đồng nhất, bờ rõ không có vùng chuyển tiếp",
+        "B": "Nốt giảm âm sớm tăng sinh mạch cả trung tâm lẫn ngoại vi",
+        "C": "Ổ dịch hóa trống âm có vài hồi âm rải rác bên trong",
+        "D": "Viền tăng âm hình vỏ sò kèm bóng lưng rõ phía sau"
+      },
+      "correctKey": "C",
+      "tags": ["ap-xe-gan", "giai-doan"],
+      "explanation": "Ở giai đoạn hoại tử hoàn toàn, ổ áp-xe là ổ dịch hóa trống âm có vài hồi âm rải rác bên trong; sau điều trị ổn định có thể thấy ổ nang hóa thành đóng vôi.",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "Ở giai đoạn hoại tử hoàn toàn ta thấy ổ dịch hóa trống âm, có vài hồi âm rải rác bên trong.",
+      "targetSectionId": "sec_benh_ly_gan"
+    },
+    {
+      "id": "cdha_b1_sieu_am_q14",
+      "lessonId": "cdha_b1_sieu_am",
+      "difficulty": "medium",
+      "question": "Hình ảnh mắt bò trên siêu âm thường tương ứng với thể di căn gan nào sau đây?",
+      "options": {
+        "A": "Thể giảm âm đồng nhất trong di căn ung thư vú",
+        "B": "Thể tăng âm giàu mạch trong di căn u nội tiết",
+        "C": "Thể thâm nhiễm lan tỏa trong ung thư gan nguyên phát",
+        "D": "Thể tăng âm nghèo mạch trong di căn ống tiêu hóa"
+      },
+      "correctKey": "D",
+      "tags": ["di-can-gan", "bull-eye"],
+      "explanation": "Di căn ống tiêu hóa có thể tăng âm điển hình, nghèo mạch trên Doppler, không tăng âm sau và có đường viền giảm âm quanh tạo hình mắt bò “Bull eye”.",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "tạo nên hình mắt bò “Bull eye”, là di căn của ống tiêu hoá.",
+      "targetSectionId": "sec_u_gan_soi"
+    },
+    {
+      "id": "cdha_b1_sieu_am_q15",
+      "lessonId": "cdha_b1_sieu_am",
+      "difficulty": "medium",
+      "question": "Đặc điểm siêu âm Doppler nào gặp ở ung thư gan nguyên phát thể nốt đơn độc giai đoạn sau?",
+      "options": {
+        "A": "Tăng sinh mạch ở cả vùng ngoại vi và trung tâm",
+        "B": "Không có tín hiệu tăng sinh mạch tại mọi vị trí",
+        "C": "Chỉ tăng âm phía sau kèm bóng lưng sắc nét",
+        "D": "Dịch hóa trống âm kèm thành đóng vôi ổn định"
+      },
+      "correctKey": "A",
+      "tags": ["ung-thu-gan", "doppler"],
+      "explanation": "Ung thư gan thể nốt đơn độc giai đoạn sau có hoại tử trung tâm, viền giảm âm bao quanh và Doppler phát hiện tăng sinh mạch ở cả ngoại vi lẫn trung tâm.",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "Siêu âm Doppler sẽ phát hiện được tăng sinh mạch ở cả ngoại vi và trung tâm.",
+      "targetSectionId": "sec_u_gan_soi"
+    }
+  ]
+}

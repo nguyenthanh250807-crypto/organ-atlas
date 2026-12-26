@@ -85,7 +85,7 @@ export default function TestPrompt({
   const pct = totalCount > 0 ? Math.min(100, (answeredCount / totalCount) * 100) : 0;
 
   return (
-    <div className="absolute bottom-3 left-1/2 z-20 w-[min(600px,calc(100%-24px))] -translate-x-1/2 rounded-xl border border-[#3A404D] bg-[#1E2024]/95 p-3.5 shadow-2xl backdrop-blur">
+    <div className="w-full">
       <QuizFormatBar
         mode={mode}
         mcqKind={mcqKind}

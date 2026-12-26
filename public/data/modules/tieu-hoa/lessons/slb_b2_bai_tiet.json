@@ -1,0 +1,293 @@
+{
+  "id": "slb_b2_bai_tiet",
+  "moduleId": "tieu-hoa",
+  "folderId": "sinh-ly-benh",
+  "title": "Rối loạn hoạt động bài tiết của hệ tiêu hóa",
+  "shortTitle": "RL bài tiết tiêu hóa & loét",
+  "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.2.pdf",
+  "pageCount": 9,
+  "pdfPath": null,
+  "objectives": [
+    "Trình bày được các rối loạn tiết dịch ở dạ dày, biểu hiện và kết quả thăm dò.",
+    "Phân tích được cơ chế bệnh sinh, nguyên nhân, yếu tố nguy cơ gây loét dạ dày."
+  ],
+  "linkedFmaIds": [
+    "FMA7131",
+    "FMA7148",
+    "FMA7206",
+    "FMA7197",
+    "FMA7202",
+    "FMA7198",
+    "FMA10419",
+    "FMA7200",
+    "FMA7208"
+  ],
+  "toc": [
+    {
+      "id": "sec-co-che-tham-do",
+      "label": "1.1–1.2. Cơ chế & thăm dò tiết dịch vị"
+    },
+    {
+      "id": "sec-roi-loan-axit",
+      "label": "1.3. Các trạng thái rối loạn tiết axit"
+    },
+    {
+      "id": "sec-co-che-loet",
+      "label": "2.1.1–2.1.2. Mất cân bằng tấn công – bảo vệ"
+    },
+    {
+      "id": "sec-hp-nguy-co",
+      "label": "2.1.3. H. pylori & các yếu tố nguy cơ"
+    },
+    {
+      "id": "sec-bien-chung-dieu-tri",
+      "label": "2.1.4–2.2. Biến chứng & điều trị theo SLB"
+    },
+    {
+      "id": "sec-dich-mat-tuy-ruot",
+      "label": "3. Rối loạn tiết dịch mật, tụy và ruột"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec-co-che-tham-do",
+      "heading": "1.1–1.2. Cơ chế bài tiết và thăm dò dịch dạ dày",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bình thường, dạ dày tiết khoảng 2000–3000 ml dịch/ngày, gồm HCl, pepsinogen, chất nhầy, enzym và một số ion vô cơ. Quá trình bài tiết chịu điều hòa bởi 3 cơ chế phản hồi."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Cơ chế (tr.1)",
+            "Diễn biến điều hòa"
+          ],
+          "rows": [
+            [
+              "Dạ dày – gastrin",
+              "Thức ăn chạm vùng hang vị → hang vị tiết gastrin → mẫn cảm tế bào viền tiết HCl; HCl tăng cao ức chế ngược trở lại tiết gastrin."
+            ],
+            [
+              "Dạ dày – Secretin",
+              "Dạ dày tiết HCl (nguyên văn: HHCl) tăng cao kích thích niêm mạc tá tràng tiết Secretin; Secretin tăng cao ức chế trở lại tiết dịch dạ dày."
+            ],
+            [
+              "Bicarbonat – Secretin",
+              "Secretin ức chế bài tiết dịch dạ dày và kích thích bài tiết dịch tụy (NaHCO3); khi dịch tụy tăng cao làm Secretin ngừng bài tiết."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Xét nghiệm thăm dò (tr.1–2)",
+            "Định nghĩa & ý nghĩa"
+          ],
+          "rows": [
+            [
+              "BAO (Basal acid output)",
+              "Lưu lượng axit tiết ra khi dạ dày nghỉ, không kích thích (đo đêm khuya hoặc sáng sớm); đơn vị mmol/h hoặc mEq/h. Phản ánh khối lượng tế bào viền và cường độ kích thích thường trực (tối thiểu) của thần kinh, nội tiết."
+            ],
+            [
+              "PAO hay MAO",
+              "Lưu lượng axit tiết ra tối đa do kích thích (Peak / Maximal acid output), phản ánh khối lượng và độ nhạy của tế bào viền."
+            ],
+            [
+              "Tỷ số BAO/PAO",
+              "Dùng để đánh giá, chẩn đoán hoặc dự đoán tình trạng tiết axit dạ dày trong sinh lý và bệnh lý."
+            ],
+            [
+              "Pepsinogen trong máu",
+              "Pepsinogen được tiết vào máu và đào thải qua nước tiểu; đo máu tương đối dễ so với dịch vị và phản ánh trung thực tình trạng tiết dịch dạ dày."
+            ],
+            [
+              "Gastrin trong máu",
+              "Tác nhân gây tiết axit rất mạnh và đặc trưng; thường đo kèm BAO, PAO để đánh giá điều hòa tiết dịch."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-roi-loan-axit",
+      "heading": "1.3. Các trạng thái rối loạn tiết dịch, axit",
+      "sourcePage": 2,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Trạng thái",
+            "Ngưỡng / Tiêu chuẩn & tần suất sinh lý",
+            "Nguyên nhân / Bệnh cảnh (tr.2–3)"
+          ],
+          "rows": [
+            [
+              "Tăng tiết dịch, tăng axit",
+              "> 100 mmol/l với thử nghiệm Histamin; sinh lý gặp ở 0,5% người khỏe mạnh.",
+              "Loét dạ dày, tá tràng, môn vị; viêm ruột, viêm túi mật (phản xạ thần kinh); viêm dạ dày giai đoạn đầu (đa số tăng axit, đôi khi lượng dịch giảm); hội chứng Zollinger-Ellison (tế bào G bị u tiết tối đa gastrin, pH có thể hạ tới 1,0)."
+            ],
+            [
+              "Giảm tiết dịch, giảm axit",
+              "≤ 20 mmol/l lúc đói; sinh lý gặp ở 4% người khỏe mạnh.",
+              "Ngoài dạ dày: mất nước (bỏng rộng, sốt cao, nhiễm khuẩn, ỉa lỏng), rối loạn dinh dưỡng (suy dinh dưỡng trẻ em, thiếu vitamin/protein), xúc động tâm lý (lo buồn, sợ sệt), nội tiết (thiểu năng giáp, yên, thượng thận do giảm ACTH/Cortisol làm giảm axit, tăng nhầy). Tại dạ dày: cắt nhánh phế vị, viêm mạn giai đoạn teo niêm mạc, ung thư dạ dày sớm, thiếu máu ác tính nặng."
+            ],
+            [
+              "Không axit giả",
+              "Không có axit tự do nhưng vẫn có axit kết hợp (vẫn còn tiết ít axit nhưng bị dịch nhầy kết hợp hết).",
+              "Gặp trong viêm dạ dày mạn tính."
+            ],
+            [
+              "Không axit thật",
+              "Không có cả axit tự do lẫn kết hợp; niêm mạc chỉ còn tiết dịch nhầy.",
+              "Viêm teo và ung thư dạ dày muộn; thiếu máu ác tính Biermer; người già."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-co-che-loet",
+      "heading": "2.1.1–2.1.2. Cơ chế bệnh sinh loét dạ dày – tá tràng",
+      "sourcePage": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Theo Schwartz (1910), loét dạ dày – tá tràng là hậu quả của sự mất cân bằng giữa yếu tố tấn công và yếu tố bảo vệ, trong đó yếu tố tấn công chiếm ưu thế hơn. Tài liệu liệt kê yếu tố tấn công gồm HCl và pepsinogen; yếu tố bảo vệ gồm chất nhầy, HCO3⁻, sự tái tạo niêm mạc, sự tưới máu (và ở tr.4 có bổ sung prostaglandin)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Yếu tố",
+            "Cơ chế tác động (tr.3–4)"
+          ],
+          "rows": [
+            [
+              "Tấn công: HCl",
+              "Ion H⁺ khuếch tán ngược từ lòng dạ dày qua lớp chất nhầy vào dưới niêm mạc gây tổn thương biểu mô, nơron, mạch máu; kết hợp tế bào viêm dẫn tới 3 hậu quả tạo vòng bệnh lý tự duy trì: (1) giải phóng chất dẫn truyền thần kinh (tăng tiết axit), (2) thành phần máu tạo hỗn hợp peptid & axit amin kích thích tiết thêm HCl, (3) hoạt hóa tế bào viêm (có vai trò Histamin) trực tiếp kích thích tế bào viền tiết HCl."
+            ],
+            [
+              "Tấn công: Pepsin",
+              "Pepsinogen được HCl chuyển thành pepsin (enzym tiêu protein mạnh). Vai trò gây loét đứng sau HCl nhưng gắn và phụ thuộc HCl. Phân tử pepsin phá hủy bề mặt lớp chất nhầy, thấm sâu và tạo điều kiện cho H⁺ khuếch tán sâu hơn, phối hợp làm nặng ổ loét."
+            ],
+            [
+              "Bảo vệ: Chất nhầy",
+              "Phủ bề mặt niêm mạc ở dạng gel, mang tính kiềm, không thích hợp cho tiêu hủy protein và ngăn HCl tự do khuếch tán sâu."
+            ],
+            [
+              "Bảo vệ: Biểu mô niêm mạc",
+              "Tái sinh rất nhanh mỗi khi tổn thương (3 ngày/lần), đồng thời sản xuất ion HCO3⁻."
+            ],
+            [
+              "Bảo vệ: Tưới máu & Prostaglandin",
+              "Tưới máu phong phú mang đi ion H⁺ và cung cấp vật liệu hàn gắn tổn thương. Prostaglandin sản xuất tại chỗ khuếch đại và điều phối các yếu tố bảo vệ trên, giúp tái tạo xảy ra lập tức."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-hp-nguy-co",
+      "heading": "2.1.3. Helicobacter pylori và các yếu tố nguy cơ gây loét",
+      "sourcePage": 4,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Helicobacter pylori (H.P, phát hiện năm 1983): vi khuẩn hình xoắn, Gram âm, di động trong chất nhầy; hiện diện ở 90–96% người loét tá tràng và 70% người loét dạ dày.",
+            "Hai nhóm men của H.P: (1) Urease nội sinh tạo lượng lớn NH4OH trung hòa axit xung quanh để vượt hàng rào axit vào biểu mô; (2) Enzym tiêu hủy protein & độc tố (catalase, lipase, protease, VaC — nguyên văn “Vacuclating cytotoxin” gây không bào biểu mô, CagA) gây viêm tại chỗ (cytokin, hóa hướng động bạch cầu đơn nhân/đại thực bào) và kích thích lympho B/lympho bào tiết IgE hoạt hóa tế bào Mast (quá mẫn).",
+            "Yếu tố thần kinh (tr.5): gặp nhiều hơn ở người lao động trí óc, nam > nữ, thành phố > nông thôn; căng thẳng làm rối loạn vỏ não, mất kiềm chế trung tâm dưới vỏ → cường phó giao cảm → tăng tiết dịch, tăng co bóp.",
+            "Yếu tố nội tiết (tr.5–6): hạ não – thượng thận (co mạch gây rối loạn dinh dưỡng; ACTH và cortisol giảm bảo vệ, ức chế tiết nhầy); tụy (giảm glucose huyết tăng tiết dịch vị; hội chứng Zollinger-Ellison tăng gastrin); rối loạn tuyến sinh dục, cận giáp, giáp.",
+            "Di truyền (chỉ là yếu tố nguy cơ, tr.6): nhóm máu O dễ bị loét hơn nhóm máu A; HLA-B5 và HLA-DQA1; tăng tiết bẩm sinh HCl và/hoặc pepsinogen trong gia đình; chủng tộc; nhạy cảm bẩm sinh.",
+            "Stress (tr.6): tăng adrenalin (co mạch niêm mạc) và tăng ACTH, cortisol (tăng axit, ức chế nhầy).",
+            "Ngoại sinh (tr.6–7): rượu (tổn thương niêm mạc dạ dày – thực quản, chảy máu), cafein (hiệp đồng histamin sinh HCl), thuốc lá (giảm tiết NaHCO3), NSAID (3 cơ chế: trực tiếp nhờ tính axit yếu thấm qua chất nhầy rồi ion hóa ở pH cao và giảm tính kỵ nước của chất nhầy; sản phẩm chuyển hóa theo mật gây tổn thương niêm mạc ruột; gián tiếp ức chế tổng hợp prostaglandin và NO gây giảm vi tuần hoàn và cản trở tái tạo).",
+            "Cơ địa (tr.7): dị ứng thể tạng tăng tiết dịch theo cơ chế tự miễn (kháng thể chống tế bào viền, hình ảnh giống ổ loét Arthus có nhiều bạch cầu đa nhân)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-bien-chung-dieu-tri",
+      "heading": "2.1.4–2.2. Biến chứng và nguyên tắc điều trị loét",
+      "sourcePage": 7,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Nhóm",
+            "Nội dung theo tài liệu (tr.7)"
+          ],
+          "rows": [
+            [
+              "Biến chứng cấp",
+              "Xuất huyết dạ dày, thủng dạ dày."
+            ],
+            [
+              "Biến chứng mạn",
+              "Hẹp môn vị, ung thư hóa."
+            ],
+            [
+              "Giảm yếu tố gây loét",
+              "Trung hòa HCl (NaHCO3); kháng tiết toan; ức chế cảm thụ H2 (Cimetidin, Famotidin); ức chế phó giao cảm (Belladon, Atropin)."
+            ],
+            [
+              "Tăng yếu tố bảo vệ",
+              "Phủ ổ loét bảo vệ niêm mạc (Sucrafate — nguyên văn tài liệu); ức chế HCl và bảo vệ niêm mạc (prostaglandin)."
+            ],
+            [
+              "Điều trị nguyên nhân",
+              "Diệt HP (kháng sinh, muối Bismuth, Kaolin, cam thảo); giải mẫn cảm khi do cơ địa (histidin); ngoại khoa khi nội khoa thất bại hoặc nguy cơ ung thư/hẹp môn vị."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-dich-mat-tuy-ruot",
+      "heading": "3. Rối loạn tiết dịch mật, dịch tụy và dịch ruột",
+      "sourcePage": 7,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Rối loạn tiết dịch mật (tr.7): do gan bị tổn thương không đảm bảo tiết dịch mật; tắc ống dẫn mật; tổn thương vùng hồi tràng làm giảm tái hấp thu muối mật.",
+            "Rối loạn tiết dịch tụy (tr.8): thiểu năng tụy (viêm tụy mạn gây rối loạn tiêu hóa nặng; sỏi và giun gây tắc bóng Vater và ống Wiersung — nguyên văn) và viêm tụy cấp (viêm hoại tử cấp diễn gây sốc nặng, tử vong cao; thường ở người béo sau bữa ăn nhiều mỡ và protein → tăng áp lực ống dẫn tụy, dịch tụy trộn dịch mật hoạt hóa tiền enzym tiêu hủy mô tụy và lan ra ổ bụng).",
+            "Rối loạn tiết dịch ruột (tr.8): điều hòa bởi thức ăn (cơ học, hóa học) và thần kinh thể dịch; ruột còn tiết cholecystokinin, secretin. Thường gặp tăng tiết dịch và tăng co bóp gây hội chứng ỉa lỏng."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Nhóm enzym",
+            "Dịch tụy ngoại tiết (tr.8)",
+            "Dịch ruột (tr.8)"
+          ],
+          "rows": [
+            [
+              "Tiêu protid",
+              "Trypsin, chymotrypsin (protid → chuỗi polypeptid); Carboxylasepeptidase (polypeptid → axit amin, nguyên văn).",
+              "Iminopeptidase, Aminopeptidase (protid → axit amin); Nucleodase (nucleotid → nucleozid + axit phosphoric, nguyên văn)."
+            ],
+            [
+              "Tiêu lipid",
+              "Lipase, phospholipase, cholesterol - estease (nguyên văn).",
+              "Lipase, phospholipase, cholesterol - estease (nguyên văn)."
+            ],
+            [
+              "Tiêu tinh bột",
+              "Amylase, maltase.",
+              "Amylase, maltase, sucarase (nguyên văn), lactase."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Ghi chú trang cuối",
+          "text": "Trang 9 của PDF gốc là trang trống không có văn bản."
+        }
+      ]
+    }
+  ]
+}

@@ -1,47 +1,154 @@
-import { ChevronLeft, ChevronRight, Crosshair } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import {
+  BookOpen,
+  ChevronDown,
+  ChevronLeft,
+  ChevronRight,
+  ChevronUp,
+  Crosshair,
+  ExternalLink,
+  EyeOff,
+  Focus,
+  Link2,
+  Microscope,
+  X,
+} from 'lucide-react';
 import type { OrganItem } from '../types/anatomy';
+import type { HistologyEmbryologyEntry, HistologyEmbryologyMap } from '../types/moduleHub';
 import type { LiveQuizFormat } from './QuizFormatBar';
+
+const BASE = import.meta.env.BASE_URL;
+let cachedHeMap: HistologyEmbryologyMap | null = null;
+let heFetchPromise: Promise<HistologyEmbryologyMap | null> | null = null;
+
+function loadAlimentaryHeMap(): Promise<HistologyEmbryologyMap | null> {
+  if (cachedHeMap) return Promise.resolve(cachedHeMap);
+  if (!heFetchPromise) {
+    heFetchPromise = fetch(`${BASE}data/histology_embryology/alimentary.json`)
+      .then((r) => (r.ok ? (r.json() as Promise<HistologyEmbryologyMap>) : null))
+      .then((data) => {
+        cachedHeMap = data;
+        return data;
+      })
+      .catch(() => null);
+  }
+  return heFetchPromise;
+}
 
 interface InfoCardProps {
   item: OrganItem | null;
+  systemLabel?: string;
+  systemColor?: string;
   hintsOn: boolean;
+  showEnglish: boolean;
   indexText: string;
   canPracticeFunction: boolean;
+  isIsolated: boolean;
+  highlightedPieceFile: string | null;
+  onSelectPieceFile: (pieceFile: string | null) => void;
+  onDeselect: () => void;
   onPrev: () => void;
   onNext: () => void;
   onZoom: () => void;
+  onToggleIsolate: () => void;
+  onHideItem: () => void;
+  onCopyDeepLink: () => void;
   onQuickPractice: (format: LiveQuizFormat) => void;
 }
 
 export default function InfoCard({
   item,
+  systemLabel,
+  systemColor,
   hintsOn,
+  showEnglish,
   indexText,
   canPracticeFunction,
+  isIsolated,
+  highlightedPieceFile,
+  onSelectPieceFile,
+  onDeselect,
   onPrev,
   onNext,
   onZoom,
+  onToggleIsolate,
+  onHideItem,
+  onCopyDeepLink,
   onQuickPractice,
 }: InfoCardProps) {
+  const [cardTab, setCardTab] = useState<'macro' | 'micro'>('macro');
+  const [piecesOpen, setPiecesOpen] = useState<boolean>(false);
+  const [heMap, setHeMap] = useState<HistologyEmbryologyMap | null>(cachedHeMap);
+
+  useEffect(() => {
+    setPiecesOpen(false);
+    onSelectPieceFile(null);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [item?.id]);
+
+  useEffect(() => {
+    if (!item || item.system !== 'alimentary' || cachedHeMap) return;
+    let alive = true;
+    loadAlimentaryHeMap().then((data) => {
+      if (alive && data) setHeMap(data);
+    });
+    return () => {
+      alive = false;
+    };
+  }, [item]);
+
   if (!item) return null;
 
+  const directEntry: HistologyEmbryologyEntry | undefined =
+    item.system === 'alimentary' ? heMap?.items[item.id] : undefined;
+  const parentEntry: HistologyEmbryologyEntry | undefined =
+    !directEntry && item.system === 'alimentary' && item.parentId
+      ? heMap?.items[item.parentId]
+      : undefined;
+  const heEntry = directEntry ?? parentEntry;
+  const isParentFallback = !directEntry && Boolean(parentEntry);
+
+  const hasMicroFacts = Boolean(
+    heEntry && (heEntry.histology.length > 0 || heEntry.embryology.length > 0),
+  );
+
   return (
-    <div className="absolute bottom-3 left-3 z-20 w-[min(360px,calc(100%-24px))] rounded-xl border border-slate-700/80 bg-[#0f1623]/92 p-3.5 shadow-2xl backdrop-blur">
+    <div className="absolute bottom-3 left-3 z-20 max-h-[calc(100%-68px)] w-[min(340px,calc(100%-60px))] overflow-y-auto rounded-xl border border-slate-700/80 bg-[#0f1623]/94 p-3.5 shadow-2xl backdrop-blur">
       <div className="flex items-start justify-between gap-2">
         <div className="min-w-0">
+          {systemLabel && (
+            <div className="mb-1 inline-flex items-center gap-1.5 rounded-full border border-slate-700/80 bg-slate-900/90 px-2 py-0.5 text-[10px] font-semibold text-slate-200">
+              <span
+                className="inline-block h-2 w-2 rounded-full"
+                style={{ backgroundColor: systemColor ?? '#38bdf8' }}
+              />
+              {systemLabel}
+            </div>
+          )}
           <h3 className="truncate text-base font-bold text-slate-100">
             {item.nameVi ?? item.nameEn}
           </h3>
-          <p className="text-xs text-sky-300">{item.nameEn}</p>
+          {showEnglish && <p className="text-xs text-sky-300">{item.nameEn}</p>}
           {item.nameLatin && (
             <p className="text-[11px] italic text-slate-400">
               {item.nameLatin} {item.ta2Id ? `(TA2: ${item.ta2Id})` : ''}
             </p>
           )}
         </div>
-        <span className="shrink-0 rounded bg-slate-800 px-1.5 py-0.5 font-mono text-[10px] text-slate-300">
-          {indexText}
-        </span>
+        <div className="flex shrink-0 items-center gap-1">
+          <span className="rounded bg-slate-800 px-1.5 py-0.5 font-mono text-[10px] text-slate-300">
+            {indexText}
+          </span>
+          <button
+            type="button"
+            onClick={onDeselect}
+            title="Bỏ chọn cấu trúc"
+            aria-label="Bỏ chọn"
+            className="rounded p-1 text-slate-400 hover:bg-slate-800 hover:text-slate-100"
+          >
+            <X className="h-3.5 w-3.5" />
+          </button>
+        </div>
       </div>
 
       <div className="mt-2 flex flex-wrap gap-1.5 text-[10px]">
@@ -51,24 +158,130 @@ export default function InfoCard({
         <span className="rounded bg-slate-800 px-1.5 py-0.5 text-slate-300">
           {item.layer}
         </span>
-        <span className="rounded bg-slate-800 px-1.5 py-0.5 text-slate-400">
-          {item.elementFiles.length} mesh
+        <span className="rounded bg-slate-800 px-1.5 py-0.5 text-slate-300">
+          Mảnh được chọn: {item.elementFiles.length}
         </span>
       </div>
 
-      {hintsOn && item.hint && (
-        <div className="mt-2 rounded-md border border-amber-500/30 bg-amber-500/10 px-2.5 py-1.5 text-xs text-amber-200">
-          <span className="font-semibold">Gợi ý: </span>
-          {item.hint}
+      {/* Tabs: Đại thể 3D | Vi thể & Mô phôi */}
+      <div className="mt-2.5 grid grid-cols-2 gap-1 rounded-lg border border-slate-800 bg-slate-950/70 p-0.5">
+        <button
+          type="button"
+          onClick={() => setCardTab('macro')}
+          className={`rounded-md px-2 py-1 text-[11px] font-semibold transition ${
+            cardTab === 'macro'
+              ? 'bg-[#1E2024] text-[#7DD1FF] shadow'
+              : 'text-slate-400 hover:text-slate-200'
+          }`}
+        >
+          Đại thể 3D
+        </button>
+        <button
+          type="button"
+          onClick={() => setCardTab('micro')}
+          className={`flex items-center justify-center gap-1 rounded-md px-2 py-1 text-[11px] font-semibold transition ${
+            cardTab === 'micro'
+              ? 'bg-[#1E2024] text-[#7DD1FF] shadow'
+              : 'text-slate-400 hover:text-slate-200'
+          }`}
+        >
+          <Microscope className="h-3 w-3" />
+          Vi thể &amp; Mô phôi
+        </button>
+      </div>
+
+      {cardTab === 'macro' ? (
+        <>
+          {hintsOn && item.hint && (
+            <div className="mt-2 rounded-md border border-amber-500/30 bg-amber-500/10 px-2.5 py-1.5 text-xs text-amber-200">
+              <span className="font-semibold">Gợi ý: </span>
+              {item.hint}
+            </div>
+          )}
+
+          <p className="mt-2 max-h-24 overflow-y-auto text-xs leading-relaxed text-slate-200">
+            {item.description}
+          </p>
+          <p className="mt-1 text-[10px] text-slate-500">
+            Nguồn: {item.descriptionSource ?? 'Chưa có trong PDF đối chiếu'}
+          </p>
+        </>
+      ) : (
+        <div className="mt-2 max-h-40 space-y-2 overflow-y-auto pr-0.5 text-xs">
+          {isParentFallback && (
+            <p className="text-[10px] italic text-amber-300/90">
+              Theo cấu trúc cha ({item.parentId}) — dữ liệu chi tiết dùng chung từ bài giảng gốc.
+            </p>
+          )}
+          {hasMicroFacts && heEntry ? (
+            <>
+              {heEntry.histology.length > 0 && (
+                <div className="space-y-1">
+                  <p className="text-[10px] font-bold uppercase tracking-wider text-sky-300">
+                    Mô học (Vi thể)
+                  </p>
+                  {heEntry.histology.map((h, i) => (
+                    <div
+                      key={i}
+                      className="rounded-md border border-slate-800 bg-slate-900/70 p-2"
+                    >
+                      <p className="font-semibold text-slate-100">{h.label}</p>
+                      <p className="mt-0.5 leading-relaxed text-slate-300">{h.text}</p>
+                      <p className="mt-1 text-[10px] text-slate-500">
+                        Nguồn: {h.sourceFile} · tr.{h.sourcePage}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              )}
+              {heEntry.embryology.length > 0 && (
+                <div className="space-y-1">
+                  <p className="text-[10px] font-bold uppercase tracking-wider text-purple-300">
+                    Phôi thai học
+                  </p>
+                  {heEntry.embryology.map((e, i) => (
+                    <div
+                      key={i}
+                      className="rounded-md border border-slate-800 bg-slate-900/70 p-2"
+                    >
+                      <p className="font-semibold text-slate-100">{e.label}</p>
+                      <p className="mt-0.5 leading-relaxed text-slate-300">{e.text}</p>
+                      <p className="mt-1 text-[10px] text-slate-500">
+                        Nguồn: {e.sourceFile} · tr.{e.sourcePage}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              )}
+            </>
+          ) : (
+            <div className="rounded-md border border-slate-800 bg-slate-900/60 p-2.5 text-[11px] text-slate-400">
+              [Chưa có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực] cho mục vi thể &amp; mô
+              phôi của cấu trúc này.
+            </div>
+          )}
         </div>
       )}
 
-      <p className="mt-2 max-h-24 overflow-y-auto text-xs leading-relaxed text-slate-200">
-        {item.description}
-      </p>
-      <p className="mt-1 text-[10px] text-slate-500">
-        Nguồn: {item.descriptionSource ?? 'Chưa có trong PDF đối chiếu'}
-      </p>
+      {heEntry && heEntry.linkedLessons.length > 0 && (
+        <div className="mt-2 border-t border-slate-800/80 pt-2">
+          <p className="mb-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400">
+            Đọc bài giảng gốc (Module Tiêu Hóa)
+          </p>
+          <div className="flex flex-wrap gap-1">
+            {heEntry.linkedLessons.slice(0, 3).map((ref) => (
+              <a
+                key={ref.lessonId}
+                href={`#/lesson/tieu-hoa/${ref.lessonId}`}
+                className="inline-flex items-center gap-1 rounded-md border border-sky-500/35 bg-sky-500/10 px-2 py-0.5 text-[10px] font-semibold text-[#7DD1FF] transition hover:border-[#7DD1FF] hover:bg-sky-500/20"
+              >
+                <BookOpen className="h-2.5 w-2.5" />
+                {ref.title} →
+              </a>
+            ))}
+          </div>
+        </div>
+      )}
 
       <div className="mt-2.5 flex gap-1.5">
         <button
@@ -97,6 +310,92 @@ export default function InfoCard({
           <ChevronRight className="h-3.5 w-3.5" />
         </button>
       </div>
+
+      {/* RASA / BioDigital Dissection & Reference Actions */}
+      <div className="mt-2 grid grid-cols-4 gap-1">
+        <button
+          type="button"
+          onClick={onToggleIsolate}
+          className={`flex items-center justify-center gap-1 rounded-md border px-1.5 py-1 text-[10px] font-semibold transition ${
+            isIsolated
+              ? 'border-[#7DD1FF] bg-sky-500/20 text-[#7DD1FF]'
+              : 'border-slate-700 bg-slate-900/70 text-slate-300 hover:border-sky-400'
+          }`}
+          title={isIsolated ? 'Hiện lại các cấu trúc xung quanh' : 'Cô lập cấu trúc đang chọn'}
+        >
+          <Focus className="h-3 w-3" />
+          {isIsolated ? 'Hiện xung quanh' : 'Cô lập'}
+        </button>
+        <button
+          type="button"
+          onClick={onHideItem}
+          className="flex items-center justify-center gap-1 rounded-md border border-slate-700 bg-slate-900/70 px-1.5 py-1 text-[10px] font-semibold text-slate-300 hover:border-amber-400 hover:text-amber-200"
+          title="Ẩn mảnh này để xem cấu trúc sâu hơn"
+        >
+          <EyeOff className="h-3 w-3" />
+          Ẩn mảnh
+        </button>
+        <a
+          href={`https://www.rasa.org.vn/vi/human-atlas?body=male&fma=${item.id}#atlas-lab`}
+          target="_blank"
+          rel="noreferrer"
+          className="flex items-center justify-center gap-0.5 rounded-md border border-slate-700 bg-slate-900/70 px-1.5 py-1 text-[10px] font-semibold text-sky-300 hover:border-sky-400"
+          title="Đối chiếu trực tiếp trên RASA Human Atlas"
+        >
+          RASA
+          <ExternalLink className="h-2.5 w-2.5" />
+        </a>
+        <button
+          type="button"
+          onClick={onCopyDeepLink}
+          className="flex items-center justify-center gap-1 rounded-md border border-slate-700 bg-slate-900/70 px-1.5 py-1 text-[10px] font-semibold text-slate-300 hover:border-sky-400"
+          title="Sao chép đường dẫn tới cơ quan 3D này"
+        >
+          <Link2 className="h-3 w-3" />
+          Link
+        </button>
+      </div>
+
+      {/* Expandable component pieces list for multi-piece organs (RASA parity) */}
+      {item.elementFiles.length > 1 && (
+        <div className="mt-2 rounded-lg border border-slate-800 bg-slate-950/60">
+          <button
+            type="button"
+            onClick={() => setPiecesOpen((v) => !v)}
+            className="flex w-full items-center justify-between px-2.5 py-1.5 text-[10.5px] font-semibold text-slate-300 hover:text-[#7DD1FF]"
+          >
+            <span>Các mảnh thành phần ({item.elementFiles.length})</span>
+            {piecesOpen ? (
+              <ChevronUp className="h-3.5 w-3.5" />
+            ) : (
+              <ChevronDown className="h-3.5 w-3.5" />
+            )}
+          </button>
+          {piecesOpen && (
+            <div className="max-h-28 overflow-y-auto border-t border-slate-800 p-1.5">
+              <div className="flex flex-wrap gap-1">
+                {item.elementFiles.map((fn) => {
+                  const activePiece = highlightedPieceFile === fn;
+                  return (
+                    <button
+                      key={fn}
+                      type="button"
+                      onClick={() => onSelectPieceFile(activePiece ? null : fn)}
+                      className={`rounded border px-1.5 py-0.5 font-mono text-[9.5px] transition ${
+                        activePiece
+                          ? 'border-amber-400 bg-amber-500/20 text-amber-200'
+                          : 'border-slate-700 bg-slate-900 text-slate-300 hover:border-[#7DD1FF]'
+                      }`}
+                    >
+                      {fn.replace(/\.obj$/i, '')}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+        </div>
+      )}
 
       <div className="mt-2.5 border-t border-slate-800 pt-2">
         <p className="mb-1.5 text-[10px] font-semibold uppercase tracking-wider text-slate-400">

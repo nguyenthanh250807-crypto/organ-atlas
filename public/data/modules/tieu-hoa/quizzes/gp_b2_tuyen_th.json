@@ -1,0 +1,291 @@
+{
+  "lessonId": "gp_b2_tuyen_th",
+  "sourceFile": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf",
+  "questions": [
+    {
+      "id": "gp_b2_tuyen_th_q01",
+      "lessonId": "gp_b2_tuyen_th",
+      "difficulty": "easy",
+      "question": "Tuyến nước bọt nào có kích thước lớn nhất và có thần kinh mặt chạy xuyên qua?",
+      "options": {
+        "A": "Tuyến nước bọt dưới hàm",
+        "B": "Tuyến nước bọt dưới lưỡi",
+        "C": "Tuyến nước bọt mang tai",
+        "D": "Tuyến nước bọt khẩu cái"
+      },
+      "correctKey": "C",
+      "tags": ["tuyến nước bọt", "mang tai"],
+      "explanation": "Tuyến nước bọt mang tai là tuyến lớn nhất; thần kinh mặt và các nhánh của nó xuyên qua chia tuyến thành hai phần nông và sâu.",
+      "sourceFile": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "Thần kinh mặt và các nhánh của nó chạy xuyên qua tuyến, chia tuyến ra làm 2 phần nông và sâu.",
+      "targetSectionId": "tuyen-nuoc-bot"
+    },
+    {
+      "id": "gp_b2_tuyen_th_q02",
+      "lessonId": "gp_b2_tuyen_th",
+      "difficulty": "easy",
+      "question": "Tuyến nước bọt dưới lưỡi có khoảng bao nhiêu ống tiết nhỏ đổ ra ở nếp dưới lưỡi?",
+      "options": {
+        "A": "Từ 5 đến 15 ống nhỏ",
+        "B": "Từ 2 đến 4 ống nhỏ",
+        "C": "Từ 16 đến 25 ống nhỏ",
+        "D": "Từ 20 đến 30 ống nhỏ"
+      },
+      "correctKey": "A",
+      "tags": ["tuyến nước bọt", "dưới lưỡi"],
+      "explanation": "Tuyến dưới lưỡi có nhiều ống tiết nhỏ khoảng 5–15 ống đổ ra nếp dưới lưỡi, còn ống lớn nhất đổ ở cục dưới lưỡi cùng ống tuyến dưới hàm.",
+      "sourceFile": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "có nhiều ống tiết nhỏ (5 - 15 ống) đổ ra ở nếp dưới lưỡi.",
+      "targetSectionId": "tuyen-nuoc-bot"
+    },
+    {
+      "id": "gp_b2_tuyen_th_q03",
+      "lessonId": "gp_b2_tuyen_th",
+      "difficulty": "easy",
+      "question": "Ở mặt tạng gan, thùy vuông nằm tại vị trí nào so với các rãnh chia thùy?",
+      "options": {
+        "A": "Phía sau rãnh ngang giữa hai rãnh dọc",
+        "B": "Phía bên phải của rãnh dọc phải",
+        "C": "Phía bên trái của rãnh dọc trái",
+        "D": "Phía trước rãnh ngang giữa hai rãnh dọc"
+      },
+      "correctKey": "D",
+      "tags": ["gan", "hình thể ngoài"],
+      "explanation": "Trên mặt tạng gan, giữa hai rãnh dọc có thùy vuông ở phía trước rãnh ngang và thùy đuôi ở phía sau rãnh ngang.",
+      "sourceFile": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "giữa hai rãnh dọc, trước rãnh ngang là thùy vuông, sau rãnh ngang là thùy đuôi.",
+      "targetSectionId": "gan-phan-thuy"
+    },
+    {
+      "id": "gp_b2_tuyen_th_q04",
+      "lessonId": "gp_b2_tuyen_th",
+      "difficulty": "easy",
+      "question": "Theo phân chia gan của GS. Tôn Thất Tùng, phân thùy trước gồm các hạ phân thùy nào?",
+      "options": {
+        "A": "Hạ phân thùy II và III",
+        "B": "Hạ phân thùy V và VIII",
+        "C": "Hạ phân thùy VI và VII",
+        "D": "Hạ phân thùy I và IV"
+      },
+      "correctKey": "B",
+      "tags": ["gan", "phân thùy"],
+      "explanation": "Phân thùy trước nằm giữa khe giữa và khe phải, được chia thành hai hạ phân thùy V và VIII.",
+      "sourceFile": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Phân thùy trước được chia thành hai hạ phân thùy V và VIII.",
+      "targetSectionId": "gan-phan-thuy"
+    },
+    {
+      "id": "gp_b2_tuyen_th_q05",
+      "lessonId": "gp_b2_tuyen_th",
+      "difficulty": "easy",
+      "question": "Ống gan chung có kích thước chiều dài và đường kính theo bài giảng là bao nhiêu?",
+      "options": {
+        "A": "Dài 3 cm và đường kính 5 mm",
+        "B": "Dài 3 cm và đường kính 3 mm",
+        "C": "Dài 8 cm và đường kính 3 cm",
+        "D": "Dài 5 cm và đường kính 8 mm"
+      },
+      "correctKey": "A",
+      "tags": ["đường mật", "ống gan chung"],
+      "explanation": "Hai ống gan phải và trái hợp lại thành ống gan chung dài 3 cm, đường kính 5 mm; còn ống túi mật dài 3 cm, đường kính 3 mm.",
+      "sourceFile": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "hai ống này hợp lại thành ống gan chung dài 3cm, đường kính 5mm.",
+      "targetSectionId": "duong-mat-ngoai-gan"
+    },
+    {
+      "id": "gp_b2_tuyen_th_q06",
+      "lessonId": "gp_b2_tuyen_th",
+      "difficulty": "easy",
+      "question": "Kích thước chiều dài và chiều rộng nhất của túi mật được mô tả trong bài giảng là bao nhiêu?",
+      "options": {
+        "A": "Dài 3 cm và rộng nhất 5 mm",
+        "B": "Dài 5 cm và rộng nhất 2 cm",
+        "C": "Dài 8 cm và rộng nhất 3 cm",
+        "D": "Dài 12 cm và rộng nhất 4 cm"
+      },
+      "correctKey": "C",
+      "tags": ["túi mật", "kích thước"],
+      "explanation": "Túi mật nằm trong hố túi mật, có hình quả lê, dài khoảng 8 cm và chỗ rộng nhất 3 cm.",
+      "sourceFile": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Nằm trong hồ túi mật, có hình quả lê, dài khoảng 8cm, chỗ rộng nhất 3cm",
+      "targetSectionId": "duong-mat-ngoai-gan"
+    },
+    {
+      "id": "gp_b2_tuyen_th_q07",
+      "lessonId": "gp_b2_tuyen_th",
+      "difficulty": "easy",
+      "question": "Tá tràng có hình chữ C với chiều dài và đường kính khoảng bao nhiêu?",
+      "options": {
+        "A": "Dài 15 cm và đường kính 2 đến 3 cm",
+        "B": "Dài 20 cm và đường kính 1 đến 2 cm",
+        "C": "Dài 30 cm và đường kính 5 đến 6 cm",
+        "D": "Dài 25 cm và đường kính 3 đến 4 cm"
+      },
+      "correctKey": "D",
+      "tags": ["tá tràng", "kích thước"],
+      "explanation": "Tá tràng dài 25 cm, đường kính từ 3–4 cm, gồm 4 phần D1 đến D4 ôm quanh đầu tụy.",
+      "sourceFile": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Tá tràng dài 25 cm, đường kính từ 3-4cm.",
+      "targetSectionId": "khoi-ta-tuy"
+    },
+    {
+      "id": "gp_b2_tuyen_th_q08",
+      "lessonId": "gp_b2_tuyen_th",
+      "difficulty": "medium",
+      "question": "Điểm đổ vào khoang miệng của ống tuyến nước bọt dưới hàm khác với ống tuyến mang tai như thế nào?",
+      "options": {
+        "A": "Đổ vào cục dưới lưỡi thay vì tiền đình miệng đối diện răng cối trên thứ hai",
+        "B": "Đổ vào nếp dưới lưỡi thay vì tiền đình miệng đối diện răng cối dưới thứ hai",
+        "C": "Đổ vào tiền đình miệng thay vì sàn miệng phía dưới mỏm sâu cơ hàm móng",
+        "D": "Đổ vào hố hạnh nhân thay vì ngách giữa hai cung khẩu cái lưỡi và hầu"
+      },
+      "correctKey": "A",
+      "tags": ["tuyến nước bọt", "ống tiết"],
+      "explanation": "Ống tuyến dưới hàm đổ vào ổ miệng ở cục dưới lưỡi cùng ống lớn nhất của tuyến dưới lưỡi, còn ống tuyến mang tai đổ vào tiền đình miệng đối diện răng cối thứ 2 hàm trên.",
+      "sourceFile": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "Từ mỏm sâu này có ống tuyến chạy ra trước, vào trong để đổ vào ổ miệng ở cục dưới lưỡi.",
+      "targetSectionId": "tuyen-nuoc-bot"
+    },
+    {
+      "id": "gp_b2_tuyen_th_q09",
+      "lessonId": "gp_b2_tuyen_th",
+      "difficulty": "medium",
+      "question": "Đường xác định khe giữa của gan trên mặt hoành đi qua những mốc giải phẫu nào?",
+      "options": {
+        "A": "Từ bờ phải tĩnh mạch chủ dưới song song bờ phải gan ba khoát ngón tay",
+        "B": "Từ dây chằng liềm đi thẳng xuống bờ dưới gan ngang vị trí khuyết rốn",
+        "C": "Từ bờ trái tĩnh mạch chủ dưới kéo thẳng đến vị trí khuyết túi mật",
+        "D": "Từ lá trên dây chằng vành vòng ra sau tới bờ trái cửa gan"
+      },
+      "correctKey": "C",
+      "tags": ["gan", "khe giữa", "phân thùy"],
+      "explanation": "Khe giữa trên mặt hoành đi từ bờ trái tĩnh mạch chủ dưới đến khuyết túi mật, ngăn cách phân thùy giữa ở bên trái với phân thùy trước ở bên phải.",
+      "sourceFile": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Khe giữa được xác định tại mặt hoành của gan bởi một đường từ bờ trái tĩnh mạch chủ dưới đến khuyết túi mật.",
+      "targetSectionId": "gan-phan-thuy"
+    },
+    {
+      "id": "gp_b2_tuyen_th_q10",
+      "lessonId": "gp_b2_tuyen_th",
+      "difficulty": "medium",
+      "question": "Theo bài giảng này, phân thùy đuôi tức hạ phân thùy I được phân loại như thế nào?",
+      "options": {
+        "A": "Gộp chung với hạ phân thùy II và III trong phân thùy bên",
+        "B": "Tách riêng làm phân thùy thứ năm nằm ở mặt tạng sau cửa gan",
+        "C": "Gộp chung với hạ phân thùy IV trong phân thùy giữa gan trái",
+        "D": "Gộp chung với hạ phân thùy V và VIII trong phân thùy trước"
+      },
+      "correctKey": "B",
+      "tags": ["gan", "thùy đuôi", "đối chiếu"],
+      "explanation": "Bài giải phẫu này chia gan thành 5 phân thùy trong đó phân thùy đuôi là một phân thùy riêng; khác với bài siêu âm gan mật xếp I chung với IV trong phân thùy giữa gan trái.",
+      "sourceFile": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "GS. Tôn Thất Tùng chia gan thành 5 thùy và 8 hạ phân thùy.",
+      "targetSectionId": "gan-phan-thuy"
+    },
+    {
+      "id": "gp_b2_tuyen_th_q11",
+      "lessonId": "gp_b2_tuyen_th",
+      "difficulty": "medium",
+      "question": "Thứ tự 4 đoạn của ống mật chủ từ nơi hợp lưu đến chỗ đổ vào tá tràng là gì?",
+      "options": {
+        "A": "Sau tá tràng, trên tá tràng, trong thành tá tràng, sau tụy",
+        "B": "Trên tá tràng, sau tụy, sau tá tràng, trong thành tá tràng",
+        "C": "Sau tụy, trên tá tràng, sau tá tràng, trong thành tá tràng",
+        "D": "Trên tá tràng, sau tá tràng, sau tụy, trong thành tá tràng"
+      },
+      "correctKey": "D",
+      "tags": ["đường mật", "ống mật chủ"],
+      "explanation": "Ống mật chủ gồm 4 đoạn theo thứ tự: trên tá tràng, sau tá tràng, sau tụy và trong thành tá tràng trước khi mở vào nhú tá lớn.",
+      "sourceFile": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Ống mật chủ có 4 đoạn: Trên tá tràng, sau tá tràng, sau tụy, trong thành tá tràng",
+      "targetSectionId": "duong-mat-ngoai-gan"
+    },
+    {
+      "id": "gp_b2_tuyen_th_q12",
+      "lessonId": "gp_b2_tuyen_th",
+      "difficulty": "medium",
+      "question": "Đặc điểm nào phân biệt phần di động và phần cố định của tá tràng theo bài giảng?",
+      "options": {
+        "A": "Hai phần ba đầu đoạn D1 di động còn lại từ D1 đến D4 cố định",
+        "B": "Toàn bộ đoạn D1 và D2 di động còn lại D3 và D4 cố định",
+        "C": "Hai phần ba đầu đoạn D4 di động còn lại từ D1 đến D3 cố định",
+        "D": "Toàn bộ đoạn D1 và D4 di động còn lại D2 và D3 cố định"
+      },
+      "correctKey": "A",
+      "tags": ["tá tràng", "cố định"],
+      "explanation": "2/3 đầu của D1 di động và nằm trước tụy, từ 1/3 dưới D1 đến D4 cố định do dính vào đầu tụy và thành bụng sau.",
+      "sourceFile": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "2/3 đầu của D1 là di động, từ 1/3 dưới của D1 đến D4 không di động được, dính vào đầu tụy và thành bụng sau.",
+      "targetSectionId": "khoi-ta-tuy"
+    },
+    {
+      "id": "gp_b2_tuyen_th_q13",
+      "lessonId": "gp_b2_tuyen_th",
+      "difficulty": "medium",
+      "question": "Phần ngang của tá tràng tức đoạn D3 vắt qua cột sống và các mạch máu lớn nào?",
+      "options": {
+        "A": "Trước động mạch mạc treo tràng trên và sau tĩnh mạch cửa",
+        "B": "Trên động mạch thân tạng và phía sau tĩnh mạch mạc treo tràng trên",
+        "C": "Đè lên động mạch chủ bụng và tĩnh mạch chủ dưới ở sau",
+        "D": "Dưới rễ mạc treo đại tràng ngang và trước tuyến thượng thận phải"
+      },
+      "correctKey": "C",
+      "tags": ["tá tràng", "liên quan"],
+      "explanation": "Đoạn D3 vắt ngang mức TL3–TL4 đè lên động mạch chủ bụng và tĩnh mạch chủ dưới, phía trước có động mạch mạc treo tràng trên.",
+      "sourceFile": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "ngang mức đốt sống TL3 và TL4 đè lên động mạch chủ bụng và tĩnh mạch chủ dưới, phía trước có động mạch mạc treo tràng trên",
+      "targetSectionId": "khoi-ta-tuy"
+    },
+    {
+      "id": "gp_b2_tuyen_th_q14",
+      "lessonId": "gp_b2_tuyen_th",
+      "difficulty": "medium",
+      "question": "Những mạch máu nào nằm ngay phía sau, phía trên và phía dưới khuyết tụy?",
+      "options": {
+        "A": "Sau tĩnh mạch chủ dưới, trên động mạch lách, dưới tĩnh mạch thận trái",
+        "B": "Sau động mạch chủ và tĩnh mạch cửa, trên động mạch thân tạng, dưới động mạch mạc treo tràng trên",
+        "C": "Sau động mạch thận phải, trên động mạch gan chung, dưới động mạch mạc treo tràng dưới",
+        "D": "Sau tĩnh mạch lách và tĩnh mạch cửa, trên động mạch vị trái, dưới động mạch vị tá tràng"
+      },
+      "correctKey": "B",
+      "tags": ["tụy", "khuyết tụy", "mạch máu"],
+      "explanation": "Sau khuyết tụy có động mạch chủ bụng và tĩnh mạch cửa; trên khuyết tụy có động mạch thân tạng; dưới khuyết tụy có động mạch mạc treo tràng trên.",
+      "sourceFile": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Sau khuyết tụy có động mạch chủ bụng và tĩnh mạch cửa. - Trên khuyết tụy có động mạch thân tạng. - Dưới khuyết tụy có động mạch mạc treo tràng trên.",
+      "targetSectionId": "khoi-ta-tuy"
+    },
+    {
+      "id": "gp_b2_tuyen_th_q15",
+      "lessonId": "gp_b2_tuyen_th",
+      "difficulty": "medium",
+      "question": "Trong các phần của tuyến tụy, phần nào vẫn giữ được khả năng di động?",
+      "options": {
+        "A": "Đầu tụy ôm tá tràng",
+        "B": "Eo tụy trên khuyết tụy",
+        "C": "Thân tụy dính thành sau",
+        "D": "Đuôi tụy hướng rốn lách"
+      },
+      "correctKey": "D",
+      "tags": ["tụy", "cố định"],
+      "explanation": "Đầu và thân tụy cố định nhờ mạc dính tá tụy và các cấu trúc bao quanh, chỉ có đuôi tụy hướng về rốn lách là di động.",
+      "sourceFile": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "nên đầu và thân tụy cố định, chỉ có đuôi tụy di động.",
+      "targetSectionId": "khoi-ta-tuy"
+    }
+  ]
+}

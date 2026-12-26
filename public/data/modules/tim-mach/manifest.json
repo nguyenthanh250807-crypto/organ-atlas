@@ -1,0 +1,35 @@
+{
+  "id": "tim-mach",
+  "title": "Module Tim Mạch",
+  "subtitle": "Giải phẫu Tim, Van tim, Mạch tim & Trung thất (NQQ Tập 2 · 2 bài giảng · 30 câu trắc nghiệm)",
+  "institution": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+  "theme": "dark",
+  "folderCount": 7,
+  "lessonCount": 2,
+  "questionCount": 30,
+  "difficultyPolicy": {
+    "allowed": [
+      "easy",
+      "medium"
+    ],
+    "removedNote": "Đã bỏ độ khó 'hard' theo yêu cầu; mỗi bài gồm 7 câu Dễ + 8 câu Trung bình."
+  },
+  "sources": [
+    {
+      "lessonId": "tm_gp_tim_buong_van",
+      "folderId": "giai-phau-mo-phoi",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "pageCount": 8
+    },
+    {
+      "lessonId": "tm_gp_mach_vanh_mach_lon",
+      "folderId": "giai-phau-mo-phoi",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "pageCount": 8
+    }
+  ],
+  "notes": [
+    "Nội dung được phiên chép trực tiếp bằng mắt từ các trang ảnh PNG trích xuất từ Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền (Bài 32: Tim và Bài 33: Trung thất). Số trang tham chiếu là số trang PDF tương ứng tên tệp PNG.",
+    "Một số trang trung gian không nằm trong bộ ảnh đính kèm (như tr. 78–80 về mặt hoành/mặt phổi/vách gian nhĩ–gian thất và tr. 87 về phần 5.1 Động mạch của tim), vì vậy các bài học chỉ trình bày đúng thông tin hiện diện trong 16 trang nguồn đã cấp."
+  ]
+}

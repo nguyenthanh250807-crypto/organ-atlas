@@ -1,0 +1,161 @@
+{
+  "id": "hh_gp_duong_ho_hap_tren",
+  "moduleId": "ho-hap",
+  "folderId": "giai-phau-mo-phoi",
+  "title": "Giải phẫu mũi ngoài, thanh quản và khí quản",
+  "shortTitle": "GP Đường hô hấp trên & khí quản",
+  "sourceFile": "Bài giảng Giải phẫu học Tập 1 — Nguyễn Quang Quyền",
+  "pageCount": 8,
+  "pdfPath": null,
+  "objectives": [
+    "Trình bày được chức năng, phân chia, cấu tạo mũi ngoài, vách mũi, mạch máu và thần kinh mũi ngoài theo Bài 24.",
+    "Mô tả được vị trí, kích thước, các sụn chính và sụn phụ, đặc điểm sụn giáp và các cơ – màng thanh quản theo Bài 22.",
+    "Xác định được cấu tạo, kích thước, vị trí phân chia và liên quan quan trọng ở cổ của khí quản theo Bài 23.",
+    "Giải thích được đặc điểm giải phẫu khiến dị vật thường rơi vào phế quản chính phải và vai trò thành màng sau khí quản."
+  ],
+  "linkedFmaIds": [
+    "respiratory:FMA7158",
+    "respiratory:FMA265130",
+    "respiratory:FMA45662",
+    "respiratory:FMA7394",
+    "respiratory:FMA7393",
+    "respiratory:FMA7396"
+  ],
+  "toc": [
+    { "id": "mui-ngoai", "label": "1. Mũi ngoài & vách mũi" },
+    { "id": "thanh-quan-dai-cuong", "label": "2. Đại cương thanh quản" },
+    { "id": "sun-co-thanh-quan", "label": "3. Sụn, màng & cơ thanh quản" },
+    { "id": "khi-quan-cau-tao", "label": "4. Cấu tạo & vị trí khí quản" },
+    { "id": "khi-quan-lien-quan", "label": "5. Cựa khí quản & liên quan ở cổ" }
+  ],
+  "sections": [
+    {
+      "id": "mui-ngoai",
+      "heading": "1. Mũi ngoài, vách mũi và mạch – thần kinh (Bài 24)",
+      "sourcePage": 406,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mũi là phần đầu tiên của bộ phận hô hấp, có nhiệm vụ dẫn không khí, sưởi ấm, làm ẩm, lọc sạch luồng khí đi qua và là cơ quan khứu giác để ngửi. Mũi gồm ba phần: mũi ngoài, mũi trong (hay ổ mũi) và các xoang cạnh mũi (PDF tr.406 / sách tr.405)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Hình thể ngoài: gốc mũi nằm phía trên giữa hai mắt, nối với đỉnh mũi qua sống mũi; phía dưới đỉnh mũi có hai lỗ mũi trước ngăn cách nhau bởi phần di động của vách mũi. Bên ngoài hai lỗ mũi là hai cánh mũi tạo với má rãnh mũi má.",
+            "Sụn vách mũi (PDF tr.408 / sách tr.407): bờ sau trên khớp với mảnh thẳng đứng xương sàng; bờ sau dưới khớp với bờ trước xương lá mía và phần trước mào mũi xương hàm trên. Sụn lá mía mũi là hai mảnh sụn dài nhỏ nằm dọc bờ sau dưới sụn vách mũi.",
+            "Da mũi: mỏng và di động dễ dàng, riêng ở đỉnh mũi và vùng các sụn thì da dày, dính, nhiều tuyến bã và liên tục với da tiền đình mũi."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["Thành phần (mũi ngoài)", "Chi tiết theo NQQ Tập 1 (PDF tr.408 / sách tr.407)"],
+          "rows": [
+            ["Động mạch", "Động mạch mặt, động mạch mắt và động mạch dưới ổ mắt"],
+            ["Tĩnh mạch", "Đổ về tĩnh mạch mặt và tĩnh mạch mắt"],
+            ["Thần kinh vận động", "Thần kinh mặt (chi phối các cơ bám da mũi)"],
+            ["Thần kinh cảm giác", "Nhánh trán và mũi mi của dây mắt cùng nhánh dưới ổ mắt (thuộc dây thần kinh sinh ba)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Lưu ý mô hình 3D BodyParts3D",
+          "text": "Trong tệp dữ liệu `respiratory.json` của ứng dụng hiện chưa có mesh tách riêng cho mũi và thanh quản; các liên kết 3D ưu tiên hiển thị đường hô hấp, khí quản và cây khí phế quản."
+        }
+      ]
+    },
+    {
+      "id": "thanh-quan-dai-cuong",
+      "heading": "2. Đại cương thanh quản (Bài 22)",
+      "sourcePage": 381,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Thanh quản là cơ quan hình ống nối hầu với khí quản, đảm nhận hai nhiệm vụ là phát âm và dẫn khí, trong đó phát âm là nhiệm vụ chủ yếu (PDF tr.381 / sách tr.380)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Vị trí theo cột sống: nằm phía trước cột sống, kéo dài từ đốt sống cổ C2 đến C6.",
+            "Kích thước: ở nam dài trung bình 5 cm; ở nữ ngắn và nhỏ hơn nên ở nam thanh quản đẩy lồi rõ ngay dưới da cổ.",
+            "Cơ chế cộng hưởng và tạo âm: các mảnh sụn khớp nối chặt bằng màng và dây chằng; bên trong lót niêm mạc liên tục với hầu và khí quản tạo các xoang cộng hưởng âm thanh, dây thanh âm rung khi luồng khí đi qua."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sun-co-thanh-quan",
+      "heading": "3. Các sụn, màng và cơ thanh quản (Bài 22)",
+      "sourcePage": 382,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Thanh quản được cấu tạo bởi bốn thành phần: các sụn, dây chằng, các cơ và lớp niêm mạc (PDF tr.382 / sách tr.381)."
+        },
+        {
+          "type": "table",
+          "headers": ["Nhóm sụn thanh quản", "Tên sụn (theo Hình 22.4 & mục 2.1)"],
+          "rows": [
+            ["5 sụn chính", "Sụn giáp, sụn nhẫn, sụn phễu, sụn nắp thanh môn, sụn sừng"],
+            ["2 sụn phụ nêu trong bài", "Sụn chêm, sụn thóc"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Sụn giáp (PDF tr.383 / sách tr.382): là sụn đơn lớn nhất của thanh quản, nằm trên đường giữa, dưới xương móng, trên sụn nhẫn và trước sụn nắp.",
+            "Góc mảnh giáp: hai mảnh phải và trái hình tứ giác nối ở đường giữa tạo góc mở ra sau khoảng 90° ở nam (tạo lồi thanh quản) và 120° ở nữ.",
+            "Mặt ngoài sụn giáp: có củ giáp trên, củ giáp dưới và đường chéo nối hai củ chạy từ trên xuống dưới, từ sau ra trước chia mặt ngoài làm hai vùng.",
+            "Hình 22.4 & 22.5 (PDF tr.386 / sách tr.385): nhìn sau thấy sụn nắp có cuống nắp, sụn phễu, sụn sừng, sụn chêm và mào giữa sụn nhẫn; nhìn trước thấy màng giáp móng, màng nhẫn giáp, cơ nhẫn giáp, cơ giáp móng, cơ khít hầu giữa và cơ khít hầu dưới."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khi-quan-cau-tao",
+      "heading": "4. Cấu tạo, kích thước và vị trí khí quản (Bài 23)",
+      "sourcePage": 398,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Khí quản là ống dẫn khí nằm ở cổ và ngực, gồm 16 đến 20 sụn khí quản hình chữ C nối nhau bằng các dây chằng vòng; phía sau được đóng kín bởi lớp cơ trơn tạo thành màng (PDF tr.398 / sách tr.397)."
+        },
+        {
+          "type": "table",
+          "headers": ["Thông số khí quản", "Giá trị trong NQQ Tập 1 (PDF tr.398 / sách tr.397)"],
+          "rows": [
+            ["Số lượng sụn chữ C", "16 đến 20 sụn"],
+            ["Chiều dài ở người sống", "15,0 cm"],
+            ["Đường kính ở người lớn", "Khoảng 12,0 mm"],
+            ["Đường kính ở trẻ sơ sinh", "Khoảng 1–7,0 mm"],
+            ["Giới hạn trên", "Đốt sống cổ C6"],
+            ["Nơi chia đôi", "Đốt sống ngực N4 hoặc N5 (hơi lệch phải do cung động mạch chủ đẩy)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khi-quan-lien-quan",
+      "heading": "5. Cựa khí quản, phế quản chính và liên quan ở cổ (Bài 23)",
+      "sourcePage": 399,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Cựa khí quản: là gờ dọc trong lòng khí quản ở chỗ phân đôi, nằm giữa hai lỗ vào hai phế quản chính. Hai phế quản chính hợp nhau một góc 70°.",
+            "So sánh hai phế quản chính: phế quản chính phải to hơn, chếch hơn và ngắn hơn phế quản chính trái nên dị vật thường rơi vào phế quản chính phải.",
+            "Liên quan phía trước ở cổ: eo tuyến giáp dính chắc vào các vòng sụn 2, 3, 4; phía dưới liên hệ với tĩnh mạch giáp dưới, đôi khi có động mạch giáp dưới cùng và tuyến ức ở trẻ em; tĩnh mạch tay đầu trái đôi khi băng chếch qua ở nền cổ.",
+            "Liên quan phía sau: thực quản nằm hơi lệch trái khí quản. Thành sau khí quản là cơ trơn thay vì sụn để khi thức ăn đi qua, thực quản phồng lên làm thành màng khí quản lõm vào nhường chỗ.",
+            "Liên quan hai bên: có mạch máu lớn, thần kinh cổ và dây thần kinh quặt ngược thanh quản nằm trong vách giữa thực quản và khí quản."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Điểm ứng dụng lâm sàng từ tài liệu",
+          "text": "Người ta thường mở khí quản từ phía trước ngay trên hõm ức; khi thực hiện cần lưu ý eo tuyến giáp (vòng sụn 2–4), tĩnh mạch giáp dưới, động mạch giáp dưới cùng và tĩnh mạch tay đầu trái có thể vắt ngang (PDF tr.399 / sách tr.398)."
+        }
+      ]
+    }
+  ]
+}

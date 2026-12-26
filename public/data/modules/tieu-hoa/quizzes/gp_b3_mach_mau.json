@@ -1,0 +1,291 @@
+{
+  "lessonId": "gp_b3_mach_mau",
+  "sourceFile": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf",
+  "questions": [
+    {
+      "id": "gp_b3_mach_mau_q01",
+      "lessonId": "gp_b3_mach_mau",
+      "difficulty": "easy",
+      "question": "Động mạch thân tạng tách ra từ động mạch chủ bụng ở ngang mức đốt sống nào?",
+      "options": {
+        "A": "Giữa đốt sống ngực 11 và ngực 12",
+        "B": "Giữa đốt sống ngực 12 và thắt lưng 1",
+        "C": "Giữa đốt sống thắt lưng 1 và thắt lưng 2",
+        "D": "Giữa đốt sống thắt lưng 2 và thắt lưng 3"
+      },
+      "correctKey": "B",
+      "tags": ["động mạch thân tạng", "nguyên ủy"],
+      "explanation": "Động mạch thân tạng tách từ động mạch chủ bụng ngay dưới cơ hoành, ngang mức giữa N12 và TL1.",
+      "sourceFile": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "tách ra ngay dưới cơ hoành, ngang mức giữa đốt sống ngực 12 và đốt sống thắt lưng 1.",
+      "targetSectionId": "mach-da-day"
+    },
+    {
+      "id": "gp_b3_mach_mau_q02",
+      "lessonId": "gp_b3_mach_mau",
+      "difficulty": "easy",
+      "question": "Động mạch vị mạc nối phải xuất phát từ động mạch nào sau đây?",
+      "options": {
+        "A": "Động mạch vị tá tràng",
+        "B": "Động mạch gan riêng",
+        "C": "Động mạch thân tạng",
+        "D": "Động mạch lách"
+      },
+      "correctKey": "A",
+      "tags": ["dạ dày", "bờ cong lớn"],
+      "explanation": "Động mạch vị mạc nối phải phát sinh từ động mạch vị tá tràng và đi trong dây chằng vị kết tràng dọc bờ cong lớn.",
+      "sourceFile": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "Động mạch vị mạc nối phải phát sinh từ động mạch vị tá tràng đi trong dây chằng vị kết tràng",
+      "targetSectionId": "mach-da-day"
+    },
+    {
+      "id": "gp_b3_mach_mau_q03",
+      "lessonId": "gp_b3_mach_mau",
+      "difficulty": "easy",
+      "question": "Động mạch vị ngắn gồm khoảng bao nhiêu nhánh đi qua mạc nối vị lách?",
+      "options": {
+        "A": "Khoảng 2 đến 3 nhánh",
+        "B": "Khoảng 3 đến 4 nhánh",
+        "C": "Khoảng 7 đến 8 nhánh",
+        "D": "Khoảng 5 đến 6 nhánh"
+      },
+      "correctKey": "D",
+      "tags": ["dạ dày", "động mạch lách"],
+      "explanation": "Các động mạch vị ngắn phát sinh từ động mạch lách hoặc nhánh của nó, gồm chừng 5–6 nhánh qua mạc nối vị lách.",
+      "sourceFile": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Phát sinh từ động mạch lách hay một nhánh của nó, chừng 5-6 nhánh qua mạc nối vị lách",
+      "targetSectionId": "mach-da-day"
+    },
+    {
+      "id": "gp_b3_mach_mau_q04",
+      "lessonId": "gp_b3_mach_mau",
+      "difficulty": "easy",
+      "question": "Động mạch mạc treo tràng trên có khoảng bao nhiêu nhánh hỗng tràng và hồi tràng?",
+      "options": {
+        "A": "Khoảng 12 đến 20 nhánh",
+        "B": "Khoảng 5 đến 10 nhánh",
+        "C": "Khoảng 22 đến 30 nhánh",
+        "D": "Khoảng 2 đến 4 nhánh"
+      },
+      "correctKey": "A",
+      "tags": ["mạc treo tràng trên", "ruột non"],
+      "explanation": "Có khoảng 12–20 nhánh hỗng tràng và hồi tràng phát sinh từ bên trái động mạch mạc treo tràng trên.",
+      "sourceFile": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Có khoảng 12 đến 20 nhánh phát sinh từ bên trái động mạch mạc treo tràng trên đi song song với nhau đến ruột non",
+      "targetSectionId": "mttt"
+    },
+    {
+      "id": "gp_b3_mach_mau_q05",
+      "lessonId": "gp_b3_mach_mau",
+      "difficulty": "easy",
+      "question": "Động mạch mạc treo tràng dưới tách ra từ động mạch chủ bụng ở ngang mức đốt sống nào?",
+      "options": {
+        "A": "Ngang mức đốt sống thắt lưng 1",
+        "B": "Ngang mức đốt sống thắt lưng 2",
+        "C": "Ngang mức đốt sống thắt lưng 3",
+        "D": "Ngang mức đốt sống cùng thứ 3"
+      },
+      "correctKey": "C",
+      "tags": ["mạc treo tràng dưới", "nguyên ủy"],
+      "explanation": "Động mạch mạc treo tràng dưới tách từ động mạch chủ bụng ngang mức TL3 (phía trên chỗ phân đôi 5 cm) và tận cùng ngang mức S3.",
+      "sourceFile": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Tách ra từ động mạch chủ bụng ngang mức đốt sống thắt lưng 3 phía trên vị trí phân đôi của động mạch chủ bụng 5cm.",
+      "targetSectionId": "mttd"
+    },
+    {
+      "id": "gp_b3_mach_mau_q06",
+      "lessonId": "gp_b3_mach_mau",
+      "difficulty": "easy",
+      "question": "Tĩnh mạch cửa được hợp lại trực tiếp từ hai tĩnh mạch lớn nào sau đây?",
+      "options": {
+        "A": "Tĩnh mạch mạc treo tràng trên và tĩnh mạch mạc treo tràng dưới",
+        "B": "Tĩnh mạch mạc treo tràng trên và tĩnh mạch lách",
+        "C": "Tĩnh mạch mạc treo tràng dưới và tĩnh mạch thận trái",
+        "D": "Tĩnh mạch mạc treo tràng trên và tĩnh mạch chủ dưới"
+      },
+      "correctKey": "B",
+      "tags": ["tĩnh mạch cửa"],
+      "explanation": "Tĩnh mạch cửa được hợp bởi tĩnh mạch mạc treo tràng trên và tĩnh mạch lách.",
+      "sourceFile": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Tĩnh mạch cửa được hợp bởi tĩnh mạch mạc treo tràng trên và tĩnh mạch lách.",
+      "targetSectionId": "gan-tm-cua"
+    },
+    {
+      "id": "gp_b3_mach_mau_q07",
+      "lessonId": "gp_b3_mach_mau",
+      "difficulty": "easy",
+      "question": "Ba tĩnh mạch gan lớn dẫn máu từ các thùy gan đổ về đâu?",
+      "options": {
+        "A": "Đổ về thân tĩnh mạch cửa",
+        "B": "Đổ về tĩnh mạch lách",
+        "C": "Đổ về tĩnh mạch vị trái",
+        "D": "Đổ về tĩnh mạch chủ dưới"
+      },
+      "correctKey": "D",
+      "tags": ["tĩnh mạch gan"],
+      "explanation": "Có 3 tĩnh mạch gan lớn là phải, giữa và trái dẫn máu từ các thùy gan về tĩnh mạch chủ dưới.",
+      "sourceFile": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "Có 3 tĩnh mạch lớn dẫn máu ở các thùy gan về tĩnh mạch chủ dưới:",
+      "targetSectionId": "gan-tm-cua"
+    },
+    {
+      "id": "gp_b3_mach_mau_q08",
+      "lessonId": "gp_b3_mach_mau",
+      "difficulty": "medium",
+      "question": "Tĩnh mạch vị mạc nối phải và tĩnh mạch vị mạc nối trái lần lượt đổ về những tĩnh mạch nào?",
+      "options": {
+        "A": "Mạc treo tràng trên và tĩnh mạch lách",
+        "B": "Thân tĩnh mạch cửa và mạc treo tràng dưới",
+        "C": "Tĩnh mạch lách và mạc treo tràng trên",
+        "D": "Tĩnh mạch vị trái và tĩnh mạch chủ dưới"
+      },
+      "correctKey": "A",
+      "tags": ["dạ dày", "tĩnh mạch"],
+      "explanation": "Tĩnh mạch vị mạc nối phải uốn lên trước đầu tụy đổ vào tĩnh mạch mạc treo tràng trên, còn tĩnh mạch vị mạc nối trái đổ vào tĩnh mạch lách.",
+      "sourceFile": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "-Tĩnh mạch vị mạc nối trái đổ vào tĩnh mạch lách.",
+      "targetSectionId": "mach-da-day"
+    },
+    {
+      "id": "gp_b3_mach_mau_q09",
+      "lessonId": "gp_b3_mach_mau",
+      "difficulty": "medium",
+      "question": "So với các quai ruột cuối, cung mạch và động mạch thẳng của các quai ruột đầu có đặc điểm gì?",
+      "options": {
+        "A": "Có năm cung mạch với động mạch thẳng ngắn và mảnh",
+        "B": "Có một đến năm cung mạch với động mạch thẳng rất mảnh",
+        "C": "Chỉ có một cung mạch với động mạch thẳng dài và to",
+        "D": "Chỉ có hai cung mạch với động mạch thẳng ngắn và dày"
+      },
+      "correctKey": "C",
+      "tags": ["mạc treo tràng trên", "cung mạch"],
+      "explanation": "Các quai ruột đầu chỉ có 1 cung mạch với động mạch thẳng dài và to; ngược lại các quai cuối ít cung mạch với động mạch thẳng ngắn và mảnh.",
+      "sourceFile": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Các quai ruột đầu chỉ có 1 cung mạch, động mạch thẳng dài và to.",
+      "targetSectionId": "mttt"
+    },
+    {
+      "id": "gp_b3_mach_mau_q10",
+      "lessonId": "gp_b3_mach_mau",
+      "difficulty": "medium",
+      "question": "Động mạch mạc treo tràng trên thông nối với động mạch thân tạng qua cặp nhánh nào?",
+      "options": {
+        "A": "Kết tràng giữa nối với kết tràng trái",
+        "B": "Tá tụy dưới nối với tá tụy trên",
+        "C": "Kết tràng phải nối với hồi kết tràng",
+        "D": "Vị mạc nối phải nối với vị mạc nối trái"
+      },
+      "correctKey": "B",
+      "tags": ["vòng nối", "mạc treo tràng trên", "thân tạng"],
+      "explanation": "Các nhánh tá tụy dưới của động mạch mạc treo tràng trên nối với nhánh tá tụy trên của động mạch vị tá tràng thuộc hệ thân tạng.",
+      "sourceFile": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Nối với động mạch thân tạng: do các nhánh tá tụy dưới nối với các nhánh của động mạch tá tụy trên thuộc động mạch vị tá tràng.",
+      "targetSectionId": "mttt"
+    },
+    {
+      "id": "gp_b3_mach_mau_q11",
+      "lessonId": "gp_b3_mach_mau",
+      "difficulty": "medium",
+      "question": "Trong cuống gan, vị trí tương đối của ba thành phần chính được sắp xếp như thế nào?",
+      "options": {
+        "A": "Ống mật chủ bên trái, động mạch gan riêng bên phải, tĩnh mạch cửa ở sau",
+        "B": "Tĩnh mạch cửa bên trái, ống mật chủ bên phải, động mạch gan riêng ở sau",
+        "C": "Động mạch gan riêng bên trái, tĩnh mạch cửa bên phải, ống mật chủ ở sau",
+        "D": "Động mạch gan riêng bên trái, ống mật chủ bên phải, tĩnh mạch cửa ở sau"
+      },
+      "correctKey": "D",
+      "tags": ["cuống gan", "tĩnh mạch cửa"],
+      "explanation": "Trong cuống gan: động mạch gan riêng ở trước bên trái, ống mật chủ ở trước bên phải và tĩnh mạch cửa ở phía sau.",
+      "sourceFile": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "ở cuống gan có động mạch gan riêng bên trái, ống mật chủ bên phải, ở sau là tĩnh mạch cửa.",
+      "targetSectionId": "gan-tm-cua"
+    },
+    {
+      "id": "gp_b3_mach_mau_q12",
+      "lessonId": "gp_b3_mach_mau",
+      "difficulty": "medium",
+      "question": "Động mạch gan chung chia thành hai nhánh tận nào khi tới bờ trái tĩnh mạch cửa?",
+      "options": {
+        "A": "Động mạch vị tá tràng và động mạch gan riêng",
+        "B": "Động mạch túi mật và động mạch gan phải",
+        "C": "Động mạch vị phải và động mạch vị trái",
+        "D": "Động mạch gan trái và động mạch thùy đuôi"
+      },
+      "correctKey": "A",
+      "tags": ["động mạch gan", "phân nhánh"],
+      "explanation": "Động mạch gan chung khi tới bờ trái tĩnh mạch cửa chia làm hai nhánh là động mạch vị tá tràng và động mạch gan riêng.",
+      "sourceFile": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Động mạch gan chung khi tới bờ trái của tĩnh mạch cửa gan thì chia làm 2 nhánh: - Động mạch vị tá tràng - Động mạch gan riêng",
+      "targetSectionId": "gan-tm-cua"
+    },
+    {
+      "id": "gp_b3_mach_mau_q13",
+      "lessonId": "gp_b3_mach_mau",
+      "difficulty": "medium",
+      "question": "Hai cấu trúc phôi thai đã tắc nào đổ thêm vào ngành trái của tĩnh mạch cửa?",
+      "options": {
+        "A": "Tĩnh mạch cạnh rốn và tĩnh mạch trước môn vị",
+        "B": "Tĩnh mạch lách và tĩnh mạch mạc treo tràng dưới",
+        "C": "Tĩnh mạch rốn và ống tĩnh mạch đã bị tắc",
+        "D": "Tĩnh mạch vị phải và tĩnh mạch túi mật nhỏ"
+      },
+      "correctKey": "C",
+      "tags": ["tĩnh mạch cửa", "dây chằng tròn"],
+      "explanation": "Ngành trái tĩnh mạch cửa nhận thêm tĩnh mạch rốn (đã tắc thành dây chằng tròn) và ống tĩnh mạch (đã tắc thành dây tĩnh mạch).",
+      "sourceFile": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "Tĩnh mạch rốn: đã tắc thành dây chằng tròn. + Ống tĩnh mạch đã tắc thành dây tĩnh mạch.",
+      "targetSectionId": "gan-tm-cua"
+    },
+    {
+      "id": "gp_b3_mach_mau_q14",
+      "lessonId": "gp_b3_mach_mau",
+      "difficulty": "medium",
+      "question": "Vòng nối cửa – chủ vùng trực tràng hình thành giữa cặp tĩnh mạch nào?",
+      "options": {
+        "A": "Giữa tĩnh mạch trực tràng giữa và tĩnh mạch trực tràng dưới",
+        "B": "Giữa tĩnh mạch trực tràng trên và tĩnh mạch trực tràng dưới",
+        "C": "Giữa tĩnh mạch thượng vị trên và tĩnh mạch thượng vị dưới",
+        "D": "Giữa tĩnh mạch trực tràng trên và tĩnh mạch mạc treo trên"
+      },
+      "correctKey": "B",
+      "tags": ["vòng nối cửa chủ", "trực tràng"],
+      "explanation": "Vòng nối trực tràng nối giữa tĩnh mạch trực tràng trên thuộc hệ cửa với tĩnh mạch trực tràng dưới thuộc hệ chủ.",
+      "sourceFile": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "Vòng nối trực tràng: giữa TM trực tràng trên và TM trực tràng dưới",
+      "targetSectionId": "gan-tm-cua"
+    },
+    {
+      "id": "gp_b3_mach_mau_q15",
+      "lessonId": "gp_b3_mach_mau",
+      "difficulty": "medium",
+      "question": "Động mạch lách cho bốn nhánh nào đi tới cấp máu cho tuyến tụy?",
+      "options": {
+        "A": "Tá tụy trên, tá tụy dưới, sau tá tràng, vị ngắn",
+        "B": "Tá tụy trước, tá tụy sau, vị trái, hoành dưới",
+        "C": "Đầu tụy, eo tụy, thân tụy, vị mạc nối trái",
+        "D": "Lưng tụy, tụy dưới, đuôi tụy, động mạch tụy lớn"
+      },
+      "correctKey": "D",
+      "tags": ["tụy", "động mạch lách"],
+      "explanation": "Động mạch lách cho 4 nhánh đến tụy gồm: động mạch lưng tụy, động mạch tụy dưới, động mạch đuôi tụy và động mạch tụy lớn.",
+      "sourceFile": "MẠCH_MÁU_CỦA_ỐNG_TIÊU_HÓA_VÀ_TUYẾN_TIÊU_HÓA5.2.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "Động mạch lách cho 4 nhánh đến tụy: động mạch lưng tụy, động mạch tụy dưới, động mạch đuôi tụy, động mạch tụy lớn",
+      "targetSectionId": "mach-ta-tuy"
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "lessonId": "cdha_b2_xquang",
+  "sourceFile": "X_-_QUANG_THƯỜNG_QUY_HỆ_TIÊU_HOÁ9.2.pdf",
+  "questions": [
+    {
+      "id": "cdha_b2_xquang_q01",
+      "lessonId": "cdha_b2_xquang",
+      "difficulty": "easy",
+      "question": "Trên phim X-quang đứng chụp thẳng, dạ dày ở người có trương lực bình thường có hình dạng gì?",
+      "options": {
+        "A": "Hình dáng giống sừng bò ngắn",
+        "B": "Hình dáng giống như bít tất",
+        "C": "Hình dáng giống như đáy chậu",
+        "D": "Hình dáng giống như chữ J"
+      },
+      "correctKey": "D",
+      "tags": ["da-day-bt", "hinh-the"],
+      "explanation": "Ở tư thế đứng chụp thẳng, dạ dày trương lực bình thường có hình chữ J; tăng trương lực hình sừng bò, giảm hình bít tất, mất trương lực hình đáy chậu.",
+      "sourceFile": "X_-_QUANG_THƯỜNG_QUY_HỆ_TIÊU_HOÁ9.2.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Ở tư thế đứng chụp thẳng, dạ dày có hình chữ J đối với người bình thường.",
+      "targetSectionId": "sec_da_day_bt"
+    },
+    {
+      "id": "cdha_b2_xquang_q02",
+      "lessonId": "cdha_b2_xquang",
+      "difficulty": "easy",
+      "question": "Bình thường dạ dày bài xuất hết thuốc baryte sau khoảng bao lâu kể từ khi ăn xong?",
+      "options": {
+        "A": "Sau khoảng thời gian 2 giờ",
+        "B": "Sau khoảng thời gian 6 giờ",
+        "C": "Sau khoảng thời gian 8 giờ",
+        "D": "Sau khoảng thời gian 30 phút"
+      },
+      "correctKey": "A",
+      "tags": ["da-day-bt", "bai-xuat"],
+      "explanation": "Bài giảng nêu bình thường sau 2 giờ kể từ khi ăn xong dạ dày đã bài xuất hết baryte (còn thay đổi theo chất ăn/uống và nhiệt độ).",
+      "sourceFile": "X_-_QUANG_THƯỜNG_QUY_HỆ_TIÊU_HOÁ9.2.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Bình thường sau 2 giờ kể từ khi ăn xong dạ dày đã bài xuất hết baryte.",
+      "targetSectionId": "sec_da_day_bt"
+    },
+    {
+      "id": "cdha_b2_xquang_q03",
+      "lessonId": "cdha_b2_xquang",
+      "difficulty": "easy",
+      "question": "Trong bảng phân biệt loét dạ dày lành tính và ác tính, tỷ lệ ổ loét lành tính là khoảng bao nhiêu?",
+      "options": {
+        "A": "Chiếm tỷ lệ khoảng 75%",
+        "B": "Chiếm tỷ lệ khoảng 95%",
+        "C": "Chiếm tỷ lệ khoảng 50%",
+        "D": "Chiếm tỷ lệ khoảng 25%"
+      },
+      "correctKey": "B",
+      "tags": ["loet-da-day", "vespignani"],
+      "explanation": "Trong bảng chẩn đoán phân biệt tr.7, ổ loét lành tính chiếm khoảng 95% và ổ loét ác tính chiếm khoảng 5%.",
+      "sourceFile": "X_-_QUANG_THƯỜNG_QUY_HỆ_TIÊU_HOÁ9.2.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "Ổ loét lành tính \nỔ loét ác tính \n- Tỷ lệ khoảng 95 %.",
+      "targetSectionId": "sec_loet_k_dd"
+    },
+    {
+      "id": "cdha_b2_xquang_q04",
+      "lessonId": "cdha_b2_xquang",
+      "difficulty": "easy",
+      "question": "Khẩu kính của hỗng tràng và hồi tràng bình thường trên phim X-quang tiểu tràng lần lượt là bao nhiêu?",
+      "options": {
+        "A": "Hỗng tràng 1–2 cm, hồi tràng 2–3 cm",
+        "B": "Hỗng tràng 4–5 cm, hồi tràng 2–3 cm",
+        "C": "Hỗng tràng 2–3 cm, hồi tràng 1–2 cm",
+        "D": "Hỗng tràng 3–4 cm, hồi tràng 3–4 cm"
+      },
+      "correctKey": "C",
+      "tags": ["tieu-trang", "khau-kinh"],
+      "explanation": "Hỗng tràng có khẩu kính 2–3 cm với nếp niêm mạc rất mịn hình lá dương xỉ; hồi tràng nhỏ hơn, khẩu kính 1–2 cm và nếp ít hơn.",
+      "sourceFile": "X_-_QUANG_THƯỜNG_QUY_HỆ_TIÊU_HOÁ9.2.pdf",
+      "sourcePage": 11,
+      "sourceQuote": "Hỗng tràng có khẩu kính 2 - 3 cm",
+      "targetSectionId": "sec_tieu_trang"
+    },
+    {
+      "id": "cdha_b2_xquang_q05",
+      "lessonId": "cdha_b2_xquang",
+      "difficulty": "easy",
+      "question": "Chiều dài toàn bộ khung đại tràng bình thường được nêu trong bài giảng X-quang là bao nhiêu?",
+      "options": {
+        "A": "Chiều dài từ 0,5 đến 0,8 m",
+        "B": "Chiều dài từ 0,8 đến 1,0 m",
+        "C": "Chiều dài từ 2,0 đến 2,5 m",
+        "D": "Chiều dài từ 1,2 đến 1,5 m"
+      },
+      "correctKey": "D",
+      "tags": ["dai-trang-bt", "kich-thuoc"],
+      "explanation": "Khung đại tràng bình thường có chiều dài từ 1,2–1,5 m gồm manh tràng, đại tràng lên, ngang, xuống (lưng chậu và sigma) và trực tràng.",
+      "sourceFile": "X_-_QUANG_THƯỜNG_QUY_HỆ_TIÊU_HOÁ9.2.pdf",
+      "sourcePage": 12,
+      "sourceQuote": "Chiều dài của toàn bộ khung đại tràng từ 1,2 - 1,5m.",
+      "targetSectionId": "sec_dai_trang_bt"
+    },
+    {
+      "id": "cdha_b2_xquang_q06",
+      "lessonId": "cdha_b2_xquang",
+      "difficulty": "easy",
+      "question": "Ung thư đại tràng thường là ung thư biểu mô tuyến và gặp nhiều nhất ở vị trí nào?",
+      "options": {
+        "A": "Trực tràng và sigma chiếm 70–75%",
+        "B": "Manh tràng và lên chiếm 70–75%",
+        "C": "Đại tràng ngang chiếm 70–75%",
+        "D": "Góc gan và lách chiếm 70–75%"
+      },
+      "correctKey": "A",
+      "tags": ["ung-thu-dai-trang", "vi-tri"],
+      "explanation": "Ung thư đại tràng thường là K biểu mô tuyến, hay gặp ở trực tràng và đại tràng sigma (70–75%).",
+      "sourceFile": "X_-_QUANG_THƯỜNG_QUY_HỆ_TIÊU_HOÁ9.2.pdf",
+      "sourcePage": 14,
+      "sourceQuote": "hay gặp ở trực tràng, đại tràng Sigma (70-75%)",
+      "targetSectionId": "sec_dai_trang_bl"
+    },
+    {
+      "id": "cdha_b2_xquang_q07",
+      "lessonId": "cdha_b2_xquang",
+      "difficulty": "easy",
+      "question": "Hình ảnh nếp niêm mạc tá tràng bình thường được bài giảng ví giống hình tượng gì?",
+      "options": {
+        "A": "Giống hình đàn xếp hay mai rùa",
+        "B": "Giống hình lá của cây dương xỉ",
+        "C": "Giống hình hạt ngọc xâu thành chỉ",
+        "D": "Giống hình răng cưa dọc bờ ngoài"
+      },
+      "correctKey": "B",
+      "tags": ["ta-trang", "niem-mac"],
+      "explanation": "Nếp niêm mạc tá tràng bình thường giống lá cây dương xỉ (feuille de fougière); đàn xếp/mai rùa gặp trong viêm, hạt ngọc xâu chỉ gặp trong loét tá tràng.",
+      "sourceFile": "X_-_QUANG_THƯỜNG_QUY_HỆ_TIÊU_HOÁ9.2.pdf",
+      "sourcePage": 9,
+      "sourceQuote": "Nếp niêm mạc tá tràng giống lá cây dương xỉ (feuille de fougière).",
+      "targetSectionId": "sec_ta_trang"
+    },
+    {
+      "id": "cdha_b2_xquang_q08",
+      "lessonId": "cdha_b2_xquang",
+      "difficulty": "medium",
+      "question": "Tập hợp dấu hiệu nào phân biệt hẹp thực quản ác tính với hẹp thực quản lành tính?",
+      "options": {
+        "A": "Thẳng trục, bờ đều, chuyển tiếp tổn thương từ từ",
+        "B": "Bờ đều nhẵn, không thay đổi độ rộng theo nhịp thở",
+        "C": "Sợi chỉ, lệch trục, bờ không đều, chuyển tiếp đột ngột",
+        "D": "Ổ đọng thuốc tròn có cuống mềm mại nhô ra ngoài"
+      },
+      "correctKey": "C",
+      "tags": ["thuc-quan", "hep-ac-tinh"],
+      "explanation": "Hẹp ác tính có hình sợi chỉ, lệch trục, bờ không đều, chỗ nối tổn thương và vùng lành chuyển đổi đột ngột; hẹp lành tính thẳng trục, bờ đều, chuyển đổi từ từ.",
+      "sourceFile": "X_-_QUANG_THƯỜNG_QUY_HỆ_TIÊU_HOÁ9.2.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Hẹp trong  ác tính, hình sợi chỉ, lệch trục, bờ không đều, chỗ nối giữa tổn thương và lành chuyển đổi đột ngột.",
+      "targetSectionId": "sec_thuc_quan"
+    },
+    {
+      "id": "cdha_b2_xquang_q09",
+      "lessonId": "cdha_b2_xquang",
+      "difficulty": "medium",
+      "question": "Trong X-quang dạ dày, sự thay đổi nếp niêm mạc chịu ảnh hưởng rõ rệt bởi yếu tố nào?",
+      "options": {
+        "A": "Thay đổi theo nhịp thở và ít thay đổi theo trương lực",
+        "B": "Thay đổi theo nhu động và không bị ảnh hưởng bởi trương lực",
+        "C": "Tăng trương lực làm nếp sâu rõ, giảm trương lực làm dẹt",
+        "D": "Không đổi theo nhu động nhưng tăng trương lực làm dẹt mờ"
+      },
+      "correctKey": "D",
+      "tags": ["da-day-bt", "niem-mac"],
+      "explanation": "Niêm mạc dạ dày không thay đổi theo nhu động nhưng thay đổi theo trương lực: khi tăng trương lực nếp dẹt và không rõ, khi giảm trương lực nếp rõ và sâu.",
+      "sourceFile": "X_-_QUANG_THƯỜNG_QUY_HỆ_TIÊU_HOÁ9.2.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "Niêm mạc không thay đổi theo nhu động, nhưng lại thay đổi theo trương lực",
+      "targetSectionId": "sec_da_day_bt"
+    },
+    {
+      "id": "cdha_b2_xquang_q10",
+      "lessonId": "cdha_b2_xquang",
+      "difficulty": "medium",
+      "question": "Dấu hiệu Vespignani mô tả đặc điểm nào của ổ loét dạ dày ác tính trên phim X-quang?",
+      "options": {
+        "A": "Bờ nham nhở, chuyển đột ngột hoặc gián đoạn nếp niêm mạc",
+        "B": "Ổ đọng thuốc nhô ngoài thành kèm ngấn lõm đối diện",
+        "C": "Chiều rộng nhỏ hơn chiều sâu kèm sóng nhu động đều",
+        "D": "Tự biến mất ổ đọng thuốc khi ép nắn trên thành bụng"
+      },
+      "correctKey": "A",
+      "tags": ["loet-da-day", "vespignani"],
+      "explanation": "Ổ loét ác tính nằm trong đường thành, chiều rộng lớn hơn chiều sâu, thành hai bên cứng mất sóng nhu động và bờ nham nhở, chuyển đột ngột hoặc gián đoạn nếp niêm mạc (dấu hiệu Vespignani).",
+      "sourceFile": "X_-_QUANG_THƯỜNG_QUY_HỆ_TIÊU_HOÁ9.2.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "chuyển đột ngột hoặc  gây gián đoạn nếp niêm mạc (dấu hiệu Vespignani)",
+      "targetSectionId": "sec_loet_k_dd"
+    },
+    {
+      "id": "cdha_b2_xquang_q11",
+      "lessonId": "cdha_b2_xquang",
+      "difficulty": "medium",
+      "question": "Quan điểm của Gutmann về nguy cơ ác tính dựa trên vị trí ổ loét dạ dày được nêu như thế nào?",
+      "options": {
+        "A": "Phần ngang đều lành tính, phần đứng có thể ác tính",
+        "B": "Phần đứng đều lành tính, phần ngang có thể ác tính",
+        "C": "Sát tâm vị đều ác tính, bờ cong lớn đều lành tính",
+        "D": "Ống môn vị đều ác tính, mặt trước dạ dày lành tính"
+      },
+      "correctKey": "B",
+      "tags": ["loet-da-day", "gutmann"],
+      "explanation": "Theo Gutmann trong bài giảng, ổ loét phần đứng ở hai bờ đều là lành tính, còn loét ở phần ngang có thể ác tính và cần nội soi sinh thiết chẩn đoán chắc chắn.",
+      "sourceFile": "X_-_QUANG_THƯỜNG_QUY_HỆ_TIÊU_HOÁ9.2.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "Theo Gutmann thì ổ loét phần đứng ở hai bờ đều là lành tính, loét ở phần ngang có thể có khả năng ác tính",
+      "targetSectionId": "sec_loet_k_dd"
+    },
+    {
+      "id": "cdha_b2_xquang_q12",
+      "lessonId": "cdha_b2_xquang",
+      "difficulty": "medium",
+      "question": "Biểu hiện hình ảnh X-quang đặc trưng của bệnh Crohn ở đoạn cuối hồi tràng là gì?",
+      "options": {
+        "A": "Nhiều túi thừa lồi tròn tập trung ở hạ sườn trái",
+        "B": "Đại tràng hình ống mất ngấn Haustra ở toàn bộ khung",
+        "C": "Hẹp quai ruột, bờ có gai, cứng mất nhu động đoạn",
+        "D": "Hình khuyết tròn bờ đều gây giãn toàn bộ hành tá tràng"
+      },
+      "correctKey": "C",
+      "tags": ["tieu-trang", "crohn"],
+      "explanation": "Bệnh Crohn (viêm đoạn cuối hồi tràng) đặc trưng bởi hẹp quai ruột, bờ có gai, cứng mất nhu động từng đoạn, diễn tiến từng đợt và có thể biến chứng abces, dò.",
+      "sourceFile": "X_-_QUANG_THƯỜNG_QUY_HỆ_TIÊU_HOÁ9.2.pdf",
+      "sourcePage": 12,
+      "sourceQuote": "Đặc trưng bởi hình ảnh hẹp các quai ruột, bờ có gai, cứng mất nhu động từng đoạn.",
+      "targetSectionId": "sec_tieu_trang"
+    },
+    {
+      "id": "cdha_b2_xquang_q13",
+      "lessonId": "cdha_b2_xquang",
+      "difficulty": "medium",
+      "question": "Trong dị dạng xoay không hết giai đoạn 2 của khung đại tràng, dấu hiệu trên phim bụng không chuẩn bị là gì?",
+      "options": {
+        "A": "Toàn bộ tiểu tràng dồn hết sang hạ sườn trái",
+        "B": "Đại tràng sigma giãn to kèm hình ảnh tuyết rơi",
+        "C": "Khung đại tràng mất ngấn tạo hình ảnh ống cứng",
+        "D": "Hai mức hơi nước lệch nhau dạ dày tá tràng"
+      },
+      "correctKey": "D",
+      "tags": ["dai-trang-bl", "di-dang-xoay"],
+      "explanation": "Khi quay không hết giai đoạn 2, manh tràng nằm dưới gan và dây chằng Ladd đè tá tràng gây hẹp tắc dưới bóng Vater, cho 2 mức hơi nước lệch nhau (trên dạ dày, dưới tá tràng).",
+      "sourceFile": "X_-_QUANG_THƯỜNG_QUY_HỆ_TIÊU_HOÁ9.2.pdf",
+      "sourcePage": 13,
+      "sourceQuote": "chụp bụng không chuẩn bị sẽ thấy 2 mức hơi nước lệch nhau: một ở trên của dạ dày, một ở dưới của tá tràng.",
+      "targetSectionId": "sec_dai_trang_bl"
+    },
+    {
+      "id": "cdha_b2_xquang_q14",
+      "lessonId": "cdha_b2_xquang",
+      "difficulty": "medium",
+      "question": "Trong viêm đại tràng, dấu hiệu giả polyp phản ánh giai đoạn tổn thương nào trên X-quang?",
+      "options": {
+        "A": "Giai đoạn viêm mạn tính có quá trình xơ sẹo hóa",
+        "B": "Giai đoạn ung thư tuyến sớm dạng loét thấu kính",
+        "C": "Giai đoạn giãn thứ phát sigma sau thụt tháo sạch",
+        "D": "Giai đoạn dị dạng mạc treo chung ở trẻ sơ sinh"
+      },
+      "correctKey": "A",
+      "tags": ["viem-dai-trang", "gia-polyp"],
+      "explanation": "Giả polyp trên thành đại tràng có hình khuyết dạng giun hoặc ngón tay, kích thước khác nhau, là biểu hiện của giai đoạn viêm mạn có xơ, sẹo hóa.",
+      "sourceFile": "X_-_QUANG_THƯỜNG_QUY_HỆ_TIÊU_HOÁ9.2.pdf",
+      "sourcePage": 14,
+      "sourceQuote": "Là biểu hiện của giai đoạn viêm mạn có xơ, sẹo hóa.",
+      "targetSectionId": "sec_dai_trang_bl"
+    },
+    {
+      "id": "cdha_b2_xquang_q15",
+      "lessonId": "cdha_b2_xquang",
+      "difficulty": "medium",
+      "question": "Đặc điểm phân bố và kích thước các ngấn Haustra trên khung đại tràng bình thường là gì?",
+      "options": {
+        "A": "Cách nhau 3 cm, sâu 1 cm, rõ nhất ở trực tràng",
+        "B": "Cách nhau 1 cm, sâu 0,5 cm, rõ ở phải và ngang",
+        "C": "Cách nhau 0,5 cm, sâu 1 cm, rõ nhất ở đoạn sigma",
+        "D": "Cách nhau 2 cm, sâu 0,5 cm, đều suốt khung ruột"
+      },
+      "correctKey": "B",
+      "tags": ["dai-trang-bt", "haustra"],
+      "explanation": "Giữa 2 nếp thắt có ngấn Haustra cách nhau 1 cm, sâu 0,5 cm, nối bởi 3 dải niêm mạc dọc; nhiều và sâu hơn ở bên phải và đại tràng ngang (hình đàn gió) so với bên trái và sigma.",
+      "sourceFile": "X_-_QUANG_THƯỜNG_QUY_HỆ_TIÊU_HOÁ9.2.pdf",
+      "sourcePage": 13,
+      "sourceQuote": "có một ngấn Haustra cách nhau 1cm, sâu 0,5cm, nối các ngấn Haustra có 3 dải niêm mạc chạy dọc.",
+      "targetSectionId": "sec_dai_trang_bt"
+    }
+  ]
+}

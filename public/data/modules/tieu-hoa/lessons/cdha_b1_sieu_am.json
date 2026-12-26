@@ -1,0 +1,137 @@
+{
+  "id": "cdha_b1_sieu_am",
+  "moduleId": "tieu-hoa",
+  "folderId": "chan-doan-hinh-anh",
+  "title": "Các phương pháp chẩn đoán hình ảnh hệ tiêu hóa khác (Siêu âm gan mật & CLVT)",
+  "shortTitle": "Siêu âm gan – mật",
+  "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+  "pageCount": 8,
+  "pdfPath": null,
+  "objectives": [
+    "Phân tích được hình ảnh bình thường của siêu âm tiêu hoá.",
+    "Trình bày được một số hình ảnh cắt lớp cơ bản bệnh lý của hệ tiêu hoá chủ yếu trên (câu mục tiêu gốc trong PDF bị ngắt dở)."
+  ],
+  "linkedFmaIds": [
+    "FMA7197",
+    "FMA15809",
+    "FMA15810",
+    "FMA13365",
+    "FMA15739",
+    "FMA15741",
+    "FMA15742",
+    "FMA15743",
+    "FMA15744",
+    "FMA15745",
+    "FMA15746",
+    "FMA14329",
+    "FMA14772",
+    "FMA14665",
+    "FMA7202",
+    "FMA10951"
+  ],
+  "toc": [
+    { "id": "sec_ky_thuat", "label": "1. Yêu cầu kỹ thuật khám siêu âm bụng" },
+    { "id": "sec_gan_bt", "label": "2. Gan bình thường & chênh lệch phân thùy I" },
+    { "id": "sec_duong_mat_bt", "label": "3. Đường mật bình thường & dấu hiệu đầu chuột Mickey" },
+    { "id": "sec_benh_ly_gan", "label": "4. Dấu hiệu bệnh lý gan lan tỏa & áp-xe gan" },
+    { "id": "sec_u_gan_soi", "label": "5. U máu, ung thư gan, di căn gan & sỏi mật" }
+  ],
+  "sections": [
+    {
+      "id": "sec_ky_thuat",
+      "heading": "1. Yêu cầu kỹ thuật khám siêu âm bụng",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Các phương pháp siêu âm, cắt lớp vi tính, cộng hưởng từ giúp đánh giá tổng thể, tương quan hoặc chi tiết cả tạng đặc, tạng rỗng và khoang phúc mạc."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Chuẩn bị bệnh nhân: thông thường khám ngay không cần chuẩn bị; tuy nhiên để kết quả tốt cần nhịn ăn, hoặc uống nước trước khi khám siêu âm dạ dày, tụy, tiểu khung, tiết niệu sinh dục.",
+            "Tư thế bệnh nhân: nằm ngửa thoải mái, có gối đầu và có thể gối chân ở khoeo.",
+            "Lựa chọn đầu dò: tần số 3.5 MHZ cho người lớn và 5 MHZ cho trẻ em hoặc người gầy; đầu dò rẽ quạt (sector) để đánh giá tổng quát, gan mật; đầu dò phẳng (linear) để đánh giá phần nông, ống tiêu hóa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_gan_bt",
+      "heading": "2. Hình ảnh gan bình thường & đối chiếu phân thùy hạ phân thùy I",
+      "sourcePage": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Gan bình thường có cấu trúc màu xám trắng đồng nhất, xen kẽ cấu trúc hình ống của tĩnh mạch cửa (TMC) và tĩnh mạch gan (TMG); đường mật trong gan và động mạch gan thường khó thấy (tr.1). Nhánh TMC đi từ cuống/rốn gan vào giữa các hạ phân thùy, còn TMG (tĩnh mạch trên gan) chạy ở ranh giới giữa các phân thùy đổ về tĩnh mạch chủ dưới (tr.2)."
+        },
+        {
+          "type": "table",
+          "headers": ["Nửa gan (cdha_b1_sieu_am tr.2)", "Phân thùy", "Các hạ phân thùy theo bài siêu âm"],
+          "rows": [
+            ["Gan trái", "Phân thùy giữa", "Hạ phân thùy IV và hạ phân thùy I"],
+            ["Gan trái", "Phân thùy bên", "Hạ phân thùy II và hạ phân thùy III"],
+            ["Gan phải", "Phân thùy trước", "Hạ phân thùy V và hạ phân thùy VIII"],
+            ["Gan phải", "Phân thùy sau", "Hạ phân thùy VI và hạ phân thùy VII"]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Đối chiếu chênh lệch giữa hai bài giảng PDF gốc",
+          "text": "Bài siêu âm cdha_b1_sieu_am (tr.2) xếp hạ phân thùy I chung với hạ phân thùy IV trong phân thùy giữa của gan trái (tổng cộng 2 thùy, 4 phân thùy, 8 hạ phân thùy). Trong khi đó, bài giải phẫu gp_b2_tuyen_th (tr.2, theo GS. Tôn Thất Tùng) chia gan thành 5 phân thùy và xếp riêng “phân thùy đuôi” (nằm ở mặt tạng sau cửa gan, còn gọi là hạ phân thùy I), còn phân thùy giữa chỉ tương ứng hạ phân thùy IV. Sự khác biệt này được giữ nguyên minh bạch theo từng PDF."
+        }
+      ]
+    },
+    {
+      "id": "sec_duong_mat_bt",
+      "heading": "3. Đường mật bình thường & dấu hiệu “đầu chuột Mickey”",
+      "sourcePage": 3,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Đường mật trong gan: bình thường không nhìn thấy vì ống mật nhỏ hơn 3 mm.",
+            "Cuống gan — hình ảnh “đầu chuột Mickey” (mặt cắt ngang trục): thân tĩnh mạch cửa ở sau; động mạch gan ở trước và trái; đường dẫn mật chính ở trước và phải.",
+            "Ống mật chủ đoạn sau đầu tụy: thường dễ nhìn thấy hơn trên mặt cắt ngang qua tụy.",
+            "Túi mật: túi trống âm nằm trong hố túi mật mặt tạng gan (giữa hạ phân thùy V bên phải và hạ phân thùy IV bên trái; bờ dưới gan phía trước và rốn gan phía sau). Thường hình quả lê; dài 6–8 cm, rộng 3 cm khi căng đầy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_benh_ly_gan",
+      "heading": "4. Dấu hiệu bệnh lý gan lan tỏa & áp-xe gan",
+      "sourcePage": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Bệnh lý", "Đặc điểm hình ảnh siêu âm (nguyên văn PDF tr.4–5)"],
+          "rows": [
+            ["Gan – tim xung huyết", "Cấu trúc gan không đổi, kích thước gan lớn; tĩnh mạch gan dãn; tĩnh mạch chủ dưới không thay đổi theo chu kỳ hô hấp; có thể thấy tràn dịch màng phổi ở trên cơ hoành."],
+            ["Viêm gan vàng da cấp", "Không có hình ảnh đặc hiệu trên siêu âm gan mật; có thể tăng hoặc giảm âm; kích thước bình thường hoặc gia tăng."],
+            ["Xơ gan cổ chướng", "Gan kích thước nhỏ, bờ không đều, cấu trúc tăng âm; TMG và TMC ngoằn ngoèo do nốt xơ kéo đẩy; TMC ở các thùy bình thường hoặc nhỏ, tăng âm mạnh, có thể có huyết khối (tăng âm trong lòng TMC); tái lập tĩnh mạch rốn; dịch cổ chướng quanh gan “hình tảng băng trôi”."],
+            ["Abces gan (áp-xe gan)", "Thường đơn độc (cũng có thể nhiều ổ, nhiều kích cỡ), thường gặp thùy phải hơn thùy trái. Giai đoạn sớm: có thể tăng âm hoặc đồng âm không thấy được. Giai đoạn sau: ổ giảm âm bờ không đều, tăng âm phía sau. Giai đoạn hoại tử hoàn toàn: ổ dịch hóa trống âm, vài hồi âm rải rác bên trong. Sau điều trị ổn định: ổ nang hóa có thành đóng vôi tồn tại nhiều năm. Khó phân biệt amíp hay vi khuẩn."]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_u_gan_soi",
+      "heading": "5. U máu, ung thư gan, di căn gan & sỏi mật",
+      "sourcePage": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Bệnh lý", "Hình thái & dấu hiệu siêu âm đặc trưng (PDF tr.6–8)", "Ghi chú thêm"],
+          "rows": [
+            ["U máu ở gan (tr.6)", "Lành tính thường gặp, đơn độc/nhiều ổ, đa số nhỏ < 4 cm, không triệu chứng. Thể tăng âm điển hình: bờ rõ nét, hình tròn (có khi có thùy), không có vùng chuyển tiếp giữa u và mô lành. Thể giảm âm hiếm; thể hỗn hợp thường gặp ở u lớn > 4 cm.", "Vi thể chia 2 loại: u máu mao mạch và u máu thể hang. Đa số nằm ngoại vi hoặc tiếp cận một TMG."],
+            ["Ung thư gan nguyên phát (tr.6–7)", "3 thể: nốt đơn độc, nhiều nốt, thâm nhiễm lan tỏa. Nốt đơn độc sớm: nhỏ, tròn, giảm âm (khó chẩn đoán, cần sinh thiết dưới siêu âm). Giai đoạn sau: hoại tử trung tâm, viền giảm âm quanh khối; Doppler tăng sinh mạch cả ngoại vi và trung tâm. Thâm nhiễm lan tỏa: dải giảm âm không đồng nhất, khó phát hiện tăng sinh mạch.", "Hay gặp trên nền xơ gan, viêm gan siêu vi, nam nhiều hơn nữ. Dấu hiệu gián tiếp: cấu trúc âm thô, bờ không đều, huyết khối TMC, giãn đường mật trong gan."],
+            ["Di căn gan (tr.7)", "3 thể siêu âm: (1) Tăng âm điển hình, nghèo mạch trên Doppler, không tăng âm sau, viền giảm âm quanh tạo hình mắt bò “Bull eye” (di căn ống tiêu hóa); (2) Tăng âm giàu mạch, rất khó phân biệt u mạch (di căn khối u nội tiết); (3) Giảm âm đồng nhất (di căn K vú).", "Hình 9 minh họa nhiều nốt giảm tỉ trọng kích thước không đều trên CLVT."],
+            ["Sỏi mật (tr.8)", "Dấu hiệu trực tiếp: viền tăng âm hình “vỏ sò”, phía sau có bóng lưng. Thành túi mật có thể dày bờ không đều hoặc bình thường.", "Có thể thấy hồi âm lợn cợn trong dịch mật: bùn mật."]
+          ]
+        }
+      ]
+    }
+  ]
+}

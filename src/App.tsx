@@ -1,12 +1,29 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
+  ArrowDown,
+  ArrowLeft,
+  ArrowRight,
+  ArrowUp,
   Bone,
+  BookOpen,
+  Database,
   Download,
   Eye,
+  EyeOff,
+  HelpCircle,
   Layers,
+  Maximize2,
   Menu,
+  Minimize2,
+  Minus,
+  Move,
+  Plus,
+  RefreshCw,
   RotateCcw,
+  RotateCw,
+  Scan,
   Search,
+  Share2,
   SlidersHorizontal,
   Upload,
   Volume2,
@@ -17,30 +34,64 @@ import Viewport3D from './components/Viewport3D';
 import InfoCard from './components/InfoCard';
 import TestPrompt from './components/TestPrompt';
 import McqPrompt from './components/McqPrompt';
+import QuizPanelShell from './components/QuizPanelShell';
+import Reference3DModal from './components/Reference3DModal';
+import GuideModal from './components/GuideModal';
+import SourceCreditsModal from './components/SourceCreditsModal';
 import type { LiveQuizFormat } from './components/QuizFormatBar';
 import ResultsModal from './components/ResultsModal';
+import { useQuizPanelLayout } from './hooks/useQuizPanelLayout';
 import type {
+  AtlasUrlState,
   FocusRequest,
+  LayerLevel,
   LookPreset,
   McqKind,
   OrganItem,
   ProgressStore,
   QuizStatus,
   ScopeMode,
+  SearchIndexEntry,
   StudyMode,
   SystemMeta,
   SystemPayload,
+  TransformTool,
+  ViewportCameraHandle,
 } from './types/anatomy';
+import { serializeAtlasUrlHash } from './utils/atlasUrlState';
 import { normalizeAnswer } from './utils/matching';
+import { loadProgressStore, recordQuizResult } from './utils/storage';
 import {
-  loadProgressStore,
-  mergeImportedProgressJson,
-  recordQuizResult,
-  triggerDownloadProgressJson,
-} from './utils/storage';
+  importCombinedBackupJson,
+  triggerDownloadCombinedBackup,
+} from './utils/moduleStorage';
 import { speakOrgan, stopSpeaking } from './utils/voice';
 
 const BASE = import.meta.env.BASE_URL;
+const SHOW_EN_KEY = 'organ_atlas_show_english_v1';
+
+const NINE_EXPANDED_SYSTEMS = [
+  'skeletal',
+  'muscular',
+  'arterial',
+  'venous',
+  'nervous',
+  'respiratory',
+  'alimentary',
+  'urinary',
+  'connective',
+];
+
+const QUICK_START_ORGANS = [
+  { label: 'Tim', id: 'FMA7088' },
+  { label: 'Não', id: 'FMA50801' },
+  { label: 'Gan', id: 'FMA7197' },
+  { label: 'Dạ dày', id: 'FMA7148' },
+  { label: 'Lách', id: 'FMA7196' },
+  { label: 'Tụy', id: 'FMA7198' },
+  { label: 'Bàng quang', id: 'FMA15900' },
+  { label: 'Khí quản', id: 'FMA7394' },
+];
 
 const REGION_LABELS: Record<string, string> = {
   all: 'Tất cả vùng',
@@ -51,8 +102,49 @@ const REGION_LABELS: Record<string, string> = {
   small_intestine: 'Ruột non',
   large_intestine: 'Ruột già & Trực tràng',
   peritoneum: 'Phúc mạc & Mạc treo',
+  biliary_pancreatic_ducts: 'Cây đường mật & Ống tụy',
+  liver_segments: 'Phân thùy & Mạch gan',
+  gi_vessels_walls: 'Mạch mạc treo & Thành ống',
+  diaphragm_fascia: 'Cơ hoành & Hệ mạc sâu',
+  diaphragm_primary_resp: 'Cơ hoành & Cơ hô hấp chính',
+  accessory_resp_muscles: 'Cơ hô hấp phụ',
+  abdominal_posterior_wall: 'Thành bụng – Thắt lưng – Mạc sâu',
+  posterior_wall: 'Cơ thành bụng sau – chậu',
+  pelvic_floor: 'Sàn chậu – Đáy chậu',
+  larynx_neck: 'Thanh quản & Cơ dưới móng',
+  thorax_resp: 'Ngực & Cơ hô hấp',
+  head_neck: 'Đầu – Cổ',
+  trunk_back: 'Thân mình & Lưng sâu',
+  upper_limb: 'Chi trên',
+  lower_limb: 'Chi dưới',
+  thorax: 'Ngực & Trung thất',
+  abdomen_pelvis: 'Bụng – Chậu',
+  nose_larynx: 'Mũi – Thanh quản',
+  trachea_bronchi: 'Khí quản – Cây phế quản',
+  right_lung: 'Phổi phải',
+  left_lung: 'Phổi trái',
+  heart_chambers_valves: 'Buồng tim & Van tim',
+  coronary_vessels: 'Hệ mạch vành',
+  pulmonary_circulation: 'Tuần hoàn phổi',
+  aorta_systemic_arteries: 'ĐM chủ & Nhánh hệ thống',
+  venae_cavae_veins: 'Hệ TM chủ & TM lớn',
+  skull_hyoid: 'Sọ – Mặt – Xương móng',
+  vertebral_column: 'Cột sống',
+  thoracic_cage: 'Lồng ngực – Sườn – Ức',
+  shoulder_upper_limb: 'Đai vai & Chi trên',
+  pelvis_lower_limb: 'Khung chậu & Chi dưới',
+  hand_bones: 'Xương bàn & ngón tay',
+  foot_bones: 'Xương bàn & ngón chân',
+  teeth: 'Răng vĩnh viễn',
+  brain_cerebrum: 'Đại não',
+  diencephalon_brainstem_cerebellum: 'Gian não – Thân não – Tiểu não',
+  spinal_cord_meninges: 'Tủy gai & Màng não tủy',
+  cranial_peripheral_nerves: 'Thần kinh sọ & Ngoại biên',
   upper_urinary: 'Đường tiết niệu trên',
   lower_urinary: 'Đường tiết niệu dưới',
+  intervertebral_discs: 'Đĩa gian đốt sống',
+  ligaments: 'Dây chằng',
+  membranes_fascia: 'Màng & Mạc giữ gân',
   adrenal: 'Tuyến thượng thận',
   male: 'Sinh dục nam',
   general: 'Cấu trúc chung',
@@ -67,22 +159,68 @@ function shuffle<T>(arr: T[]): T[] {
   return out;
 }
 
-export default function App() {
+function loadShowEnglish(): boolean {
+  if (typeof window === 'undefined' || !window.localStorage) return true;
+  const raw = window.localStorage.getItem(SHOW_EN_KEY);
+  if (raw === '0' || raw === 'false') return false;
+  return true;
+}
+
+export default function App({
+  urlState,
+}: {
+  urlState?: AtlasUrlState;
+}) {
   const [systems, setSystems] = useState<SystemMeta[]>([]);
   const [payloadCache, setPayloadCache] = useState<Record<string, SystemPayload>>({});
-  const [activeSystemId, setActiveSystemId] = useState<string>('alimentary');
-  const [overlaySystemIds, setOverlaySystemIds] = useState<string[]>([]);
-  const [showBones, setShowBones] = useState<boolean>(false);
+  const [searchIndex, setSearchIndex] = useState<SearchIndexEntry[]>([]);
+
+  const initialSystems = urlState && urlState.systems.length > 0 ? urlState.systems : ['alimentary'];
+  const [activeSystemId, setActiveSystemId] = useState<string>(initialSystems[0]);
+  const [visibleSystemIds, setVisibleSystemIds] = useState<string[]>(initialSystems);
+  const [leftTab, setLeftTab] = useState<'layers' | 'search'>('layers');
+
+  const panelLayout = useQuizPanelLayout();
+  const [isDesktop, setIsDesktop] = useState<boolean>(() =>
+    typeof window !== 'undefined' ? window.matchMedia('(min-width: 1024px)').matches : true,
+  );
+  const centerSectionRef = useRef<HTMLElement | null>(null);
+  const appRootRef = useRef<HTMLDivElement | null>(null);
+  const viewportRef = useRef<ViewportCameraHandle | null>(null);
+  const searchInputRef = useRef<HTMLInputElement | null>(null);
+
+  useEffect(() => {
+    if (typeof window === 'undefined' || !window.matchMedia) return;
+    const mq = window.matchMedia('(min-width: 1024px)');
+    const sync = () => setIsDesktop(mq.matches);
+    sync();
+    mq.addEventListener('change', sync);
+    return () => mq.removeEventListener('change', sync);
+  }, []);
 
   const [mode, setMode] = useState<StudyMode>('study');
   const [mcqKind, setMcqKind] = useState<McqKind>('name');
   const [scope, setScope] = useState<ScopeMode>('core');
   const [regionFilter, setRegionFilter] = useState<string>('all');
   const [hintsOn, setHintsOn] = useState<boolean>(false);
+  const [showEnglish, setShowEnglish] = useState<boolean>(() => loadShowEnglish());
   const [voiceOn, setVoiceOn] = useState<boolean>(false);
   const [xray, setXray] = useState<boolean>(false);
   const [peelInside, setPeelInside] = useState<boolean>(false);
-  const [activeLook, setActiveLook] = useState<LookPreset>('front');
+  const [isolatedItemId, setIsolatedItemId] = useState<string | null>(null);
+  const [hiddenItemIds, setHiddenItemIds] = useState<string[]>([]);
+  const [highlightedPieceFile, setHighlightedPieceFile] = useState<string | null>(null);
+  const [modelOpacity, setModelOpacity] = useState<number>(1);
+  const [explodeFactor, setExplodeFactor] = useState<number>(0);
+  const [explodeBySystem, setExplodeBySystem] = useState<boolean>(false);
+  const [autoRotate, setAutoRotate] = useState<boolean>(false);
+  const [transformTool, setTransformTool] = useState<TransformTool>('rotate');
+  const [activeLook, setActiveLook] = useState<LookPreset>(urlState?.view ?? 'front');
+  const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
+
+  const [refModalOpen, setRefModalOpen] = useState<boolean>(false);
+  const [guideOpen, setGuideOpen] = useState<boolean>(false);
+  const [creditsOpen, setCreditsOpen] = useState<boolean>(false);
 
   const [selectedItemId, setSelectedItemId] = useState<string | null>(null);
   const [focusRequest, setFocusRequest] = useState<FocusRequest | null>(null);
@@ -116,25 +254,56 @@ export default function App() {
     setStatusNotice(msg);
     window.setTimeout(() => {
       setStatusNotice((prev) => (prev === msg ? null : prev));
-    }, 3500);
+    }, 3200);
   }, []);
 
-  // Load systems metadata
+  const toggleShowEnglish = (next: boolean) => {
+    setShowEnglish(next);
+    try {
+      window.localStorage.setItem(SHOW_EN_KEY, next ? '1' : '0');
+    } catch {
+      // ignore
+    }
+  };
+
+  // Track fullscreen changes
+  useEffect(() => {
+    const onFs = () => setIsFullscreen(Boolean(document.fullscreenElement));
+    document.addEventListener('fullscreenchange', onFs);
+    return () => document.removeEventListener('fullscreenchange', onFs);
+  }, []);
+
+  const toggleFullscreen = async () => {
+    try {
+      if (document.fullscreenElement) {
+        await document.exitFullscreen();
+      } else {
+        await (appRootRef.current ?? document.documentElement).requestFullscreen();
+      }
+    } catch {
+      showToast('Trình duyệt không cho phép chế độ toàn màn hình.');
+    }
+  };
+
+  // Load systems metadata + global search index once
   useEffect(() => {
     fetch(`${BASE}data/systems.json`)
       .then((r) => {
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
         return r.json() as Promise<SystemMeta[]>;
       })
-      .then((list) => {
-        setSystems(list);
-      })
+      .then((list) => setSystems(list))
       .catch((err: unknown) => setError(`Không tải được systems.json: ${String(err)}`));
+
+    fetch(`${BASE}data/search_index.json`)
+      .then((r) => (r.ok ? (r.json() as Promise<SearchIndexEntry[]>) : []))
+      .then((idx) => setSearchIndex(idx))
+      .catch(() => {});
   }, []);
 
   const ensureSystemLoaded = useCallback(
     (sysId: string) => {
-      if (payloadCache[sysId] || fetchingRef.current.has(sysId)) return;
+      if (!sysId || payloadCache[sysId] || fetchingRef.current.has(sysId)) return;
       fetchingRef.current.add(sysId);
       fetch(`${BASE}data/${sysId}.json`)
         .then((r) => {
@@ -154,23 +323,47 @@ export default function App() {
     [payloadCache],
   );
 
+  // Sync URL state when hash changes
+  const lastUrlKeyRef = useRef<string>('');
+  useEffect(() => {
+    if (!urlState) return;
+    const key = JSON.stringify(urlState);
+    if (lastUrlKeyRef.current === key) return;
+    lastUrlKeyRef.current = key;
+    if (urlState.systems.length > 0) {
+      setVisibleSystemIds(urlState.systems);
+      setActiveSystemId(urlState.systems[0]);
+    }
+    if (urlState.view) {
+      setActiveLook(urlState.view);
+    }
+  }, [urlState]);
+
   useEffect(() => {
     ensureSystemLoaded(activeSystemId);
-    for (const ovId of overlaySystemIds) {
-      ensureSystemLoaded(ovId);
+    for (const sid of visibleSystemIds) {
+      ensureSystemLoaded(sid);
     }
-    if (showBones) {
-      ensureSystemLoaded('skeletal');
-    }
-  }, [activeSystemId, overlaySystemIds, showBones, ensureSystemLoaded]);
+  }, [activeSystemId, visibleSystemIds, ensureSystemLoaded]);
 
   const activePayload = payloadCache[activeSystemId] ?? null;
-  const bonesPayload = payloadCache['skeletal'] ?? null;
 
   const loadedSystems = useMemo(() => {
-    const ids = [activeSystemId, ...overlaySystemIds.filter((id) => id !== activeSystemId)];
+    const ids = visibleSystemIds.includes(activeSystemId)
+      ? Array.from(new Set([activeSystemId, ...visibleSystemIds]))
+      : [...visibleSystemIds];
     return ids.map((id) => payloadCache[id]).filter((x): x is SystemPayload => Boolean(x));
-  }, [activeSystemId, overlaySystemIds, payloadCache]);
+  }, [activeSystemId, visibleSystemIds, payloadCache]);
+
+  const visiblePieceCount = useMemo(() => {
+    const set = new Set<string>();
+    const vis = new Set(visibleSystemIds);
+    for (const s of loadedSystems) {
+      if (!vis.has(s.id)) continue;
+      for (const fn of s.uniqueElementFiles) set.add(fn);
+    }
+    return set.size;
+  }, [loadedSystems, visibleSystemIds]);
 
   const activeScopeItems = useMemo(() => {
     if (!activePayload) return [];
@@ -206,31 +399,228 @@ export default function App() {
   }, [activePayload]);
   const canUseFunctionMcq = verifiedDescCount >= 4;
 
-  const allLoadedItems = useMemo(() => {
-    return loadedSystems.flatMap((s) => s.items);
-  }, [loadedSystems]);
+  const allLoadedItems = useMemo(() => loadedSystems.flatMap((s) => s.items), [loadedSystems]);
 
   const selectedItem = useMemo(() => {
-    if (!selectedItemId) return filteredPool[0] ?? activeScopeItems[0] ?? null;
-    return (
-      allLoadedItems.find((it) => it.id === selectedItemId) ??
-      filteredPool[0] ??
-      activeScopeItems[0] ??
-      null
-    );
-  }, [selectedItemId, allLoadedItems, filteredPool, activeScopeItems]);
+    if (selectedItemId === null) return null;
+    const hit = allLoadedItems.find((it) => it.id === selectedItemId) ?? null;
+    if (!hit || !visibleSystemIds.includes(hit.system)) return null;
+    return hit;
+  }, [selectedItemId, allLoadedItems, visibleSystemIds]);
 
-  // Select default item & frame active system when first loaded or switched
+  // Select default item & frame when switching primary system (no FMA deep-link active)
   const lastFocusedSystemRef = useRef<string | null>(null);
+  const lastAppliedFmaRef = useRef<string | null>(null);
+
+  // Invariant: keep activeSystemId, selectedItemId, isolatedItemId, and quiz state synced with visibleSystemIds
+  useEffect(() => {
+    if (visibleSystemIds.length === 0) {
+      lastFocusedSystemRef.current = null;
+      if (selectedItemId !== null) setSelectedItemId(null);
+      if (highlightedPieceFile !== null) setHighlightedPieceFile(null);
+      if (isolatedItemId !== null) setIsolatedItemId(null);
+      if (mode !== 'study') {
+        setMode('study');
+        setQuizQueueIds([]);
+        setQuizStatuses({});
+        setQuizFeedback(null);
+        setResultsOpen(false);
+      }
+      return;
+    }
+
+    if (!visibleSystemIds.includes(activeSystemId)) {
+      setActiveSystemId(visibleSystemIds[0]);
+      setRegionFilter('all');
+      if (mode !== 'study') {
+        setMode('study');
+        setQuizQueueIds([]);
+        setQuizStatuses({});
+        setQuizFeedback(null);
+        setResultsOpen(false);
+      }
+    }
+
+    if (selectedItemId !== null) {
+      const owner = Object.values(payloadCache)
+        .flatMap((p) => p.items)
+        .find((it) => it.id === selectedItemId);
+      if (owner && !visibleSystemIds.includes(owner.system)) {
+        setSelectedItemId(null);
+        setHighlightedPieceFile(null);
+      }
+    }
+
+    if (isolatedItemId !== null) {
+      const isoOwner = Object.values(payloadCache)
+        .flatMap((p) => p.items)
+        .find((it) => it.id === isolatedItemId);
+      if (isoOwner && !visibleSystemIds.includes(isoOwner.system)) {
+        setIsolatedItemId(null);
+      }
+    }
+  }, [
+    visibleSystemIds,
+    activeSystemId,
+    selectedItemId,
+    highlightedPieceFile,
+    isolatedItemId,
+    mode,
+    payloadCache,
+  ]);
   useEffect(() => {
     if (!activePayload) return;
     if (lastFocusedSystemRef.current !== activeSystemId) {
       lastFocusedSystemRef.current = activeSystemId;
+      if (urlState?.fma) return;
       const first = activePayload.items.find((x) => x.isCore) ?? activePayload.items[0] ?? null;
       setSelectedItemId(first?.id ?? null);
-      setFocusRequest({ nonce: Date.now(), files: activePayload.uniqueElementFiles, reset: true });
+      setFocusRequest({
+        nonce: Date.now(),
+        files: activePayload.uniqueElementFiles,
+        look: urlState?.view ?? undefined,
+        reset: true,
+      });
     }
-  }, [activePayload, activeSystemId]);
+  }, [activePayload, activeSystemId, urlState?.fma, urlState?.view]);
+
+  // Handle multi-system & legacy deep-link #/atlas?body=male&systems=...&view=...&fma=FMAxxxx
+  const focusFmaId = urlState?.fma ?? null;
+  const targetUrlSystems = urlState?.systems ?? [];
+  useEffect(() => {
+    if (!focusFmaId) {
+      lastAppliedFmaRef.current = null;
+      return;
+    }
+    const targetKey = `${targetUrlSystems.join(',')}:${focusFmaId}`;
+    if (lastAppliedFmaRef.current === targetKey) return;
+
+    // 1) Wait until explicitly listed systems are loaded if possible
+    const candidateSysIds = targetUrlSystems.length > 0 ? targetUrlSystems : visibleSystemIds;
+    const anyPending = candidateSysIds.some((sid) => !payloadCache[sid]);
+    if (anyPending && searchIndex.length === 0) {
+      for (const sid of candidateSysIds) ensureSystemLoaded(sid);
+      return;
+    }
+
+    // 2) Search inside currently visible/URL-listed systems FIRST (preserves multi-system view like RASA)
+    let foundSysId: string | null = null;
+    let target: OrganItem | undefined;
+    for (const sid of candidateSysIds) {
+      const p = payloadCache[sid];
+      if (!p) continue;
+      const hit = p.items.find((it) => it.id === focusFmaId);
+      if (hit) {
+        foundSysId = sid;
+        target = hit;
+        break;
+      }
+    }
+
+    // 3) Fallback: consult global search_index to discover owning system & load it
+    if (!target) {
+      const idxHit = searchIndex.find((e) => e.id === focusFmaId);
+      if (idxHit) {
+        const ownerSys = idxHit.sys;
+        const p = payloadCache[ownerSys];
+        if (!p) {
+          ensureSystemLoaded(ownerSys);
+          setVisibleSystemIds((prev) => (prev.includes(ownerSys) ? prev : [...prev, ownerSys]));
+          return;
+        }
+        target = p.items.find((it) => it.id === focusFmaId);
+        foundSysId = ownerSys;
+      } else if (anyPending) {
+        for (const sid of candidateSysIds) ensureSystemLoaded(sid);
+        return;
+      }
+    }
+
+    if (!target || !foundSysId) {
+      if (anyPending || searchIndex.length === 0) return;
+      lastAppliedFmaRef.current = targetKey;
+      showToast(`Không tìm thấy mã ${focusFmaId} trong 12 hệ.`);
+      return;
+    }
+
+    lastAppliedFmaRef.current = targetKey;
+    lastFocusedSystemRef.current = foundSysId;
+    setActiveSystemId(foundSysId);
+    setVisibleSystemIds((prev) => (prev.includes(foundSysId!) ? prev : [...prev, foundSysId!]));
+    if (!target.isCore) {
+      setScope('all');
+    }
+    setIsolatedItemId(null);
+    setHighlightedPieceFile(null);
+    setHiddenItemIds((prev) => prev.filter((id) => id !== target!.id));
+    setRegionFilter('all');
+    setMode('study');
+    setQuizQueueIds([]);
+    setQuizStatuses({});
+    setQuizFeedback(null);
+    setSelectedItemId(target.id);
+    setFocusRequest({
+      nonce: Date.now(),
+      files: target.elementFiles,
+      look: urlState?.view ?? undefined,
+    });
+    showToast(`Đã định vị: ${target.nameVi ?? target.nameEn} (${target.id})`);
+  }, [
+    focusFmaId,
+    targetUrlSystems,
+    visibleSystemIds,
+    payloadCache,
+    searchIndex,
+    urlState?.view,
+    ensureSystemLoaded,
+    showToast,
+  ]);
+
+  // Pending search selection (when user clicked a result from search_index whose system wasn't loaded yet)
+  const [pendingSearchJump, setPendingSearchJump] = useState<{ sys: string; id: string } | null>(null);
+  useEffect(() => {
+    if (!pendingSearchJump) return;
+    const payload = payloadCache[pendingSearchJump.sys];
+    if (!payload) {
+      ensureSystemLoaded(pendingSearchJump.sys);
+      return;
+    }
+    const item = payload.items.find((x) => x.id === pendingSearchJump.id);
+    setPendingSearchJump(null);
+    if (!item) {
+      showToast(`Không tìm thấy ${pendingSearchJump.id} trong hệ ${pendingSearchJump.sys}.`);
+      return;
+    }
+    if (mode !== 'study') setMode('study');
+    lastFocusedSystemRef.current = pendingSearchJump.sys;
+    setActiveSystemId(pendingSearchJump.sys);
+    setVisibleSystemIds((prev) =>
+      prev.includes(pendingSearchJump.sys) ? prev : [...prev, pendingSearchJump.sys],
+    );
+    if (!item.isCore) setScope('all');
+    setRegionFilter('all');
+    setIsolatedItemId(null);
+    setHighlightedPieceFile(null);
+    setHiddenItemIds((prev) => prev.filter((id) => id !== item.id));
+    setSelectedItemId(item.id);
+    setFocusRequest({ nonce: Date.now() + Math.random(), files: item.elementFiles });
+    if (voiceOn) speakOrgan(item, true);
+    setMobileLeftOpen(false);
+    setMobileRightOpen(false);
+  }, [pendingSearchJump, payloadCache, ensureSystemLoaded, mode, voiceOn, showToast]);
+
+  const jumpToSearchEntry = useCallback(
+    (entry: { id: string; sys: string }) => {
+      if ((mode === 'test' || mode === 'mcq') && quizQueueIds.length > 0) {
+        showToast('Hãy hoàn thành hoặc thoát lượt kiểm tra trước khi tra cứu.');
+        return;
+      }
+      setVisibleSystemIds((prev) => (prev.includes(entry.sys) ? prev : [...prev, entry.sys]));
+      ensureSystemLoaded(entry.sys);
+      setPendingSearchJump(entry);
+    },
+    [mode, quizQueueIds.length, ensureSystemLoaded, showToast],
+  );
 
   const currentTargetId = mode !== 'study' ? (quizQueueIds[0] ?? null) : null;
   const currentTargetItem = useMemo(() => {
@@ -262,7 +652,7 @@ export default function App() {
 
       if (targetMode === 'mcq' && effectiveKind === 'function' && !missesOnly) {
         const verifiedInPool = poolSource.filter((x) => x.descriptionSource !== null);
-        if (verifiedInPool.length > 0) {
+        if (verifiedInPool.length >= 4) {
           effectivePool = verifiedInPool;
         } else {
           const verifiedInSystem =
@@ -270,7 +660,7 @@ export default function App() {
           if (verifiedInSystem.length >= 4) {
             effectivePool = verifiedInSystem;
           } else {
-            showToast('Hệ này chưa đủ 4 mục có mô tả tiếng Việt — chuyển sang MCQ 2 (Tên).');
+            showToast('Hệ này chưa đủ 4 mục có mô tả tiếng Việt kiểm chứng — chuyển sang MCQ 2 (Tên).');
             setMcqKind('name');
           }
         }
@@ -379,9 +769,7 @@ export default function App() {
         regId === 'all' ? activeScopeItems : activeScopeItems.filter((it) => it.region === regId);
 
       if (mode === 'study') {
-        if (nextPool.length > 0) {
-          setSelectedItemId(nextPool[0].id);
-        }
+        if (nextPool.length > 0) setSelectedItemId(nextPool[0].id);
         const files =
           regId === 'all'
             ? activePayload?.uniqueElementFiles
@@ -423,9 +811,7 @@ export default function App() {
           : `${skipped ? 'Đã bỏ qua' : 'Chưa đúng'} → Đáp án: ${correctLabel}`,
       });
 
-      if (voiceOn) {
-        speakOrgan(currentTargetItem, true);
-      }
+      if (voiceOn) speakOrgan(currentTargetItem, true);
 
       if (nextQueue.length === 0) {
         const total = quizPoolIds.length;
@@ -480,10 +866,11 @@ export default function App() {
 
   const handleSelectOrgan = useCallback(
     (item: OrganItem) => {
-      // Allow clicking organs in Study mode or after quiz finished
       if (mode !== 'study' && currentTargetId !== null) return;
       setSelectedItemId(item.id);
+      setHighlightedPieceFile(null);
       if (item.system !== activeSystemId && payloadCache[item.system]) {
+        lastFocusedSystemRef.current = item.system;
         setActiveSystemId(item.system);
         setRegionFilter('all');
       }
@@ -501,33 +888,121 @@ export default function App() {
       );
       const next = filteredPool[(curIdx + dir + filteredPool.length) % filteredPool.length];
       setSelectedItemId(next.id);
+      setHighlightedPieceFile(null);
       flyToFiles(next.elementFiles);
       if (voiceOn) speakOrgan(next, true);
     },
     [filteredPool, selectedItem, flyToFiles, voiceOn],
   );
 
-  const handleResetView = useCallback(() => {
+  const handleResetAll = useCallback(() => {
     setActiveLook('front');
+    setExplodeFactor(0);
+    setExplodeBySystem(false);
+    setModelOpacity(1);
+    setAutoRotate(false);
+    setIsolatedItemId(null);
+    setHighlightedPieceFile(null);
     flyToFiles(activePayload?.uniqueElementFiles, 'front', true);
   }, [activePayload, flyToFiles]);
 
-  const handleToggleOverlay = (sysId: string) => {
-    setOverlaySystemIds((prev) =>
-      prev.includes(sysId) ? prev.filter((x) => x !== sysId) : [...prev, sysId],
-    );
+  const handleToggleSystemLayer = (sysId: string) => {
+    const isCurrentlyVisible = visibleSystemIds.includes(sysId);
+    if (isCurrentlyVisible) {
+      const next = visibleSystemIds.filter((x) => x !== sysId);
+      setVisibleSystemIds(next);
+      if (selectedItem?.system === sysId || next.length === 0) {
+        setSelectedItemId(null);
+        setHighlightedPieceFile(null);
+      }
+      if (isolatedItemId) {
+        const isoOwner = Object.values(payloadCache)
+          .flatMap((p) => p.items)
+          .find((it) => it.id === isolatedItemId);
+        if (next.length === 0 || isoOwner?.system === sysId) {
+          setIsolatedItemId(null);
+        }
+      }
+      if (next.length === 0) {
+        lastFocusedSystemRef.current = null;
+        setRegionFilter('all');
+        if (mode !== 'study') {
+          setMode('study');
+          setQuizQueueIds([]);
+          setQuizStatuses({});
+          setQuizFeedback(null);
+          setResultsOpen(false);
+        }
+      } else if (activeSystemId === sysId) {
+        setActiveSystemId(next[0]);
+        setRegionFilter('all');
+        if (mode !== 'study') {
+          setMode('study');
+          setQuizQueueIds([]);
+          setQuizStatuses({});
+          setQuizFeedback(null);
+          setResultsOpen(false);
+        }
+      }
+    } else {
+      const wasEmpty = visibleSystemIds.length === 0;
+      ensureSystemLoaded(sysId);
+      setVisibleSystemIds([...visibleSystemIds, sysId]);
+      if (wasEmpty) {
+        lastFocusedSystemRef.current = null;
+        setActiveSystemId(sysId);
+        setRegionFilter('all');
+        setSelectedItemId(null);
+        setHighlightedPieceFile(null);
+      }
+    }
   };
 
-  const handlePrimarySystemChange = (sysId: string) => {
+  const handleIsolateSingleSystem = (sysId: string) => {
     setActiveSystemId(sysId);
+    setVisibleSystemIds([sysId]);
     setRegionFilter('all');
     setMode('study');
+    setIsolatedItemId(null);
+    setHighlightedPieceFile(null);
+    setHiddenItemIds([]);
+    setExplodeFactor(0);
+    setExplodeBySystem(false);
     setQuizQueueIds([]);
     setQuizStatuses({});
     setQuizFeedback(null);
     setResultsOpen(false);
-    setOverlaySystemIds((prev) => prev.filter((x) => x !== sysId));
+    ensureSystemLoaded(sysId);
     setMobileLeftOpen(false);
+  };
+
+  const applyLayerPreset = (sysIds: string[], label: string) => {
+    for (const sid of sysIds) ensureSystemLoaded(sid);
+    setVisibleSystemIds(sysIds);
+    if (sysIds.length > 0) setActiveSystemId(sysIds[0]);
+    setRegionFilter('all');
+    setMode('study');
+    setIsolatedItemId(null);
+    setHighlightedPieceFile(null);
+    setHiddenItemIds([]);
+    setExplodeFactor(0);
+    setExplodeBySystem(false);
+    showToast(`Preset: ${label}`);
+  };
+
+  const handleShareUrl = async () => {
+    const hash = serializeAtlasUrlHash({
+      systems: visibleSystemIds,
+      view: activeLook,
+      fma: selectedItem?.id ?? null,
+    });
+    const full = `${window.location.origin}${window.location.pathname}${hash}`;
+    try {
+      await navigator.clipboard.writeText(full);
+    } catch {
+      // ignore clipboard fallback
+    }
+    showToast('Đã sao chép liên kết chia sẻ (gồm hệ, góc nhìn & FMA)!');
   };
 
   const handleImportFile = async (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -536,23 +1011,43 @@ export default function App() {
     if (!file) return;
     try {
       const text = await file.text();
-      const merged = mergeImportedProgressJson(text, progressStore);
-      setProgressStore(merged);
-      showToast('Đã nhập và gộp tiến độ thành công.');
+      const merged = importCombinedBackupJson(text, progressStore);
+      setProgressStore(merged.atlas);
+      showToast('Đã nhập và gộp tiến độ (3D Atlas + 4 Module).');
     } catch (err) {
       showToast(`Lỗi nhập file: ${err instanceof Error ? err.message : String(err)}`);
     }
   };
 
-  // Global keyboard shortcuts (disabled when typing inside inputs)
+  // Global keyboard shortcuts (R, F, /, +, -, Shift+Arrow pan, 0-9, ←/→)
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       const tag = document.activeElement?.tagName;
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
 
-      if (e.key === 'r' || e.key === 'R') {
+      if (e.key === '/') {
         e.preventDefault();
-        handleResetView();
+        setLeftTab('search');
+        setMobileLeftOpen(true);
+        window.setTimeout(() => searchInputRef.current?.focus(), 40);
+      } else if (e.key === 'r' || e.key === 'R') {
+        e.preventDefault();
+        handleResetAll();
+      } else if (e.key === 'f' || e.key === 'F') {
+        e.preventDefault();
+        setActiveLook('front');
+        flyToFiles(activePayload?.uniqueElementFiles, 'front', true);
+      } else if (e.key === '+' || e.key === '=') {
+        e.preventDefault();
+        viewportRef.current?.zoomBy(0.84);
+      } else if (e.key === '-' || e.key === '_') {
+        e.preventDefault();
+        viewportRef.current?.zoomBy(1.18);
+      } else if (e.shiftKey && e.key.startsWith('Arrow')) {
+        e.preventDefault();
+        const dx = e.key === 'ArrowLeft' ? -1 : e.key === 'ArrowRight' ? 1 : 0;
+        const dy = e.key === 'ArrowUp' ? 1 : e.key === 'ArrowDown' ? -1 : 0;
+        viewportRef.current?.stepTransform('pan', dx, dy);
       } else if (e.key === '0') {
         e.preventDefault();
         handleSelectRegion('all');
@@ -572,208 +1067,472 @@ export default function App() {
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [regions, mode, handleResetView, handleSelectRegion, stepSelected]);
+  }, [regions, mode, activePayload, flyToFiles, handleResetAll, handleSelectRegion, stepSelected]);
 
-  const searchResults = useMemo(() => {
+  // Global search results (over all 12 systems in search_index.json, capped at 80)
+  const searchActiveLocked = (mode === 'test' || mode === 'mcq') && currentTargetId !== null;
+  const { globalMatches, cappedGlobalMatches } = useMemo(() => {
     const q = normalizeAnswer(searchQuery);
-    if (!q) return [];
-    return allLoadedItems
-      .filter((it) =>
-        normalizeAnswer(
-          `${it.id} ${it.nameVi ?? ''} ${it.nameEn} ${it.nameLatin ?? ''} ${it.hint ?? ''}`,
-        ).includes(q),
-      )
-      .slice(0, 18);
-  }, [searchQuery, allLoadedItems]);
+    if (!q) return { globalMatches: [] as SearchIndexEntry[], cappedGlobalMatches: [] as SearchIndexEntry[] };
+    const hits = searchIndex.filter((e) =>
+      normalizeAnswer(`${e.id} ${e.vi} ${e.en} ${e.lat ?? ''}`).includes(q),
+    );
+    return { globalMatches: hits, cappedGlobalMatches: hits.slice(0, 80) };
+  }, [searchQuery, searchIndex]);
 
   const activeMeta = systems.find((s) => s.id === activeSystemId);
+  const selectedMeta = selectedItem
+    ? systems.find((s) => s.id === selectedItem.system)
+    : undefined;
   const activeProgress = progressStore.systems[activeSystemId];
 
   const selectedIndexText = useMemo(() => {
-    if (!selectedItem || filteredPool.length === 0) return '0 / 0';
+    if (!selectedItem || filteredPool.length === 0) return '–';
     const idx = filteredPool.findIndex((x) => x.id === selectedItem.id);
     return idx >= 0 ? `${idx + 1} / ${filteredPool.length}` : 'Inspect';
   }, [selectedItem, filteredPool]);
 
   const leftSidebarContent = (
-    <div className="flex h-full flex-col gap-4 overflow-y-auto p-3.5">
-      <div>
-        <div className="mb-2 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-slate-400">
-          <span className="flex items-center gap-1.5">
-            <Layers className="h-3.5 w-3.5" />
-            Hệ cơ quan
-          </span>
-          <span className="text-[10px] font-normal normal-case text-slate-500">Chồng thêm ☑️</span>
-        </div>
-        <div className="space-y-1">
-          {systems
-            .filter((s) => !s.isReferenceBones)
-            .map((sys) => {
-              const isPrimary = sys.id === activeSystemId;
-              const isOverlay = overlaySystemIds.includes(sys.id);
-              const isLoaded = Boolean(payloadCache[sys.id]);
-              return (
-                <div
-                  key={sys.id}
-                  className={`flex items-center gap-1.5 rounded-lg border px-2 py-1.5 transition ${
-                    isPrimary
-                      ? 'border-sky-400/70 bg-sky-500/15'
-                      : 'border-slate-800 bg-slate-900/60 hover:border-slate-700'
-                  }`}
-                >
-                  <button
-                    type="button"
-                    onClick={() => handlePrimarySystemChange(sys.id)}
-                    className="min-w-0 flex-1 text-left"
-                  >
-                    <div className="flex items-center gap-2 text-xs font-medium text-slate-100">
-                      <span
-                        className="inline-block h-2.5 w-2.5 shrink-0 rounded-full"
-                        style={{ backgroundColor: sys.color }}
-                      />
-                      <span className="truncate">{sys.nameVi}</span>
-                      {sys.priority === 1 && (
-                        <span className="rounded bg-amber-500/20 px-1 text-[9px] font-bold text-amber-300">
-                          VI
-                        </span>
-                      )}
-                    </div>
-                    <div className="mt-0.5 text-[10px] text-slate-400">
-                      {sys.coreCount} core · {sys.objCount} obj · {sys.sizeMB.toFixed(1)} MB
-                      {isLoaded ? ' · ✓' : ''}
-                    </div>
-                  </button>
-                  {!isPrimary && (
-                    <input
-                      type="checkbox"
-                      checked={isOverlay}
-                      onChange={() => handleToggleOverlay(sys.id)}
-                      title={`Chồng thêm ${sys.nameVi} lên cảnh 3D`}
-                      className="h-3.5 w-3.5 shrink-0 accent-sky-400"
-                    />
-                  )}
-                </div>
-              );
-            })}
-        </div>
-      </div>
-
-      <div>
-        <div className="mb-2 text-[11px] font-bold uppercase tracking-wider text-slate-400">
-          Vùng giải phẫu (0–9)
-        </div>
-        <div className="space-y-1">
-          <button
-            type="button"
-            onClick={() => handleSelectRegion('all')}
-            className={`flex w-full items-center justify-between rounded-lg border px-2.5 py-1.5 text-left text-xs ${
-              regionFilter === 'all'
-                ? 'border-sky-400 bg-sky-500/15 text-sky-100'
-                : 'border-slate-800 bg-slate-900/60 text-slate-300 hover:border-slate-700'
-            }`}
-          >
-            <span>Tất cả vùng</span>
-            <span className="text-[11px] text-slate-400">{activeScopeItems.length} · [0]</span>
-          </button>
-          {regions.map((reg, idx) => (
-            <button
-              key={reg.id}
-              type="button"
-              onClick={() => handleSelectRegion(reg.id)}
-              className={`flex w-full items-center justify-between rounded-lg border px-2.5 py-1.5 text-left text-xs ${
-                regionFilter === reg.id
-                  ? 'border-sky-400 bg-sky-500/15 text-sky-100'
-                  : 'border-slate-800 bg-slate-900/60 text-slate-300 hover:border-slate-700'
-              }`}
-            >
-              <span className="truncate">{reg.label}</span>
-              <span className="shrink-0 pl-2 text-[11px] text-slate-400">
-                {reg.count} {idx < 9 ? `· [${idx + 1}]` : ''}
-              </span>
-            </button>
-          ))}
-        </div>
-      </div>
-
-      <div>
-        <div className="mb-2 text-[11px] font-bold uppercase tracking-wider text-slate-400">
-          Nhìn từ (Look from)
-        </div>
-        <div className="grid grid-cols-2 gap-1.5">
-          {(['front', 'back', 'left', 'right'] as LookPreset[]).map((look) => (
-            <button
-              key={look}
-              type="button"
-              onClick={() => {
-                setActiveLook(look);
-                flyToFiles(
-                  regionFilter === 'all'
-                    ? activePayload?.uniqueElementFiles
-                    : filteredPool.flatMap((x) => x.elementFiles),
-                  look,
-                );
-              }}
-              className={`rounded-lg border px-2 py-1.5 text-xs font-medium capitalize ${
-                activeLook === look
-                  ? 'border-sky-400 bg-sky-500/15 text-sky-100'
-                  : 'border-slate-800 bg-slate-900/60 text-slate-300 hover:border-slate-700'
-              }`}
-            >
-              {look === 'front'
-                ? 'Trước'
-                : look === 'back'
-                  ? 'Sau'
-                  : look === 'left'
-                    ? 'Trái'
-                    : 'Phải'}
-            </button>
-          ))}
-        </div>
-      </div>
-
-      <div className="space-y-1.5">
-        <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
-          Công cụ 3D
-        </div>
-        <ToggleRow
-          label="X-ray (xuyên thấu)"
-          active={xray}
-          icon={<Eye className="h-3.5 w-3.5" />}
-          onClick={() => setXray((v) => !v)}
-        />
-        <ToggleRow
-          label="Peel inside (ẩn lớp nông)"
-          active={peelInside}
-          icon={<Layers className="h-3.5 w-3.5" />}
-          onClick={() => setPeelInside((v) => !v)}
-        />
-        <ToggleRow
-          label="Bones (khung xương mờ)"
-          active={showBones}
-          icon={<Bone className="h-3.5 w-3.5" />}
-          onClick={() => setShowBones((v) => !v)}
-        />
-        <ToggleRow
-          label="Phát âm (Voice)"
-          active={voiceOn}
-          icon={voiceOn ? <Volume2 className="h-3.5 w-3.5" /> : <VolumeX className="h-3.5 w-3.5" />}
-          onClick={() => {
-            if (voiceOn) stopSpeaking();
-            setVoiceOn((v) => !v);
-          }}
-        />
+    <div className="flex h-full flex-col overflow-hidden">
+      {/* Left Tab Switcher: Các lớp | Tra cứu */}
+      <div className="grid shrink-0 grid-cols-2 gap-1 border-b border-slate-800 bg-[#0b0f17] p-2 text-xs">
         <button
           type="button"
-          onClick={handleResetView}
-          className="flex w-full items-center justify-between rounded-lg border border-slate-800 bg-slate-900/70 px-2.5 py-1.5 text-xs text-slate-200 hover:border-sky-400"
+          onClick={() => setLeftTab('layers')}
+          className={`rounded-lg py-1.5 font-bold transition ${
+            leftTab === 'layers'
+              ? 'bg-[#1E2024] text-[#7DD1FF] ring-1 ring-sky-500/40'
+              : 'text-slate-400 hover:bg-slate-800/70 hover:text-slate-200'
+          }`}
         >
-          <span className="flex items-center gap-1.5">
-            <RotateCcw className="h-3.5 w-3.5" />
-            Reset view
-          </span>
-          <span className="font-mono text-[10px] text-slate-400">R</span>
+          Các lớp ({visibleSystemIds.length})
+        </button>
+        <button
+          type="button"
+          onClick={() => {
+            setLeftTab('search');
+            window.setTimeout(() => searchInputRef.current?.focus(), 40);
+          }}
+          className={`rounded-lg py-1.5 font-bold transition ${
+            leftTab === 'search'
+              ? 'bg-[#1E2024] text-[#7DD1FF] ring-1 ring-sky-500/40'
+              : 'text-slate-400 hover:bg-slate-800/70 hover:text-slate-200'
+          }`}
+        >
+          Tra cứu
         </button>
       </div>
+
+      {leftTab === 'layers' ? (
+        <div className="flex flex-1 flex-col gap-4 overflow-y-auto p-3.5">
+          <div>
+            <div className="mb-2 flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-slate-400">
+              <span className="flex items-center gap-1.5">
+                <Layers className="h-3.5 w-3.5" />
+                Nhóm cấu trúc (12)
+              </span>
+              <span className="text-[10px] font-normal normal-case text-sky-300">
+                {visiblePieceCount} mảnh
+              </span>
+            </div>
+
+            {/* RASA-style Layer Presets */}
+            <div className="mb-2 grid grid-cols-3 gap-1 text-[10px]">
+              <button
+                type="button"
+                onClick={() => applyLayerPreset(NINE_EXPANDED_SYSTEMS, '9 hệ chính')}
+                className="rounded-md border border-slate-700 bg-slate-900/70 px-1.5 py-1 font-semibold text-slate-300 hover:border-sky-400 hover:text-sky-200"
+              >
+                Tất cả (9)
+              </button>
+              <button
+                type="button"
+                onClick={() => applyLayerPreset(['skeletal'], 'Hệ xương')}
+                className="rounded-md border border-slate-700 bg-slate-900/70 px-1.5 py-1 font-semibold text-slate-300 hover:border-sky-400 hover:text-sky-200"
+              >
+                Xương
+              </button>
+              <button
+                type="button"
+                onClick={() =>
+                  applyLayerPreset(['respiratory', 'alimentary', 'urinary', 'cardiac'], 'Nội tạng')
+                }
+                className="rounded-md border border-slate-700 bg-slate-900/70 px-1.5 py-1 font-semibold text-slate-300 hover:border-sky-400 hover:text-sky-200"
+              >
+                Nội tạng
+              </button>
+              <button
+                type="button"
+                onClick={() => applyLayerPreset(['arterial', 'venous', 'nervous'], 'Mạch & TK')}
+                className="rounded-md border border-slate-700 bg-slate-900/70 px-1.5 py-1 font-semibold text-slate-300 hover:border-sky-400 hover:text-sky-200"
+              >
+                Mạch &amp; TK
+              </button>
+              <button
+                type="button"
+                onClick={() => applyLayerPreset(['skeletal', 'muscular', 'connective'], 'Vận động')}
+                className="rounded-md border border-slate-700 bg-slate-900/70 px-1.5 py-1 font-semibold text-slate-300 hover:border-sky-400 hover:text-sky-200"
+              >
+                Vận động
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  lastFocusedSystemRef.current = null;
+                  setVisibleSystemIds([]);
+                  setSelectedItemId(null);
+                  setHighlightedPieceFile(null);
+                  setIsolatedItemId(null);
+                  setRegionFilter('all');
+                  if (mode !== 'study') {
+                    setMode('study');
+                    setQuizQueueIds([]);
+                    setQuizStatuses({});
+                    setQuizFeedback(null);
+                    setResultsOpen(false);
+                  }
+                  showToast('Đã ẩn hết các hệ (0 mảnh đang hiện).');
+                }}
+                className="rounded-md border border-rose-500/40 bg-rose-500/10 px-1.5 py-1 font-semibold text-rose-200 hover:border-rose-400"
+              >
+                Ẩn hết
+              </button>
+            </div>
+
+            <div className="space-y-1">
+              {systems.map((sys) => {
+                const isPrimary = sys.id === activeSystemId;
+                const isVisible = visibleSystemIds.includes(sys.id);
+                return (
+                  <div
+                    key={sys.id}
+                    className={`flex items-center gap-1.5 rounded-lg border px-2 py-1.5 transition ${
+                      isPrimary && isVisible
+                        ? 'border-sky-400/70 bg-sky-500/15'
+                        : isVisible
+                          ? 'border-slate-700 bg-slate-900/80'
+                          : 'border-slate-800/80 bg-slate-950/40 opacity-75 hover:opacity-100'
+                    }`}
+                  >
+                    <button
+                      type="button"
+                      onClick={() => handleIsolateSingleSystem(sys.id)}
+                      className="min-w-0 flex-1 text-left"
+                      title={`Xem riêng ${sys.nameVi}`}
+                    >
+                      <div className="flex items-center gap-1.5 text-xs font-medium text-slate-100">
+                        <span
+                          className="inline-block h-2.5 w-2.5 shrink-0 rounded-full"
+                          style={{ backgroundColor: sys.color }}
+                        />
+                        <span className="truncate">{sys.nameVi}</span>
+                        {sys.legacy && (
+                          <span className="rounded bg-slate-700/70 px-1 text-[8.5px] font-semibold text-slate-300">
+                            giữ
+                          </span>
+                        )}
+                      </div>
+                      <div className="mt-0.5 text-[10px] text-slate-400">
+                        {sys.objCount} mảnh · {sys.sizeMB.toFixed(1)} MB
+                        {showEnglish ? ` · ${sys.nameEn}` : ''}
+                      </div>
+                    </button>
+                    <button
+                      type="button"
+                      role="switch"
+                      aria-checked={isVisible}
+                      aria-label={`Hiển thị ${sys.nameVi}`}
+                      onClick={() => handleToggleSystemLayer(sys.id)}
+                      className={`relative h-5 w-9 shrink-0 rounded-full border transition ${
+                        isVisible
+                          ? 'border-sky-400/70 bg-sky-500/60'
+                          : 'border-slate-700 bg-slate-800'
+                      }`}
+                    >
+                      <span
+                        className={`block h-3.5 w-3.5 rounded-full bg-white shadow transition-transform ${
+                          isVisible ? 'translate-x-4' : 'translate-x-0.5'
+                        }`}
+                      />
+                    </button>
+                  </div>
+                );
+              })}
+            </div>
+
+            <label className="mt-2.5 flex cursor-pointer items-center gap-2 rounded-lg border border-slate-800 bg-slate-900/60 px-2.5 py-1.5 text-[11px] text-slate-300">
+              <input
+                type="checkbox"
+                checked={showEnglish}
+                onChange={(e) => toggleShowEnglish(e.target.checked)}
+                className="h-3.5 w-3.5 accent-sky-400"
+              />
+              <span>Đối chiếu tên tiếng Anh</span>
+            </label>
+          </div>
+
+          <div>
+            <div className="mb-2 text-[11px] font-bold uppercase tracking-wider text-slate-400">
+              Vùng giải phẫu (0–9)
+            </div>
+            <div className="space-y-1">
+              <button
+                type="button"
+                onClick={() => handleSelectRegion('all')}
+                className={`flex w-full items-center justify-between rounded-lg border px-2.5 py-1.5 text-left text-xs ${
+                  regionFilter === 'all'
+                    ? 'border-sky-400 bg-sky-500/15 text-sky-100'
+                    : 'border-slate-800 bg-slate-900/60 text-slate-300 hover:border-slate-700'
+                }`}
+              >
+                <span>Tất cả vùng</span>
+                <span className="text-[11px] text-slate-400">{activeScopeItems.length} · [0]</span>
+              </button>
+              {regions.map((reg, idx) => (
+                <button
+                  key={reg.id}
+                  type="button"
+                  onClick={() => handleSelectRegion(reg.id)}
+                  className={`flex w-full items-center justify-between rounded-lg border px-2.5 py-1.5 text-left text-xs ${
+                    regionFilter === reg.id
+                      ? 'border-sky-400 bg-sky-500/15 text-sky-100'
+                      : 'border-slate-800 bg-slate-900/60 text-slate-300 hover:border-slate-700'
+                  }`}
+                >
+                  <span className="truncate">{reg.label}</span>
+                  <span className="shrink-0 pl-2 text-[11px] text-slate-400">
+                    {reg.count} {idx < 9 ? `· [${idx + 1}]` : ''}
+                  </span>
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <div className="mb-2 text-[11px] font-bold uppercase tracking-wider text-slate-400">
+              Nhìn từ (7 góc)
+            </div>
+            <div className="grid grid-cols-4 gap-1">
+              {(['front', 'back', 'left', 'right', 'top', 'bottom', 'iso'] as LookPreset[]).map(
+                (look) => (
+                  <button
+                    key={look}
+                    type="button"
+                    onClick={() => {
+                      setActiveLook(look);
+                      flyToFiles(
+                        regionFilter === 'all'
+                          ? activePayload?.uniqueElementFiles
+                          : filteredPool.flatMap((x) => x.elementFiles),
+                        look,
+                      );
+                    }}
+                    className={`rounded-lg border px-1.5 py-1.5 text-[10px] font-medium ${
+                      activeLook === look
+                        ? 'border-sky-400 bg-sky-500/15 text-sky-100'
+                        : 'border-slate-800 bg-slate-900/60 text-slate-300 hover:border-slate-700'
+                    }`}
+                  >
+                    {look === 'front'
+                      ? 'Trước'
+                      : look === 'back'
+                        ? 'Sau'
+                        : look === 'left'
+                          ? 'Trái'
+                          : look === 'right'
+                            ? 'Phải'
+                            : look === 'top'
+                              ? 'Trên'
+                              : look === 'bottom'
+                                ? 'Dưới'
+                                : 'Chéo'}
+                  </button>
+                ),
+              )}
+              <button
+                type="button"
+                onClick={() => setAutoRotate((v) => !v)}
+                className={`rounded-lg border px-1.5 py-1.5 text-[10px] font-semibold ${
+                  autoRotate
+                    ? 'border-emerald-400 bg-emerald-500/20 text-emerald-200'
+                    : 'border-slate-800 bg-slate-900/60 text-slate-400 hover:border-slate-700'
+                }`}
+                title="Tự xoay 360°"
+              >
+                <RefreshCw className={`mx-auto h-3 w-3 ${autoRotate ? 'animate-spin' : ''}`} />
+              </button>
+            </div>
+          </div>
+
+          <div className="space-y-1.5">
+            <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
+              Công cụ 3D
+            </div>
+            <ToggleRow
+              label="X-ray (xuyên thấu)"
+              active={xray}
+              icon={<Eye className="h-3.5 w-3.5" />}
+              onClick={() => setXray((v) => !v)}
+            />
+            <ToggleRow
+              label="Peel inside (ẩn lớp nông)"
+              active={peelInside}
+              icon={<Layers className="h-3.5 w-3.5" />}
+              onClick={() => setPeelInside((v) => !v)}
+            />
+            <LayerLevelRow
+              label="Khung xương (Bones)"
+              level={panelLayout.bonesLevel}
+              icon={<Bone className="h-3.5 w-3.5" />}
+              onChange={panelLayout.setBonesLevel}
+            />
+            <LayerLevelRow
+              label="Cơ hoành (Diaphragm)"
+              level={panelLayout.diaphragmLevel}
+              icon={<Layers className="h-3.5 w-3.5" />}
+              onChange={panelLayout.setDiaphragmLevel}
+            />
+            <LayerLevelRow
+              label="Cơ chéo bụng ngoài"
+              level={panelLayout.abdominalWallLevel}
+              icon={<Layers className="h-3.5 w-3.5" />}
+              onChange={panelLayout.setAbdominalWallLevel}
+            />
+            {(hiddenItemIds.length > 0 || isolatedItemId) && (
+              <button
+                type="button"
+                onClick={() => {
+                  setHiddenItemIds([]);
+                  setIsolatedItemId(null);
+                }}
+                className="w-full rounded-lg border border-amber-400/60 bg-amber-500/15 px-2.5 py-1.5 text-xs font-bold text-amber-200 hover:bg-amber-500/25"
+              >
+                Khôi phục phần đã ẩn ({hiddenItemIds.length} ẩn{isolatedItemId ? ' · cô lập' : ''})
+              </button>
+            )}
+            <ToggleRow
+              label="Phát âm (Voice)"
+              active={voiceOn}
+              icon={voiceOn ? <Volume2 className="h-3.5 w-3.5" /> : <VolumeX className="h-3.5 w-3.5" />}
+              onClick={() => {
+                if (voiceOn) stopSpeaking();
+                setVoiceOn((v) => !v);
+              }}
+            />
+          </div>
+        </div>
+      ) : (
+        <div className="flex flex-1 flex-col gap-3 overflow-y-auto p-3.5">
+          <div>
+            <label
+              htmlFor="rasa-global-search"
+              className="mb-1.5 block text-[11px] font-bold uppercase tracking-wider text-slate-400"
+            >
+              Tên Việt, Anh hoặc mã tham chiếu
+            </label>
+            <div className="relative">
+              <Search className="pointer-events-none absolute left-2.5 top-2 h-3.5 w-3.5 text-slate-500" />
+              <input
+                ref={searchInputRef}
+                id="rasa-global-search"
+                type="text"
+                value={searchQuery}
+                disabled={searchActiveLocked}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder={
+                  searchActiveLocked ? 'Tạm khóa khi đang kiểm tra' : 'Tim, xương đùi, FMA15742...'
+                }
+                className="w-full rounded-lg border border-slate-700 bg-[#0b0f17] py-1.5 pl-8 pr-7 text-xs text-slate-100 placeholder-slate-500 outline-none focus:border-sky-400 disabled:opacity-50"
+              />
+              {searchQuery && (
+                <button
+                  type="button"
+                  onClick={() => setSearchQuery('')}
+                  className="absolute right-2 top-1.5 rounded p-0.5 text-slate-400 hover:text-slate-100"
+                  aria-label="Xóa từ khóa"
+                >
+                  <X className="h-3 w-3" />
+                </button>
+              )}
+            </div>
+          </div>
+
+          {!searchQuery.trim() ? (
+            <div>
+              <p className="mb-2 text-[10.5px] font-bold uppercase tracking-wider text-slate-400">
+                Bắt đầu từ một cơ quan
+              </p>
+              <div className="space-y-1">
+                {QUICK_START_ORGANS.map((q) => {
+                  const found = searchIndex.find((e) => e.id === q.id);
+                  return (
+                    <button
+                      key={q.id}
+                      type="button"
+                      disabled={searchActiveLocked || !found}
+                      onClick={() => found && jumpToSearchEntry(found)}
+                      className="flex w-full items-center justify-between rounded-lg border border-slate-800 bg-slate-900/70 px-2.5 py-2 text-left text-xs transition hover:border-sky-400 disabled:opacity-45"
+                    >
+                      <span className="font-semibold text-slate-100">{q.label}</span>
+                      <span className="font-mono text-[10px] text-slate-400">
+                        {found ? `${found.cnt} mảnh · ${q.id}` : q.id}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+              <p className="mt-3 text-[10.5px] leading-relaxed text-slate-500">
+                Tìm kiếm xuyên suốt toàn bộ <strong>{searchIndex.length}</strong> khái niệm trong 12
+                hệ — kể cả các hệ đang tắt. Chọn kết quả sẽ tự bật hệ và lấy nét 3D.
+              </p>
+            </div>
+          ) : (
+            <div className="space-y-1.5">
+              <div className="flex items-center justify-between text-[10.5px] text-slate-400">
+                <span>{globalMatches.length} kết quả</span>
+                {globalMatches.length > 80 && (
+                  <span className="text-amber-300">Đang hiện 80 kết quả đầu</span>
+                )}
+              </div>
+              {cappedGlobalMatches.length === 0 ? (
+                <p className="rounded-lg border border-dashed border-slate-800 p-3 text-center text-xs text-slate-400">
+                  Không tìm thấy. Thử tên ngắn hơn hoặc mã FMA.
+                </p>
+              ) : (
+                <div className="space-y-1">
+                  {cappedGlobalMatches.map((entry) => {
+                    const sm = systems.find((s) => s.id === entry.sys);
+                    return (
+                      <button
+                        key={`${entry.sys}-${entry.id}`}
+                        type="button"
+                        disabled={searchActiveLocked}
+                        onClick={() => jumpToSearchEntry(entry)}
+                        className="w-full rounded-lg border border-slate-800 bg-slate-900/75 px-2.5 py-1.5 text-left text-[11px] transition hover:border-sky-400 disabled:opacity-45"
+                      >
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="truncate font-semibold text-slate-100">{entry.vi}</span>
+                          <span className="shrink-0 font-mono text-[9.5px] text-slate-400">
+                            {entry.cnt} mảnh
+                          </span>
+                        </div>
+                        <div className="mt-0.5 flex items-center gap-1.5 text-[10px] text-slate-400">
+                          <span
+                            className="inline-block h-1.5 w-1.5 rounded-full"
+                            style={{ backgroundColor: sm?.color ?? '#38bdf8' }}
+                          />
+                          <span className="font-mono">{entry.id}</span>
+                          {showEnglish && <span className="truncate">· {entry.en}</span>}
+                        </div>
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+          )}
+        </div>
+      )}
     </div>
   );
 
@@ -828,7 +1587,7 @@ export default function App() {
               disabled={!canUseFunctionMcq}
               title={
                 canUseFunctionMcq
-                  ? 'Hỏi chức năng / đặc điểm giải phẫu theo MCQ 2'
+                  ? 'Hỏi chức năng / đặc điểm giải phẫu theo MCQ 2 (chỉ lấy mục có nguồn)'
                   : 'Hệ này chưa đủ 4 mục có mô tả tiếng Việt kiểm chứng'
               }
               onClick={() => setMcqKind('function')}
@@ -881,53 +1640,14 @@ export default function App() {
         />
       </div>
 
-      <div>
-        <div className="mb-2 text-[11px] font-bold uppercase tracking-wider text-slate-400">
-          Tìm cơ quan (Find)
+      {activeMeta?.overviewVi && (
+        <div className="rounded-xl border border-slate-800 bg-[#0b0f17] p-3 text-[11px] leading-relaxed text-slate-300">
+          <p className="mb-1 text-[10px] font-bold uppercase tracking-wider text-[#7DD1FF]">
+            Tổng quan: {activeMeta.nameVi}
+          </p>
+          <p>{activeMeta.overviewVi}</p>
         </div>
-        <div className="relative">
-          <Search className="pointer-events-none absolute left-2.5 top-2 h-3.5 w-3.5 text-slate-500" />
-          <input
-            type="text"
-            value={searchQuery}
-            disabled={(mode === 'test' || mode === 'mcq') && currentTargetId !== null}
-            onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder={
-              (mode === 'test' || mode === 'mcq') && currentTargetId !== null
-                ? 'Tạm khóa khi đang kiểm tra'
-                : 'VD: gan, tụy, bladder...'
-            }
-            className="w-full rounded-lg border border-slate-700 bg-[#0b0f17] py-1.5 pl-8 pr-2.5 text-xs text-slate-100 placeholder-slate-500 outline-none focus:border-sky-400 disabled:opacity-50"
-          />
-        </div>
-        {searchResults.length > 0 && !((mode === 'test' || mode === 'mcq') && currentTargetId !== null) && (
-          <div className="mt-1.5 max-h-40 space-y-1 overflow-y-auto pr-0.5">
-            {searchResults.map((it) => (
-              <button
-                key={`${it.system}-${it.id}`}
-                type="button"
-                onClick={() => {
-                  if (mode !== 'study') handleSetMode('study');
-                  if (it.system !== activeSystemId) {
-                    setActiveSystemId(it.system);
-                    setRegionFilter('all');
-                  }
-                  setSelectedItemId(it.id);
-                  flyToFiles(it.elementFiles);
-                  if (voiceOn) speakOrgan(it, true);
-                  setMobileRightOpen(false);
-                }}
-                className="w-full rounded-md border border-slate-800 bg-slate-900/80 px-2.5 py-1.5 text-left text-[11px] hover:border-sky-400"
-              >
-                <div className="font-medium text-slate-100">{it.nameVi ?? it.nameEn}</div>
-                <div className="text-[10px] text-slate-400">
-                  {it.nameEn} · {it.id}
-                </div>
-              </button>
-            ))}
-          </div>
-        )}
-      </div>
+      )}
 
       <div className="rounded-xl border border-slate-800 bg-[#0b0f17] p-3 text-xs">
         <div className="mb-2 text-[11px] font-bold uppercase tracking-wider text-slate-400">
@@ -955,8 +1675,8 @@ export default function App() {
           <button
             type="button"
             onClick={() => {
-              triggerDownloadProgressJson(progressStore);
-              showToast('Đã xuất file tiến độ (.json).');
+              triggerDownloadCombinedBackup(progressStore);
+              showToast('Đã xuất backup chung (.json) cho 3D Atlas + 4 Module.');
             }}
             className="flex items-center justify-center gap-1 rounded-md border border-slate-700 bg-slate-800/80 px-2 py-1.5 text-[11px] text-slate-200 hover:border-sky-400"
           >
@@ -984,7 +1704,7 @@ export default function App() {
       <button
         type="button"
         onClick={() => {
-          if (mode === 'study') handleResetView();
+          if (mode === 'study') handleResetAll();
           else startQuiz(mode, filteredPool, false);
         }}
         className="w-full rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-2 text-xs font-medium text-slate-100 hover:border-sky-400"
@@ -993,8 +1713,7 @@ export default function App() {
       </button>
 
       <div className="mt-auto border-t border-slate-800 pt-2.5 text-[10px] leading-relaxed text-slate-500">
-        3D model: BodyParts3D, © The Database Center for Life Science (CC BY 4.0) · Nomenclature:
-        TA2 / Z-Anatomy (CC BY-SA 4.0).
+        3D: BodyParts3D 4.0 (CC BY 4.0) · Meshopt GLB · TA2 / Z-Anatomy (CC BY-SA 4.0).
       </div>
     </div>
   );
@@ -1003,9 +1722,23 @@ export default function App() {
   const quizCorrectCount = quizPoolIds.length - quizMissedIds.length;
   const quizAccuracy =
     quizPoolIds.length > 0 ? Math.round((quizCorrectCount / quizPoolIds.length) * 100) : 0;
+  const isQuizPanelVisible = mode !== 'study' && currentTargetItem !== null;
+  const effectiveDockMode = isDesktop ? panelLayout.dockMode : 'bottom';
+  const quizTitle =
+    mode === 'mcq'
+      ? mcqKind === 'function'
+        ? 'MCQ 2 · Chức năng'
+        : 'MCQ 2 · Tên'
+      : mode === 'practice'
+        ? 'Practice · Ô chữ'
+        : 'Name It · Ô chữ';
+  const quizCompactSummary = `${quizTitle} · ${quizDone}/${quizPoolIds.length}`;
 
   return (
-    <div className="flex h-screen w-screen flex-col overflow-hidden bg-[#0b0f17] text-slate-100">
+    <div
+      ref={appRootRef}
+      className="flex h-screen w-screen flex-col overflow-hidden bg-[#0b0f17] text-slate-100"
+    >
       {/* TopBar */}
       <header className="flex h-12 shrink-0 items-center justify-between gap-2 border-b border-slate-800 bg-[#0f1623] px-3">
         <div className="flex items-center gap-2">
@@ -1021,23 +1754,78 @@ export default function App() {
             3D ORGAN ATLAS
           </span>
           <span className="hidden rounded-full border border-sky-400/30 bg-sky-500/10 px-2 py-0.5 text-[10px] font-semibold text-sky-300 sm:inline">
-            BodyParts3D + TA2
+            12 hệ · GLB
           </span>
         </div>
 
-        <div className="min-w-0 truncate text-center text-xs text-slate-300">
+        <div className="hidden min-w-0 truncate text-center text-xs text-slate-300 lg:block">
           <span className="font-bold uppercase text-sky-300">{mode}</span>
           {' · '}
           <span className="font-medium text-slate-100">
-            {activeMeta?.nameVi ?? activeSystemId}
+            {visibleSystemIds.length === 0
+              ? 'Chưa bật hệ nào'
+              : (activeMeta?.nameVi ?? activeSystemId)}
           </span>
-          {regionFilter !== 'all' ? ` · ${REGION_LABELS[regionFilter] ?? regionFilter}` : ''}
+          {visibleSystemIds.length > 0 && regionFilter !== 'all'
+            ? ` · ${REGION_LABELS[regionFilter] ?? regionFilter}`
+            : ''}
         </div>
 
-        <div className="flex items-center gap-2">
-          <span className="hidden rounded bg-slate-800 px-2 py-0.5 font-mono text-[11px] text-slate-300 sm:inline">
-            {mode === 'study' ? selectedIndexText : `${quizDone}/${quizPoolIds.length}`}
-          </span>
+        <div className="flex items-center gap-1.5">
+          <button
+            type="button"
+            onClick={() => setGuideOpen(true)}
+            className="hidden items-center gap-1 rounded-lg border border-slate-700 bg-slate-900/70 px-2 py-1 text-[11px] font-semibold text-slate-200 hover:border-sky-400 md:inline-flex"
+            title="Hướng dẫn thao tác"
+          >
+            <HelpCircle className="h-3 w-3" />
+            Hướng dẫn
+          </button>
+          <button
+            type="button"
+            onClick={handleShareUrl}
+            className="hidden items-center gap-1 rounded-lg border border-slate-700 bg-slate-900/70 px-2 py-1 text-[11px] font-semibold text-slate-200 hover:border-sky-400 md:inline-flex"
+            title="Chia sẻ liên kết (gồm hệ, góc nhìn & FMA)"
+          >
+            <Share2 className="h-3 w-3" />
+            Chia sẻ
+          </button>
+          <button
+            type="button"
+            onClick={() => setCreditsOpen(true)}
+            className="hidden items-center gap-1 rounded-lg border border-slate-700 bg-slate-900/70 px-2 py-1 text-[11px] font-semibold text-slate-200 hover:border-sky-400 lg:inline-flex"
+            title="Nguồn dữ liệu & trích dẫn"
+          >
+            <Database className="h-3 w-3" />
+            Nguồn
+          </button>
+          <button
+            type="button"
+            onClick={toggleFullscreen}
+            className="hidden rounded-lg border border-slate-700 bg-slate-900/70 p-1.5 text-slate-200 hover:border-sky-400 sm:inline-flex"
+            title={isFullscreen ? 'Thoát toàn màn hình' : 'Toàn màn hình'}
+            aria-label={isFullscreen ? 'Thoát toàn màn hình' : 'Toàn màn hình'}
+          >
+            {isFullscreen ? <Minimize2 className="h-3.5 w-3.5" /> : <Maximize2 className="h-3.5 w-3.5" />}
+          </button>
+          <button
+            type="button"
+            onClick={() => setRefModalOpen(true)}
+            className="hidden items-center gap-1 rounded-full border border-purple-400/50 bg-purple-500/15 px-2.5 py-1 text-[11px] font-bold text-purple-200 transition hover:border-purple-300 hover:bg-purple-500/25 md:inline-flex"
+            title="Thư viện 9 mô hình 3D chuyên đề"
+          >
+            <Layers className="h-3 w-3" />
+            3D Chuyên đề
+          </button>
+          <a
+            href="#/hub/tieu-hoa"
+            className="inline-flex items-center gap-1 rounded-full border border-sky-400/50 bg-sky-500/15 px-2.5 py-1 text-[11px] font-bold text-[#7DD1FF] transition hover:border-[#7DD1FF] hover:bg-sky-500/25"
+            title="Mở thư viện lý thuyết & trắc nghiệm (4 Module)"
+          >
+            <BookOpen className="h-3 w-3" />
+            <span className="hidden sm:inline">Module (4)</span>
+            <span className="sm:hidden">Hub</span>
+          </a>
           <button
             type="button"
             onClick={() => setMobileRightOpen(true)}
@@ -1062,94 +1850,368 @@ export default function App() {
       )}
 
       {/* Main 3-column layout */}
-      <div className="relative grid min-h-0 flex-1 grid-cols-1 lg:grid-cols-[260px_1fr_275px]">
+      <div
+        className={`relative grid min-h-0 flex-1 grid-cols-1 ${
+          isQuizPanelVisible && effectiveDockMode === 'side'
+            ? 'lg:grid-cols-[268px_1fr]'
+            : 'lg:grid-cols-[268px_1fr_272px]'
+        }`}
+      >
         <aside className="hidden min-h-0 border-r border-slate-800 bg-[#111827] lg:block">
           {leftSidebarContent}
         </aside>
 
-        <section className="relative min-h-0 flex-1">
-          <Viewport3D
-            loadedSystems={loadedSystems}
-            bonesPayload={bonesPayload}
-            showBones={showBones}
-            activeSystemId={activeSystemId}
-            scope={scope}
-            regionFilter={regionFilter}
-            mode={mode}
-            selectedItem={selectedItem}
-            currentTargetId={currentTargetId}
-            quizStatuses={quizStatuses}
-            xray={xray}
-            peelInside={peelInside}
-            focusRequest={focusRequest}
-            onSelectOrgan={handleSelectOrgan}
-          />
-
-          {(mode === 'study' || currentTargetId === null) && (
-            <InfoCard
-              item={selectedItem}
-              hintsOn={hintsOn}
-              indexText={selectedIndexText}
-              canPracticeFunction={canUseFunctionMcq}
-              onPrev={() => stepSelected(-1)}
-              onNext={() => stepSelected(1)}
-              onZoom={() => selectedItem && flyToFiles(selectedItem.elementFiles)}
-              onQuickPractice={handleQuickPracticeFromCard}
-            />
-          )}
-
-          {(mode === 'test' || mode === 'practice') && currentTargetItem && (
-            <TestPrompt
+        <section
+          ref={centerSectionRef}
+          className={`relative flex min-h-0 min-w-0 flex-1 overflow-hidden ${
+            isQuizPanelVisible && effectiveDockMode === 'side' ? 'flex-row' : 'flex-col'
+          }`}
+        >
+          <div className="relative min-h-0 min-w-0 flex-1">
+            <Viewport3D
+              ref={viewportRef}
+              loadedSystems={loadedSystems}
+              visibleSystemIds={visibleSystemIds}
+              bonesLevel={panelLayout.bonesLevel}
+              diaphragmLevel={panelLayout.diaphragmLevel}
+              abdominalWallLevel={panelLayout.abdominalWallLevel}
+              activeSystemId={activeSystemId}
+              scope={scope}
+              regionFilter={regionFilter}
               mode={mode}
-              mcqKind={mcqKind}
-              canUseFunctionMcq={canUseFunctionMcq}
-              isMissesRun={quizIsMissesRun}
-              targetItem={currentTargetItem}
-              answeredCount={quizDone}
-              totalCount={quizPoolIds.length}
-              streak={quizStreak}
-              timerSec={quizTimerSec}
-              hintsOn={hintsOn}
-              inputValue={quizInput}
-              feedback={quizFeedback}
-              onInputChange={setQuizInput}
-              onCompleteCorrect={() => advanceQuizWithResult(true, false)}
-              onSubmitWrong={() => advanceQuizWithResult(false, false)}
-              onSkip={() => advanceQuizWithResult(false, true)}
-              onSwitchFormat={handleLiveFormatSwitch}
+              selectedItem={selectedItem}
+              currentTargetId={currentTargetId}
+              quizStatuses={quizStatuses}
+              xray={xray}
+              peelInside={peelInside}
+              isolatedItemId={isolatedItemId}
+              hiddenItemIds={hiddenItemIds}
+              highlightedPieceFile={highlightedPieceFile}
+              showEnglish={showEnglish}
+              modelOpacity={modelOpacity}
+              explodeFactor={explodeFactor}
+              explodeBySystem={explodeBySystem}
+              autoRotate={autoRotate}
+              focusRequest={focusRequest}
+              onSelectOrgan={handleSelectOrgan}
+              onUserInteract={() => setAutoRotate(false)}
             />
-          )}
 
-          {mode === 'mcq' && currentTargetItem && activePayload && (
-            <McqPrompt
-              mode={mode}
-              mcqKind={mcqKind}
-              canUseFunctionMcq={canUseFunctionMcq}
-              isMissesRun={quizIsMissesRun}
-              targetItem={currentTargetItem}
-              systemItems={activePayload.items}
-              answeredCount={quizDone}
-              totalCount={quizPoolIds.length}
-              streak={quizStreak}
-              timerSec={quizTimerSec}
-              onCompleteMcq={(isRight) => advanceQuizWithResult(isRight, false)}
-              onSkip={() => advanceQuizWithResult(false, true)}
-              onSwitchFormat={handleLiveFormatSwitch}
-            />
+            {/* Right-side Zoom Controls (+ / - / Fit) */}
+            <div className="absolute right-3 top-1/2 z-10 flex -translate-y-1/2 flex-col gap-1 rounded-xl border border-slate-700/80 bg-slate-950/80 p-1 backdrop-blur">
+              <button
+                type="button"
+                onClick={() => viewportRef.current?.zoomBy(0.8)}
+                aria-label="Phóng to"
+                title="Phóng to (+)"
+                className="rounded-lg p-1.5 text-slate-200 hover:bg-slate-800 hover:text-[#7DD1FF]"
+              >
+                <Plus className="h-3.5 w-3.5" />
+              </button>
+              <button
+                type="button"
+                onClick={() => viewportRef.current?.zoomBy(1.24)}
+                aria-label="Thu nhỏ"
+                title="Thu nhỏ (-)"
+                className="rounded-lg p-1.5 text-slate-200 hover:bg-slate-800 hover:text-[#7DD1FF]"
+              >
+                <Minus className="h-3.5 w-3.5" />
+              </button>
+              <button
+                type="button"
+                onClick={() => viewportRef.current?.fitCurrentView()}
+                aria-label="Vừa khung nhìn"
+                title="Vừa khung nhìn"
+                className="rounded-lg p-1.5 text-slate-200 hover:bg-slate-800 hover:text-[#7DD1FF]"
+              >
+                <Scan className="h-3.5 w-3.5" />
+              </button>
+            </div>
+
+            {/* Bottom-center Transform Bar (Xoay ↔ Dịch + arrows + Tự xoay) */}
+            {(mode === 'study' || currentTargetId === null) && (
+              <div
+                className={`absolute bottom-3 right-3 z-10 items-center gap-1 rounded-full border border-slate-700/80 bg-slate-950/82 px-2 py-1 text-[11px] backdrop-blur ${
+                  selectedItem ? 'hidden xl:flex' : 'hidden sm:flex'
+                }`}
+              >
+                <button
+                  type="button"
+                  onClick={() =>
+                    setTransformTool((t) => (t === 'rotate' ? 'pan' : 'rotate'))
+                  }
+                  className="inline-flex items-center gap-1 rounded-full border border-slate-700 bg-slate-800/90 px-2 py-0.5 text-[10.5px] font-semibold text-[#7DD1FF] hover:border-sky-400"
+                  title="Đổi chế độ mũi tên giữa Xoay và Dịch"
+                >
+                  {transformTool === 'rotate' ? (
+                    <>
+                      <RotateCw className="h-3 w-3" />
+                      Xoay
+                    </>
+                  ) : (
+                    <>
+                      <Move className="h-3 w-3" />
+                      Dịch
+                    </>
+                  )}
+                </button>
+                <button
+                  type="button"
+                  aria-label="Sang trái"
+                  onClick={() => viewportRef.current?.stepTransform(transformTool, -1, 0)}
+                  className="rounded-full p-1 text-slate-300 hover:bg-slate-800 hover:text-white"
+                >
+                  <ArrowLeft className="h-3 w-3" />
+                </button>
+                <button
+                  type="button"
+                  aria-label="Sang phải"
+                  onClick={() => viewportRef.current?.stepTransform(transformTool, 1, 0)}
+                  className="rounded-full p-1 text-slate-300 hover:bg-slate-800 hover:text-white"
+                >
+                  <ArrowRight className="h-3 w-3" />
+                </button>
+                <button
+                  type="button"
+                  aria-label="Lên trên"
+                  onClick={() => viewportRef.current?.stepTransform(transformTool, 0, 1)}
+                  className="rounded-full p-1 text-slate-300 hover:bg-slate-800 hover:text-white"
+                >
+                  <ArrowUp className="h-3 w-3" />
+                </button>
+                <button
+                  type="button"
+                  aria-label="Xuống dưới"
+                  onClick={() => viewportRef.current?.stepTransform(transformTool, 0, -1)}
+                  className="rounded-full p-1 text-slate-300 hover:bg-slate-800 hover:text-white"
+                >
+                  <ArrowDown className="h-3 w-3" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setAutoRotate((v) => !v)}
+                  className={`ml-0.5 rounded-full px-2 py-0.5 text-[10px] font-semibold transition ${
+                    autoRotate
+                      ? 'bg-emerald-500/25 text-emerald-200 ring-1 ring-emerald-400/60'
+                      : 'text-slate-300 hover:bg-slate-800'
+                  }`}
+                >
+                  Tự xoay
+                </button>
+              </div>
+            )}
+
+            {/* Floating restore hidden button when nothing is selected */}
+            {(mode === 'study' || currentTargetId === null) &&
+              !selectedItem &&
+              hiddenItemIds.length > 0 && (
+                <button
+                  type="button"
+                  onClick={() => setHiddenItemIds([])}
+                  className="absolute bottom-3 left-3 z-20 inline-flex items-center gap-1.5 rounded-full border border-amber-400/70 bg-amber-500/20 px-3 py-1.5 text-xs font-bold text-amber-200 shadow-lg backdrop-blur hover:bg-amber-500/30"
+                >
+                  <EyeOff className="h-3.5 w-3.5" />
+                  Khôi phục phần đã ẩn ({hiddenItemIds.length})
+                </button>
+              )}
+
+            {(mode === 'study' || currentTargetId === null) && selectedItem && (
+              <InfoCard
+                item={selectedItem}
+                systemLabel={selectedMeta?.nameVi}
+                systemColor={selectedMeta?.color}
+                hintsOn={hintsOn}
+                showEnglish={showEnglish}
+                indexText={selectedIndexText}
+                canPracticeFunction={canUseFunctionMcq}
+                isIsolated={isolatedItemId === selectedItem.id}
+                highlightedPieceFile={highlightedPieceFile}
+                onSelectPieceFile={setHighlightedPieceFile}
+                onDeselect={() => {
+                  setSelectedItemId(null);
+                  setHighlightedPieceFile(null);
+                }}
+                onPrev={() => stepSelected(-1)}
+                onNext={() => stepSelected(1)}
+                onZoom={() => flyToFiles(selectedItem.elementFiles)}
+                onToggleIsolate={() =>
+                  setIsolatedItemId((prev) => (prev === selectedItem.id ? null : selectedItem.id))
+                }
+                onHideItem={() => {
+                  setHiddenItemIds((prev) =>
+                    prev.includes(selectedItem.id) ? prev : [...prev, selectedItem.id],
+                  );
+                  if (isolatedItemId === selectedItem.id) setIsolatedItemId(null);
+                  setHighlightedPieceFile(null);
+                  setSelectedItemId(null);
+                  showToast(`Đã ẩn ${selectedItem.nameVi ?? selectedItem.nameEn}.`);
+                }}
+                onCopyDeepLink={async () => {
+                  const hash = serializeAtlasUrlHash({
+                    systems: visibleSystemIds,
+                    view: activeLook,
+                    fma: selectedItem.id,
+                  });
+                  const url = `${window.location.origin}${window.location.pathname}${hash}`;
+                  try {
+                    await navigator.clipboard.writeText(url);
+                  } catch {
+                    // ignore clipboard fallback
+                  }
+                  showToast(`Đã copy link tới ${selectedItem.nameVi ?? selectedItem.nameEn}!`);
+                }}
+                onQuickPractice={handleQuickPracticeFromCard}
+              />
+            )}
+          </div>
+
+          {isQuizPanelVisible && currentTargetItem && (
+            <QuizPanelShell
+              dockMode={panelLayout.dockMode}
+              effectiveDockMode={effectiveDockMode}
+              collapsed={panelLayout.collapsed}
+              sideWidth={panelLayout.sideWidth}
+              bottomHeight={panelLayout.bottomHeight}
+              floatRect={panelLayout.floatRect}
+              containerRef={centerSectionRef}
+              title={quizTitle}
+              compactSummary={quizCompactSummary}
+              onChangeDockMode={panelLayout.setDockMode}
+              onToggleCollapsed={panelLayout.toggleCollapsed}
+              onResizeSide={panelLayout.setSideWidth}
+              onResizeBottom={panelLayout.setBottomHeight}
+              onChangeFloatRect={panelLayout.setFloatRect}
+              onResetLayout={panelLayout.resetPanelLayout}
+              onExitToStudy={() => handleSetMode('study')}
+            >
+              {(mode === 'test' || mode === 'practice') && (
+                <TestPrompt
+                  mode={mode}
+                  mcqKind={mcqKind}
+                  canUseFunctionMcq={canUseFunctionMcq}
+                  isMissesRun={quizIsMissesRun}
+                  targetItem={currentTargetItem}
+                  answeredCount={quizDone}
+                  totalCount={quizPoolIds.length}
+                  streak={quizStreak}
+                  timerSec={quizTimerSec}
+                  hintsOn={hintsOn}
+                  inputValue={quizInput}
+                  feedback={quizFeedback}
+                  onInputChange={setQuizInput}
+                  onCompleteCorrect={() => advanceQuizWithResult(true, false)}
+                  onSubmitWrong={() => advanceQuizWithResult(false, false)}
+                  onSkip={() => advanceQuizWithResult(false, true)}
+                  onSwitchFormat={handleLiveFormatSwitch}
+                />
+              )}
+
+              {mode === 'mcq' && activePayload && (
+                <McqPrompt
+                  mode={mode}
+                  mcqKind={mcqKind}
+                  canUseFunctionMcq={canUseFunctionMcq}
+                  isMissesRun={quizIsMissesRun}
+                  targetItem={currentTargetItem}
+                  systemItems={activePayload.items}
+                  answeredCount={quizDone}
+                  totalCount={quizPoolIds.length}
+                  streak={quizStreak}
+                  timerSec={quizTimerSec}
+                  onCompleteMcq={(isRight) => advanceQuizWithResult(isRight, false)}
+                  onSkip={() => advanceQuizWithResult(false, true)}
+                  onSwitchFormat={handleLiveFormatSwitch}
+                />
+              )}
+            </QuizPanelShell>
           )}
         </section>
 
-        <aside className="hidden min-h-0 border-l border-slate-800 bg-[#111827] lg:block">
-          {rightSidebarContent}
-        </aside>
+        {!(isQuizPanelVisible && effectiveDockMode === 'side') && (
+          <aside className="hidden min-h-0 border-l border-slate-800 bg-[#111827] lg:block">
+            {rightSidebarContent}
+          </aside>
+        )}
       </div>
+
+      {/* Bottom Lab Footer Bar (RASA parity) */}
+      <footer className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-t border-slate-800 bg-[#0f1623] px-3 py-1.5 text-[11px]">
+        <div className="flex flex-wrap items-center gap-2.5">
+          <button
+            type="button"
+            onClick={() => setExplodeBySystem((v) => !v)}
+            className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 font-semibold transition ${
+              explodeBySystem
+                ? 'border-amber-400 bg-amber-500/20 text-amber-200'
+                : 'border-slate-700 bg-slate-900/70 text-slate-200 hover:border-amber-400/70'
+            }`}
+          >
+            <Layers className="h-3 w-3" />
+            Tách toàn bộ mảnh
+          </button>
+
+          <label className="flex items-center gap-1.5 text-slate-300">
+            <span className="hidden sm:inline">Tách mô hình</span>
+            <input
+              type="range"
+              min={0}
+              max={1}
+              step={0.05}
+              value={explodeFactor}
+              onChange={(e) => setExplodeFactor(Number(e.target.value))}
+              className="w-20 accent-amber-400 sm:w-24"
+            />
+            <span className="w-8 font-mono text-[10px] text-amber-300">
+              {Math.round(explodeFactor * 100)}%
+            </span>
+          </label>
+
+          <label className="flex items-center gap-1.5 text-slate-300">
+            <span className="hidden sm:inline">Độ đục</span>
+            <input
+              type="range"
+              min={0.2}
+              max={1}
+              step={0.05}
+              value={modelOpacity}
+              onChange={(e) => setModelOpacity(Number(e.target.value))}
+              className="w-20 accent-sky-400 sm:w-24"
+            />
+            <span className="w-8 font-mono text-[10px] text-sky-300">
+              {Math.round(modelOpacity * 100)}%
+            </span>
+          </label>
+
+          <button
+            type="button"
+            onClick={handleResetAll}
+            className="inline-flex items-center gap-1 rounded-lg border border-slate-700 bg-slate-900/70 px-2.5 py-1 font-semibold text-slate-200 hover:border-sky-400"
+          >
+            <RotateCcw className="h-3 w-3" />
+            Đặt lại
+          </button>
+        </div>
+
+        <div className="flex items-center gap-3 text-[10px] text-slate-400">
+          <span className="hidden md:inline">
+            {visiblePieceCount} mảnh đang hiện · Kéo xoay · Cuộn zoom
+          </span>
+          <button
+            type="button"
+            onClick={() => setCreditsOpen(true)}
+            className="text-sky-300 hover:underline"
+          >
+            Nguồn dữ liệu: BodyParts3D 4.0
+          </button>
+        </div>
+      </footer>
 
       {/* Mobile Left Drawer */}
       {mobileLeftOpen && (
         <div className="fixed inset-0 z-40 flex lg:hidden">
-          <div className="w-72 max-w-[85vw] border-r border-slate-700 bg-[#111827] shadow-2xl">
-            <div className="flex items-center justify-between border-b border-slate-800 px-3.5 py-2.5">
-              <span className="text-xs font-bold uppercase text-slate-300">Hệ &amp; Góc nhìn</span>
+          <div className="flex w-72 max-w-[85vw] flex-col border-r border-slate-700 bg-[#111827] shadow-2xl">
+            <div className="flex shrink-0 items-center justify-between border-b border-slate-800 px-3.5 py-2.5">
+              <span className="text-xs font-bold uppercase text-slate-300">Các lớp &amp; Tra cứu</span>
               <button
                 type="button"
                 onClick={() => setMobileLeftOpen(false)}
@@ -1158,7 +2220,7 @@ export default function App() {
                 <X className="h-4 w-4" />
               </button>
             </div>
-            <div className="h-[calc(100%-41px)]">{leftSidebarContent}</div>
+            <div className="min-h-0 flex-1">{leftSidebarContent}</div>
           </div>
           <div
             className="flex-1 bg-slate-950/60"
@@ -1207,6 +2269,52 @@ export default function App() {
         onGoAgain={() => startQuiz(mode, filteredPool, false)}
         onClose={() => setResultsOpen(false)}
       />
+
+      <Reference3DModal open={refModalOpen} onClose={() => setRefModalOpen(false)} />
+      <GuideModal open={guideOpen} onClose={() => setGuideOpen(false)} />
+      <SourceCreditsModal open={creditsOpen} onClose={() => setCreditsOpen(false)} />
+    </div>
+  );
+}
+
+function LayerLevelRow({
+  label,
+  level,
+  icon,
+  onChange,
+}: {
+  label: string;
+  level: LayerLevel;
+  icon?: React.ReactNode;
+  onChange: (next: LayerLevel) => void;
+}) {
+  const opts: { v: LayerLevel; t: string }[] = [
+    { v: 0, t: 'Tắt' },
+    { v: 1, t: 'Mờ' },
+    { v: 2, t: 'Rõ' },
+  ];
+  return (
+    <div className="rounded-lg border border-slate-800 bg-slate-900/60 p-2">
+      <div className="mb-1.5 flex items-center gap-1.5 text-xs text-slate-200">
+        {icon}
+        <span className="truncate">{label}</span>
+      </div>
+      <div className="grid grid-cols-3 gap-1">
+        {opts.map((o) => (
+          <button
+            key={o.v}
+            type="button"
+            onClick={() => onChange(o.v)}
+            className={`rounded border px-1.5 py-1 text-[10px] font-semibold transition ${
+              level === o.v
+                ? 'border-sky-400 bg-sky-500/20 text-sky-100'
+                : 'border-slate-800 bg-slate-950/60 text-slate-400 hover:border-slate-700 hover:text-slate-200'
+            }`}
+          >
+            {o.t}
+          </button>
+        ))}
+      </div>
     </div>
   );
 }

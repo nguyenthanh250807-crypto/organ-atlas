@@ -1,0 +1,291 @@
+{
+  "lessonId": "hh_gp_phoi_phe_quan",
+  "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+  "questions": [
+    {
+      "id": "hh_gp_phoi_phe_quan_q01",
+      "lessonId": "hh_gp_phoi_phe_quan",
+      "difficulty": "easy",
+      "question": "Hai phổi nằm trong lồng ngực được ngăn cách nhau bởi khoang nào sau đây?",
+      "options": {
+        "A": "Ổ màng phổi",
+        "B": "Ngách sườn hoành",
+        "C": "Khoang trung thất",
+        "D": "Khoang ngoài tim"
+      },
+      "correctKey": "C",
+      "tags": ["phổi", "đại cương"],
+      "explanation": "Hai phổi nằm trong lồng ngực và được ngăn cách nhau bởi một khoang gọi là trung thất.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 61,
+      "sourceQuote": "Hai phổi nằm trong lồng ngực được ngăn cách nhau bởi một khoang gọi là trung thất.",
+      "targetSectionId": "hinh-the-ngoai"
+    },
+    {
+      "id": "hh_gp_phoi_phe_quan_q02",
+      "lessonId": "hh_gp_phoi_phe_quan",
+      "difficulty": "easy",
+      "question": "Ở phía trước, đỉnh phổi nằm cao hơn phần trong xương đòn khoảng bao nhiêu?",
+      "options": {
+        "A": "Khoảng 3 cm",
+        "B": "Khoảng 1 cm",
+        "C": "Khoảng 6 cm",
+        "D": "Khoảng 8 cm"
+      },
+      "correctKey": "A",
+      "tags": ["đỉnh phổi", "mốc chiếu"],
+      "explanation": "Đỉnh phổi ngang mức đầu sau xương sườn I, còn phía trước nằm ở trên phần trong xương đòn khoảng 3 cm.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 62,
+      "sourceQuote": "Đỉnh phổi ngang mức đầu sau xương sườn I, còn phía trước thì ở trên phần trong xương đòn khoảng 3cm.",
+      "targetSectionId": "hinh-the-ngoai"
+    },
+    {
+      "id": "hh_gp_phoi_phe_quan_q03",
+      "lessonId": "hh_gp_phoi_phe_quan",
+      "difficulty": "easy",
+      "question": "Theo mô tả ở Bài 31, rốn phổi ở mặt trong có hình dạng giống vật nào?",
+      "options": {
+        "A": "Hình chiếc lá ba thùy",
+        "B": "Hình một chiếc hình nón",
+        "C": "Hình chiếc vòng chữ C",
+        "D": "Hình chiếc vợt bóng bàn"
+      },
+      "correctKey": "D",
+      "tags": ["rốn phổi", "hình thể"],
+      "explanation": "Rốn phổi có hình một chiếc vợt bóng bàn, là nơi các thành phần của cuống phổi đi qua.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 64,
+      "sourceQuote": "Rốn phổi có hình một chiếc vợt bóng bàn là nơi có các thành phần của cuống phổi",
+      "targetSectionId": "ron-phoi-bo-truoc"
+    },
+    {
+      "id": "hh_gp_phoi_phe_quan_q04",
+      "lessonId": "hh_gp_phoi_phe_quan",
+      "difficulty": "easy",
+      "question": "Đường chiếu bờ trước của phổi lên thành ngực kéo dài từ đỉnh phổi tới sụn sườn nào?",
+      "options": {
+        "A": "Đầu trong sụn sườn IV",
+        "B": "Đầu trong sụn sườn VI",
+        "C": "Đầu trong sụn sườn VIII",
+        "D": "Đầu trong sụn sườn X"
+      },
+      "correctKey": "B",
+      "tags": ["bờ trước phổi", "mốc chiếu"],
+      "explanation": "Bờ trước chiếu lên thành ngực ngay sát đường giữa từ đỉnh phổi tới đầu trong sụn sườn VI.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 64,
+      "sourceQuote": "chiếu lên thành ngực ngay sát đường giữa kéo dài từ đỉnh phổi tới đầu trong sụn sườn VI.",
+      "targetSectionId": "ron-phoi-bo-truoc"
+    },
+    {
+      "id": "hh_gp_phoi_phe_quan_q05",
+      "lessonId": "hh_gp_phoi_phe_quan",
+      "difficulty": "easy",
+      "question": "Các tĩnh mạch trong mỗi phổi cuối cùng tập hợp lại đổ vào tâm nhĩ trái qua bao nhiêu thân?",
+      "options": {
+        "A": "Bốn tĩnh mạch phổi",
+        "B": "Một tĩnh mạch phổi",
+        "C": "Hai tĩnh mạch phổi",
+        "D": "Ba tĩnh mạch phổi"
+      },
+      "correctKey": "C",
+      "tags": ["tĩnh mạch phổi", "tuần hoàn"],
+      "explanation": "Các tĩnh mạch phổi cuối cùng tập hợp thành hai tĩnh mạch phổi ở mỗi phổi (trên và dưới) để đổ vào tâm nhĩ trái.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 70,
+      "sourceQuote": "tập hợp thành hai tĩnh mạch phổi ở mỗi phổi để đổ vào tâm nhĩ trái.",
+      "targetSectionId": "mach-mau-bach-huyet"
+    },
+    {
+      "id": "hh_gp_phoi_phe_quan_q06",
+      "lessonId": "hh_gp_phoi_phe_quan",
+      "difficulty": "easy",
+      "question": "Đám rối phổi được tạo nên bởi các sợi giao cảm cùng các nhánh của dây thần kinh nào?",
+      "options": {
+        "A": "Dây thần kinh hoành",
+        "B": "Dây thần kinh thiệt hầu",
+        "C": "Dây thần kinh hạ thiệt",
+        "D": "Dây thần kinh lang thang"
+      },
+      "correctKey": "D",
+      "tags": ["thần kinh phổi", "đám rối phổi"],
+      "explanation": "Đám rối phổi do các sợi thần kinh giao cảm và các nhánh của dây thần kinh lang thang tạo nên.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 71,
+      "sourceQuote": "tạo nên bởi các sợi thần kinh giao cảm và các nhánh của dây thần kinh lang thang.",
+      "targetSectionId": "mach-mau-bach-huyet"
+    },
+    {
+      "id": "hh_gp_phoi_phe_quan_q07",
+      "lessonId": "hh_gp_phoi_phe_quan",
+      "difficulty": "easy",
+      "question": "Màng phổi là một thanh mạc gồm hai lá nào bao quanh ổ màng phổi?",
+      "options": {
+        "A": "Màng ngoài và màng trong",
+        "B": "Màng phổi thành và tạng",
+        "C": "Màng xơ và màng cơ",
+        "D": "Màng sườn và màng đỉnh"
+      },
+      "correctKey": "B",
+      "tags": ["màng phổi", "cấu tạo"],
+      "explanation": "Màng phổi gồm màng phổi thành và màng phổi tạng; khoảng giữa hai lá là ổ màng phổi.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 72,
+      "sourceQuote": "Màng phổi là một thanh mạc gồm hai lá : màng phổi thành và màng phổi tạng.",
+      "targetSectionId": "mang-phoi"
+    },
+    {
+      "id": "hh_gp_phoi_phe_quan_q08",
+      "lessonId": "hh_gp_phoi_phe_quan",
+      "difficulty": "medium",
+      "question": "Ở rốn phổi, vị trí của động mạch phổi so với phế quản chính khác nhau giữa hai bên như thế nào?",
+      "options": {
+        "A": "Bên phải nằm trước phế quản chính; bên trái nằm trên phế quản chính",
+        "B": "Bên phải nằm sau phế quản chính; bên trái nằm dưới phế quản chính",
+        "C": "Bên phải nằm trên phế quản chính; bên trái nằm trước phế quản chính",
+        "D": "Bên phải nằm dưới phế quản chính; bên trái nằm sau phế quản chính"
+      },
+      "correctKey": "A",
+      "tags": ["rốn phổi", "cuống phổi"],
+      "explanation": "Động mạch phổi nằm phía trước phế quản chính ở phổi phải và phía trên phế quản chính ở phổi trái; hai tĩnh mạch phổi nằm trước và dưới.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 64,
+      "sourceQuote": "ở phía trước (đối với phổi phải) hoặc trên phế quản chính (đối với phổi trái)",
+      "targetSectionId": "ron-phoi-bo-truoc"
+    },
+    {
+      "id": "hh_gp_phoi_phe_quan_q09",
+      "lessonId": "hh_gp_phoi_phe_quan",
+      "difficulty": "medium",
+      "question": "Liên quan giải phẫu nào qua vòm hoành ở đáy phổi gây biến chứng áp xe lan lên phổi?",
+      "options": {
+        "A": "Áp xe thành dạ dày lan trực tiếp qua trung thất lên đỉnh phổi",
+        "B": "Áp xe tụy lan ngược qua lỗ tĩnh mạch chủ vào ổ màng phổi",
+        "C": "Áp xe lách vỡ xuyên qua khuyết tim vào thùy giữa phổi phải",
+        "D": "Áp xe mặt trên gan có thể vỡ qua cơ hoành gây áp xe phổi"
+      },
+      "correctKey": "D",
+      "tags": ["đáy phổi", "lâm sàng"],
+      "explanation": "Mặt hoành đáy phổi áp sát vòm hoành, liên quan các tạng ổ bụng đặc biệt với gan; một áp xe mặt trên gan có thể vỡ qua cơ hoành lên phổi.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 61,
+      "sourceQuote": "Một áp xe ở mặt trên gan có thể vỡ qua cơ hoành lên phổi gây áp xe phổi.",
+      "targetSectionId": "hinh-the-ngoai"
+    },
+    {
+      "id": "hh_gp_phoi_phe_quan_q10",
+      "lessonId": "hh_gp_phoi_phe_quan",
+      "difficulty": "medium",
+      "question": "Ở người Việt Nam, tỷ lệ phân thùy 6 có thêm phân thùy dưới đỉnh là bao nhiêu ở hai phổi?",
+      "options": {
+        "A": "12% ở phổi phải và 2,2% ở phổi trái",
+        "B": "34% ở phổi phải và 54% ở phổi trái",
+        "C": "54% ở phổi phải và 34% ở phổi trái",
+        "D": "2,2% ở phổi phải và 12% ở phổi trái"
+      },
+      "correctKey": "B",
+      "tags": ["phân thùy", "người Việt Nam"],
+      "explanation": "Theo số liệu Bài 31, ở người Việt Nam có 34% phổi phải và 54% phổi trái mà phân thùy 6 có thêm phân thùy dưới đỉnh.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 68,
+      "sourceQuote": "34% phổi phải ở người Việt Nam phân thùy 6 có thêm phân thùy dưới đỉnh.",
+      "targetSectionId": "cay-phe-quan-phan-thuy"
+    },
+    {
+      "id": "hh_gp_phoi_phe_quan_q11",
+      "lessonId": "hh_gp_phoi_phe_quan",
+      "difficulty": "medium",
+      "question": "Nguyên ủy nuôi dưỡng của động mạch phế quản trái và phải khác nhau như thế nào?",
+      "options": {
+        "A": "Bên trái từ động mạch dưới đòn; bên phải từ thân động mạch phổi",
+        "B": "Bên trái từ động mạch ngực trong; bên phải từ động mạch chủ ngực",
+        "C": "Bên trái từ động mạch chủ; bên phải từ gian sườn sau thứ 3",
+        "D": "Bên trái từ gian sườn sau thứ 3; bên phải từ động mạch chủ"
+      },
+      "correctKey": "C",
+      "tags": ["mạch phế quản", "nguồn gốc"],
+      "explanation": "Động mạch phế quản tách ra ở động mạch chủ đối với bên trái và từ động mạch gian sườn sau thứ 3 đối với bên phải.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 71,
+      "sourceQuote": "tách ra ở động mạch chủ đối với bên trái và từ động mạch gian sườn sau thứ 3 đối với bên phải",
+      "targetSectionId": "mach-mau-bach-huyet"
+    },
+    {
+      "id": "hh_gp_phoi_phe_quan_q12",
+      "lessonId": "hh_gp_phoi_phe_quan",
+      "difficulty": "medium",
+      "question": "Tại sao trong phẫu thuật cắt phân thùy phổi, bác sĩ dựa vào tĩnh mạch phổi làm mốc giới hạn?",
+      "options": {
+        "A": "Vì nhiều tĩnh mạch chạy ở chu vi hay ranh giới giữa các đơn vị phổi",
+        "B": "Vì các tĩnh mạch phổi nằm ngay bên trong lòng phế quản phân thùy",
+        "C": "Vì tĩnh mạch phổi hoàn toàn trùng khít với đường đi động mạch phổi",
+        "D": "Vì tĩnh mạch phổi dẫn máu nuôi trực tiếp cho sụn khí phế quản"
+      },
+      "correctKey": "A",
+      "tags": ["tĩnh mạch phổi", "phẫu thuật"],
+      "explanation": "Ngoài tĩnh mạch đi trong đơn vị phổi, có các tĩnh mạch đi ở chu vi hoặc ranh giới giữa các đơn vị nên được coi là mốc vào giới hạn phân thùy.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 71,
+      "sourceQuote": "tĩnh mạch được coi là nơi đi vào các giới hạn của phân thùy trong phẫu thuật cắt bỏ phân thùy",
+      "targetSectionId": "mach-mau-bach-huyet"
+    },
+    {
+      "id": "hh_gp_phoi_phe_quan_q13",
+      "lessonId": "hh_gp_phoi_phe_quan",
+      "difficulty": "medium",
+      "question": "Bạch huyết từ hạch phế quản phổi ở rốn phổi tiếp tục đổ trực tiếp về nhóm hạch nào?",
+      "options": {
+        "A": "Các hạch dưới hàm và cổ sâu dọc tĩnh mạch cảnh trong",
+        "B": "Các hạch nách giữa và chuỗi hạch ngực trong hai bên",
+        "C": "Các hạch thân tạng và hạch cạnh động mạch chủ bụng",
+        "D": "Các hạch khí phế quản trên và dưới chỗ chia khí quản"
+      },
+      "correctKey": "D",
+      "tags": ["bạch huyết phổi", "rốn phổi"],
+      "explanation": "Hạch bạch huyết phổi đổ vào hạch phế quản phổi ở rốn phổi, rồi cuối cùng đổ vào các hạch khí phế quản trên và dưới ở chỗ chia đôi khí quản.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 71,
+      "sourceQuote": "để cuối cùng đổ vào các hạch khí phế quản trên (nodi lymphatici tracheobronchiales superiores)",
+      "targetSectionId": "mach-mau-bach-huyet"
+    },
+    {
+      "id": "hh_gp_phoi_phe_quan_q14",
+      "lessonId": "hh_gp_phoi_phe_quan",
+      "difficulty": "medium",
+      "question": "Lớp mạc nội ngực ở đỉnh màng phổi và mặt trên cơ hoành được đặt tên lần lượt là gì?",
+      "options": {
+        "A": "Mạc hoành – màng phổi ở đỉnh; dây chằng phổi ở cơ hoành",
+        "B": "Màng trên màng phổi ở đỉnh; mạc hoành – màng phổi ở cơ hoành",
+        "C": "Màng ngoài tim ở đỉnh; mạc nội ngực trung thất ở cơ hoành",
+        "D": "Dây chằng phổi ở đỉnh; màng trên màng phổi ở cơ hoành"
+      },
+      "correctKey": "B",
+      "tags": ["màng phổi thành", "mạc nội ngực"],
+      "explanation": "Phần mạc nội ngực ngăn cách màng phổi với cơ hoành gọi là mạc hoành – màng phổi; phần tương ứng đỉnh màng phổi gọi là màng trên màng phổi.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 72,
+      "sourceQuote": "Phần mạc nội ngực ở đây ngăn cách màng phổi với cơ hoành gọi là mạc hoành - màng phổi",
+      "targetSectionId": "mang-phoi"
+    },
+    {
+      "id": "hh_gp_phoi_phe_quan_q15",
+      "lessonId": "hh_gp_phoi_phe_quan",
+      "difficulty": "medium",
+      "question": "Ngách sườn hoành chiếu lên thành ngực ở đường nách giữa và cách đường giữa sau 10 cm ngang mức nào?",
+      "options": {
+        "A": "Xương sườn 8 ở đường nách giữa và xương sườn 9 phía sau",
+        "B": "Xương sườn 9 ở đường nách giữa và xương sườn 10 phía sau",
+        "C": "Xương sườn 10 ở đường nách giữa và xương sườn 11 phía sau",
+        "D": "Xương sườn 11 ở đường nách giữa và xương sườn 12 phía sau"
+      },
+      "correctKey": "C",
+      "tags": ["ngách sườn hoành", "mốc chiếu"],
+      "explanation": "Ngách sườn hoành chiếu thấp hơn bờ dưới phổi: ngang xương sườn 10 ở đường nách giữa và xương sườn 11 ở cách đường giữa sau 10 cm.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+      "sourcePage": 72,
+      "sourceQuote": "ngang mức xương sườn 10 ở đường nách giữa, xương sườn 11 ở cách đường giữa sau 10cm",
+      "targetSectionId": "mang-phoi"
+    }
+  ]
+}

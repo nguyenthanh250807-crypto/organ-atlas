@@ -1,0 +1,149 @@
+{
+  "id": "hh_gp_co_hoanh_co_che",
+  "moduleId": "ho-hap",
+  "folderId": "giai-phau-mo-phoi",
+  "title": "Cơ thành ngực – bụng và giải phẫu cơ hoành",
+  "shortTitle": "GP Cơ hoành & cơ thành ngực – bụng",
+  "sourceFile": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền",
+  "pageCount": 8,
+  "pdfPath": null,
+  "objectives": [
+    "Mô tả được nguyên ủy, bám tận, thần kinh vận động và động tác của cơ ngang ngực và cơ nâng sườn.",
+    "Trình bày được phân lớp các cơ thành bụng trước bên, đặc điểm cơ chéo bụng ngoài và cơ chéo bụng trong.",
+    "Xác định được nguyên ủy ba phần, trung tâm gân, ba lỗ chính, các khe và mốc đối chiếu của cơ hoành.",
+    "Giải thích được mạch máu, thần kinh chi phối và cơ chế hô hấp cùng các chức năng khác của cơ hoành."
+  ],
+  "linkedFmaIds": [
+    "muscles_fascia:FMA13295",
+    "muscles_fascia:FMA9756",
+    "muscles_fascia:FMA9757",
+    "muscles_fascia:FMA9758",
+    "muscles_fascia:FMA9761",
+    "muscles_fascia:FMA9762",
+    "muscles_fascia:FMA13336",
+    "muscles_fascia:FMA13337",
+    "muscles_fascia:FMA13398",
+    "muscles_fascia:FMA13399",
+    "muscles_fascia:FMA64829",
+    "muscles_fascia:FMA13408",
+    "muscles_fascia:FMA13409",
+    "muscles_fascia:FMA13375",
+    "muscles_fascia:FMA13376"
+  ],
+  "toc": [
+    { "id": "co-thanh-nguc", "label": "1. Cơ ngang ngực & cơ nâng sườn" },
+    { "id": "co-thanh-bung", "label": "2. Các cơ thành bụng trước bên" },
+    { "id": "co-hoanh-nguyen-uy", "label": "3. Nguyên ủy & trung tâm gân" },
+    { "id": "lo-khe-doi-chieu", "label": "4. Lỗ, khe & đối chiếu cơ hoành" },
+    { "id": "mach-tk-dong-tac", "label": "5. Mạch, thần kinh & động tác" }
+  ],
+  "sections": [
+    {
+      "id": "co-thanh-nguc",
+      "heading": "1. Cơ ngang ngực và cơ nâng sườn (Bài 29)",
+      "sourcePage": 34,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Đặc điểm", "Cơ ngang ngực (PDF tr.34 / sách tr.33)", "Cơ nâng sườn (PDF tr.34 / sách tr.33)"],
+          "rows": [
+            ["Nguyên ủy", "1/2 dưới mặt sau xương ức và mỏm mũi kiếm", "Mỏm ngang đốt sống ngực N7 đến N11"],
+            ["Bám tận", "Mặt sau sụn sườn 2 (hoặc 3) tới sụn sườn 6", "Mặt ngoài xương kế cận dưới, giữa củ sườn và góc sườn"],
+            ["Thần kinh vận động", "Các thần kinh gian sườn", "Nhánh sau thần kinh gai sống từ cổ VIII đến ngực XI"],
+            ["Động tác", "Chưa rõ (theo sách gốc)", "Cùng lớp cơ gian sườn ngoài, nâng xương sườn lúc hít vào"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "co-thanh-bung",
+      "heading": "2. Các cơ thành bụng trước bên",
+      "sourcePage": 35,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Phân nhóm (PDF tr.34 / sách tr.33): phía trước có cơ thẳng bụng và cơ tháp; hai bên có ba cơ xếp từ nông vào sâu gồm cơ chéo bụng ngoài, cơ chéo bụng trong và cơ ngang bụng.",
+            "Cơ chéo bụng ngoài (PDF tr.35 / sách tr.34): lớp nông nhất, xuất phát bởi 8 trẽ bám mặt ngoài 8 xương sườn dưới. Bờ sau cùng bờ ngoài cơ lưng rộng và mào chậu giới hạn tam giác thắt lưng (nơi có thể thoát vị thành bụng). Vận động bởi nhánh 6 thần kinh gian sườn dưới, thần kinh dưới sườn và đôi khi thần kinh chậu – hạ vị.",
+            "Cơ chéo bụng trong (PDF tr.35–36 / sách tr.34–35): nằm sâu dưới cơ chéo bụng ngoài. Thớ trên tỏa chếch lên bám ba xương sườn cuối; thớ giữa chạy ngang ra trước tạo cân bám đường trắng, ở 2/3 trên cân tách hai lá."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Lưu ý giới hạn mô hình 3D BodyParts3D",
+          "text": "Các cơ thành bụng – thắt lưng gồm cơ thẳng bụng, cơ chéo bụng trong, cơ ngang bụng và cơ vuông thắt lưng hiện chưa có mesh tách riêng trong tệp `muscles_fascia.json` của BodyParts3D. Trong bài này có thể quan sát trực tiếp cơ hoành, các cơ gian sườn, cơ ngang ngực, cơ chéo bụng ngoài và các cơ hô hấp phụ."
+        }
+      ]
+    },
+    {
+      "id": "co-hoanh-nguyen-uy",
+      "heading": "3. Đại cương, nguyên ủy ba phần và trung tâm gân cơ hoành",
+      "sourcePage": 46,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cơ hoành là cơ dẹt, rộng, hình vòm mặt lõm hướng xuống bụng, ngăn cách lồng ngực với ổ bụng; gồm phần cơ xung quanh và trung tâm gân ở giữa nên được ví như nhiều cơ hai bụng hợp lại (PDF tr.44 / sách tr.43)."
+        },
+        {
+          "type": "table",
+          "headers": ["Phần nguyên ủy", "Vị trí bám & chi tiết giải phẫu (PDF tr.45–46)"],
+          "rows": [
+            ["Phần ức (PDF tr.45)", "1–2 bó nhỏ bám mặt sau mỏm mũi kiếm; cùng phần sườn tạo khe ức – sườn có bó mạch thượng vị trên đi qua (nơi có thể thoát vị cơ hoành)"],
+            ["Phần sườn (PDF tr.46)", "6 xương sườn cuối; các trẽ bám xương sườn X, XI, XII đan lẫn với cơ ngang bụng"],
+            ["Phần thắt lưng – trụ phải", "Thân 3 (hay 4) đốt sống thắt lưng trên và các đĩa gian sống tương ứng"],
+            ["Phần thắt lưng – trụ trái", "Thường cao hơn trụ phải 1 đốt sống, bám thân và đĩa gian sống 2 (hay 3) đốt thắt lưng trên"],
+            ["Dây chằng cung trong", "Bắc ngang trước cơ thắt lưng"],
+            ["Dây chằng cung ngoài", "Bắc ngang trước cơ vuông thắt lưng"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Trung tâm gân: là nơi bám tận của cơ hoành, có hình ba lá gồm lá trước, lá phải và lá trái (PDF tr.46–47 / sách tr.45–46).",
+            "Tam giác thắt lưng – sườn: đôi khi các sợi cơ từ dây chằng cung ngoài bị khuyết tạo khoảng tam giác chỉ có mô liên kết che phủ, khiến đáy phổi – màng phổi gần như liên quan trực tiếp với thận và tuyến thượng thận."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lo-khe-doi-chieu",
+      "heading": "4. Ba lỗ chính, các khe cơ hoành và đối chiếu lên thành ngực",
+      "sourcePage": 47,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Lỗ / Khe", "Vị trí / Mốc đốt sống", "Thành phần đi qua (PDF tr.47 / sách tr.46)"],
+          "rows": [
+            ["Lỗ tĩnh mạch chủ", "Trung tâm gân (giữa lá phải & lá trước); đĩa gian sống N8–N9", "Tĩnh mạch chủ dưới; đôi khi thần kinh hoành phải ở phía trước ngoài"],
+            ["Lỗ động mạch chủ", "Trước cột sống; ngang N12 (do 2 trụ hợp lại)", "Động mạch chủ ngực xuống bụng, ống ngực phía sau; đôi khi nhánh tĩnh mạch đơn/bán đơn hoặc thần kinh tạng"],
+            ["Lỗ thực quản", "Phần cơ; ngang N10", "Thực quản, thân thần kinh lang thang trái (trước) và phải (sau), nhánh nối mạch hoành & cửa – chủ"],
+            ["Khe phía trong (mỗi trụ)", "Khe dọc xẻ trụ", "Thần kinh tạng lớn và thần kinh tạng bé"],
+            ["Khe phía ngoài (mỗi trụ)", "Khe dọc ngoài trụ", "Chuỗi hạch giao cảm và tĩnh mạch đơn (phải) hoặc bán đơn (trái)"],
+            ["Khe ức – sườn (PDF tr.45)", "Giữa phần ức và phần sườn", "Bó mạch thượng vị trên"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ở tư thế đứng và giữa kỳ hô hấp bình thường: vòm hoành phải ngang khoảng gian sườn 4 (trước) và gian sườn 9 (sau); vòm hoành trái ngang khoảng gian sườn 5 (trước) và gian sườn 10 (sau). Trung tâm hoành ngang bờ trên mỏm mũi kiếm xương ức."
+        }
+      ]
+    },
+    {
+      "id": "mach-tk-dong-tac",
+      "heading": "5. Mạch máu, thần kinh và động tác của cơ hoành",
+      "sourcePage": 48,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Cấp máu: sách gốc ghi 'ba nguồn mạch chính' nhưng liệt kê 4 mục — động mạch hoành trên (từ động mạch chủ ngực), động mạch hoành dưới (từ động mạch chủ bụng), các nhánh từ trung thất sau và động mạch cơ hoành (từ động mạch ngực trong).",
+            "Thần kinh vận động: chủ yếu do thần kinh hoành (nhánh đám rối cổ), mỗi nửa cơ hoành do một thần kinh hoành chi phối; thêm nhánh của 6 thần kinh gian sườn cuối. Sợi cảm giác chi phối màng ngoài tim, màng phổi trung thất và phúc mạc phủ mặt dưới cơ hoành.",
+            "Cơ chế hô hấp: khi co, vòm hoành hạ xuống làm lồng ngực giãn to theo chiều dọc, áp lực trong lồng ngực giảm, giúp không khí từ bên ngoài đi vào phổi.",
+            "Các tác dụng khác: đè ép lên gan làm tăng áp lực ổ bụng đẩy máu tĩnh mạch về tim; phối hợp cơ thành bụng khi rặn đại tiện, sinh đẻ; phần ở lỗ thực quản đóng vai trò như cơ thắt thực quản. Co đột ngột gây nôn, nấc."
+          ]
+        }
+      ]
+    }
+  ]
+}

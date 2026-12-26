@@ -1,0 +1,136 @@
+{
+  "id": "pt_b1_tieu_hoa",
+  "moduleId": "tieu-hoa",
+  "folderId": "giai-phau-mo-phoi",
+  "title": "Phôi thai học hệ tiêu hóa",
+  "shortTitle": "Phôi thai học tiêu hóa",
+  "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+  "pageCount": 9,
+  "pdfPath": null,
+  "objectives": [
+    "Trình bày được sự hình thành và phát triển của các đoạn ruột trong thời kỳ phôi thai.",
+    "Giải thích được một số dị tật thường gặp của hệ tiêu hóa."
+  ],
+  "linkedFmaIds": [
+    "FMA71132",
+    "FMA7131",
+    "FMA7148",
+    "FMA7206",
+    "FMA7197",
+    "FMA7202",
+    "FMA14539",
+    "FMA14665",
+    "FMA7198",
+    "FMA10419",
+    "FMA7200",
+    "FMA7207",
+    "FMA7208",
+    "FMA7201",
+    "FMA14541",
+    "FMA14542",
+    "FMA14545",
+    "FMA14546",
+    "FMA14547",
+    "FMA14544",
+    "FMA14749"
+  ],
+  "toc": [
+    { "id": "ong-ruot-nguyen-thuy", "label": "1. Ống ruột nguyên thủy" },
+    { "id": "ruot-truoc", "label": "2. Phát triển đoạn sau ruột trước" },
+    { "id": "ruot-giua", "label": "3. Phát triển ruột giữa" },
+    { "id": "ruot-sau", "label": "4. Phát triển ruột sau" },
+    { "id": "di-tat", "label": "5. Dị tật bẩm sinh" }
+  ],
+  "sections": [
+    {
+      "id": "ong-ruot-nguyen-thuy",
+      "heading": "1. Ống ruột nguyên thủy",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Do sự khép mình của phôi, khoang lợp nội bì chia thành ống ruột nguyên thủy (trong phôi, kín 2 đầu) và phần ngoài phôi (túi noãn hoàng, niệu nang)."
+        },
+        {
+          "type": "table",
+          "headers": ["Đoạn ống ruột", "Giới hạn theo bài giảng", "Cơ quan tạo thành"],
+          "rows": [
+            ["Ruột trước", "Ruột họng (màng họng → miệng ống thanh – khí quản) & đoạn sau (→ gốc mầm gan, đường dẫn mật)", "Thực quản, dạ dày, một phần tá tràng, gan, đường dẫn mật, tụy"],
+            ["Ruột giữa", "Dưới mầm gan → chỗ nối 2/3 phải và 1/3 trái đại tràng ngang", "Đoạn xa tá tràng, hỗng–hồi tràng, manh tràng, ruột thừa, đại tràng lên, 2/3 đại tràng ngang (tr.5)"],
+            ["Ruột sau", "Từ chỗ nối 2/3 gần – 1/3 xa đại tràng ngang → màng nhớp", "1/3 xa đại tràng ngang, đại tràng xuống, xích ma, trực tràng, đoạn trên ống hậu môn (tr.6)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ruot-truoc",
+      "heading": "2. Sự phát triển của đoạn sau ruột trước",
+      "sourcePage": 4,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Thực quản (tr.1): vách khí – thanh quản ngăn đoạn sau ruột trước thành ống thanh – khí quản (phía bụng) và thực quản (phía lưng).",
+            "Dạ dày (tr.2): xuất hiện khoảng tuần thứ 5 dạng đoạn nở hình thoi. Xoay theo 2 trục: (1) trục dọc 90º theo chiều kim đồng hồ (mặt trái ra trước, bờ sau phát triển nhanh thành bờ cong lớn); (2) trục trước – sau (môn vị lên trên sang phải, tâm vị sang trái chếch xuống).",
+            "Tá tràng (tr.3): do đoạn cuối ruột trước và đoạn đầu ruột giữa tạo ra; do dạ dày xoay nên có hình chữ U cong sang phải.",
+            "Gan và đường dẫn mật (tr.3–4): giữa tuần thứ 3, mầm gan nguyên thủy tiến vào vách ngang; dây tế bào gan phối hợp xoang máu từ TM noãn hoàng và TM rốn tạo nhu mô gan; mô liên kết từ trung mô vách ngang. Mầm sau nảy từ cuống mầm gan tạo túi mật và ống túi mật; đoạn dưới cuống mầm gan thành ống mật chủ.",
+            "Tụy (tr.4–5): khoảng tuần thứ 4 từ 2 mầm nội bì. Mầm tụy bụng tạo đầu tụy và ống tụy chính (Wirsung); mầm tụy lưng tạo phần trên đầu tụy, thân, đuôi tụy và ống tụy phụ (Santorini). Tháng thứ 2, mầm bụng và ống mật chủ di chuyển về phía lưng sáp nhập mầm lưng. Tiểu đảo tụy nội tiết phát sinh từ nhu mô tụy ngoại tiết rồi tách rời."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ruot-giua",
+      "heading": "3. Sự phát triển của ruột giữa",
+      "sourcePage": 6,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Ở phôi khoảng 5 mm, ruột giữa thông túi noãn hoàng qua cuống noãn hoàng (tr.5).",
+            "Ruột giữa dài ra nhanh tạo quai ruột nguyên thủy: đoạn trên thành đoạn xa tá tràng, hỗng tràng và một phần hồi tràng; đoạn dưới thành phần dưới hồi tràng, manh tràng, ruột thừa, đại tràng lên và 2/3 đại tràng ngang (tr.5).",
+            "Thoát vị sinh lý (tr.5): khoảng tuần thứ 6, các quai ruột giữa tiến vào khoang ngoài phôi trong dây rốn.",
+            "Xoay trục & thụt về ổ bụng (tr.6): quai ruột xoay khoảng 270° (bản in PDF ghi 2700) ngược chiều kim đồng hồ quanh trục ĐM mạc treo ruột trên; cuối tháng thứ 3 thụt trở lại khoang màng bụng."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ruot-sau",
+      "heading": "4. Sự phát triển của ruột sau",
+      "sourcePage": 7,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Vách niệu – trực tràng (tr.6) chia ổ nhớp thành xoang niệu – sinh dục nguyên thủy (phía trước) và ống hậu môn – trực tràng (phía sau).",
+            "Khoảng tuần thứ 7, vách niệu nang dính vào màng nhớp (tạo đáy chậu), chia màng nhớp thành màng niệu – sinh dục và màng hậu môn.",
+            "Khoảng tuần thứ 9, màng hậu môn nằm ở đáy lõm hậu môn (ngoại bì) rồi rách → phần trên ống hậu môn lợp biểu mô nội bì, phần dưới lợp biểu mô ngoại bì."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "di-tat",
+      "heading": "5. Sự phát triển bất thường (dị tật bẩm sinh)",
+      "sourcePage": 8,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Nhóm dị tật", "Các dạng thường gặp theo bài giảng"],
+          "rows": [
+            ["Ruột trước (tr.7)", "Rò khí – thực quản, tịt thực quản; phì đại môn vị (phì đại lớp cơ vòng); tịt túi mật và đường dẫn mật (không xảy ra không bào hóa); tụy hình vòng, mô tụy lạc chỗ"],
+            ["Ruột giữa (tr.8)", "Di tích cuống noãn hoàng (túi thừa Merkel gặp ở 2–4% trẻ, bình thường cuống biến mất tuần thứ 6; u nang noãn hoàng; lỗ rò rốn – mạc – treo); thoát vị rốn bẩm sinh; thoát tạng ổ bụng; xoay bất thường gây xoắn; tịt và hẹp ống tiêu hóa"],
+            ["Ruột sau (tr.8)", "Không thủng hậu môn (màng hậu môn không rách); tịt trực tràng; rò trực tràng (trực tràng – âm đạo, bàng quang, niệu đạo)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Lưu ý chính tả nguyên bản trong PDF",
+          "text": "Bài giảng gốc (pt_b1_tieu_hoa, tr.7–8) in là \"túi thừa Merkel\". Các trích dẫn nguyên văn (sourceQuote) trong ngân hàng câu hỏi giữ đúng chính tả của PDF; thuật ngữ này tương ứng với túi thừa Meckel."
+        }
+      ]
+    }
+  ]
+}

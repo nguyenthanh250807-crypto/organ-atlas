@@ -1,0 +1,336 @@
+{
+  "lessonId": "hs_b2_gan_mat",
+  "sourceFile": "HÓA_SINH_GAN8.pdf",
+  "questions": [
+    {
+      "id": "hs_b2_gan_mat_q01",
+      "lessonId": "hs_b2_gan_mat",
+      "difficulty": "easy",
+      "question": "Ở người trưởng thành khi no, lượng glycogen dự trữ tại gan đạt khoảng bao nhiêu gam?",
+      "options": {
+        "A": "Khoảng 20 đến 40 gam",
+        "B": "Khoảng 50 đến 80 gam",
+        "C": "Khoảng 400 đến 500 gam",
+        "D": "Khoảng 150 đến 200 gam"
+      },
+      "correctKey": "D",
+      "tags": [
+        "nhu-mo-gan",
+        "glucid"
+      ],
+      "explanation": "Glucid chiếm 2–10% trọng lượng khô của gan, chủ yếu là glycogen; khi no ở người trưởng thành đạt tới 150–200 gam.",
+      "sourceFile": "HÓA_SINH_GAN8.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "Ở người trưởng thành khi no, glycogen ở gan có tới 150-200 gam.",
+      "targetSectionId": "chuc-nang-thanh-phan-gan"
+    },
+    {
+      "id": "hs_b2_gan_mat_q02",
+      "lessonId": "hs_b2_gan_mat",
+      "difficulty": "easy",
+      "question": "Thời gian bán hủy trong huyết thanh của albumin do gan tổng hợp là khoảng bao nhiêu ngày?",
+      "options": {
+        "A": "Khoảng 3 đến 5 ngày",
+        "B": "Khoảng 15 đến 19 ngày",
+        "C": "Khoảng 8 đến 10 ngày",
+        "D": "Khoảng 30 đến 35 ngày"
+      },
+      "correctKey": "B",
+      "tags": [
+        "protid",
+        "albumin"
+      ],
+      "explanation": "Albumin có thời gian bán hủy 15–19 ngày, còn transferrin có thời gian bán hủy 8–10 ngày.",
+      "sourceFile": "HÓA_SINH_GAN8.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Thời gian bán hủy của albumin huyết thanh là 15- 19 ngày",
+      "targetSectionId": "chuyen-hoa-protid"
+    },
+    {
+      "id": "hs_b2_gan_mat_q03",
+      "lessonId": "hs_b2_gan_mat",
+      "difficulty": "easy",
+      "question": "Cặp acid mật nào sau đây thuộc nhóm hai acid mật thứ phát?",
+      "options": {
+        "A": "Acid deoxycholic và acid litocholic",
+        "B": "Acid cholic và acid chenodeoxycholic",
+        "C": "Acid cholic và acid deoxycholic",
+        "D": "Acid propionic và acid glucuronic"
+      },
+      "correctKey": "A",
+      "tags": [
+        "acid-mat",
+        "mat"
+      ],
+      "explanation": "Hai acid mật tiên phát là cholic và chenodeoxycholic; hai acid mật thứ phát do vi khuẩn đại tràng biến đổi là deoxycholic và litocholic.",
+      "sourceFile": "HÓA_SINH_GAN8.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "hai acid mật tiên phát là acid cholic và acid chenodeoxycholic, hai acid mật thứ phát là acid deoxycholic và acid litocholic.",
+      "targetSectionId": "tao-mat-va-so-sanh-mat"
+    },
+    {
+      "id": "hs_b2_gan_mat_q04",
+      "lessonId": "hs_b2_gan_mat",
+      "difficulty": "easy",
+      "question": "So với mật trong gan, mật ở túi mật có tỷ lệ nước và pH thay đổi như thế nào?",
+      "options": {
+        "A": "Nước 97,6% và pH bằng 6,8",
+        "B": "Nước 86% và pH bằng 7,5",
+        "C": "Nước 86% và pH bằng 6,8",
+        "D": "Nước 97,6% và pH bằng 7,5"
+      },
+      "correctKey": "C",
+      "tags": [
+        "mat",
+        "bang-so-sanh"
+      ],
+      "explanation": "Theo Bảng 3.1, mật trong gan có nước 97,6%, pH 7,5; mật ở túi mật cô đặc hơn với nước 86%, pH 6,8 và muối mật tăng từ 0,6% lên 7%.",
+      "sourceFile": "HÓA_SINH_GAN8.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "97,6% 2,4- 0,7- 0,6- 0,5- 0,3- 0,15 0,08 0,05 86% 14-",
+      "targetSectionId": "tao-mat-va-so-sanh-mat"
+    },
+    {
+      "id": "hs_b2_gan_mat_q05",
+      "lessonId": "hs_b2_gan_mat",
+      "difficulty": "easy",
+      "question": "Trong phân loại enzym gan theo vị trí hoạt động, enzym nào đại diện cho nhóm enzym ngoại bào?",
+      "options": {
+        "A": "Transaminase",
+        "B": "Cholinesterase",
+        "C": "Phosphatase kiềm",
+        "D": "Lactat dehydrogenase"
+      },
+      "correctKey": "B",
+      "tags": [
+        "enzym-gan",
+        "phan-loai"
+      ],
+      "explanation": "Cholinesterase là enzym ngoại bào phản ánh khả năng tổng hợp của gan; GOT, GPT, LDH, GLDH, MDH, ALP, GGT là enzym nội bào.",
+      "sourceFile": "HÓA_SINH_GAN8.pdf",
+      "sourcePage": 13,
+      "sourceQuote": "Enzym ngoại bào hoạt động ở ngoài tế bào gan, ví dụ như cholinesterase.",
+      "targetSectionId": "phan-loai-phan-bo-enzym-gan"
+    },
+    {
+      "id": "hs_b2_gan_mat_q06",
+      "lessonId": "hs_b2_gan_mat",
+      "difficulty": "easy",
+      "question": "Trị số bình thường của hoạt độ ALP huyết thanh là khoảng bao nhiêu?",
+      "options": {
+        "A": "Từ 9 đến 35 U/l",
+        "B": "Từ 10 đến 50 U/l",
+        "C": "Từ 135 đến 225 U/l",
+        "D": "Từ 30 đến 90 U/l"
+      },
+      "correctKey": "D",
+      "tags": [
+        "tac-mat",
+        "alp"
+      ],
+      "explanation": "Hoạt độ ALP bình thường trong huyết thanh là 30–90 U/l.",
+      "sourceFile": "HÓA_SINH_GAN8.pdf",
+      "sourcePage": 17,
+      "sourceQuote": "Hoạt độ ALP bình thường trong huyết thanh là 30-90 U/l.",
+      "targetSectionId": "xet-nghiem-tac-mat"
+    },
+    {
+      "id": "hs_b2_gan_mat_q07",
+      "lessonId": "hs_b2_gan_mat",
+      "difficulty": "easy",
+      "question": "Nồng độ bilirubin toàn phần bình thường trong huyết thanh ở mức nào?",
+      "options": {
+        "A": "Thấp hơn 17 µmol/l",
+        "B": "Thấp hơn 9 µmol/l",
+        "C": "Thấp hơn 35 µmol/l",
+        "D": "Thấp hơn 50 µmol/l"
+      },
+      "correctKey": "A",
+      "tags": [
+        "bilirubin",
+        "tac-mat"
+      ],
+      "explanation": "Bilirubin toàn phần bình thường trong huyết thanh là < 17 µmol/l, trong đó bilirubin tự do chiếm chủ yếu.",
+      "sourceFile": "HÓA_SINH_GAN8.pdf",
+      "sourcePage": 17,
+      "sourceQuote": "Giá trị bình thường trong huyết thanh của  bilirubin toàn phần là < 17µmol/l",
+      "targetSectionId": "xet-nghiem-tac-mat"
+    },
+    {
+      "id": "hs_b2_gan_mat_q08",
+      "lessonId": "hs_b2_gan_mat",
+      "difficulty": "medium",
+      "question": "Vì sao glycogen ở gan có thể giải phóng glucose tự do vào máu còn glycogen ở cơ thì không?",
+      "options": {
+        "A": "Vì cơ không chứa enzym phosphorylase để phân ly",
+        "B": "Vì lượng glycogen gan thấp hơn nhiều ở cơ",
+        "C": "Vì gan chứa sẵn enzym glucose-6-phosphatase đặc hiệu",
+        "D": "Vì gan không tổng hợp glycogen từ chất lactat"
+      },
+      "correctKey": "C",
+      "tags": [
+        "chuyen-hoa",
+        "glucid"
+      ],
+      "explanation": "Gan phân ly glycogen thành glucose tự do vào máu nhờ có enzym glucose-6-phosphatase mà cơ không có.",
+      "sourceFile": "HÓA_SINH_GAN8.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "gan tăng phân ly glycogen thành glucose tự do để vào máu, glycogen cơ không có khả năng này, vì ở gan có enzym glucose-6-phosphatase.",
+      "targetSectionId": "chuyen-hoa-glucid-lipid"
+    },
+    {
+      "id": "hs_b2_gan_mat_q09",
+      "lessonId": "hs_b2_gan_mat",
+      "difficulty": "medium",
+      "question": "Tỷ lệ cholesterol este so với cholesterol toàn phần biến đổi ra sao khi chức năng gan bị suy giảm?",
+      "options": {
+        "A": "Bình thường chiếm 80–90% và giữ mức ổn định",
+        "B": "Bình thường chiếm 10–20% và tăng khi suy gan",
+        "C": "Bình thường chiếm 30–40% và tăng khi suy gan",
+        "D": "Bình thường chiếm 60–70% và giảm khi suy gan"
+      },
+      "correctKey": "D",
+      "tags": [
+        "chuyen-hoa",
+        "lipid"
+      ],
+      "explanation": "Cholesterol este bình thường chiếm 60–70% cholesterol toàn phần; khi suy gan, tỷ lệ cholesterol este/cholesterol toàn phần giảm.",
+      "sourceFile": "HÓA_SINH_GAN8.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Cholesterol este  chiếm 60-70% cholesterol toàn phần. Khi suy gan tỷ lệ cholesterol este/cholesterol toàn phần  giảm.",
+      "targetSectionId": "chuyen-hoa-glucid-lipid"
+    },
+    {
+      "id": "hs_b2_gan_mat_q10",
+      "lessonId": "hs_b2_gan_mat",
+      "difficulty": "medium",
+      "question": "Yếu tố nào cần thiết để oxy hóa Fe++ thành Fe+++ trước khi sắt gắn vào transferrin?",
+      "options": {
+        "A": "Protein CRP do gan tổng hợp pha cấp",
+        "B": "Chất ceruloplasmin oxy hóa trong huyết tương",
+        "C": "Men albumin vận chuyển trong huyết thanh",
+        "D": "Chuỗi ferritin dự trữ sắt tại nhu mô gan"
+      },
+      "correctKey": "B",
+      "tags": [
+        "protid",
+        "sat"
+      ],
+      "explanation": "Theo bài giảng (in là celluloplasmin), chất này cần thiết để oxy hóa Fe++ thành Fe+++ trước khi gắn với transferrin.",
+      "sourceFile": "HÓA_SINH_GAN8.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Celluloplasmin cần thiết cho sự oxy hóa Fe++ thành Fe+++  một điều kiện cần trước khi gắn Fe++ với transferin.",
+      "targetSectionId": "chuyen-hoa-protid"
+    },
+    {
+      "id": "hs_b2_gan_mat_q11",
+      "lessonId": "hs_b2_gan_mat",
+      "difficulty": "medium",
+      "question": "Chu trình gan–ruột của acid mật có ý nghĩa sinh lý gì khi đối chiếu nhu cầu và lượng gan tổng hợp mỗi ngày?",
+      "options": {
+        "A": "Bù đủ nhu cầu 16–32 g khi gan tạo 2–3 g/ngày",
+        "B": "Bù đủ nhu cầu 2–3 g khi gan tạo 16–32 g/ngày",
+        "C": "Chuyển hết cholesterol mật thành acid amin cho cơ thể",
+        "D": "Ngăn không cho mật đi xuống tới vùng đại tràng"
+      },
+      "correctKey": "A",
+      "tags": [
+        "acid-mat",
+        "gan-ruot"
+      ],
+      "explanation": "Nhu cầu hằng ngày của cơ thể đối với acid mật là 16–32 g trong khi gan chỉ tạo ra 2–3 g/ngày, nên chu trình gan–ruột tái hấp thu để đáp ứng nhu cầu.",
+      "sourceFile": "HÓA_SINH_GAN8.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "nhu cầu hằng ngày của cơ thể đối với acid  mật là khoảng 16-32 gam trong khi mỗi ngày gan chỉ tạo ra được 2-3 gam",
+      "targetSectionId": "tao-mat-va-so-sanh-mat"
+    },
+    {
+      "id": "hs_b2_gan_mat_q12",
+      "lessonId": "hs_b2_gan_mat",
+      "difficulty": "medium",
+      "question": "Enzym UDP-glucuronyltransferase xúc tác phản ứng khử độc nào và khu trú tại bào quan nào của tế bào gan?",
+      "options": {
+        "A": "Liên hợp sulfat khu trú tại ty thể gan",
+        "B": "Oxy hóa cytochrom khu trú trong nhân tế bào",
+        "C": "Liên hợp glucuronic khu trú ở lưới nội bào",
+        "D": "Methyl hóa catechol khu trú ngoài màng tế bào"
+      },
+      "correctKey": "C",
+      "tags": [
+        "khu-doc",
+        "lien-hop"
+      ],
+      "explanation": "Phản ứng liên hợp với acid glucuronic được xúc tác bởi UDP-glucuronyltransferase khu trú ở lưới nội bào, là con đường chính của chuyển hóa thuốc.",
+      "sourceFile": "HÓA_SINH_GAN8.pdf",
+      "sourcePage": 10,
+      "sourceQuote": "UDP- glucuronyltransferase khư trú ở lưới nội bào.",
+      "targetSectionId": "chuc-nang-khu-doc"
+    },
+    {
+      "id": "hs_b2_gan_mat_q13",
+      "lessonId": "hs_b2_gan_mat",
+      "difficulty": "medium",
+      "question": "Theo phân bố nội bào trong tế bào gan, cặp enzym GOT và GLDH phân bố như thế nào giữa bào tương và ty thể?",
+      "options": {
+        "A": "GOT 70% bào tương, 30% ty thể còn GLDH ở bào tương",
+        "B": "GOT 30% bào tương, 70% ty thể còn GLDH ở ty thể",
+        "C": "Cả GOT và GLDH đều chỉ khu trú trong bào tương",
+        "D": "Cả GPT và GLDH đều chỉ khu trú trong ty thể"
+      },
+      "correctKey": "B",
+      "tags": [
+        "enzym-gan",
+        "bao-quan"
+      ],
+      "explanation": "Bảng phân bố nội bào ghi GPT chỉ ở bào tương; GOT ở bào tương 30% và ty thể 70%; LDH và MDH cả hai; GLDH chỉ ở ty thể.",
+      "sourceFile": "HÓA_SINH_GAN8.pdf",
+      "sourcePage": 15,
+      "sourceQuote": "GPT GOT LDH MDH GLDH + + (30%) + + 0 0 +( 70%) + + +",
+      "targetSectionId": "phan-loai-phan-bo-enzym-gan"
+    },
+    {
+      "id": "hs_b2_gan_mat_q14",
+      "lessonId": "hs_b2_gan_mat",
+      "difficulty": "medium",
+      "question": "Trong theo dõi viêm gan cấp, GOT và GPT tăng kéo dài quá mốc thời gian nào gợi ý chuyển thành mạn tính hoặc xơ gan?",
+      "options": {
+        "A": "Kéo dài hơn 1 đến 2 tuần",
+        "B": "Kéo dài hơn 3 đến 4 tuần",
+        "C": "Kéo dài hơn 12 đến 16 tuần",
+        "D": "Kéo dài hơn 7 đến 8 tuần"
+      },
+      "correctKey": "D",
+      "tags": [
+        "transaminase",
+        "viem-gan"
+      ],
+      "explanation": "Trong theo dõi viêm gan cấp, nếu GOT và GPT tăng kéo dài hơn 7–8 tuần thì bệnh có thể chuyển thành mạn tính hoặc xơ gan.",
+      "sourceFile": "HÓA_SINH_GAN8.pdf",
+      "sourcePage": 16,
+      "sourceQuote": "nếu GOT và GPT tăng kéo dài hơn 7-8 tuần thì có thể bệnh chuyển thành mạn tính hoặc xơ gan.",
+      "targetSectionId": "xet-nghiem-huy-te-bao-gan"
+    },
+    {
+      "id": "hs_b2_gan_mat_q15",
+      "lessonId": "hs_b2_gan_mat",
+      "difficulty": "medium",
+      "question": "Ở bệnh nhân vàng da, giá trị của xét nghiệm ALP giúp định hướng chẩn đoán nguyên nhân ứ mật như thế nào?",
+      "options": {
+        "A": "ALP tăng hơn 3 lần gợi ý 90% nguyên nhân ứ mật",
+        "B": "ALP tăng hơn 2 lần loại bỏ 95% nguyên nhân ứ mật",
+        "C": "ALP giảm nhẹ xuống dưới 30 U/l khẳng định ứ mật",
+        "D": "ALP tăng gấp 3 lần chỉ gặp trong bệnh xương khớp"
+      },
+      "correctKey": "A",
+      "tags": [
+        "tac-mat",
+        "alp"
+      ],
+      "explanation": "Nếu vàng da mà ALP tăng hơn 3 lần thì 90% do ứ mật; nếu vàng da mà ALP và GPT bình thường thì 95% loại bỏ nguyên nhân ứ mật.",
+      "sourceFile": "HÓA_SINH_GAN8.pdf",
+      "sourcePage": 17,
+      "sourceQuote": "Nếu vàng da mà có ALP tăng hơn 3 lần thì 90% là do ứ mật",
+      "targetSectionId": "xet-nghiem-tac-mat"
+    }
+  ]
+}

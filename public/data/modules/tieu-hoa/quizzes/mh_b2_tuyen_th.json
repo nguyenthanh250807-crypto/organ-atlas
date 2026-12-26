@@ -1,0 +1,291 @@
+{
+  "lessonId": "mh_b2_tuyen_th",
+  "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+  "questions": [
+    {
+      "id": "mh_b2_tuyen_th_q01",
+      "lessonId": "mh_b2_tuyen_th",
+      "difficulty": "easy",
+      "question": "Tế bào Kupffer trong mao mạch nan hoa gan thuộc hệ thống chức năng nào?",
+      "options": {
+        "A": "Hệ thống tế bào tích trữ mỡ",
+        "B": "Hệ thống đại thực bào đơn nhân",
+        "C": "Hệ thống biểu mô đường dẫn mật",
+        "D": "Hệ thống tế bào cơ biểu mô"
+      },
+      "correctKey": "B",
+      "tags": ["gan", "tế bào Kupffer"],
+      "explanation": "Tế bào Kupffer có hình sao, khả năng thực bào mạnh và thuộc hệ thống đại thực bào – đơn nhân.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Tế bào Kupffer có khả năng thực bào mạnh và thuộc “hệ thống đại thực bào-đơn nhân”.",
+      "targetSectionId": "gan-tieu-thuy"
+    },
+    {
+      "id": "mh_b2_tuyen_th_q02",
+      "lessonId": "mh_b2_tuyen_th",
+      "difficulty": "easy",
+      "question": "Đường kính trung bình của tế bào gan đa diện trong bè Remak là bao nhiêu?",
+      "options": {
+        "A": "Từ 20 đến 30 micromet",
+        "B": "Từ 5 đến 10 micromet",
+        "C": "Từ 50 đến 500 micromet",
+        "D": "Từ 100 đến 200 nanomet"
+      },
+      "correctKey": "A",
+      "tags": ["gan", "bè Remak"],
+      "explanation": "Tế bào gan là những tế bào đa diện lớn có đường kính 20–30 µm; còn tĩnh mạch trung tâm tiểu thùy lớn dần từ 50–500 µm.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Tế bào gan: là những tế bào đa diện lớn, đường kính từ 20-30",
+      "targetSectionId": "gan-tieu-thuy"
+    },
+    {
+      "id": "mh_b2_tuyen_th_q03",
+      "lessonId": "mh_b2_tuyen_th",
+      "difficulty": "easy",
+      "question": "Trong tế bào gan, đám hạt glycogen dạng α có kích thước khoảng bao nhiêu?",
+      "options": {
+        "A": "Khoảng 20 đến 30 nm",
+        "B": "Khoảng 30 đến 40 nm",
+        "C": "Khoảng 200 đến 300 nm",
+        "D": "Khoảng 100 nm mỗi hạt"
+      },
+      "correctKey": "D",
+      "tags": ["gan", "glycogen"],
+      "explanation": "Hạt glycogen ở tế bào gan gồm đám α (kích thước 100 nm) và đám β (nhỏ hơn, 20–30 nm).",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "những hạt có kích thước 100nm tập trung thành đám gọi là đám",
+      "targetSectionId": "gan-tieu-thuy"
+    },
+    {
+      "id": "mh_b2_tuyen_th_q04",
+      "lessonId": "mh_b2_tuyen_th",
+      "difficulty": "easy",
+      "question": "Trong thời kỳ thai nghén, gan thực hiện chức năng tạo máu vào giai đoạn nào?",
+      "options": {
+        "A": "Tháng thứ 1 đến tháng thứ 3",
+        "B": "Tháng thứ 3 đến tháng thứ 4",
+        "C": "Tháng thứ 5 đến tháng thứ 7",
+        "D": "Tháng thứ 8 đến tháng thứ 9"
+      },
+      "correctKey": "C",
+      "tags": ["gan", "tạo máu"],
+      "explanation": "Theo bài giảng mô học, chức năng tạo máu của gan diễn ra ở giai đoạn tháng thứ 5 đến tháng thứ 7 của thai kỳ.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Chức năng tạo máu: ở giai đoạn tháng thứ 5 đến tháng thứ 7 của thai kỳ",
+      "targetSectionId": "khoang-cua-chuc-nang"
+    },
+    {
+      "id": "mh_b2_tuyen_th_q05",
+      "lessonId": "mh_b2_tuyen_th",
+      "difficulty": "easy",
+      "question": "Phần nội tiết của tuyến tụy được đại diện bởi cấu trúc mô học nào?",
+      "options": {
+        "A": "Các tiểu đảo Langerhans",
+        "B": "Các nang tuyến pha",
+        "C": "Các ống trung gian Héring",
+        "D": "Các đám tế bào Kupffer"
+      },
+      "correctKey": "A",
+      "tags": ["tụy", "nội tiết"],
+      "explanation": "Phần nội tiết của tuyến tụy là các tiểu đảo Langerhans tiết insulin và glucagon, rải rác giữa đám nang tuyến.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Phần nội tiết được đại diện bởi những tiểu đảo Langerhans, cùng nằm trong tiểu thuỳ",
+      "targetSectionId": "tuyen-tuy"
+    },
+    {
+      "id": "mh_b2_tuyen_th_q06",
+      "lessonId": "mh_b2_tuyen_th",
+      "difficulty": "easy",
+      "question": "Ở tuyến nước bọt, mạng nhánh bào tương của các tế bào cơ – biểu mô tạo thành cấu trúc nào?",
+      "options": {
+        "A": "Cấu trúc liềm Gianuzzi",
+        "B": "Cấu trúc cái giỏ Boll",
+        "C": "Cấu trúc ống Pfluger",
+        "D": "Cấu trúc bè Remak"
+      },
+      "correctKey": "B",
+      "tags": ["tuyến nước bọt", "cơ biểu mô"],
+      "explanation": "Các tế bào cơ – biểu mô hình sao có nhánh bào tương tiếp xúc tạo thành cái giỏ gọi là giỏ Boll.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "có những nhánh bào tương tiếp xúc với nhau tạo thành một cái giỏ gọi là giỏ Boll",
+      "targetSectionId": "tuyen-nuoc-bot"
+    },
+    {
+      "id": "mh_b2_tuyen_th_q07",
+      "lessonId": "mh_b2_tuyen_th",
+      "difficulty": "easy",
+      "question": "Trong phần bài xuất tuyến nước bọt, ống có vạch còn có tên gọi riêng là gì?",
+      "options": {
+        "A": "Ống trung gian Boll",
+        "B": "Ống trung gian Héring",
+        "C": "Ống bài xuất Wirsung",
+        "D": "Ống bài xuất Pfluger"
+      },
+      "correctKey": "D",
+      "tags": ["tuyến nước bọt", "ống bài xuất"],
+      "explanation": "Phần bài xuất tuyến nước bọt gồm ống trung gian (ống Boll), ống có vạch (ống Pfluger) và các ống bài xuất lớn.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "Gồm các ống có kích thước và cấu trúc khác nhau: ống trung gian (ống Boll), ống có vạch (ống Pfluger)",
+      "targetSectionId": "tuyen-nuoc-bot"
+    },
+    {
+      "id": "mh_b2_tuyen_th_q08",
+      "lessonId": "mh_b2_tuyen_th",
+      "difficulty": "medium",
+      "question": "Cấu tạo thành của mao mạch nan hoa gan có đặc điểm nào tạo thuận lợi cho trao đổi chất?",
+      "options": {
+        "A": "Có màng đáy rất dày và không có lỗ thủng bào tương",
+        "B": "Không có tế bào nội mô mà chỉ có tế bào Kupffer",
+        "C": "Nội mô có lỗ thủng lớn và ngoài không có màng đáy",
+        "D": "Thành được lợp ba tầng mô gồm niêm mạc và xơ cơ"
+      },
+      "correctKey": "C",
+      "tags": ["gan", "mao mạch nan hoa"],
+      "explanation": "Bào tương tế bào nội mô mao mạch nan hoa có những lỗ thủng lớn và phía ngoài lớp nội mô không có màng đáy.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "Phía ngoài lớp nội mô không có màng đáy.",
+      "targetSectionId": "gan-tieu-thuy"
+    },
+    {
+      "id": "mh_b2_tuyen_th_q09",
+      "lessonId": "mh_b2_tuyen_th",
+      "difficulty": "medium",
+      "question": "Vi quản mật và khoảng Disse cùng chia sẻ đặc điểm quan sát mô học nào sau đây?",
+      "options": {
+        "A": "Chỉ phát hiện được bằng kính hiển vi điện tử",
+        "B": "Dễ quan sát trực tiếp dưới kính lúp quang học",
+        "C": "Đều được lợp kín bằng một lớp tế bào cơ trơn",
+        "D": "Đều nằm tập trung trong vách gian tiểu thùy gan"
+      },
+      "correctKey": "A",
+      "tags": ["gan", "vi quản mật", "khoảng Disse"],
+      "explanation": "Cả vi quản mật và khoảng Disse đều là cấu trúc siêu vi, chỉ được phát hiện bằng kính hiển vi điện tử.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Khoảng Disse chỉ được phát hiện bằng kính hiển vi điện tử (Hình 2).",
+      "targetSectionId": "gan-tieu-thuy"
+    },
+    {
+      "id": "mh_b2_tuyen_th_q10",
+      "lessonId": "mh_b2_tuyen_th",
+      "difficulty": "medium",
+      "question": "Trong khoảng Disse, những thành phần cấu trúc nào cùng tồn tại với huyết tương?",
+      "options": {
+        "A": "Các hạt hồng cầu, bạch cầu hạt và tế bào trung tâm nang",
+        "B": "Vi nhung mao tế bào gan, tế bào tích mỡ và sợi võng",
+        "C": "Các tiểu đảo nội tiết, ống có vạch và tế bào hình đài",
+        "D": "Ống dẫn mật gian tiểu thùy, cơ niêm và đám rối Meissner"
+      },
+      "correctKey": "B",
+      "tags": ["gan", "khoảng Disse"],
+      "explanation": "Khoảng Disse chứa huyết tương, vi nhung mao tế bào gan, tế bào tích mỡ, sợi võng, collagen và sợi thần kinh không myelin.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Trong khoảng Disse còn có một số tế bào chuyên tích trữ mỡ gọi là tế bào tích mỡ, những sợi võng, những bó sợi collagen",
+      "targetSectionId": "gan-tieu-thuy"
+    },
+    {
+      "id": "mh_b2_tuyen_th_q11",
+      "lessonId": "mh_b2_tuyen_th",
+      "difficulty": "medium",
+      "question": "Trong khoảng cửa Kiernan, điểm nào phân biệt nhánh động mạch gan với nhánh tĩnh mạch cửa?",
+      "options": {
+        "A": "Động mạch gan lòng rộng không đều và thành rất mỏng",
+        "B": "Động mạch gan thiếu màng ngăn chun trong và lòng dẹt",
+        "C": "Động mạch gan chỉ lợp nội mô kèm áo xơ chun mỏng",
+        "D": "Động mạch gan tròn đều, thành dày, lòng hẹp hình sao"
+      },
+      "correctKey": "D",
+      "tags": ["gan", "khoảng cửa"],
+      "explanation": "Nhánh động mạch gan hình tròn đều, thành dày, lòng hẹp hình sao và có màng ngăn chun trong rõ; còn tĩnh mạch cửa lòng rộng không đều, thành mỏng.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Động mạch gan: hình tròn đều, thành dày, lòng hẹp hình sao. Có thể thấy rõ màng ngăn chun trong.",
+      "targetSectionId": "khoang-cua-chuc-nang"
+    },
+    {
+      "id": "mh_b2_tuyen_th_q12",
+      "lessonId": "mh_b2_tuyen_th",
+      "difficulty": "medium",
+      "question": "Thành của các ống dẫn mật ngoài gan và túi mật được cấu tạo bởi ba tầng mô nào?",
+      "options": {
+        "A": "Tầng niêm mạc, tầng xơ cơ và tầng vỏ ngoài",
+        "B": "Tầng niêm mạc, tầng dưới niêm mạc và tầng cơ",
+        "C": "Tầng biểu mô, tầng lớp đệm và tầng cơ niêm",
+        "D": "Tầng thanh mạc, tầng cơ chéo và tầng dưới niêm"
+      },
+      "correctKey": "A",
+      "tags": ["đường mật", "túi mật", "vi thể"],
+      "explanation": "Thành ống gan, ống mật chủ, ống túi mật và túi mật có 3 tầng mô: tầng niêm mạc, tầng xơ cơ và tầng vỏ ngoài.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Thành của ống gan, ống mật chủ, ống túi mật và túi mật có 3 tầng mô: tầng niêm mạc, tầng xơ cơ, tầng vỏ ngoài.",
+      "targetSectionId": "khoang-cua-chuc-nang"
+    },
+    {
+      "id": "mh_b2_tuyen_th_q13",
+      "lessonId": "mh_b2_tuyen_th",
+      "difficulty": "medium",
+      "question": "Hai loại tế bào nào cùng lợp nên thành nang tuyến tụy ngoại tiết?",
+      "options": {
+        "A": "Tế bào tiết nước và tế bào tiết nhầy",
+        "B": "Tế bào Kupffer và tế bào tích trữ mỡ",
+        "C": "Tế bào chế tiết và tế bào trung tâm nang tuyến",
+        "D": "Tế bào chính và tế bào viền ưa acid"
+      },
+      "correctKey": "C",
+      "tags": ["tụy ngoại tiết", "nang tuyến"],
+      "explanation": "Thành nang tuyến tụy ngoại tiết được lợp bởi hai loại tế bào: tế bào chế tiết và tế bào trung tâm nang tuyến.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "thành túi được lợp bởi hai loại tế bào (Hình 4): - Những tế bào chế tiết - Những tế bào trung tâm nang tuyến",
+      "targetSectionId": "tuyen-tuy"
+    },
+    {
+      "id": "mh_b2_tuyen_th_q14",
+      "lessonId": "mh_b2_tuyen_th",
+      "difficulty": "medium",
+      "question": "Trong nang pha của tuyến nước bọt, vị trí và màu sắc của tế bào tạo liềm Gianuzzi là gì?",
+      "options": {
+        "A": "Tế bào tiết nhầy sẫm màu nằm phía trong",
+        "B": "Tế bào tiết nước sẫm màu nằm bên ngoài",
+        "C": "Tế bào tiết nước sáng màu nằm phía trong",
+        "D": "Tế bào tiết nhầy sáng màu nằm bên ngoài"
+      },
+      "correctKey": "B",
+      "tags": ["tuyến nước bọt", "nang pha", "liềm Gianuzzi"],
+      "explanation": "Trong nang pha, tế bào tiết nước sẫm màu nằm bên ngoài tạo thành liềm Gianuzzi, còn tế bào tiết nhầy sáng màu nằm bên trong.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "vừa chứa tế bào tiết nước (sẫm màu - nằm bên ngoài) tạo thành liềm Gianuzzi, vừa chứa những tế bào tiết nhầy (sáng màu - nằm bên trong)",
+      "targetSectionId": "tuyen-nuoc-bot"
+    },
+    {
+      "id": "mh_b2_tuyen_th_q15",
+      "lessonId": "mh_b2_tuyen_th",
+      "difficulty": "medium",
+      "question": "Hệ thống ống bài xuất của tuyến tụy ngoại tiết đổ cuối cùng vào hai ống cái nào?",
+      "options": {
+        "A": "Ống Boll và ống Pfluger",
+        "B": "Ống Héring và ống gan chung",
+        "C": "Ống gan phải và ống túi mật",
+        "D": "Ống Santorini và ống Wirsung"
+      },
+      "correctKey": "D",
+      "tags": ["tụy ngoại tiết", "ống bài xuất"],
+      "explanation": "Các ống bài xuất gian tiểu thuỳ của tụy ngoại tiết đổ vào hai ống bài xuất cái là ống Santorini và ống Wirsung.",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Các ống bài xuất gian tiểu thuỳ đổ vào hai ống bài xuất cái: ống Santorini và ống Wirsung",
+      "targetSectionId": "tuyen-tuy"
+    }
+  ]
+}

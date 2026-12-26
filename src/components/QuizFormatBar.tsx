@@ -44,7 +44,7 @@ export default function QuizFormatBar({
     }`;
 
   return (
-    <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2">
+    <div className="mb-2 flex flex-wrap items-center justify-between gap-1.5">
       <div className="flex flex-wrap items-center gap-1">
         <button
           type="button"
@@ -76,13 +76,13 @@ export default function QuizFormatBar({
           MCQ 2 · Chức năng
         </button>
         {isMissesRun && (
-          <span className="ml-1 rounded bg-orange-500/20 px-1.5 py-0.5 text-[10px] font-bold tracking-wide text-orange-300">
+          <span className="ml-0.5 rounded bg-orange-500/20 px-1.5 py-0.5 text-[10px] font-bold tracking-wide text-orange-300">
             ÔN CÂU SAI
           </span>
         )}
       </div>
 
-      <span className="font-mono text-[11px] text-slate-300">
+      <span className="font-mono text-[10.5px] text-slate-300">
         {answeredCount} / {totalCount} · Streak {streak} · {formatTime(timerSec)}
       </span>
     </div>

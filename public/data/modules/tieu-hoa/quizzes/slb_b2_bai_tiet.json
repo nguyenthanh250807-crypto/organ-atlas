@@ -1,0 +1,336 @@
+{
+  "lessonId": "slb_b2_bai_tiet",
+  "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.2.pdf",
+  "questions": [
+    {
+      "id": "slb_b2_bai_tiet_q01",
+      "lessonId": "slb_b2_bai_tiet",
+      "difficulty": "easy",
+      "question": "Bình thường, mỗi ngày dạ dày tiết ra khoảng bao nhiêu dịch vị?",
+      "options": {
+        "A": "Khoảng 500 đến 1000 ml",
+        "B": "Khoảng 2000 đến 3000 ml",
+        "C": "Khoảng 4000 đến 5000 ml",
+        "D": "Khoảng 6000 đến 7000 ml"
+      },
+      "correctKey": "B",
+      "tags": [
+        "dịch vị",
+        "sinh lý"
+      ],
+      "explanation": "Bình thường dạ dày tiết khoảng 2000–3000 ml dịch/ngày, gồm HCl, pepsinogen, chất nhầy, enzym và các ion vô cơ.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.2.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "Bình thường, dạ dày tiết khoảng 2000 - 3000ml dịch/ ngày",
+      "targetSectionId": "sec-co-che-tham-do"
+    },
+    {
+      "id": "slb_b2_bai_tiet_q02",
+      "lessonId": "slb_b2_bai_tiet",
+      "difficulty": "easy",
+      "question": "Đo lưu lượng axit cơ bản BAO được thực hiện trong điều kiện nào?",
+      "options": {
+        "A": "Ngay sau bữa ăn nhiều đạm giàu chất béo",
+        "B": "Sau khi tiêm kích thích tối đa bằng histamin",
+        "C": "Khi dạ dày nghỉ không có bất kỳ kích thích",
+        "D": "Sau khi uống dung dịch kiềm trung hòa axit"
+      },
+      "correctKey": "C",
+      "tags": [
+        "BAO",
+        "thăm dò dịch vị"
+      ],
+      "explanation": "BAO đo lưu lượng axit tiết ra khi dạ dày nghỉ, không có kích thích nào, thường thực hiện lúc đêm khuya hoặc sáng sớm với đơn vị mmol/h hoặc mEq/h.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.2.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "Là lưu lượng axit tiết ra khi dạ dày nghỉ, không có bất kỳ kích thích nào",
+      "targetSectionId": "sec-co-che-tham-do"
+    },
+    {
+      "id": "slb_b2_bai_tiet_q03",
+      "lessonId": "slb_b2_bai_tiet",
+      "difficulty": "easy",
+      "question": "Với thử nghiệm histamin, ngưỡng nồng độ axit nào được gọi là tăng axit dạ dày?",
+      "options": {
+        "A": "Trên 20 mmol/l",
+        "B": "Trên 50 mmol/l",
+        "C": "Trên 80 mmol/l",
+        "D": "Trên 100 mmol/l"
+      },
+      "correctKey": "D",
+      "tags": [
+        "tăng axit",
+        "thăm dò"
+      ],
+      "explanation": "Khi nồng độ axit trong dạ dày > 100 mmol/l với thử nghiệm histamin thì gọi là tăng axit; tình trạng sinh lý này gặp ở 0,5% người khỏe mạnh.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.2.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Khi nồng độ axit trong dạ dày > 100mmol/l với thử nghiệm Histamin thì gọi là \ntăng axit",
+      "targetSectionId": "sec-roi-loan-axit"
+    },
+    {
+      "id": "slb_b2_bai_tiet_q04",
+      "lessonId": "slb_b2_bai_tiet",
+      "difficulty": "easy",
+      "question": "Độ axit dịch vị lúc đói ở mức nào xác định trạng thái giảm axit?",
+      "options": {
+        "A": "Từ 20 mmol/l trở xuống",
+        "B": "Từ 35 đến 45 mmol/l",
+        "C": "Từ 50 đến 60 mmol/l",
+        "D": "Từ 70 đến 80 mmol/l"
+      },
+      "correctKey": "A",
+      "tags": [
+        "giảm axit",
+        "thăm dò"
+      ],
+      "explanation": "Giảm axit được xác định khi độ axit dịch vị lúc đói ≤ 20 mmol/l; sinh lý gặp ở 4% người khỏe mạnh.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.2.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Sinh lý gặp ở 4% người khỏe mạnh. Khi độ axit dịch vị lúc đói ≤ 20mmol/l",
+      "targetSectionId": "sec-roi-loan-axit"
+    },
+    {
+      "id": "slb_b2_bai_tiet_q05",
+      "lessonId": "slb_b2_bai_tiet",
+      "difficulty": "easy",
+      "question": "Tế bào biểu mô niêm mạc dạ dày tái sinh nhanh với chu kỳ bao lâu mỗi khi bị tổn thương?",
+      "options": {
+        "A": "Một ngày một lần",
+        "B": "Ba ngày một lần",
+        "C": "Bảy ngày một lần",
+        "D": "Mười ngày một lần"
+      },
+      "correctKey": "B",
+      "tags": [
+        "yếu tố bảo vệ",
+        "niêm mạc"
+      ],
+      "explanation": "Biểu mô niêm mạc dạ dày tái sinh rất nhanh mỗi khi bị tổn thương (3 ngày/lần), đồng thời sản xuất một số ion HCO3-.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.2.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Tế bào biểu mô niêm mạc: tái sinh rất nhanh mỗi khi bị tổn thương (3 ngày  \n/lần)",
+      "targetSectionId": "sec-co-che-loet"
+    },
+    {
+      "id": "slb_b2_bai_tiet_q06",
+      "lessonId": "slb_b2_bai_tiet",
+      "difficulty": "easy",
+      "question": "Theo bài giảng, vi khuẩn Helicobacter pylori được phát hiện ở tỷ lệ bao nhiêu người loét tá tràng?",
+      "options": {
+        "A": "Khoảng 40 đến 50 phần trăm",
+        "B": "Khoảng 60 đến 65 phần trăm",
+        "C": "Khoảng 70 đến 75 phần trăm",
+        "D": "Khoảng 90 đến 96 phần trăm"
+      },
+      "correctKey": "D",
+      "tags": [
+        "H. pylori",
+        "loét tá tràng"
+      ],
+      "explanation": "Tài liệu ghi nhận H. pylori được phát hiện ở 90–96% người loét tá tràng và 70% người loét dạ dày.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.2.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "HP được \nphát hiện ở: 90 - 96% người loét tá tràng, 70% người loét dạ dày",
+      "targetSectionId": "sec-hp-nguy-co"
+    },
+    {
+      "id": "slb_b2_bai_tiet_q07",
+      "lessonId": "slb_b2_bai_tiet",
+      "difficulty": "easy",
+      "question": "Cặp biến chứng nào sau đây thuộc nhóm biến chứng mạn tính của loét dạ dày – tá tràng?",
+      "options": {
+        "A": "Hẹp môn vị và ung thư hóa",
+        "B": "Xuất huyết và thủng dạ dày",
+        "C": "Viêm tụy cấp và sốc mất máu",
+        "D": "Tắc ruột thấp và nứt hậu môn"
+      },
+      "correctKey": "A",
+      "tags": [
+        "biến chứng",
+        "loét dạ dày"
+      ],
+      "explanation": "Biến chứng cấp gồm xuất huyết dạ dày và thủng dạ dày; biến chứng mạn gồm hẹp môn vị và ung thư hóa.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.2.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "Cấp: xuất huyết dạ dày, thủng dạ dày \n- Mạn: hẹp môn vị, ung thư hóa",
+      "targetSectionId": "sec-bien-chung-dieu-tri"
+    },
+    {
+      "id": "slb_b2_bai_tiet_q08",
+      "lessonId": "slb_b2_bai_tiet",
+      "difficulty": "medium",
+      "question": "Vai trò điều hòa của secretin trong cơ chế phản hồi dạ dày – tụy là gì?",
+      "options": {
+        "A": "Kích thích tế bào viền tiết HCl và giảm dịch tụy",
+        "B": "Tăng tiết gastrin hang vị và giảm tiết chất nhầy",
+        "C": "Ức chế tiết dịch vị và kích thích tụy tiết NaHCO3",
+        "D": "Ức chế tiết pepsinogen và làm ngưng bài tiết mật"
+      },
+      "correctKey": "C",
+      "tags": [
+        "secretin",
+        "điều hòa tiết"
+      ],
+      "explanation": "Trong cơ chế Bicarbonat – Secretin, secretin ức chế bài tiết dịch dạ dày và kích thích bài tiết dịch tụy giàu NaHCO3; khi dịch tụy tăng cao sẽ làm ngừng tiết secretin.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.2.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "Secretin có tác dụng ức chế bài tiết dịch dạ dày và kích thích bài tiết ra dịch tụy \n(NaHCO3)",
+      "targetSectionId": "sec-co-che-tham-do"
+    },
+    {
+      "id": "slb_b2_bai_tiet_q09",
+      "lessonId": "slb_b2_bai_tiet",
+      "difficulty": "medium",
+      "question": "Tiêu chí nào giúp phân biệt không axit giả với không axit thật trong thăm dò dịch vị?",
+      "options": {
+        "A": "Còn axit tự do trong dịch vị nhưng thiếu pepsin",
+        "B": "Niêm mạc dạ dày mất khả năng sản xuất chất nhầy",
+        "C": "Gặp ở giai đoạn muộn của bệnh ung thư dạ dày",
+        "D": "Không còn axit tự do nhưng vẫn còn axit kết hợp"
+      },
+      "correctKey": "D",
+      "tags": [
+        "không axit",
+        "viêm dạ dày"
+      ],
+      "explanation": "Không axit giả gặp trong viêm dạ dày mạn tính: không có axit tự do nhưng vẫn còn axit kết hợp do lượng ít bị dịch nhầy kết hợp hết; không axit thật mất cả hai loại axit.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.2.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Không axit giả: không có axit tự do nhưng vẫn có axit kết hợp, nói lên dạ dày \nvẫn còn tiết axit, nhưng quá ít nên bị dịch nhầy kết hợp hết",
+      "targetSectionId": "sec-roi-loan-axit"
+    },
+    {
+      "id": "slb_b2_bai_tiet_q10",
+      "lessonId": "slb_b2_bai_tiet",
+      "difficulty": "medium",
+      "question": "Đặc điểm vai trò của pepsin trong cơ chế gây loét dạ dày – tá tràng là gì?",
+      "options": {
+        "A": "Đứng sau HCl nhưng gắn và phụ thuộc vào HCl",
+        "B": "Gây loét độc lập không cần sự hoạt hóa của HCl",
+        "C": "Ức chế khuếch tán ngược ion H+ qua lớp chất nhầy",
+        "D": "Chiếm ưu thế hơn HCl trong giai đoạn đầu viêm loét"
+      },
+      "correctKey": "A",
+      "tags": [
+        "pepsin",
+        "cơ chế loét"
+      ],
+      "explanation": "HCl chuyển pepsinogen thành pepsin; vai trò gây loét của pepsin đứng sau HCl nhưng gắn và phụ thuộc HCl, phá hủy bề mặt chất nhầy để H+ thấm sâu hơn.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.2.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "vai trò gây loét của pepsin \nđứng sau vai trò của HCl nhưng gắn với HCl và luôn phụ thuộc vào HCl",
+      "targetSectionId": "sec-co-che-loet"
+    },
+    {
+      "id": "slb_b2_bai_tiet_q11",
+      "lessonId": "slb_b2_bai_tiet",
+      "difficulty": "medium",
+      "question": "Urease nội sinh hỗ trợ vi khuẩn Helicobacter pylori tồn tại trong dạ dày bằng cách nào?",
+      "options": {
+        "A": "Ức chế trực tiếp tế bào G ngừng tiết gastrin",
+        "B": "Tạo NH4OH trung hòa axit ở môi trường xung quanh",
+        "C": "Phân hủy phospholipid tạo lớp màng bảo vệ vi khuẩn",
+        "D": "Kích thích biểu mô tăng tiết ion HCO3- vào dịch vị"
+      },
+      "correctKey": "B",
+      "tags": [
+        "H. pylori",
+        "urease"
+      ],
+      "explanation": "Urease nội sinh tạo ra lượng lớn NH4OH giúp vi khuẩn trung hòa axit xung quanh, vượt qua hàng rào axit vào biểu mô niêm mạc dạ dày.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.2.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Urease nội sinh: tạo ra một lượng rất lớn NH4OH giúp vi khuẩn có khả năng \ntrung hòa axit ở môi trường xung quanh chúng",
+      "targetSectionId": "sec-hp-nguy-co"
+    },
+    {
+      "id": "slb_b2_bai_tiet_q12",
+      "lessonId": "slb_b2_bai_tiet",
+      "difficulty": "medium",
+      "question": "Nhóm dấu ấn di truyền HLA nào được bài giảng liệt kê là yếu tố nguy cơ của loét dạ dày – tá tràng?",
+      "options": {
+        "A": "HLA-B27 và HLA-DR4",
+        "B": "HLA-A2 và HLA-DQ2",
+        "C": "HLA-B5 và HLA-DQA1",
+        "D": "HLA-B8 và HLA-DR3"
+      },
+      "correctKey": "C",
+      "tags": [
+        "di truyền",
+        "yếu tố nguy cơ"
+      ],
+      "explanation": "Di truyền chỉ là yếu tố nguy cơ loét dạ dày – tá tràng, gồm nhóm máu O dễ loét hơn A, nhóm HLA-B5 và HLA-DQA1, tăng tiết bẩm sinh HCl/pepsinogen.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.2.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "Nhóm máu O dễ bị loét hơn nhóm máu A \n- Nhóm HLA - B5 và HLA - DQA1",
+      "targetSectionId": "sec-hp-nguy-co"
+    },
+    {
+      "id": "slb_b2_bai_tiet_q13",
+      "lessonId": "slb_b2_bai_tiet",
+      "difficulty": "medium",
+      "question": "Vì sao NSAID có thể thấm trực tiếp qua lớp chất nhầy để tiếp cận biểu mô dạ dày?",
+      "options": {
+        "A": "Chúng mang tính kiềm mạnh nên hòa tan chất nhầy",
+        "B": "Chúng trung hòa tức thì ion H+ tại lòng dạ dày",
+        "C": "Chúng kích thích vận chuyển chủ động qua biểu mô",
+        "D": "Chúng không ion hóa trong axit và ái tính lipid"
+      },
+      "correctKey": "D",
+      "tags": [
+        "NSAID",
+        "loét dạ dày"
+      ],
+      "explanation": "Do tính chất axit yếu, NSAID không bị ion hóa trong môi trường axit cao của dạ dày mà phát huy ái tính với lipid nên dễ thấm qua chất nhầy tới biểu mô rồi ion hóa ở pH cao.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.2.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "Do tính chất axit yếu của NSAID nên chúng không bị ion hóa trong môi trường \naxit cao ở trong dạ dày mà phát huy ái tính với lipid",
+      "targetSectionId": "sec-hp-nguy-co"
+    },
+    {
+      "id": "slb_b2_bai_tiet_q14",
+      "lessonId": "slb_b2_bai_tiet",
+      "difficulty": "medium",
+      "question": "Nhóm thuốc nào trong bài giảng giảm yếu tố gây loét bằng cơ chế ức chế thụ thể H2?",
+      "options": {
+        "A": "Cimetidin và Famotidin",
+        "B": "Belladon và Atropin",
+        "C": "Sucrafate và prostaglandin",
+        "D": "Bismuth và Kaolin"
+      },
+      "correctKey": "A",
+      "tags": [
+        "điều trị loét",
+        "H2"
+      ],
+      "explanation": "Tài liệu nêu rõ thuốc ức chế cảm thụ H2 của Histamin gồm Cimetidin, Famotidin; còn Belladon, Atropin ức chế phó giao cảm.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.2.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "Ức chế cảm thụ H2 (Histamin): Cimetidin, Famotidin",
+      "targetSectionId": "sec-bien-chung-dieu-tri"
+    },
+    {
+      "id": "slb_b2_bai_tiet_q15",
+      "lessonId": "slb_b2_bai_tiet",
+      "difficulty": "medium",
+      "question": "Cơ chế làm hoạt hóa các tiền enzym gây tiêu hủy mô tụy trong viêm tụy cấp là gì?",
+      "options": {
+        "A": "Thiếu bẩm sinh enzym lipase khiến mỡ ứ trong tụy",
+        "B": "Dịch tụy ứ tắc trộn lẫn với dịch mật trong ống",
+        "C": "Gastrin tăng cao trực tiếp phá vỡ tế bào tuyến",
+        "D": "HCl trào ngược trực tiếp vào ống tụy phụ"
+      },
+      "correctKey": "B",
+      "tags": [
+        "viêm tụy cấp",
+        "dịch tụy"
+      ],
+      "explanation": "Trong viêm tụy cấp sau bữa ăn nhiều mỡ và protein, dịch tụy tiết nhiều gây tăng áp lực ứ tắc ống dẫn và trộn lẫn dịch mật làm hoạt hóa các tiền enzym tiêu hủy mô tụy.",
+      "sourceFile": "RỐI_LOẠN_HOẠT_ĐỘNG_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.2.pdf",
+      "sourcePage": 8,
+      "sourceQuote": "lượng dịch tụy tiết ra nhiều làm tăng áp lực trong ống dẫn tụy gây ứ tắc, dịch tụy trộn \nlẫn dịch mật làm cho các tiền enzym bị hoạt hóa làm tiêu hủy mô tụy",
+      "targetSectionId": "sec-dich-mat-tuy-ruot"
+    }
+  ]
+}

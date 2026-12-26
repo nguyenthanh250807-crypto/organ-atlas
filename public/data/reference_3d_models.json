@@ -1,0 +1,171 @@
+[
+  {
+    "id": "biodigital_2SNI",
+    "title": "Ống hậu môn & Cơ nâng hậu môn",
+    "source": "BioDigital Human (Widget)",
+    "category": "tieu-hoa",
+    "moduleId": "tieu-hoa",
+    "lessonId": "gp_b1_ong_th",
+    "embeddable": true,
+    "embedUrl": "https://human.biodigital.com/widget/?be=2SNI&background.colors=0,0,0,1,15,23,42,1&initial.hand-hint=true&ui-info=true&ui-fullscreen=true&ui-center=false&ui-dissect=true&ui-zoom=true&ui-help=true&ui-tools-display=primary&uaid=3Yhyy",
+    "originalUrl": "https://human.biodigital.com/widget/?be=2SNI&background.colors=255,255,255,1,51,64,77,1&initial.hand-hint=true&ui-info=true&ui-fullscreen=true&ui-center=false&ui-dissect=true&ui-zoom=true&ui-help=true&ui-tools-display=primary&uaid=3Yhyy",
+    "description": "Minh họa 3D chi tiết ống hậu môn và cơ chế tự chủ đại tiện (bổ sung cho các cấu trúc chưa có mesh tách riêng trong BodyParts3D).",
+    "labelsVi": [
+      { "vi": "Cơ thắt ngoài hậu môn", "en": "External anal sphincter" },
+      { "vi": "Cột hậu môn (Morgagni)", "en": "Anal columns (of Morgagni)" },
+      { "vi": "Xoang / hốc hậu môn", "en": "Anal crypts" },
+      { "vi": "Đường lược (ranh giới lát tầng – trụ đơn)", "en": "Pectinate (dentate) line" },
+      { "vi": "Cơ thắt trong hậu môn", "en": "Internal anal sphincter" },
+      { "vi": "Cơ nâng hậu môn", "en": "Levator ani" }
+    ]
+  },
+  {
+    "id": "biodigital_4SiH",
+    "title": "Tuần hoàn tĩnh mạch cửa",
+    "source": "BioDigital Human (Viewer)",
+    "category": "tieu-hoa",
+    "moduleId": "tieu-hoa",
+    "lessonId": "gp_b3_mach_mau",
+    "embeddable": true,
+    "embedUrl": "https://human.biodigital.com/viewer/?be=4SiH&ui-info=true&ui-search=true&ui-undo=true&ui-fullscreen=true&ui-nav=true&ui-tools=true&ui-help=true&ui-chapter-list=false&ui-label-list=true&ui-anatomy-descriptions=false&ui-tutorial=false&ui-loader=circle&ui-whiteboard=true&ui-layers=true&ui-anatomy-labels=true&disable-scroll=false&uaid=BkM9G",
+    "originalUrl": "https://human.biodigital.com/viewer/?be=4SiH&ui-info=true&ui-search=true&ui-undo=true&ui-fullscreen=true&ui-nav=true&ui-tools=true&ui-help=true&ui-chapter-list=false&ui-label-list=true&ui-anatomy-descriptions=false&ui-tutorial=false&ui-loader=circle&ui-whiteboard=true&ui-layers=true&ui-anatomy-labels=true&disable-scroll=false&uaid=BkM9G",
+    "description": "Quan sát toàn bộ hệ hợp lưu tĩnh mạch cửa, tĩnh mạch lách, tĩnh mạch mạc treo tràng trên/dưới và cặp nhánh ĐM gan – TM cửa trong gan.",
+    "labelsVi": [
+      { "vi": "Các nhánh tĩnh mạch gan", "en": "Hepatic vein branches" },
+      { "vi": "Thân tĩnh mạch cửa", "en": "Trunk of portal vein" },
+      { "vi": "Tĩnh mạch lách", "en": "Splenic vein" },
+      { "vi": "Tĩnh mạch mạc treo tràng trên", "en": "Superior mesenteric vein" },
+      { "vi": "Tĩnh mạch mạc treo tràng dưới", "en": "Inferior mesenteric vein" },
+      { "vi": "Các nhánh tĩnh mạch cửa", "en": "Portal vein branches" },
+      { "vi": "Các nhánh động mạch gan", "en": "Hepatic artery branches" }
+    ]
+  },
+  {
+    "id": "biodigital_2aBu",
+    "title": "Cấu trúc vi thể tiểu thùy gan",
+    "source": "BioDigital Human (Widget)",
+    "category": "tieu-hoa",
+    "moduleId": "tieu-hoa",
+    "lessonId": "mh_b2_tuyen_th",
+    "embeddable": true,
+    "embedUrl": "https://human.biodigital.com/widget/?be=2aBu&background.colors=0,0,0,1,0,0,0,1&initial.hand-hint=true&ui-info=true&ui-fullscreen=true&ui-center=false&ui-dissect=true&ui-zoom=true&ui-help=true&ui-tools-display=primary&uaid=3abLi",
+    "originalUrl": "https://human.biodigital.com/widget/?be=2aBu&background.colors=0,0,0,1,0,0,0,1&initial.hand-hint=true&ui-info=true&ui-fullscreen=true&ui-center=false&ui-dissect=true&ui-zoom=true&ui-help=true&ui-tools-display=primary&uaid=3abLi",
+    "description": "Mô hình vi thể 3D của tiểu thùy gan cổ điển: bè tế bào gan, mao mạch nan hoa có tế bào Kupffer, TM trung tâm và bộ ba khoảng cửa.",
+    "labelsVi": [
+      { "vi": "Nhánh ĐM gan nối nhánh TM cửa", "en": "Hepatic artery branches attach to portal vein branches" },
+      { "vi": "Tiểu thùy chứa tế bào gan", "en": "Lobule containing liver cells (hepatocytes)" },
+      { "vi": "Vách xơ gian tiểu thùy", "en": "Fibrous septa between lobules" },
+      { "vi": "Tế bào Kupffer trong xoang gan", "en": "Kupffer cell in hepatic sinusoid" },
+      { "vi": "Tĩnh mạch trung tâm tiểu thùy", "en": "Central vein" },
+      { "vi": "Bộ ba khoảng cửa (TM cửa, ĐM gan, ống mật)", "en": "Lobular triad" }
+    ]
+  },
+  {
+    "id": "biodigital_3GAK",
+    "title": "Các tuyến nước bọt chính & Ống tiết",
+    "source": "BioDigital Human (Viewer)",
+    "category": "tieu-hoa",
+    "moduleId": "tieu-hoa",
+    "lessonId": "gp_b2_tuyen_th",
+    "embeddable": true,
+    "embedUrl": "https://human.biodigital.com/viewer/?be=3GAK&ui-info=true&ui-search=true&ui-reset=true&ui-fullscreen=true&ui-nav=true&ui-tools=true&ui-help=true&ui-chapter-list=true&ui-label-list=true&ui-anatomy-descriptions=false&initial.hand=true&disable-scroll=false&uaid=4mOgh",
+    "originalUrl": "https://human.biodigital.com/viewer/?be=3GAK&ui-info=true&ui-search=true&ui-reset=true&ui-fullscreen=true&ui-nav=true&ui-tools=true&ui-help=true&ui-chapter-list=true&ui-label-list=true&ui-anatomy-descriptions=false&initial.hand=true&disable-scroll=false&uaid=4mOgh",
+    "description": "Minh họa 3 cặp tuyến nước bọt chính cùng ống Stenson (mang tai) và ống Wharton (dưới hàm) — bổ sung mesh ống tuyến không có trong BodyParts3D.",
+    "labelsVi": [
+      { "vi": "Tuyến nước bọt mang tai phải", "en": "Right parotid gland" },
+      { "vi": "Tuyến nước bọt dưới lưỡi phải", "en": "Right sublingual gland" },
+      { "vi": "Ống tuyến dưới hàm (ống Wharton)", "en": "Wharton duct" },
+      { "vi": "Tuyến nước bọt dưới hàm phải", "en": "Right submandibular gland" },
+      { "vi": "Ống tuyến mang tai (ống Stenson)", "en": "Stenson duct" }
+    ]
+  },
+  {
+    "id": "biodigital_2qQg",
+    "title": "Thanh quản – Màng giáp móng & Dây chằng",
+    "source": "BioDigital Human (Widget)",
+    "category": "ho-hap",
+    "moduleId": "ho-hap",
+    "lessonId": "hh_gp_duong_ho_hap_tren",
+    "embeddable": true,
+    "embedUrl": "https://human.biodigital.com/widget/?be=2qQg&background.colors=0,0,0,1,0,0,0,1&initial.hand-hint=true&ui-info=true&ui-fullscreen=true&ui-center=false&ui-dissect=true&ui-zoom=true&ui-help=true&ui-tools-display=primary&uaid=3bqF6",
+    "originalUrl": "https://human.biodigital.com/widget/?be=2qQg&background.colors=0,0,0,1,0,0,0,1&initial.hand-hint=true&ui-info=true&ui-fullscreen=true&ui-center=false&ui-dissect=true&ui-zoom=true&ui-help=true&ui-tools-display=primary&uaid=3bqF6",
+    "description": "Mô hình 3D chi tiết khung sụn thanh quản, xương móng, màng giáp móng và các dây chằng tăng cường.",
+    "labelsVi": [
+      { "vi": "Xương móng", "en": "Hyoid bone" },
+      { "vi": "Sụn giáp", "en": "Thyroid cartilage" },
+      { "vi": "Sụn nhẫn", "en": "Cricoid cartilage" },
+      { "vi": "Dây chằng giáp móng", "en": "Thyrohyoid ligament" },
+      { "vi": "Dây chằng nhẫn giáp", "en": "Cricothyroid ligament" },
+      { "vi": "Màng giáp móng", "en": "Thyrohyoid membrane" }
+    ]
+  },
+  {
+    "id": "biodigital_2poe",
+    "title": "Các mốc giải phẫu thanh quản & Dây thanh",
+    "source": "BioDigital Human (Widget)",
+    "category": "ho-hap",
+    "moduleId": "ho-hap",
+    "lessonId": "hh_gp_duong_ho_hap_tren",
+    "embeddable": true,
+    "embedUrl": "https://human.biodigital.com/widget/?be=2poe&background.colors=0,0,0,1,0,0,0,1&initial.hand-hint=true&ui-info=true&ui-fullscreen=true&ui-center=false&ui-dissect=true&ui-zoom=true&ui-help=true&ui-tools-display=primary&uaid=3bkQN",
+    "originalUrl": "https://human.biodigital.com/widget/?be=2poe&background.colors=0,0,0,1,0,0,0,1&initial.hand-hint=true&ui-info=true&ui-fullscreen=true&ui-center=false&ui-dissect=true&ui-zoom=true&ui-help=true&ui-tools-display=primary&uaid=3bkQN",
+    "description": "Quan sát các mốc nội soi và phẫu thuật thanh quản: nắp thanh môn, nếp phễu nắp, nếp tiền đình – dây thanh âm, khí quản và thực quản.",
+    "labelsVi": [
+      { "vi": "Nắp thanh môn", "en": "Epiglottis" },
+      { "vi": "Sụn nhẫn", "en": "Cricoid cartilage" },
+      { "vi": "Sụn giáp", "en": "Thyroid cartilage" },
+      { "vi": "Dây chằng giáp móng", "en": "Thyrohyoid ligament" },
+      { "vi": "Nếp phễu nắp", "en": "Aryepiglottic fold" },
+      { "vi": "Dây chằng nhẫn giáp", "en": "Cricothyroid ligament" },
+      { "vi": "Nếp tiền đình và dây thanh âm", "en": "Vestibular and vocal folds" },
+      { "vi": "Khí quản", "en": "Trachea" },
+      { "vi": "Thực quản", "en": "Esophagus" },
+      { "vi": "Xương móng", "en": "Hyoid bone" }
+    ]
+  },
+  {
+    "id": "msd_digestive",
+    "title": "MSD Manuals VI: Đường tiêu hóa 3D",
+    "source": "MSD Manuals Tiếng Việt (BioDigital be=2XFs)",
+    "category": "tieu-hoa",
+    "moduleId": "tieu-hoa",
+    "lessonId": "gp_b1_ong_th",
+    "embeddable": false,
+    "embedUrl": "https://www.msdmanuals.com/vi/professional/multimedia/3dmodel/%C4%91%C6%B0%E1%BB%9Dng-ti%C3%AAu-h%C3%B3a",
+    "originalUrl": "https://www.msdmanuals.com/vi/professional/multimedia/3dmodel/%C4%91%C6%B0%E1%BB%9Dng-ti%C3%AAu-h%C3%B3a",
+    "description": "Trang mô hình 3D Đường tiêu hóa tiếng Việt trên MSD Manuals (chuyên đề liên kết: Đau bụng cấp tính).",
+    "labelsVi": [
+      { "vi": "Chủ đề liên kết: Đau bụng cấp tính", "en": "Linked MSD topic" }
+    ]
+  },
+  {
+    "id": "msd_skeletal",
+    "title": "MSD Manuals VI: Hệ thống xương 3D",
+    "source": "MSD Manuals Tiếng Việt (BioDigital be=2XJE)",
+    "category": "co-xuong",
+    "moduleId": null,
+    "lessonId": null,
+    "embeddable": false,
+    "embedUrl": "https://www.msdmanuals.com/vi/professional/multimedia/3dmodel/h%E1%BB%87-th%E1%BB%91ng-x%C6%B0%C6%A1ng",
+    "originalUrl": "https://www.msdmanuals.com/vi/professional/multimedia/3dmodel/h%E1%BB%87-th%E1%BB%91ng-x%C6%B0%C6%A1ng",
+    "description": "Trang mô hình 3D Hệ thống xương tiếng Việt trên MSD Manuals (chuyên đề liên kết: Tổng quan về gãy xương).",
+    "labelsVi": [
+      { "vi": "Chủ đề liên kết: Tổng quan về gãy xương", "en": "Linked MSD topic" }
+    ]
+  },
+  {
+    "id": "msd_musculoskeletal",
+    "title": "MSD Manuals VI: Hệ thống cơ xương hoàn thiện 3D",
+    "source": "MSD Manuals Tiếng Việt (BioDigital be=2b5y)",
+    "category": "co-xuong",
+    "moduleId": null,
+    "lessonId": null,
+    "embeddable": false,
+    "embedUrl": "https://www.msdmanuals.com/vi/professional/multimedia/3dmodel/h%E1%BB%87-th%E1%BB%91ng-c%C6%A1-x%C6%B0%C6%A1ng-ho%C3%A0n-thi%E1%BB%87n",
+    "originalUrl": "https://www.msdmanuals.com/vi/professional/multimedia/3dmodel/h%E1%BB%87-th%E1%BB%91ng-c%C6%A1-x%C6%B0%C6%A1ng-ho%C3%A0n-thi%E1%BB%87n",
+    "description": "Trang mô hình 3D Hệ thống cơ xương hoàn thiện tiếng Việt trên MSD Manuals (chuyên đề liên kết: Tiếp cận với chấn thương thể thao).",
+    "labelsVi": [
+      { "vi": "Chủ đề liên kết: Chấn thương thể thao", "en": "Linked MSD topic" }
+    ]
+  }
+]

@@ -1,0 +1,2534 @@
+{
+  "id": "connective",
+  "rootId": "",
+  "nameVi": "Mô liên kết",
+  "nameEn": "Connective tissue",
+  "color": "#a3e635",
+  "isReferenceBones": false,
+  "overviewVi": "Các cấu trúc mô liên kết hỗ trợ và liên kết giải phẫu: đĩa gian đốt sống cổ/ngực/thắt lưng, dây chằng, mạc giữ gân và màng gian cốt.",
+  "uniqueElementFiles": [
+    "FJ1284.obj",
+    "FJ1292.obj",
+    "FJ1324.obj",
+    "FJ1328.obj",
+    "FJ1329.obj",
+    "FJ1334.obj",
+    "FJ1335.obj",
+    "FJ1343.obj",
+    "FJ1375.obj",
+    "FJ1379.obj",
+    "FJ1380.obj",
+    "FJ1392.obj",
+    "FJ1392M.obj",
+    "FJ1405.obj",
+    "FJ1405M.obj",
+    "FJ1424.obj",
+    "FJ1424M.obj",
+    "FJ1438.obj",
+    "FJ1438M.obj",
+    "FJ1448.obj",
+    "FJ1465.obj",
+    "FJ1465M.obj",
+    "FJ1476.obj",
+    "FJ1476M.obj",
+    "FJ1581.obj",
+    "FJ2552.obj",
+    "FJ2553.obj",
+    "FJ2744.obj",
+    "FJ2749.obj",
+    "FJ2756.obj",
+    "FJ2763.obj",
+    "FJ2764.obj",
+    "FJ2771.obj",
+    "FJ2777.obj",
+    "FJ2779.obj",
+    "FJ2786.obj",
+    "FJ2787.obj",
+    "FJ2789.obj",
+    "FJ2790.obj",
+    "FJ2794.obj",
+    "FJ2797.obj",
+    "FJ2804.obj",
+    "FJ2805.obj",
+    "FJ2807.obj"
+  ],
+  "pieceShardMap": {
+    "FJ1284.obj": "connective-ligaments.glb",
+    "FJ1292.obj": "connective-ligaments.glb",
+    "FJ1324.obj": "connective-membranes_fascia.glb",
+    "FJ1328.obj": "connective-membranes_fascia.glb",
+    "FJ1329.obj": "connective-ligaments.glb",
+    "FJ1334.obj": "connective-ligaments.glb",
+    "FJ1335.obj": "connective-ligaments.glb",
+    "FJ1343.obj": "connective-ligaments.glb",
+    "FJ1375.obj": "connective-membranes_fascia.glb",
+    "FJ1379.obj": "connective-membranes_fascia.glb",
+    "FJ1380.obj": "connective-ligaments.glb",
+    "FJ1392.obj": "connective-membranes_fascia.glb",
+    "FJ1392M.obj": "connective-membranes_fascia.glb",
+    "FJ1405.obj": "connective-ligaments.glb",
+    "FJ1405M.obj": "connective-ligaments.glb",
+    "FJ1424.obj": "connective-ligaments.glb",
+    "FJ1424M.obj": "connective-ligaments.glb",
+    "FJ1438.obj": "connective-membranes_fascia.glb",
+    "FJ1438M.obj": "connective-membranes_fascia.glb",
+    "FJ1448.obj": "connective-ligaments.glb",
+    "FJ1465.obj": "connective-ligaments.glb",
+    "FJ1465M.obj": "connective-ligaments.glb",
+    "FJ1476.obj": "connective-membranes_fascia.glb",
+    "FJ1476M.obj": "connective-membranes_fascia.glb",
+    "FJ1581.obj": "connective-ligaments.glb",
+    "FJ2552.obj": "connective-ligaments.glb",
+    "FJ2553.obj": "connective-ligaments.glb",
+    "FJ2744.obj": "connective-ligaments.glb",
+    "FJ2749.obj": "connective-ligaments.glb",
+    "FJ2756.obj": "connective-ligaments.glb",
+    "FJ2763.obj": "connective-ligaments.glb",
+    "FJ2764.obj": "connective-ligaments.glb",
+    "FJ2771.obj": "connective-ligaments.glb",
+    "FJ2777.obj": "connective-ligaments.glb",
+    "FJ2779.obj": "connective-ligaments.glb",
+    "FJ2786.obj": "connective-membranes_fascia.glb",
+    "FJ2787.obj": "connective-ligaments.glb",
+    "FJ2789.obj": "connective-ligaments.glb",
+    "FJ2790.obj": "connective-ligaments.glb",
+    "FJ2794.obj": "connective-ligaments.glb",
+    "FJ2797.obj": "connective-ligaments.glb",
+    "FJ2804.obj": "connective-membranes_fascia.glb",
+    "FJ2805.obj": "connective-ligaments.glb",
+    "FJ2807.obj": "connective-ligaments.glb"
+  },
+  "items": [
+    {
+      "id": "FMA265180",
+      "bpId": "BP9278",
+      "ta2Id": null,
+      "nameEn": "ligament of limb",
+      "nameLatin": null,
+      "nameVi": "Dây chằng chi",
+      "aliases": [
+        "ligament of limb"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1424.obj",
+        "FJ1424M.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1424.obj",
+        "FJ1424M.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA265178",
+      "bpId": "BP9277",
+      "ta2Id": null,
+      "nameEn": "ligament of lower limb",
+      "nameLatin": null,
+      "nameVi": "Dây chằng chi dưới",
+      "aliases": [
+        "ligament of lower limb"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1424.obj",
+        "FJ1424M.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1424.obj",
+        "FJ1424M.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA44197",
+      "bpId": "BP9276",
+      "ta2Id": null,
+      "nameEn": "tarsal ligament",
+      "nameLatin": null,
+      "nameVi": "Dây chằng cổ chân",
+      "aliases": [
+        "tarsal ligament"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1424.obj",
+        "FJ1424M.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1424.obj",
+        "FJ1424M.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA44248",
+      "bpId": "BP9274",
+      "ta2Id": "1934",
+      "nameEn": "long plantar ligament",
+      "nameLatin": "Ligamentum plantare longum",
+      "nameVi": "Dây chằng gan chân dài",
+      "aliases": [
+        "ligamentum plantare longum",
+        "long plantar ligament"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1424.obj",
+        "FJ1424M.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1424.obj",
+        "FJ1424M.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA44249",
+      "bpId": "BP5093",
+      "ta2Id": null,
+      "nameEn": "right long plantar ligament",
+      "nameLatin": null,
+      "nameVi": "Dây chằng gan chân dài phải",
+      "aliases": [
+        "right long plantar ligament"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1424.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1424.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA44250",
+      "bpId": "BP9273",
+      "ta2Id": null,
+      "nameEn": "left long plantar ligament",
+      "nameLatin": null,
+      "nameVi": "Dây chằng gan chân dài trái",
+      "aliases": [
+        "left long plantar ligament"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1424M.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1424M.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA44245",
+      "bpId": "BP9275",
+      "ta2Id": null,
+      "nameEn": "plantar tarsal ligament",
+      "nameLatin": null,
+      "nameVi": "Dây chằng gan cổ chân",
+      "aliases": [
+        "plantar tarsal ligament"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1424.obj",
+        "FJ1424M.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1424.obj",
+        "FJ1424M.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55230",
+      "bpId": "BP8292",
+      "ta2Id": "1655",
+      "nameEn": "thyro-epiglottic ligament",
+      "nameLatin": "Ligamentum thyreoepiglotticum",
+      "nameVi": "Dây chằng giáp nắp thanh môn",
+      "aliases": [
+        "ligamentum thyreoepiglotticum",
+        "thyro-epiglottic ligament"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2807.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2807.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55139",
+      "bpId": "BP8165",
+      "ta2Id": "1653",
+      "nameEn": "lateral thyrohyoid ligament",
+      "nameLatin": "Ligamentum thyreohyoideum laterale",
+      "nameVi": "Dây chằng giáp-móng bên",
+      "aliases": [
+        "lateral thyrohyoid ligament",
+        "ligamentum thyreohyoideum laterale"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2779.obj",
+        "FJ2797.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2779.obj",
+        "FJ2797.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55140",
+      "bpId": "BP8164",
+      "ta2Id": null,
+      "nameEn": "right lateral thyrohyoid ligament",
+      "nameLatin": null,
+      "nameVi": "Dây chằng giáp-móng bên phải",
+      "aliases": [
+        "right lateral thyrohyoid ligament"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2797.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2797.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55141",
+      "bpId": "BP8424",
+      "ta2Id": null,
+      "nameEn": "left lateral thyrohyoid ligament",
+      "nameLatin": null,
+      "nameVi": "Dây chằng giáp-móng bên trái",
+      "aliases": [
+        "left lateral thyrohyoid ligament"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2779.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2779.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55138",
+      "bpId": "BP8311",
+      "ta2Id": "1652",
+      "nameEn": "median thyrohyoid ligament",
+      "nameLatin": "Ligamentum thyreohyoideum medianum",
+      "nameVi": "Dây chằng giáp-móng giữa",
+      "aliases": [
+        "ligamentum thyreohyoideum medianum",
+        "median thyrohyoid ligament"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2790.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2790.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA49143",
+      "bpId": "BP6506",
+      "ta2Id": null,
+      "nameEn": "check ligament of lateral rectus",
+      "nameLatin": null,
+      "nameVi": "Dây chằng hãm cơ thẳng ngoài",
+      "aliases": [
+        "check ligament of lateral rectus"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1284.obj",
+        "FJ1334.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1284.obj",
+        "FJ1334.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA49144",
+      "bpId": "BP6507",
+      "ta2Id": null,
+      "nameEn": "check ligament of right lateral rectus",
+      "nameLatin": null,
+      "nameVi": "Dây chằng hãm cơ thẳng ngoài phải",
+      "aliases": [
+        "check ligament of right lateral rectus"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1334.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1334.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA49145",
+      "bpId": "BP6508",
+      "ta2Id": null,
+      "nameEn": "check ligament of left lateral rectus",
+      "nameLatin": null,
+      "nameVi": "Dây chằng hãm cơ thẳng ngoài trái",
+      "aliases": [
+        "check ligament of left lateral rectus"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1284.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1284.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA49146",
+      "bpId": "BP6498",
+      "ta2Id": null,
+      "nameEn": "check ligament of medial rectus",
+      "nameLatin": null,
+      "nameVi": "Dây chằng hãm cơ thẳng trong",
+      "aliases": [
+        "check ligament of medial rectus"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1292.obj",
+        "FJ1335.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1292.obj",
+        "FJ1335.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA49147",
+      "bpId": "BP6499",
+      "ta2Id": null,
+      "nameEn": "check ligament of right medial rectus",
+      "nameLatin": null,
+      "nameVi": "Dây chằng hãm cơ thẳng trong phải",
+      "aliases": [
+        "check ligament of right medial rectus"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1335.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1335.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA49148",
+      "bpId": "BP6500",
+      "ta2Id": null,
+      "nameEn": "check ligament of left medial rectus",
+      "nameLatin": null,
+      "nameVi": "Dây chằng hãm cơ thẳng trong trái",
+      "aliases": [
+        "check ligament of left medial rectus"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1292.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1292.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55227",
+      "bpId": "BP9140",
+      "ta2Id": "1656",
+      "nameEn": "hyo-epiglottic ligament",
+      "nameLatin": "Ligamentum hyoepiglotticum",
+      "nameVi": "Dây chằng móng nắp thanh môn",
+      "aliases": [
+        "hyo-epiglottic ligament",
+        "ligamentum hyoepiglotticum"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2771.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2771.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA54921",
+      "bpId": "BP9141",
+      "ta2Id": null,
+      "nameEn": "extrinsic ligament of larynx",
+      "nameLatin": null,
+      "nameVi": "Dây chằng ngoài thanh quản",
+      "aliases": [
+        "extrinsic ligament of larynx"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2771.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2771.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55233",
+      "bpId": "BP8582",
+      "ta2Id": null,
+      "nameEn": "cricothyroid ligament",
+      "nameLatin": null,
+      "nameVi": "Dây chằng nhẫn-giáp",
+      "aliases": [
+        "cricothyroid ligament"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2789.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2789.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55237",
+      "bpId": "BP8581",
+      "ta2Id": "1662",
+      "nameEn": "median cricothyroid ligament",
+      "nameLatin": "Ligamentum cricothyreoideum medianum",
+      "nameVi": "Dây chằng nhẫn-giáp giữa",
+      "aliases": [
+        "ligamentum cricothyreoideum medianum",
+        "median cricothyroid ligament"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2789.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2789.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72058",
+      "bpId": "BP8293",
+      "ta2Id": null,
+      "nameEn": "intrinsic ligament of larynx",
+      "nameLatin": null,
+      "nameVi": "Dây chằng nội tại thanh quản",
+      "aliases": [
+        "intrinsic ligament of larynx"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2807.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2807.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55131",
+      "bpId": "BP8294",
+      "ta2Id": null,
+      "nameEn": "ligament of larynx",
+      "nameLatin": null,
+      "nameVi": "Dây chằng thanh quản",
+      "aliases": [
+        "ligament of larynx"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2771.obj",
+        "FJ2807.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2771.obj",
+        "FJ2807.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55244",
+      "bpId": "BP8189",
+      "ta2Id": "1661",
+      "nameEn": "vocal ligament",
+      "nameLatin": "Ligamentum vocale",
+      "nameVi": "Dây chằng thanh âm",
+      "aliases": [
+        "ligamentum vocale",
+        "vocal ligament"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2787.obj",
+        "FJ2805.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2787.obj",
+        "FJ2805.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55245",
+      "bpId": "BP9026",
+      "ta2Id": null,
+      "nameEn": "right vocal ligament",
+      "nameLatin": null,
+      "nameVi": "Dây chằng thanh âm phải",
+      "aliases": [
+        "right vocal ligament"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2805.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2805.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55246",
+      "bpId": "BP8188",
+      "ta2Id": null,
+      "nameEn": "left vocal ligament",
+      "nameLatin": null,
+      "nameVi": "Dây chằng thanh âm trái",
+      "aliases": [
+        "left vocal ligament"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2787.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2787.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72308",
+      "bpId": "BP8290",
+      "ta2Id": "1567",
+      "nameEn": "stylohyoid ligament",
+      "nameLatin": "Ligamentum stylohyoideum",
+      "nameVi": "Dây chằng trâm móng",
+      "aliases": [
+        "ligamentum stylohyoideum",
+        "stylohyoid ligament"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2763.obj",
+        "FJ2764.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2763.obj",
+        "FJ2764.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72309",
+      "bpId": "BP8422",
+      "ta2Id": null,
+      "nameEn": "right stylohyoid ligament",
+      "nameLatin": null,
+      "nameVi": "Dây chằng trâm móng phải",
+      "aliases": [
+        "right stylohyoid ligament"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2764.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2764.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA72311",
+      "bpId": "BP8289",
+      "ta2Id": null,
+      "nameEn": "left stylohyoid ligament",
+      "nameLatin": null,
+      "nameVi": "Dây chằng trâm móng trái",
+      "aliases": [
+        "left stylohyoid ligament"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2763.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2763.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA9649",
+      "bpId": "BP6615",
+      "ta2Id": null,
+      "nameEn": "decussation",
+      "nameLatin": null,
+      "nameVi": "Chỗ bắt chéo",
+      "aliases": [
+        "decussation"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1448.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1448.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA46442",
+      "bpId": "BP9016",
+      "ta2Id": "2434",
+      "nameEn": "tendinous arch of levator ani",
+      "nameLatin": "Arcus tendineus levatoris ani",
+      "nameVi": "Cung gân cơ nâng hậu môn",
+      "aliases": [
+        "arcus tendineus levatoris ani",
+        "tendinous arch of levator ani"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 1,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1465.obj",
+        "FJ1465M.obj",
+        "FJ2552.obj",
+        "FJ2553.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1465.obj",
+        "FJ1465M.obj",
+        "FJ2552.obj",
+        "FJ2553.obj"
+      ],
+      "pieceCount": 4,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA21496",
+      "bpId": "BP8168",
+      "ta2Id": null,
+      "nameEn": "ligament organ",
+      "nameLatin": null,
+      "nameVi": "Cơ quan dây chằng",
+      "aliases": [
+        "ligament organ"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 1,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1329.obj",
+        "FJ1380.obj",
+        "FJ1405.obj",
+        "FJ1405M.obj",
+        "FJ1424.obj",
+        "FJ1424M.obj",
+        "FJ2763.obj",
+        "FJ2764.obj",
+        "FJ2771.obj",
+        "FJ2779.obj",
+        "FJ2790.obj",
+        "FJ2797.obj",
+        "FJ2807.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1329.obj",
+        "FJ1380.obj",
+        "FJ1405.obj",
+        "FJ1405M.obj",
+        "FJ1424.obj",
+        "FJ1424M.obj",
+        "FJ2763.obj",
+        "FJ2764.obj",
+        "FJ2771.obj",
+        "FJ2779.obj",
+        "FJ2790.obj",
+        "FJ2797.obj",
+        "FJ2807.obj"
+      ],
+      "pieceCount": 13,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55135",
+      "bpId": "BP8166",
+      "ta2Id": null,
+      "nameEn": "thyrohyoid ligament",
+      "nameLatin": null,
+      "nameVi": "Dây chằng giáp-móng",
+      "aliases": [
+        "thyrohyoid ligament"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2779.obj",
+        "FJ2790.obj",
+        "FJ2797.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2779.obj",
+        "FJ2790.obj",
+        "FJ2797.obj"
+      ],
+      "pieceCount": 3,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA25625",
+      "bpId": "BP8167",
+      "ta2Id": null,
+      "nameEn": "nonskeletal ligament",
+      "nameLatin": null,
+      "nameVi": "Dây chằng ngoài hệ xương",
+      "aliases": [
+        "nonskeletal ligament"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 1,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2771.obj",
+        "FJ2779.obj",
+        "FJ2790.obj",
+        "FJ2797.obj",
+        "FJ2807.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2771.obj",
+        "FJ2779.obj",
+        "FJ2790.obj",
+        "FJ2797.obj",
+        "FJ2807.obj"
+      ],
+      "pieceCount": 5,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA25624",
+      "bpId": "BP8291",
+      "ta2Id": null,
+      "nameEn": "skeletal ligament",
+      "nameLatin": null,
+      "nameVi": "Dây chằng xương",
+      "aliases": [
+        "skeletal ligament"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 1,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1329.obj",
+        "FJ1380.obj",
+        "FJ1405.obj",
+        "FJ1405M.obj",
+        "FJ1424.obj",
+        "FJ1424M.obj",
+        "FJ2763.obj",
+        "FJ2764.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1329.obj",
+        "FJ1380.obj",
+        "FJ1405.obj",
+        "FJ1405M.obj",
+        "FJ1424.obj",
+        "FJ1424M.obj",
+        "FJ2763.obj",
+        "FJ2764.obj"
+      ],
+      "pieceCount": 8,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA9721",
+      "bpId": "BP9017",
+      "ta2Id": "2010",
+      "nameEn": "tendon",
+      "nameLatin": "Tendo",
+      "nameVi": "Gân",
+      "aliases": [
+        "tendo",
+        "tendon"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 1,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1343.obj",
+        "FJ1465.obj",
+        "FJ1465M.obj",
+        "FJ1581.obj",
+        "FJ2552.obj",
+        "FJ2553.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1343.obj",
+        "FJ1465.obj",
+        "FJ1465M.obj",
+        "FJ1581.obj",
+        "FJ2552.obj",
+        "FJ2553.obj"
+      ],
+      "pieceCount": 6,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA54158",
+      "bpId": "BP6510",
+      "ta2Id": null,
+      "nameEn": "tendon of levator palpebrae superioris",
+      "nameLatin": null,
+      "nameVi": "Gân cơ nâng mi trên",
+      "aliases": [
+        "tendon of levator palpebrae superioris"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1343.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1343.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA54159",
+      "bpId": "BP6511",
+      "ta2Id": null,
+      "nameEn": "tendon of right levator palpebrae superioris",
+      "nameLatin": null,
+      "nameVi": "Gân cơ nâng mi trên phải",
+      "aliases": [
+        "tendon of right levator palpebrae superioris"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1343.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1343.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA51061",
+      "bpId": "BP8740",
+      "ta2Id": "2662",
+      "nameEn": "calcaneal tendon",
+      "nameLatin": "Tendo calcaneus",
+      "nameVi": "Gân gót",
+      "aliases": [
+        "calcaneal tendon",
+        "tendo calcaneus"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1405.obj",
+        "FJ1405M.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1405.obj",
+        "FJ1405M.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA258847",
+      "bpId": "BP5098",
+      "ta2Id": null,
+      "nameEn": "right calcaneal tendon",
+      "nameLatin": null,
+      "nameVi": "Gân gót phải",
+      "aliases": [
+        "right calcaneal tendon"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1405.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1405.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA264844",
+      "bpId": "BP8739",
+      "ta2Id": null,
+      "nameEn": "left calcaneal tendon",
+      "nameLatin": null,
+      "nameVi": "Gân gót trái",
+      "aliases": [
+        "left calcaneal tendon"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1405M.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1405M.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA65410",
+      "bpId": "BP6513",
+      "ta2Id": "2011",
+      "nameEn": "intermediate tendon",
+      "nameLatin": "Tendo intermedius",
+      "nameVi": "Gân trung gian",
+      "aliases": [
+        "intermediate tendon",
+        "tendo intermedius"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1581.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1581.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA258850",
+      "bpId": "BP6514",
+      "ta2Id": null,
+      "nameEn": "right intermediate tendon",
+      "nameLatin": null,
+      "nameVi": "Gân trung gian phải",
+      "aliases": [
+        "right intermediate tendon"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1581.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1581.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55250",
+      "bpId": "BP8426",
+      "ta2Id": "1660",
+      "nameEn": "conus elasticus",
+      "nameLatin": "Conus elasticus",
+      "nameVi": "Nón đàn hồi",
+      "aliases": [
+        "conus elasticus"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2777.obj",
+        "FJ2794.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2777.obj",
+        "FJ2794.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55251",
+      "bpId": "BP8425",
+      "ta2Id": null,
+      "nameEn": "right conus elasticus",
+      "nameLatin": null,
+      "nameVi": "Nón đàn hồi phải",
+      "aliases": [
+        "right conus elasticus"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2794.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2794.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55252",
+      "bpId": "BP8870",
+      "ta2Id": null,
+      "nameEn": "left conus elasticus",
+      "nameLatin": null,
+      "nameVi": "Nón đàn hồi trái",
+      "aliases": [
+        "left conus elasticus"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2777.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2777.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA49065",
+      "bpId": "BP5094",
+      "ta2Id": null,
+      "nameEn": "trochlea of superior oblique",
+      "nameLatin": null,
+      "nameVi": "Ròng rọc cơ chéo trên",
+      "aliases": [
+        "trochlea of superior oblique"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1329.obj",
+        "FJ1380.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1329.obj",
+        "FJ1380.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA49067",
+      "bpId": "BP5095",
+      "ta2Id": null,
+      "nameEn": "trochlea of right superior oblique",
+      "nameLatin": null,
+      "nameVi": "Ròng rọc cơ chéo trên phải",
+      "aliases": [
+        "trochlea of right superior oblique"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1380.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1380.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA49068",
+      "bpId": "BP5096",
+      "ta2Id": null,
+      "nameEn": "trochlea of left superior oblique",
+      "nameLatin": null,
+      "nameVi": "Ròng rọc cơ chéo trên trái",
+      "aliases": [
+        "trochlea of left superior oblique"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1329.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1329.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA86375",
+      "bpId": "BP8190",
+      "ta2Id": null,
+      "nameEn": "ligament organ component",
+      "nameLatin": null,
+      "nameVi": "Thành phần cơ quan dây chằng",
+      "aliases": [
+        "ligament organ component"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 1,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1284.obj",
+        "FJ1292.obj",
+        "FJ1334.obj",
+        "FJ1335.obj",
+        "FJ2787.obj",
+        "FJ2789.obj",
+        "FJ2805.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1284.obj",
+        "FJ1292.obj",
+        "FJ1334.obj",
+        "FJ1335.obj",
+        "FJ2787.obj",
+        "FJ2789.obj",
+        "FJ2805.obj"
+      ],
+      "pieceCount": 7,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA50705",
+      "bpId": "BP8238",
+      "ta2Id": null,
+      "nameEn": "anatomical boundary entity",
+      "nameLatin": null,
+      "nameVi": "Thực thể ranh giới giải phẫu",
+      "aliases": [
+        "anatomical boundary entity"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2744.obj",
+        "FJ2749.obj",
+        "FJ2756.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2744.obj",
+        "FJ2749.obj",
+        "FJ2756.obj"
+      ],
+      "pieceCount": 3,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA9657",
+      "bpId": "BP8237",
+      "ta2Id": null,
+      "nameEn": "anatomical line",
+      "nameLatin": null,
+      "nameVi": "Đường giải phẫu",
+      "aliases": [
+        "anatomical line"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2744.obj",
+        "FJ2749.obj",
+        "FJ2756.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2744.obj",
+        "FJ2749.obj",
+        "FJ2756.obj"
+      ],
+      "pieceCount": 3,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55618",
+      "bpId": "BP8236",
+      "ta2Id": "2178",
+      "nameEn": "pterygomandibular raphe",
+      "nameLatin": "Raphe pterygomandibularis",
+      "nameVi": "Đường nối chân bướm-hàm",
+      "aliases": [
+        "pterygomandibular raphe",
+        "raphe pterygomandibularis"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2744.obj",
+        "FJ2756.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2744.obj",
+        "FJ2756.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55619",
+      "bpId": "BP8688",
+      "ta2Id": null,
+      "nameEn": "right pterygomandibular raphe",
+      "nameLatin": null,
+      "nameVi": "Đường nối chân bướm-hàm phải",
+      "aliases": [
+        "right pterygomandibular raphe"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2756.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2756.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55620",
+      "bpId": "BP8235",
+      "ta2Id": null,
+      "nameEn": "left pterygomandibular raphe",
+      "nameLatin": null,
+      "nameVi": "Đường nối chân bướm-hàm trái",
+      "aliases": [
+        "left pterygomandibular raphe"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2744.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2744.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA11336",
+      "bpId": "BP6616",
+      "ta2Id": "2377",
+      "nameEn": "linea alba",
+      "nameLatin": "Linea alba",
+      "nameVi": "Đường trắng giữa",
+      "aliases": [
+        "linea alba"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1448.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1448.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55077",
+      "bpId": "BP8947",
+      "ta2Id": "2177",
+      "nameEn": "pharyngeal raphe",
+      "nameLatin": "Raphe pharyngis",
+      "nameVi": "Đường đan hầu",
+      "aliases": [
+        "pharyngeal raphe",
+        "raphe pharyngis"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "ligaments",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2749.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2749.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA22423",
+      "bpId": "BP9185",
+      "ta2Id": "2602",
+      "nameEn": "tensor fasciae latae",
+      "nameLatin": "Tensor fasciae latae",
+      "nameVi": "Cơ căng mạc đùi",
+      "aliases": [
+        "tensor fasciae latae"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "membranes_fascia",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1438.obj",
+        "FJ1438M.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1438.obj",
+        "FJ1438M.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "connective-membranes_fascia.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA22425",
+      "bpId": "BP5072",
+      "ta2Id": null,
+      "nameEn": "right tensor fasciae latae",
+      "nameLatin": null,
+      "nameVi": "Cơ căng mạc đùi phải",
+      "aliases": [
+        "right tensor fasciae latae"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "membranes_fascia",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1438.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1438.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-membranes_fascia.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA22426",
+      "bpId": "BP9184",
+      "ta2Id": null,
+      "nameEn": "left tensor fasciae latae",
+      "nameLatin": null,
+      "nameVi": "Cơ căng mạc đùi trái",
+      "aliases": [
+        "left tensor fasciae latae"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "membranes_fascia",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1438M.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1438M.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-membranes_fascia.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA7145",
+      "bpId": "BP8266",
+      "ta2Id": null,
+      "nameEn": "membrane organ",
+      "nameLatin": null,
+      "nameVi": "Cơ quan màng",
+      "aliases": [
+        "membrane organ"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "membranes_fascia",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 1,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1324.obj",
+        "FJ1328.obj",
+        "FJ1375.obj",
+        "FJ1379.obj",
+        "FJ1392.obj",
+        "FJ1392M.obj",
+        "FJ1476.obj",
+        "FJ1476M.obj",
+        "FJ2786.obj",
+        "FJ2804.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1324.obj",
+        "FJ1328.obj",
+        "FJ1375.obj",
+        "FJ1379.obj",
+        "FJ1392.obj",
+        "FJ1392M.obj",
+        "FJ1476.obj",
+        "FJ1476M.obj",
+        "FJ2786.obj",
+        "FJ2804.obj"
+      ],
+      "pieceCount": 10,
+      "glbShard": "connective-membranes_fascia.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA54839",
+      "bpId": "BP8265",
+      "ta2Id": "1520",
+      "nameEn": "interosseous membrane",
+      "nameLatin": "Membrana interossea",
+      "nameVi": "Màng gian cốt",
+      "aliases": [
+        "interosseous membrane",
+        "membrana interossea"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "membranes_fascia",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 1,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1392.obj",
+        "FJ1392M.obj",
+        "FJ1476.obj",
+        "FJ1476M.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1392.obj",
+        "FJ1392M.obj",
+        "FJ1476.obj",
+        "FJ1476M.obj"
+      ],
+      "pieceCount": 4,
+      "glbShard": "connective-membranes_fascia.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA35187",
+      "bpId": "BP8482",
+      "ta2Id": "1867",
+      "nameEn": "interosseous membrane of leg",
+      "nameLatin": "Membrana interossea cruris",
+      "nameVi": "Màng gian cốt cẳng chân",
+      "aliases": [
+        "interosseous membrane of leg",
+        "membrana interossea cruris"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "membranes_fascia",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1392.obj",
+        "FJ1392M.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1392.obj",
+        "FJ1392M.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "connective-membranes_fascia.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA35192",
+      "bpId": "BP4649",
+      "ta2Id": null,
+      "nameEn": "interosseous membrane of right leg",
+      "nameLatin": null,
+      "nameVi": "Màng gian cốt cẳng chân phải",
+      "aliases": [
+        "interosseous membrane of right leg"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "membranes_fascia",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1392.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1392.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-membranes_fascia.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA35193",
+      "bpId": "BP8481",
+      "ta2Id": null,
+      "nameEn": "interosseous membrane of left leg",
+      "nameLatin": null,
+      "nameVi": "Màng gian cốt cẳng chân trái",
+      "aliases": [
+        "interosseous membrane of left leg"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "membranes_fascia",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1392M.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1392M.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-membranes_fascia.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA23706",
+      "bpId": "BP8264",
+      "ta2Id": "1761",
+      "nameEn": "interosseous membrane of forearm",
+      "nameLatin": "Membrana interossea antebrachii",
+      "nameVi": "Màng gian cốt cẳng tay",
+      "aliases": [
+        "interosseous membrane of forearm",
+        "membrana interossea antebrachii"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "membranes_fascia",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1476.obj",
+        "FJ1476M.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1476.obj",
+        "FJ1476M.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "connective-membranes_fascia.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA23707",
+      "bpId": "BP4651",
+      "ta2Id": null,
+      "nameEn": "interosseous membrane of right forearm",
+      "nameLatin": null,
+      "nameVi": "Màng gian cốt cẳng tay phải",
+      "aliases": [
+        "interosseous membrane of right forearm"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "membranes_fascia",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1476.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1476.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-membranes_fascia.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA23708",
+      "bpId": "BP8263",
+      "ta2Id": null,
+      "nameEn": "interosseous membrane of left forearm",
+      "nameLatin": null,
+      "nameVi": "Màng gian cốt cẳng tay trái",
+      "aliases": [
+        "interosseous membrane of left forearm"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "membranes_fascia",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ1476M.obj"
+      ],
+      "ownElementFiles": [
+        "FJ1476M.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-membranes_fascia.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55132",
+      "bpId": "BP8305",
+      "ta2Id": "1651",
+      "nameEn": "thyrohyoid membrane",
+      "nameLatin": "Membrana thyreohyoidea",
+      "nameVi": "Màng giáp-móng",
+      "aliases": [
+        "membrana thyreohyoidea",
+        "thyrohyoid membrane"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "membranes_fascia",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2786.obj",
+        "FJ2804.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2786.obj",
+        "FJ2804.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "connective-membranes_fascia.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55133",
+      "bpId": "BP8304",
+      "ta2Id": null,
+      "nameEn": "right thyrohyoid membrane",
+      "nameLatin": null,
+      "nameVi": "Màng giáp-móng phải",
+      "aliases": [
+        "right thyrohyoid membrane"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "membranes_fascia",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2804.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2804.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-membranes_fascia.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA55134",
+      "bpId": "BP8736",
+      "ta2Id": null,
+      "nameEn": "left thyrohyoid membrane",
+      "nameLatin": null,
+      "nameVi": "Màng giáp-móng trái",
+      "aliases": [
+        "left thyrohyoid membrane"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "membranes_fascia",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2786.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2786.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "connective-membranes_fascia.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA75445",
+      "bpId": "BP8427",
+      "ta2Id": null,
+      "nameEn": "membrane organ component",
+      "nameLatin": null,
+      "nameVi": "Thành phần cơ quan màng",
+      "aliases": [
+        "membrane organ component"
+      ],
+      "hint": null,
+      "system": "connective",
+      "region": "membranes_fascia",
+      "layer": "middle",
+      "isCore": false,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ2777.obj",
+        "FJ2794.obj"
+      ],
+      "ownElementFiles": [
+        "FJ2777.obj",
+        "FJ2794.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "connective-ligaments.glb",
+      "source": "isa",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    }
+  ]
+}

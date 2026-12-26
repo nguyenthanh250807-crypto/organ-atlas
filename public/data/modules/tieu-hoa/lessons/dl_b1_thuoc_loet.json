@@ -1,0 +1,233 @@
+{
+  "id": "dl_b1_thuoc_loet",
+  "moduleId": "tieu-hoa",
+  "folderId": "duoc-ly",
+  "title": "Thuốc điều trị viêm loét dạ dày – tá tràng",
+  "shortTitle": "Thuốc loét DD–TT",
+  "sourceFile": "Handout_-_thuốc_dạ_dày_tá_tràng4.1.pdf",
+  "pageCount": 13,
+  "pdfPath": null,
+  "objectives": [
+    "Phân loại được thuốc điều trị viêm loét dạ dày – tá tràng.",
+    "Phân tích được cơ chế và tác dụng, TDKMM và áp dụng điều trị của thuốc kháng acid tác dụng tại chỗ.",
+    "Phân tích được cơ chế và tác dụng, dược động học, TDKMM và áp dụng điều trị của các thuốc kháng H2 và thuốc ức chế bơm proton.",
+    "Trình bày đặc điểm tác dụng của các thuốc diệt Helicobacter pylori và các thuốc bảo vệ dạ dày."
+  ],
+  "linkedFmaIds": [
+    "FMA7148",
+    "FMA7206",
+    "FMA7131",
+    "FMA49177",
+    "FMA71132"
+  ],
+  "toc": [
+    { "id": "sec_dai_cuong", "label": "1. Đại cương, phân loại & sinh lý bài tiết" },
+    { "id": "sec_khang_acid", "label": "2. Thuốc kháng acid (toàn thân & tại chỗ)" },
+    { "id": "sec_khang_h2", "label": "3. Thuốc kháng histamin H2" },
+    { "id": "sec_ppi", "label": "4. Thuốc ức chế bơm proton (PPI)" },
+    { "id": "sec_so_sanh_loet", "label": "5. Bảng tổng hợp các nhóm thuốc & liều dùng" },
+    { "id": "sec_khac_bao_ve", "label": "6. Thuốc kháng cholinergic, kháng gastrin & bảo vệ niêm mạc" },
+    { "id": "sec_h_pylori", "label": "7. Thuốc diệt Helicobacter pylori" }
+  ],
+  "sections": [
+    {
+      "id": "sec_dai_cuong",
+      "heading": "1. Đại cương, phân loại & sinh lý bài tiết dạ dày",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Viêm loét dạ dày – tá tràng là hậu quả của sự mất cân bằng giữa các yếu tố tấn công (ưu thế hơn) và các yếu tố bảo vệ tại niêm mạc dạ dày. Xoắn khuẩn Helicobacter pylori (H.pylori) hiện diện ở khoảng 95% người loét tá tràng và 70–80% người loét dạ dày; diệt trừ được H.pylori giúp ổ loét liền nhanh và giảm rõ rệt tỷ lệ tái phát."
+        },
+        {
+          "type": "table",
+          "headers": ["Phân nhóm", "Thành phần / Thuốc cụ thể theo bài giảng"],
+          "rows": [
+            ["Yếu tố tấn công", "Acid chlohydric (HCl), pepsin (được hỗ trợ mạnh mẽ bởi H.pylori)."],
+            ["Yếu tố bảo vệ", "Chất nhày (mucus), bicarbonat, prostaglandin."],
+            ["Nhóm chống yếu tố tấn công", "Thuốc kháng acid; thuốc giảm bài tiết acid và pepsin (kháng histamin H2, ức chế bơm proton, kháng gastrin, kháng muscarinic); thuốc diệt H.pylori (các kháng sinh, bismuth)."],
+            ["Nhóm tăng cường yếu tố bảo vệ", "Sucralfat, bismuth, misoprostol."]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Tế bào thành (tế bào viền): tiết HCl và yếu tố nội tại; việc điều hòa bài tiết HCl do histamin, acetylcholin và gastrin thông qua H+/K+ATPase (bơm proton) (tr.2).",
+            "Tế bào chính: tiết pepsinogen (tr.2).",
+            "Tế bào G: tiết gastrin kích thích các tế bào tiết HCl và pepsin (tr.2).",
+            "Tế bào nhày (tế bào biểu mô nông): tiết chất nhày (95% là nước và 5% glycoprotein), giữ bicarbonat để duy trì bậc thang nồng độ pH bảo vệ niêm mạc (tr.2).",
+            "Prostaglandin (điều hòa ngược): PGE2 ức chế adenylcyclase làm giảm AMPv, đối kháng tác dụng của histamin và ức chế giải phóng gastrin; PGI2 kích thích tế bào biểu mô nông tăng tiết chất nhày và bicarbonat. Thuốc chống viêm không steroid ức chế tổng hợp prostaglandin nên có thể gây loét và chảy máu đường tiêu hóa (tr.2)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_khang_acid",
+      "heading": "2. Thuốc kháng acid (toàn thân & tại chỗ)",
+      "sourcePage": 3,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Thuốc kháng acid trung hòa acid trong dịch vị, nâng pH dạ dày lên gần 4 tạo điều kiện tái tạo niêm mạc. Hoạt tính pepsin phụ thuộc pH: ở pH = 2 hoạt tính pepsin mạnh hơn 4 lần so với pH = 1,3; khi pH đạt tới 5 thì pepsin hoàn toàn bị bất hoạt."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Cách dùng chung (tr.3): tốt nhất uống sau bữa ăn và uống khi đau; cắt cơn đau nhanh nhưng ngắn nên phải dùng 3–4 lần/ngày; uống với ít nước (30–50 ml).",
+            "Tương tác (tr.3, tr.5): làm giảm hấp thu nhiều thuốc khác (tetracyclin, levofloxacin, digoxin, indomethacin, các muối sắt, isoniazid, benzodiazepin, ranitidin…) nên phải uống cách xa ít nhất 2 giờ; làm tăng tác dụng do giảm thải trừ đối với amphetamin, quinidin…"
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["Thuốc / Nhóm", "Phản ứng & đặc điểm tại ruột", "Tác dụng không mong muốn / Lưu ý chính"],
+          "rows": [
+            ["NaHCO3 (toàn thân, tr.3–4)", "NaHCO3 + HCl ↔ NaCl + H2O + CO2↑ (nhanh); hấp thu vào máu.", "Giải phóng nhanh CO2 gây căng dạ dày, dễ thủng ổ loét; gây base máu; giữ Na+ gây phù, tăng huyết áp; tăng tiết acid hồi ứng (rebound). Hiện nay hầu như không dùng."],
+            ["CaCO3 (toàn thân, tr.3–4)", "CaCO3 + 2HCl ↔ CaCl2 + H2O + CO2↑ (nhanh); hấp thu vào máu.", "Giải phóng nhanh CO2 dễ thủng ổ loét; base máu; tăng calci máu; rebound acid. Hiện nay hầu như không dùng."],
+            ["Mg(OH)2 (tại chỗ, tr.4–5)", "Mg(OH)2 + 2HCl ↔ MgCl2 + 2H2O (chậm). Ở ruột non tạo muối phosphat và carbonat rất ít tan/không tan nên tránh base máu.", "Dùng lâu có tác dụng tẩy tràng do Mg2+ giữ nước. Suy thận hoặc liều cao kéo dài gây tăng magnesi máu."],
+            ["Al(OH)3 (tại chỗ, tr.4–5)", "2Al(OH)3 + 3HCl ↔ 2AlCl3 + 3H2O (chậm). Trung hòa yếu, không gây rebound; ở ruột tạo phosphat nhôm không tan thải theo phân.", "Giảm nhu động tiêu hóa gây táo bón; thải trừ phosphat dễ gây chứng nhuyễn xương (cần ăn nhiều phosphat và protein; chế phẩm nhôm phosphat hạn chế TDKMM này). Suy thận/liều cao kéo dài gây tăng nhôm máu (bệnh não, sa sút trí tuệ, thiếu máu hồng cầu nhỏ)."]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Lý do phối hợp & chỉ định – chống chỉ định (tr.5)",
+          "text": "Trên thực tế thường dùng chế phẩm phối hợp Mg(OH)2 và Al(OH)3 để cân bằng tác dụng tẩy tràng và táo bón. Chỉ định: loét dạ dày tá tràng, hội chứng Zollinger – Ellison, trào ngược dạ dày – thực quản. Chống chỉ định: mẫn cảm với thuốc, suy thận nặng."
+        }
+      ]
+    },
+    {
+      "id": "sec_khang_h2",
+      "heading": "3. Thuốc kháng histamin H2",
+      "sourcePage": 5,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Thuốc kháng histamin H2 có công thức gần giống histamin, tranh chấp với histamin tại receptor H2 ở tế bào thành dạ dày, ngăn cản bài tiết dịch vị do bất kỳ nguyên nhân nào làm tăng tiết histamin (cường phó giao cảm, thức ăn, gastrin, bài tiết cơ sở). Tác dụng phụ thuộc liều, giảm cả số lượng và nồng độ HCl; thời gian ức chế acid tối đa 12 giờ (so sánh ở tr.8)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Cimetidin (đại diện, tr.5–6): liều 200 mg uống nâng pH, giảm đau tới 1,5 giờ; liều 400 mg trước khi đi ngủ giữ pH dạ dày trên 3,5 suốt cả đêm; liều 1 g/24 giờ cho tỷ lệ liền sẹo 60% sau 4 tuần và 80% sau 8 tuần.",
+            "Dược động học cimetidin (tr.6): hấp thu hoàn toàn qua tiêu hóa, nồng độ đỉnh sau uống 1–2 giờ; gắn protein huyết tương 50%, qua được dịch não tủy, rau thai, sữa mẹ; chuyển hóa qua gan 30% (tạo sản phẩm độc với gan); thải trừ qua thận hơn 60% dạng không đổi, t/2 = 2–3 giờ.",
+            "TDKMM cimetidin (tr.6): tỷ lệ tai biến khoảng 5%, thường nhẹ (phân lỏng, buồn nôn, chóng mặt, nhức đầu, đau cơ). Liều cao kéo dài có thể gặp thiểu năng tình dục, chứng vú to ở nam giới (gắn receptor androgen và tăng prolactin), giảm bạch cầu, suy tủy có hồi phục. Hai tai biến cần theo dõi: tiết acid hồi ứng sau ngừng thuốc và nguy cơ ung thư dạ dày – tá tràng (vi khuẩn phát triển tạo nitrosamin).",
+            "Chỉ định (tr.6): viêm, loét dạ dày – tá tràng; trào ngược dạ dày – thực quản; hội chứng Zollinger – Ellison.",
+            "Chống chỉ định và thận trọng (tr.6–7): quá mẫn (có nhạy cảm chéo trong nhóm kháng H2), suy gan, suy thận, ung thư dạ dày, phụ nữ có thai, phụ nữ cho con bú (ngừng thuốc hoặc ngừng cho con bú).",
+            "Tương tác thuốc (tr.7): tăng pH dạ dày làm giảm hấp thu penicilin V, ketoconazol, itraconazol…; cimetidin ức chế cytochrom P450 ở gan làm tăng tác dụng/độc tính warfarin, phenytoin, theophylin, propranolol, diazepam, thuốc chống trầm cảm 3 vòng…"
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["Hoạt chất", "Độ mạnh so với cimetidin", "Ức chế CytP450", "Liều lượng & đường dùng (nguyên văn PDF tr.7–8)"],
+          "rows": [
+            ["Cimetidin", "1× (đại diện)", "Có (mạnh)", "Viên 200–300–400–800 mg, ống tiêm 200 mg/2 ml. Uống 400 mg × 2 lần/ngày (bữa sáng và trước ngủ) hoặc 800 mg trước ngủ. Duy trì: 400 mg trước ngủ. Thời gian ít nhất 4 tuần (loét tá tràng), 6 tuần (loét dạ dày). Tiến triển/chảy máu/nôn: TB hoặc TM chậm ≥ 5 phút, 200 mg cách 4–6 giờ/lần."],
+            ["Ranitidin", "Mạnh hơn 4–10 lần", "Ít hơn cimetidin", "Uống 150 mg × 2 lần/ngày (sáng, tối) hoặc 300 mg buổi tối trong 4–8 tuần. Duy trì: 150 mg buổi tối. TB hoặc TM chậm (≥ 2 phút, pha loãng 50 mg trong 20 mL): 50 mg cách 6–8 giờ/lần."],
+            ["Famotidin", "Mạnh hơn 30 lần", "Không", "Uống 40 mg trước ngủ trong 4–8 tuần. Duy trì: 20 mg trước ngủ. TM chậm hoặc truyền TM (pha NaCl 0,9%): 20 mg cách 12 giờ/lần."],
+            ["Nizatidin", "Tương tự ranitidin", "Không", "Tác dụng và liều lượng tương tự ranitidin."]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_ppi",
+      "heading": "4. Thuốc ức chế bơm proton (H+/K+-ATPase)",
+      "sourcePage": 8,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Thuốc ức chế bơm proton (PPI) là các “tiền thuốc” không hoạt tính ở pH trung tính; tại tế bào thành dạ dày (pH acid), chúng chuyển thành dạng hoạt tính gắn vào bơm proton và ức chế đặc hiệu, không hồi phục bơm này. Một liều ức chế acid kéo dài 24–48 giờ (so với kháng H2 tối đa 12 giờ); tỷ lệ liền sẹo có thể đạt 95% sau 8 tuần. Thuốc ít ảnh hưởng khối lượng dịch vị, bài tiết pepsin và yếu tố nội tại."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Dược động học omeprazol (tr.8): hấp thu nhanh qua ruột non 70–80%, tự làm tăng sinh khả dụng, nồng độ ổn định sau 4 ngày; gắn protein huyết tương 95%; chuyển hóa gần hoàn toàn ở gan; thải trừ 80% qua thận, thời gian bán thải 30–90 phút.",
+            "TDKMM và tai biến cần theo dõi (tr.8–9): dung nạp tốt; có thể khô miệng, rối loạn tiêu hóa, tăng enzym gan, đau đầu, chóng mặt, rối loạn thị giác, thay đổi về máu, viêm thận, liệt dương, phản ứng dị ứng. Theo dõi tiết acid hồi ứng sau ngừng thuốc và nguy cơ nhiễm khuẩn tiêu hóa, có thể gây ung thư dạ dày do giảm độ acid.",
+            "Chỉ định & CCĐ/thận trọng (tr.9): chỉ định viêm/loét DD–TT, GERD, Zollinger – Ellison. CCĐ: quá mẫn, ung thư dạ dày. Thận trọng: suy gan, thận nặng, phụ nữ có thai hoặc cho con bú.",
+            "Tương tác thuốc (tr.9): giảm hấp thu ketoconazol, itraconazol… do tăng pH dạ dày; omeprazol ức chế CYP450 ít hơn cimetidin nhưng vẫn làm tăng tác dụng/độc tính diazepam, phenytoin, warfarin, nifedipin…; clarithromycin ức chế chuyển hóa omeprazol làm tăng nồng độ omeprazol trong máu gấp 2 lần."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["Thuốc PPI", "Liều điều trị loét (nguyên văn PDF tr.9–10)", "Liều duy trì / Đặc biệt"],
+          "rows": [
+            ["Omeprazol (viên nang 20 mg)", "20 mg × 1 lần/ngày: 4 tuần (loét tá tràng), 8 tuần (loét dạ dày). Bệnh nặng/tái phát: có thể tăng tới 40 mg/ngày (uống hoặc TM).", "Dự phòng tái phát: 10–20 mg/ngày. Zollinger – Ellison: khởi đầu 60 mg/ngày, điều chỉnh 20–120 mg/ngày."],
+            ["Esomeprazol", "Đồng phân của omeprazol. Uống 20–40 mg/ngày trong 4–8 tuần.", "Không nêu liều duy trì riêng trong tài liệu."],
+            ["Pantoprazol", "Uống 40 mg × 1 lần/ngày buổi sáng: 2–4 tuần (loét tá tràng) hoặc 4–8 tuần (loét dạ dày). Bệnh nặng: TM chậm hoặc truyền TM 40 mg/ngày.", "Không nêu liều duy trì riêng trong tài liệu."],
+            ["Lansoprazol", "Uống 30 mg/ngày buổi sáng: 4 tuần (loét tá tràng), 8 tuần (loét dạ dày).", "Liều duy trì: 15 mg/ngày."],
+            ["Rabeprazol", "Uống 20 mg/ngày buổi sáng: 4–8 tuần (loét tá tràng) hoặc 6–12 tuần (loét dạ dày).", "Không nêu liều duy trì riêng trong tài liệu."]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Lưu ý cách dùng bắt buộc của nhóm PPI (tr.10)",
+          "text": "Các thuốc ức chế bơm proton bị phá hủy trong môi trường acid nên phải dùng dạng viên bao tan trong ruột. Khi uống phải nuốt nguyên cả viên với nước (không nhai, nghiền) và nên uống trước bữa ăn 30 phút – 1 giờ."
+        }
+      ]
+    },
+    {
+      "id": "sec_so_sanh_loet",
+      "heading": "5. Bảng so sánh tổng quan các nhóm thuốc điều trị loét DD–TT",
+      "sourcePage": 8,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Nhóm thuốc", "Cơ chế chính", "Thời gian / Hiệu quả theo PDF", "Điểm lưu ý đặc trưng"],
+          "rows": [
+            ["Kháng acid tại chỗ (Al(OH)3, Mg(OH)2)", "Trung hòa HCl tại dạ dày, nâng pH lên gần 4", "Cắt đau nhanh nhưng ngắn (dùng 3–4 lần/ngày)", "Uống sau ăn & khi đau, ít nước (30–50 ml), cách thuốc khác ≥ 2 giờ"],
+            ["Kháng histamin H2 (Cimetidin, Ranitidin, Famotidin, Nizatidin)", "Đối kháng tranh chấp histamin tại receptor H2 tế bào thành", "Ức chế acid tối đa 12 giờ; cimetidin 1 g/24h liền sẹo 60% (4 tuần), 80% (8 tuần)", "Cimetidin ức chế mạnh CYP450 và gắn receptor androgen; famotidin, nizatidin không ức chế CYP450"],
+            ["Ức chế bơm proton (PPI)", "Tiền thuốc hoạt hóa ở pH acid, ức chế không hồi phục H+/K+-ATPase", "Ức chế acid 24–48 giờ/liều; liền sẹo có thể đạt 95% sau 8 tuần", "Viên bao tan trong ruột, nuốt nguyên viên trước bữa ăn 30 phút – 1 giờ"],
+            ["Kháng cholinergic chọn lọc M (pirenzepin, telenzepin)", "Kháng acetylcholin tại receptor M ở dạ dày", "Giảm tiết dịch 40–50%", "Ít TDKMM kháng cholinergic hơn thuốc không chọn lọc"],
+            ["Kháng gastrin (proglumid)", "Kháng gastrin", "Không nêu % liền sẹo trong tài liệu", "Chỉ định tốt khi tăng tiết gastrin (Zollinger – Ellison)"],
+            ["Bismuth (subcitrat, subsalicylat)", "Tạo hàng rào bảo vệ, tăng nhày, kích thích PG, diệt H.pylori", "Đơn trị diệt ~20% H.pylori; phối hợp KS + PPI có thể tới 95%", "Hấp thu ~1%; tạo bismuth sulfit làm đen phân; không điều trị duy trì"],
+            ["Sucralfat", "Gắn protein xuất tiết tại ổ loét bao phủ vết loét, hấp phụ muối mật", "Tác dụng tại chỗ kéo dài khoảng 6 giờ", "Uống trước ăn 1 giờ và trước ngủ; cách thuốc khác 2 giờ"],
+            ["Misoprostol (dẫn xuất PG)", "Kích thích bảo vệ niêm mạc và giảm bài tiết acid", "Điều trị/dự phòng loét do NSAID (4–8 tuần khi loét)", "CCĐ phụ nữ có thai (gây sẩy thai), cho con bú"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_khac_bao_ve",
+      "heading": "6. Thuốc kháng cholinergic, kháng gastrin & bảo vệ niêm mạc",
+      "sourcePage": 10,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Kháng cholinergic (tr.10): kháng acetylcholin, giảm tiết dịch 40–50%. TDKMM: táo bón, bí tiểu tiện, tăng nhãn áp, tim đập nhanh… Hai thuốc chọn lọc trên receptor M ở dạ dày (ít TDKMM hơn): pirenzepin, telenzepin — liều 50 mg/lần × 2–3 lần/ngày.",
+            "Kháng gastrin (tr.10): chỉ định tốt khi viêm loét DD–TT có tăng tiết gastrin (hội chứng Zollinger – Ellison). Thuốc thường dùng: proglumid (Milid, Promit) 200–400 mg/lần × 3 lần/ngày, uống trước ăn."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["Thuốc bảo vệ niêm mạc", "Cơ chế & đặc điểm", "TDKMM & Chống chỉ định / Thận trọng", "Chế phẩm & liều dùng (nguyên văn PDF tr.11–13)"],
+          "rows": [
+            ["Muối bismuth (dạng keo subcitrat, subsalicylat)", "Hấp thu đường uống chỉ khoảng 1%; phản ứng với H2S vi khuẩn tạo bismuth sulfit làm đen phân. Tạo hàng rào bảo vệ, tăng tiết nhày, kích thích tổng hợp PG, diệt H.pylori (đơn trị ~20%, phối hợp KS + PPI có thể tới 95%).", "Buồn nôn, nôn, đen miệng, đen lưỡi, đen phân; liều cao/kéo dài có thể gây bệnh não. CCĐ: quá mẫn, suy thận nặng, phụ nữ có thai, trẻ em dưới 16 tuổi; thận trọng tiền sử xuất huyết tiêu hóa.", "Bismuth subsalicylat viên nhai 262 mg; bismuth subcitrat viên nén 120 mg. Uống 1 viên × 4 lần/ngày (30 phút trước ăn và 2 giờ sau bữa tối) hoặc 2 viên × 2 lần/ngày (30 phút trước ăn sáng và tối), trong 4–8 tuần. Không dùng duy trì; có thể nhắc lại sau 1 tháng."],
+            ["Sucralfat (phức hợp Al(OH)3 và sulfat sucrose)", "Ít hấp thu, tác dụng tại chỗ khoảng 6 giờ. Gắn protein xuất tiết tại ổ loét tạo hàng rào chống acid, pepsin, acid mật; kích thích PG tại chỗ; nâng pH dịch vị; hấp phụ muối mật.", "Táo bón; giảm hấp thu nhiều thuốc (phải uống cách sucralfat 2 giờ). CCĐ – thận trọng: suy thận nặng (nguy cơ tăng nhôm máu), phụ nữ có thai, phụ nữ cho con bú.", "Viên 1 g. Uống 4,0 g/ngày chia 4 lần, vào 1 giờ trước các bữa ăn và trước khi đi ngủ, trong 4–8 tuần."],
+            ["Misoprostol (prostaglandin tổng hợp)", "Kích thích cơ chế bảo vệ niêm mạc dạ dày và giảm bài tiết acid; dự phòng và điều trị loét DD–TT do thuốc chống viêm không steroid.", "Hấp thu vào máu gây nhiều TDKMM: buồn nôn, đầy bụng, khó tiêu, đau quặn bụng, tiêu chảy, chảy máu âm đạo bất thường, gây sẩy thai, phát ban, chóng mặt, hạ huyết áp. CCĐ: phụ nữ có thai, cho con bú. Thận trọng: bệnh mạch não, tim mạch (nguy cơ hạ huyết áp).", "Loét DD–TT: 800 mcg/ngày chia 2–4 lần vào bữa ăn và trước ngủ, trong 4–8 tuần. Dự phòng loét do NSAID: uống 200 mcg/lần × 2–4 lần/ngày cùng NSAID."]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_h_pylori",
+      "heading": "7. Thuốc diệt Helicobacter pylori",
+      "sourcePage": 13,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Kháng sinh có tác dụng diệt H.pylori (theo nguyên văn PDF tr.13): amoxicillin, clarithromycin, metronidazol, tinidazol, tetracyclin, docycyclin, levofloxacin…",
+            "Muối bismuth: phối hợp trong phác đồ.",
+            "Phác đồ phổ biến nhất, đơn giản, tiện dụng, sẵn có và chi phí hợp lý: phác đồ dùng 3 thuốc trong 1 tuần – 2 tuần, gồm 1 thuốc ức chế bơm proton + 2 kháng sinh (amoxicilin với clarithromycin, hoặc amoxicilin với metronidazol, hoặc clarithromycin với metronidazol); hiệu quả đạt 85%–90%."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Lưu ý trung thực tài liệu gốc",
+          "text": "Bài giảng ghi nguyên văn “docycyclin” (tr.13) và không quy định liều cụ thể của từng kháng sinh trong phác đồ diệt H.pylori; người học không tự suy diễn liều kháng sinh từ ngoài bài giảng."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "lessonId": "gpb_b2_benh_hoc_gan",
+  "sourceFile": "TỔN_THƯƠNG_ĐẠI_THỂ_VÀ_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA_gan_6.2.pdf",
+  "questions": [
+    {
+      "id": "gpb_b2_benh_hoc_gan_q01",
+      "lessonId": "gpb_b2_benh_hoc_gan",
+      "difficulty": "easy",
+      "question": "Viêm gan virus tối cấp tính có tỷ lệ tử vong vào khoảng bao nhiêu phần trăm?",
+      "options": {
+        "A": "Khoảng 30 phần trăm",
+        "B": "Khoảng 50 phần trăm",
+        "C": "Khoảng 70 phần trăm",
+        "D": "Khoảng 90 phần trăm"
+      },
+      "correctKey": "D",
+      "tags": [
+        "viêm gan tối cấp",
+        "tiên lượng"
+      ],
+      "explanation": "Viêm gan tối cấp tính diễn tiến rất nhanh, tỷ lệ tử vong khoảng 90% trường hợp, thường sau 3–10 ngày phát sinh.",
+      "sourceFile": "TỔN_THƯƠNG_ĐẠI_THỂ_VÀ_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA_gan_6.2.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "tỷ lệ tử vong cao (khoảng 90% \ntrường hợp) thường sau 3 -10 ngày phát sinh",
+      "targetSectionId": "sec-viem-gan-cap"
+    },
+    {
+      "id": "gpb_b2_benh_hoc_gan_q02",
+      "lessonId": "gpb_b2_benh_hoc_gan",
+      "difficulty": "easy",
+      "question": "Trong viêm gan tối cấp tính khi tử vong, phần nào của gan thường bị teo nặng hơn?",
+      "options": {
+        "A": "Thùy gan trái",
+        "B": "Thùy gan phải",
+        "C": "Vùng thùy đuôi",
+        "D": "Vùng thùy vuông"
+      },
+      "correctKey": "A",
+      "tags": [
+        "viêm gan tối cấp",
+        "đại thể"
+      ],
+      "explanation": "Khi bệnh nhân tử vong do viêm gan tối cấp tính, gan hầu như bao giờ cũng bị teo nhưng không nhiều, trong đó thùy gan trái thường teo nặng hơn.",
+      "sourceFile": "TỔN_THƯƠNG_ĐẠI_THỂ_VÀ_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA_gan_6.2.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "gan hầu như bao giờ cũng bị \nteo nhưng không nhiều. Thùy gan trái thường teo nặng hơn",
+      "targetSectionId": "sec-viem-gan-cap"
+    },
+    {
+      "id": "gpb_b2_benh_hoc_gan_q03",
+      "lessonId": "gpb_b2_benh_hoc_gan",
+      "difficulty": "easy",
+      "question": "Kích thước hạt đầu đinh trong thể xơ gan hạt đầu đinh khổng lồ là bao nhiêu?",
+      "options": {
+        "A": "Từ 1 đến 8 mm",
+        "B": "Từ 20 đến 50 mm",
+        "C": "Từ 8 đến 20 mm",
+        "D": "Từ 50 đến 80 mm"
+      },
+      "correctKey": "B",
+      "tags": [
+        "xơ gan",
+        "hạt đầu đinh"
+      ],
+      "explanation": "Theo kích thước hạt đầu đinh: nhỏ 1–8 mm, to 8–20 mm, khổng lồ 20–50 mm.",
+      "sourceFile": "TỔN_THƯƠNG_ĐẠI_THỂ_VÀ_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA_gan_6.2.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Xơ gan hạt đầu đinh khổng lồ (20 - 50mm)",
+      "targetSectionId": "sec-xo-gan-chung"
+    },
+    {
+      "id": "gpb_b2_benh_hoc_gan_q04",
+      "lessonId": "gpb_b2_benh_hoc_gan",
+      "difficulty": "easy",
+      "question": "Trên bè xơ trong xơ gan thường xuất hiện khoảng bao nhiêu ống mật tân tạo?",
+      "options": {
+        "A": "Khoảng 1 đến 2 ống",
+        "B": "Khoảng 3 đến 4 ống",
+        "C": "Khoảng 5 đến 7 ống",
+        "D": "Khoảng 10 đến 12 ống"
+      },
+      "correctKey": "C",
+      "tags": [
+        "xơ gan",
+        "vi thể"
+      ],
+      "explanation": "Trên bè xơ xuất hiện các ống mật tân tạo tế bào còn non, thường có 5–7 ống; số lượng càng nhiều thì xơ gan tiến triển càng nhanh.",
+      "sourceFile": "TỔN_THƯƠNG_ĐẠI_THỂ_VÀ_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA_gan_6.2.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "thường có từ 5 - 7 ống \nmật tân tạo, số lượng ống mật tân tạo càng nhiều thì xơ gan càng tiến triển nhanh",
+      "targetSectionId": "sec-xo-gan-chung"
+    },
+    {
+      "id": "gpb_b2_benh_hoc_gan_q05",
+      "lessonId": "gpb_b2_benh_hoc_gan",
+      "difficulty": "easy",
+      "question": "Bao nhiêu phần trăm bệnh nhân ung thư gan có tiền sử kèm theo xơ gan?",
+      "options": {
+        "A": "Khoảng 20 đến 30 phần trăm",
+        "B": "Khoảng 35 đến 45 phần trăm",
+        "C": "Khoảng 45 đến 55 phần trăm",
+        "D": "Khoảng 60 đến 88 phần trăm"
+      },
+      "correctKey": "D",
+      "tags": [
+        "ung thư gan",
+        "xơ gan"
+      ],
+      "explanation": "Tài liệu ghi nhận 60–88% bệnh nhân ung thư gan có kèm theo xơ gan.",
+      "sourceFile": "TỔN_THƯƠNG_ĐẠI_THỂ_VÀ_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA_gan_6.2.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "60 - 88% bệnh nhân ung thư gan có kèm theo xơ gan",
+      "targetSectionId": "sec-ut-gan-dai-the"
+    },
+    {
+      "id": "gpb_b2_benh_hoc_gan_q06",
+      "lessonId": "gpb_b2_benh_hoc_gan",
+      "difficulty": "easy",
+      "question": "Ở khu vực Đông Nam Á, nhóm tuổi hay mắc ung thư gan nhất là khoảng nào?",
+      "options": {
+        "A": "Từ 20 đến 35 tuổi",
+        "B": "Từ 40 đến 55 tuổi",
+        "C": "Từ 60 đến 69 tuổi",
+        "D": "Từ 70 đến 80 tuổi"
+      },
+      "correctKey": "B",
+      "tags": [
+        "ung thư gan",
+        "dịch tễ"
+      ],
+      "explanation": "Nhóm tuổi hay mắc ung thư gan thay đổi theo vùng: Nam Phi 20–40 tuổi, Đông Nam Á 40–55 tuổi, châu Âu và Bắc Mỹ 60–69 tuổi.",
+      "sourceFile": "TỔN_THƯƠNG_ĐẠI_THỂ_VÀ_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA_gan_6.2.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "châu Âu và Bắc \nMĩ là 60 - 69 tuổi, Nam Phi là 20 - 40 tuổi, Đông Nam Á là 40 - 55 tuổi",
+      "targetSectionId": "sec-ut-gan-dai-the"
+    },
+    {
+      "id": "gpb_b2_benh_hoc_gan_q07",
+      "lessonId": "gpb_b2_benh_hoc_gan",
+      "difficulty": "easy",
+      "question": "Thể đại thể nào hay gặp nhất trong ung thư gan nguyên phát?",
+      "options": {
+        "A": "Thể khối",
+        "B": "Thể lan tỏa",
+        "C": "Thể cục",
+        "D": "Thể hạnh nhân"
+      },
+      "correctKey": "C",
+      "tags": [
+        "ung thư gan",
+        "đại thể"
+      ],
+      "explanation": "Ung thư gan thể cục là thể hay gặp nhất, có thể xuất hiện trên gan lành nhưng thường phát sinh từ gan xơ.",
+      "sourceFile": "TỔN_THƯƠNG_ĐẠI_THỂ_VÀ_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA_gan_6.2.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "3.2.2. Ung thư gan thể cục \n      \nThể này hay gặp nhất",
+      "targetSectionId": "sec-ut-gan-dai-the"
+    },
+    {
+      "id": "gpb_b2_benh_hoc_gan_q08",
+      "lessonId": "gpb_b2_benh_hoc_gan",
+      "difficulty": "medium",
+      "question": "Thể Councilman gặp trong viêm gan virus cấp tính có bản chất mô học là gì?",
+      "options": {
+        "A": "Tế bào Kupffer phì đại chứa đầy sắc tố lipofuscin",
+        "B": "Tế bào gan thoái hóa nước phồng to và nhạt màu",
+        "C": "Tế bào biểu mô ống mật tăng sinh còn thô sơ",
+        "D": "Tế bào gan hoại tử co lại thành cầu ái toan"
+      },
+      "correctKey": "D",
+      "tags": [
+        "viêm gan cấp",
+        "vi thể"
+      ],
+      "explanation": "Trong viêm gan cấp, tế bào gan hoại tử rải rác theo 2 hình thức: vỡ màng tan mất thu hút đại thực bào, hoặc co lại thành thể cầu đậm đặc ái toan gọi là thể Councilman.",
+      "sourceFile": "TỔN_THƯƠNG_ĐẠI_THỂ_VÀ_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA_gan_6.2.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Tế bào gan hoại tử co lại thành một thể cầu đậm đặc ái toan (thể Councilman)",
+      "targetSectionId": "sec-viem-gan-cap"
+    },
+    {
+      "id": "gpb_b2_benh_hoc_gan_q09",
+      "lessonId": "gpb_b2_benh_hoc_gan",
+      "difficulty": "medium",
+      "question": "Tổn thương nào được xem là dấu chỉ cho biết viêm gan mạn thể tấn công đang tiến triển?",
+      "options": {
+        "A": "Hoại tử mối gặm ở đường biên giữa nhu mô và khoảng cửa",
+        "B": "Khoảng cửa giãn rộng với ống mật còn nguyên vẹn cấu trúc",
+        "C": "Tế bào gan vùng trung tâm tiểu thùy có thoái hóa trong",
+        "D": "Tế bào Kupffer tăng sinh nhẹ kèm thâm nhiễm ít lympho bào"
+      },
+      "correctKey": "A",
+      "tags": [
+        "viêm gan mạn",
+        "hoại tử biên"
+      ],
+      "explanation": "Viêm tế bào tràn ra ngoài khoảng cửa gây hoại tử tế bào rìa làm đường biên nham nhở gọi là hoại tử mối gặm hay hoại tử biên, là dấu chỉ bệnh đang tiến triển.",
+      "sourceFile": "TỔN_THƯƠNG_ĐẠI_THỂ_VÀ_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA_gan_6.2.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "hoại tử mối gặm \nhay còn gọi là hoại tử biên và được xem là dấu chỉ cho biết tình trạng bệnh đang tiến triển",
+      "targetSectionId": "sec-viem-gan-man"
+    },
+    {
+      "id": "gpb_b2_benh_hoc_gan_q10",
+      "lessonId": "gpb_b2_benh_hoc_gan",
+      "difficulty": "medium",
+      "question": "So sánh tiến triển giữa viêm gan mạn thể tồn tại và thể tấn công nào đúng theo tài liệu?",
+      "options": {
+        "A": "Cả hai thể đều sớm hóa sợi cầu nối dẫn tới xơ gan",
+        "B": "Thể tồn tại không chuyển xơ gan khác với thể tấn công",
+        "C": "Thể tồn tại dễ hóa xơ gan hơn khi kéo dài nhiều năm",
+        "D": "Thể tấn công tự thoái triển sau vài tháng không để sẹo"
+      },
+      "correctKey": "B",
+      "tags": [
+        "viêm gan mạn",
+        "tiên lượng"
+      ],
+      "explanation": "Viêm gan mạn thể tồn tại có khoảng 10% nặng lên nhưng không bao giờ dẫn tới xơ gan; ngược lại thể tấn công có hoại tử cầu nối hóa sợi kết hợp tái tạo dẫn đến xơ gan.",
+      "sourceFile": "TỔN_THƯƠNG_ĐẠI_THỂ_VÀ_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA_gan_6.2.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Khoảng 10% \ntrở thành viêm gan mạn nặng nhưng không bao giờ dẫn tới xơ gan",
+      "targetSectionId": "sec-viem-gan-man"
+    },
+    {
+      "id": "gpb_b2_benh_hoc_gan_q11",
+      "lessonId": "gpb_b2_benh_hoc_gan",
+      "difficulty": "medium",
+      "question": "Đặc trưng vi thể giúp nhận biết tiểu thùy giả trong quá trình tái tạo của xơ gan là gì?",
+      "options": {
+        "A": "Bè gan ba hàng hướng về tĩnh mạch trung tâm rộng",
+        "B": "Bè gan một hàng kèm dải sắc tố mật nâu vàng",
+        "C": "Bè gan hai hàng thiếu tĩnh mạch trung tâm tiểu thùy",
+        "D": "Tế bào gan mất nhân nằm rải rác giữa dải liên võng"
+      },
+      "correctKey": "C",
+      "tags": [
+        "xơ gan",
+        "tiểu thùy giả"
+      ],
+      "explanation": "Trong hạt tái tạo của xơ gan, tế bào gan vẫn xếp thành bè hai hàng nhưng không theo hình nan hoa và không có tĩnh mạch trung tâm tiểu thùy nên gọi là tiểu thùy giả.",
+      "sourceFile": "TỔN_THƯƠNG_ĐẠI_THỂ_VÀ_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA_gan_6.2.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "bè gan mới không xếp theo hình nan hoa và không có \ntĩnh mạch trung tâm tiểu thùy nên gọi là tiểu thùy giả",
+      "targetSectionId": "sec-xo-gan-chung"
+    },
+    {
+      "id": "gpb_b2_benh_hoc_gan_q12",
+      "lessonId": "gpb_b2_benh_hoc_gan",
+      "difficulty": "medium",
+      "question": "Đặc điểm đại thể nổi bật giúp phân biệt xơ gan mật với các thể xơ gan khác là gì?",
+      "options": {
+        "A": "Gan teo rất nặng kèm hạt đầu đinh khổng lồ không đều",
+        "B": "Gan teo nhỏ kèm hạt đầu đinh nhỏ đều và rãnh mảnh",
+        "C": "Mặt gan đỏ vàng với tĩnh mạch giãn rộng chứa máu đen",
+        "D": "Gan to xanh xám và bề mặt không có hạt đầu đinh"
+      },
+      "correctKey": "D",
+      "tags": [
+        "xơ gan mật",
+        "đại thể"
+      ],
+      "explanation": "Trong xơ gan mật, gan to, màu xanh xám do ứ mật, mặt ráp mấp mô nhưng không có hạt đầu đinh, mật độ chắc dai.",
+      "sourceFile": "TỔN_THƯƠNG_ĐẠI_THỂ_VÀ_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA_gan_6.2.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Xơ gan mật: gan to, màu xanh xám do ứ mật. Mặt gan ráp, mấp mô nhưng không \ncó hạt đầu đinh",
+      "targetSectionId": "sec-xo-gan-rieng"
+    },
+    {
+      "id": "gpb_b2_benh_hoc_gan_q13",
+      "lessonId": "gpb_b2_benh_hoc_gan",
+      "difficulty": "medium",
+      "question": "Vì sao xơ gan tim trên hình ảnh vi thể còn được gọi là xơ gan lưỡng cực?",
+      "options": {
+        "A": "Mô xơ tập trung ở khoảng cửa và trung tâm tiểu thùy",
+        "B": "Xơ phát triển đồng đều ở cả thùy phải và thùy trái",
+        "C": "Ống mật bị xơ hóa xen kẽ hai vùng giãn và co hẹp",
+        "D": "Tổ chức xơ hình thành vòng trắng bao quanh hai nhân u"
+      },
+      "correctKey": "A",
+      "tags": [
+        "xơ gan tim",
+        "vi thể"
+      ],
+      "explanation": "Trong xơ gan tim, mô liên kết xơ tập trung nhiều ở khoảng cửa và trung tâm tiểu thùy nên được gọi là xơ gan lưỡng cực.",
+      "sourceFile": "TỔN_THƯƠNG_ĐẠI_THỂ_VÀ_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA_gan_6.2.pdf",
+      "sourcePage": 5,
+      "sourceQuote": "Mô liên kết xơ tập trung nhiều ở khoảng cửa và trung tâm tiểu thùy nên gọi là xơ gan \nlưỡng cực",
+      "targetSectionId": "sec-xo-gan-rieng"
+    },
+    {
+      "id": "gpb_b2_benh_hoc_gan_q14",
+      "lessonId": "gpb_b2_benh_hoc_gan",
+      "difficulty": "medium",
+      "question": "Đặc điểm nền gan và bao vỏ nào phân biệt ung thư gan thể khối với thể cục?",
+      "options": {
+        "A": "Hay gặp trên gan xơ với nhân có vỏ xơ mỏng",
+        "B": "Lan tỏa thành một khối liền không có nhân lồi lên",
+        "C": "Hay gặp trên gan lành với khối không có vỏ bọc",
+        "D": "Khu trú riêng thùy trái với ranh giới mờ khó tách"
+      },
+      "correctKey": "C",
+      "tags": [
+        "ung thư gan",
+        "thể khối"
+      ],
+      "explanation": "Ung thư gan thể khối thường phát sinh từ gan lành, hay ở gan phải > 5 cm, không có vỏ bọc; còn thể cục thường từ gan xơ với nhiều nhân 0,2–5 cm có vỏ xơ mỏng trên diện cắt.",
+      "sourceFile": "TỔN_THƯƠNG_ĐẠI_THỂ_VÀ_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA_gan_6.2.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "thường phát sinh từ gan lành",
+      "targetSectionId": "sec-ut-gan-dai-the"
+    },
+    {
+      "id": "gpb_b2_benh_hoc_gan_q15",
+      "lessonId": "gpb_b2_benh_hoc_gan",
+      "difficulty": "medium",
+      "question": "Đặc trưng vi thể của hình thái bè điển hình trong ung thư biểu mô tế bào gan là gì?",
+      "options": {
+        "A": "Bè hai hàng hướng tâm quanh tĩnh mạch trung tâm rõ",
+        "B": "Bè năm đến bảy hàng thiếu tĩnh mạch trung tâm",
+        "C": "Ống tuyến một hàng chứa chất nhầy trong lòng ống",
+        "D": "Đám tế bào tròn rời rạc tách hẳn nhau không mô đệm"
+      },
+      "correctKey": "B",
+      "tags": [
+        "ung thư gan",
+        "hình thái bè"
+      ],
+      "explanation": "Hình thái bè là loại điển hình và hay gặp nhất của UTBM tế bào gan: 5–7 hàng tế bào sắp xếp lộn xộn không xuyên tâm, không có tĩnh mạch trung tâm tiểu thùy, xen xoang huyết quản không đều.",
+      "sourceFile": "TỔN_THƯƠNG_ĐẠI_THỂ_VÀ_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA_gan_6.2.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "tế bào ung thư xếp thành bè từ \n5 - 7 hàng tế bào. Các bè gan sắp xếp lộn xộn không theo hướng xuyên tâm, không có tĩnh \nmạch trung tâm tiểu thùy",
+      "targetSectionId": "sec-ut-gan-vi-the"
+    }
+  ]
+}

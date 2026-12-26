@@ -7,3 +7,6 @@ dist/
 *.7z
 *.blend
 scripts/vi_refs/
+scripts/module_sources/
+scripts/__pycache__/
+public/models/*.obj

@@ -1,0 +1,250 @@
+{
+  "id": "gpb_b2_benh_hoc_gan",
+  "moduleId": "tieu-hoa",
+  "folderId": "giai-phau-benh",
+  "title": "Tổn thương đại thể và vi thể của tuyến tiêu hóa – Bệnh học gan",
+  "shortTitle": "GPB bệnh học gan",
+  "sourceFile": "TỔN_THƯƠNG_ĐẠI_THỂ_VÀ_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA_gan_6.2.pdf",
+  "pageCount": 10,
+  "pdfPath": null,
+  "objectives": [
+    "Trình bày được tổn thương giải phẫu bệnh của bệnh viêm gan, xơ gan, ung thư gan.",
+    "Giải thích được cơ chế dẫn đến các hậu quả của bệnh xơ gan.",
+    "Đối chiếu được giải phẫu bệnh – lâm sàng của ung thư gan."
+  ],
+  "linkedFmaIds": [
+    "FMA7197",
+    "FMA13362",
+    "FMA13363",
+    "FMA14665",
+    "FMA14329"
+  ],
+  "toc": [
+    {
+      "id": "sec-viem-gan-cap",
+      "label": "1.1–1.2. Viêm gan virus tối cấp & cấp tính"
+    },
+    {
+      "id": "sec-viem-gan-man",
+      "label": "1.3. Viêm gan mạn thể tồn tại & tấn công"
+    },
+    {
+      "id": "sec-xo-gan-chung",
+      "label": "2.1–2.3.1. Xơ gan – đại cương & tổn thương chung"
+    },
+    {
+      "id": "sec-xo-gan-rieng",
+      "label": "2.2.2 & 2.3.2. Đối chiếu 4 thể xơ gan riêng"
+    },
+    {
+      "id": "sec-ut-gan-dai-the",
+      "label": "3.1–3.2. Ung thư gan – dịch tễ & đại thể"
+    },
+    {
+      "id": "sec-ut-gan-vi-the",
+      "label": "3.3. Ung thư gan – vi thể"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec-viem-gan-cap",
+      "heading": "1.1–1.2. Viêm gan virus tối cấp tính và cấp tính",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Thể bệnh",
+            "Diễn tiến lâm sàng",
+            "Đại thể",
+            "Vi thể (tr.1–2)"
+          ],
+          "rows": [
+            [
+              "Viêm gan tối cấp tính (tr.1)",
+              "Xảy ra rất nhanh, tử vong khoảng 90% thường sau 3–10 ngày phát sinh; rối loạn sinh học sớm và trầm trọng.",
+              "Gan nhạt màu, nhão; vỏ nhăn nhúm, thô ráp, có thể loang lổ chấm đỏ hồng. Khi tử vong hầu như luôn teo nhưng không nhiều (thùy trái nặng hơn).",
+              "Hoại tử tế bào sau 2–3 ngày có triệu chứng; khuếch tán thành từng mảng lớn (mới đầu ưa toan rồi tan vỡ → “đám bùng nhùng”). Tế bào gan lành thưa thớt vùng chu vi, không có tái tạo. Tế bào Kupffer nở to, khoảng cửa phù nề xâm nhập viêm."
+            ],
+            [
+              "Viêm gan cấp tính (tr.1–2)",
+              "4 giai đoạn: (1) ủ bệnh (tùy virus); (2) tiền vàng da (khó ở, mệt mỏi, ăn kém, sốt nhẹ, đau nhức); (3) vàng da (bớt cơ năng nhưng vàng da/mắt, nước tiểu sẫm do bilirubin trực tiếp tăng, phân hơi nhạt do ứ mật, vài tuần–tháng); (4) hồi phục.",
+              "Gan hơi lớn.",
+              "Thoái hóa nước (phồng to, bào tương nhạt màu); ứ mật (sắc tố mật trong bào tương); hoại tử rải rác 2 hình thức: vỡ màng/tan mất thu hút đại thực bào hoặc co lại thành thể cầu ái toan (thể Councilman); hoại tử cầu nối (cửa–cửa, trung tâm–trung tâm, cửa–trung tâm); rối loạn cấu trúc tiểu thùy; Kupffer phì đại chứa đầy lipofuscin; khoảng cửa xâm nhập viêm gây hoại tử quanh khoảng cửa; biểu mô ống mật tăng sinh phản ứng."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-viem-gan-man",
+      "heading": "1.3. Viêm gan mạn tính – so sánh 2 thể",
+      "sourcePage": 2,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Đặc điểm (tr.2)",
+            "Viêm gan mạn thể tồn tại",
+            "Viêm gan mạn thể tấn công"
+          ],
+          "rows": [
+            [
+              "Đại thể",
+              "Gan sưng nề hơn bình thường, bề mặt hơi gồ ghề và thô ráp.",
+              "Hình thái tùy thời gian tổn thương; mặt gan bao giờ cũng lõm xuống ít hoặc nhiều, đôi khi tạo hạt."
+            ],
+            [
+              "Vi thể khoảng cửa & tiểu thùy",
+              "Khoảng cửa giãn rộng, nhiều lympho bào và tương bào; xơ tăng sinh nhẹ; ống mật bình thường. Tiểu thùy bình thường hoặc có ổ viêm/thoái hóa trong; trung tâm có thể tăng sinh nhẹ Kupffer.",
+              "Tế bào viêm tràn ra ngoài khoảng cửa vào tiểu thùy, hoại tử tế bào rìa tạo đường biên nham nhở (hoại tử mối gặm / hoại tử biên — dấu chỉ bệnh tiến triển). Kèm hoại tử đốm và hoại tử cầu nối (cửa–cửa, trung tâm–trung tâm, cửa–trung tâm)."
+            ],
+            [
+              "Tiến triển",
+              "Nhiều năm hoặc tự thoái triển sau nhiều tháng; khoảng 10% thành viêm gan mạn nặng nhưng không bao giờ dẫn tới xơ gan.",
+              "Các vùng hoại tử cầu nối hóa sợi kết hợp tái tạo tế bào gan dẫn đến xơ gan."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-xo-gan-chung",
+      "heading": "2.1–2.3.1. Xơ gan – đại cương, đại thể và vi thể chung",
+      "sourcePage": 2,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Xơ gan là hậu quả của nhiều bệnh gan mạn tính, gồm các quá trình tổn thương phối hợp lan rộng toàn gan làm đảo lộn cấu trúc gan. (Lưu ý: tài liệu gốc đánh số nhầm mục “2. XƠ GAN” thành “1. XƠ GAN” và mục “2.3.2” thành “3.3.2”.)"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Nguyên nhân thường gặp (tr.3): viêm nhiễm (virus HAV–HEV, sốt rét, sán lá gan, lao, giang mai…); nhiễm độc (tetraclorua cacbon, clorofoc — nguyên văn, rượu); dinh dưỡng (suy dinh dưỡng kéo dài → thoái hóa mỡ, xơ gan); rối loạn tuần hoàn (gan tim…); tắc mật (sỏi, u đầu tụy, teo đường mật bẩm sinh…).",
+            "Phân loại theo nguyên nhân (6 loại, tr.3): do rượu, dinh dưỡng, sau hoại tử, sau viêm gan, mật, tim.",
+            "Phân loại theo kích thước hạt đầu đinh (tr.3): nhỏ (1–8 mm), to (8–20 mm), khổng lồ (20–50 mm).",
+            "Đại thể chung (tr.3): đa số teo nhỏ, nhẹ hơn bình thường (gan trái teo nhiều hơn gan phải do kém dinh dưỡng hơn; cũng có thể to khi nhiễm mỡ); nhạt màu (vàng khi nhiễm mỡ, xanh khi ứ mật); bờ sắc, cứng chắc, dai, khó cắt; mặt có hạt đầu đinh (2–3 mm hoặc lớn hơn) ngăn cách bởi rãnh xơ; mặt cắt có vòng xơ trắng ngà (xơ gan vòng).",
+            "3 quá trình vi thể chung (tr.4): (1) tăng sinh tổ chức liên kết (mô bào, tế bào xơ, sợi liên võng, sợi tạo keo, huyết quản; xuất hiện thường 5–7 ống mật tân tạo — càng nhiều xơ gan tiến triển càng nhanh; Kupffer tăng sinh, lympho, tương bào); (2) thoái hóa và hoại tử tế bào gan (hạt, hốc, kính, teo đét, hoại tử — yếu tố luôn tồn tại); (3) tái tạo tế bào gan (tạo hạt đội vỏ Glisson thành hạt đầu đinh; bè 2 hàng nhưng không hướng nan hoa, không có tĩnh mạch trung tâm → tiểu thùy giả)."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "title": "Lưu ý trung thực tài liệu (tr.2–5)",
+          "text": "Mục tiêu 2 trong tài liệu nêu “Giải thích được cơ chế dẫn đến các hậu quả của bệnh xơ gan”, nhưng nội dung văn bản gốc từ trang 1 đến 10 không có mục riêng trình bày cơ chế các biến chứng lâm sàng như tăng áp tĩnh mạch cửa, cổ trướng hay hôn mê gan: [Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]."
+        }
+      ]
+    },
+    {
+      "id": "sec-xo-gan-rieng",
+      "heading": "2.2.2 & 2.3.2. Đối chiếu đại thể và vi thể 4 thể xơ gan riêng",
+      "sourcePage": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Thể xơ gan",
+            "Đại thể (tr.4)",
+            "Vi thể (tr.4–5)"
+          ],
+          "rows": [
+            [
+              "Dinh dưỡng hoặc do rượu",
+              "Gan teo nhỏ; hạt đầu đinh nhỏ và đều; rãnh xơ mảnh và đều; mặt cắt nhạt màu, vành đai xơ nhỏ tương đối đều, trắng ngà.",
+              "Nhiều tiểu thùy giả, hiếm gặp tiểu thùy nguyên vẹn; nhiều tế bào gan thoái hóa mỡ rải rác; viêm chủ yếu là lympho bào."
+            ],
+            [
+              "Sau viêm gan",
+              "Thường gặp trong viêm gan virus mạn thể tấn công. Teo rất nặng; hạt đầu đinh không đều (chủ yếu lớn, cả khổng lồ); rãnh xơ chỗ dày chỗ mỏng; có ổ hoại tử; màu xanh (nhiễm mật) hoặc vàng (nhiễm mỡ nặng).",
+              "Có cả tiểu thùy giả và tiểu thùy nguyên vẹn; vòng xơ lớn chỗ dày chỗ mỏng; nhiều ổ hoại tử tập trung vùng trung tâm tiểu thùy; nhiều lympho và tương bào trên dải xơ và nhu mô."
+            ],
+            [
+              "Xơ gan mật",
+              "Gan to, màu xanh xám do ứ mật; mặt ráp, mấp mô nhưng KHÔNG có hạt đầu đinh; mật độ chắc dai. Mặt cắt: ống mật chỗ giãn chỗ hẹp, vách xơ dày, có thể có mủ.",
+              "Tiểu thùy gan vẫn nguyên vẹn; dải xơ rộng xâm nhập đủ loại tế bào viêm; hạt sắc tố mật nâu vàng trong bào tương tế bào gan và tế bào lót xoang tĩnh mạch; ống mật giãn rộng chứa tế bào viêm."
+            ],
+            [
+              "Xơ gan tim",
+              "Ít gặp; gan to nhưng nhỏ hơn giai đoạn gan hạt cau; mặt đỏ hay vàng; rắn chắc. Mặt cắt: tĩnh mạch giãn rộng chứa máu đen, xơ phát triển rõ từ trung tâm tiểu thùy tỏa ra.",
+              "Mô liên kết xơ tập trung nhiều ở cả khoảng cửa và trung tâm tiểu thùy nên gọi là xơ gan lưỡng cực."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-ut-gan-dai-the",
+      "heading": "3.1–3.2. Ung thư gan – nguyên nhân, dịch tễ và đại thể",
+      "sourcePage": 5,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ung thư gan nguyên phát là u ác tính phát sinh từ các tế bào hoặc biểu mô hoặc liên kết của tổ chức gan. Nguyên nhân: độc tố công nghiệp (hóa chất, dược), thiếu dinh dưỡng trường diễn (nhất là protein, sinh tố), nấm Aspergillus flavus và Penicilicum islandicum (nguyên văn) trong gạo/lạc/ngô mốc. Tiền sử: 60–88% bệnh nhân ung thư gan kèm xơ gan. Dịch tễ: nam gấp 4–5 lần nữ; tuổi hay gặp ở châu Âu và Bắc Mỹ là 60–69, Nam Phi 20–40, Đông Nam Á 40–55."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Thể đại thể (tr.6–7)",
+            "Nền gan & biến dạng",
+            "Đặc điểm khối u & mặt cắt"
+          ],
+          "rows": [
+            [
+              "Thể khối (tr.6)",
+              "Thường từ gan lành. Biến dạng nhiều nhất, có thể nặng tới 4–5 kg, không phân biệt được gan trái – phải.",
+              "Thường ở gan phải, khối > 5 cm, vàng nhạt/trắng, mềm, ranh giới tương đối rõ, không vỏ bọc, xâm lấn cài răng lược; thường hoại tử chảy máu trung tâm. Có thể có nhân nhỏ gần/xa. Nếu chỉ 1 nhân nhỏ < 5 cm, tròn/bầu dục, bờ không nham nhở nằm gọn giữa gan: ung thư thể hạnh nhân."
+            ],
+            [
+              "Thể cục (tr.6–7)",
+              "Hay gặp nhất; có thể trên gan lành nhưng thường từ gan xơ. Nặng tới 3–4 kg, cứng chắc, nâu đỏ → nâu vàng/vàng nhạt, mặt gồ ghề.",
+              "Nhiều nhân không đều (0,2–5 cm), cứng chắc, ranh giới không rõ, xâm lấn cài răng lược; diện cắt thường có lớp vỏ xơ mỏng bao quanh. Màu trắng ngà (xanh nếu nhiễm mật, đỏ/xám đen nếu hoại tử chảy máu)."
+            ],
+            [
+              "Thể lan tỏa (tr.7)",
+              "Ít biến dạng gan do không có nhân ung thư lồi lên mặt gan.",
+              "Một khối liên tục khá lớn, có thể chiếm gần hết gan, bờ nham nhở cài răng lược vào mô lành."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-ut-gan-vi-the",
+      "heading": "3.3. Ung thư gan – đặc điểm vi thể",
+      "sourcePage": 7,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Loại mô học",
+            "Cấu trúc u (tr.7–9)",
+            "Tế bào u & mô đệm u"
+          ],
+          "rows": [
+            [
+              "UTBM tế bào gan (tr.7)",
+              "5 hình thái: bè (điển hình và hay gặp nhất, 5–7 hàng tế bào, không xuyên tâm, không TM trung tâm, xoang không đều); ống túi tuyến (1 hàng); đảo (có nội mô bao quanh); nhú (trục liên kết nhiều huyết quản); kém biệt hóa (lộn xộn, tách rời, tròn).",
+              "Đa diện giống tế bào gan, không đều, bào tương kiềm tính, nhân to thô xù xì, nhiều nhân quái/nhân chia không điển hình. Mô đệm lỏng lẻo giàu huyết quản hoặc sợi liên võng song song. Mô gan còn lại thoái hóa hạt/hốc, hoại tử, chảy máu."
+            ],
+            [
+              "UTBM tế bào ống mật (tr.8)",
+              "Ống hoặc nhú gợi hình ống mật, méo mó, thành nơi mỏng nơi dày; có thể nang có nhú lồi vào lòng; xâm lấn phá hủy nhu mô.",
+              "Xuất phát biểu mô đường mật trong gan; vuông, trụ hoặc xen lẫn; bào tương kiềm nhạt/hơi hồng; nhân bầu dục lệch về một phía, rất kiềm tính; phần lớn còn chế nhầy (trong ống/đỉnh tế bào). Mô đệm rất phong phú, nhiều lympho và tương bào."
+            ],
+            [
+              "UTBM tế bào gan – ống mật (tr.9)",
+              "Chứa cả hai thành phần nhưng UTBM tế bào gan chiếm ưu thế.",
+              "Vừa có tính chất bè và chế mật (tế bào gan), vừa có tính chất ống và chế nhầy (biểu mô đường mật)."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Ghi chú trang cuối",
+          "text": "Trang 10 của PDF gốc là trang trống không có văn bản."
+        }
+      ]
+    }
+  ]
+}

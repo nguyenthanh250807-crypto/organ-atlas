@@ -1,130 +1,867 @@
 [
   {
-    "id": "alimentary",
-    "rootId": "FMA7152",
-    "nameVi": "Hệ tiêu hóa",
-    "nameEn": "Alimentary system",
-    "color": "#e07a5f",
-    "isReferenceBones": false,
-    "priority": 1,
-    "conceptCount": 145,
-    "coreCount": 26,
-    "objCount": 151,
-    "ta2MatchedCount": 33,
-    "viMappedCount": 67,
-    "descVerifiedCount": 49,
-    "sizeMB": 28.83
-  },
-  {
-    "id": "urinary",
-    "rootId": "FMA7159",
-    "nameVi": "Hệ tiết niệu",
-    "nameEn": "Urinary system",
-    "color": "#f2cc8f",
-    "isReferenceBones": false,
-    "priority": 1,
-    "conceptCount": 10,
-    "coreCount": 6,
-    "objCount": 6,
-    "ta2MatchedCount": 3,
-    "viMappedCount": 10,
-    "descVerifiedCount": 7,
-    "sizeMB": 0.59
-  },
-  {
     "id": "skeletal",
-    "rootId": "FMA23881",
-    "nameVi": "Hệ xương (Khung tham chiếu)",
+    "rootId": "",
+    "nameVi": "Hệ xương",
     "nameEn": "Skeletal system",
     "color": "#d6d3d1",
-    "isReferenceBones": true,
-    "priority": 2,
-    "conceptCount": 98,
-    "coreCount": 30,
-    "objCount": 138,
-    "ta2MatchedCount": 13,
-    "viMappedCount": 0,
-    "descVerifiedCount": 0,
-    "sizeMB": 46.59
-  },
-  {
-    "id": "respiratory",
-    "rootId": "FMA7158",
-    "nameVi": "Hệ hô hấp",
-    "nameEn": "Respiratory system",
-    "color": "#7dd3fc",
     "isReferenceBones": false,
-    "priority": 2,
-    "conceptCount": 92,
-    "coreCount": 30,
-    "objCount": 284,
-    "ta2MatchedCount": 5,
-    "viMappedCount": 0,
-    "descVerifiedCount": 0,
-    "sizeMB": 12.46
+    "legacy": false,
+    "overviewVi": "Hệ xương tạo khung nâng đỡ cơ thể, bảo vệ nội tạng và phối hợp hệ cơ tạo vận động. Bao gồm xương sọ, cột sống, lồng ngực, đai vai/chi trên, khung chậu/chi dưới và răng.",
+    "priority": 1,
+    "conceptCount": 638,
+    "coreCount": 45,
+    "objCount": 383,
+    "ta2MatchedCount": 82,
+    "viMappedCount": 638,
+    "descVerifiedCount": 117,
+    "sizeMB": 3.7,
+    "shards": [
+      {
+        "file": "alimentary-hepatobiliary_pancreas.glb",
+        "sizeKB": 86.6,
+        "pieceCount": 9
+      },
+      {
+        "file": "alimentary-large_intestine.glb",
+        "sizeKB": 288.5,
+        "pieceCount": 8
+      },
+      {
+        "file": "alimentary-upper_gi.glb",
+        "sizeKB": 11.3,
+        "pieceCount": 2
+      },
+      {
+        "file": "arterial-upper_limb.glb",
+        "sizeKB": 709.0,
+        "pieceCount": 85
+      },
+      {
+        "file": "muscular-lower_limb.glb",
+        "sizeKB": 882.9,
+        "pieceCount": 82
+      },
+      {
+        "file": "muscular-thorax_resp-1.glb",
+        "sizeKB": 1339.6,
+        "pieceCount": 7
+      },
+      {
+        "file": "muscular-thorax_resp-2.glb",
+        "sizeKB": 1438.4,
+        "pieceCount": 6
+      },
+      {
+        "file": "muscular-thorax_resp-3.glb",
+        "sizeKB": 880.4,
+        "pieceCount": 14
+      },
+      {
+        "file": "muscular-trunk_back-1.glb",
+        "sizeKB": 1459.2,
+        "pieceCount": 34
+      },
+      {
+        "file": "muscular-upper_limb.glb",
+        "sizeKB": 1208.0,
+        "pieceCount": 94
+      },
+      {
+        "file": "respiratory-nose_larynx.glb",
+        "sizeKB": 9.6,
+        "pieceCount": 3
+      },
+      {
+        "file": "respiratory-skull_hyoid.glb",
+        "sizeKB": 9.3,
+        "pieceCount": 2
+      },
+      {
+        "file": "respiratory-trachea_bronchi.glb",
+        "sizeKB": 356.0,
+        "pieceCount": 101
+      },
+      {
+        "file": "skeletal-foot_bones.glb",
+        "sizeKB": 179.4,
+        "pieceCount": 54
+      },
+      {
+        "file": "skeletal-hand_bones.glb",
+        "sizeKB": 134.5,
+        "pieceCount": 54
+      },
+      {
+        "file": "skeletal-mouth_pharynx.glb",
+        "sizeKB": 17.3,
+        "pieceCount": 2
+      },
+      {
+        "file": "skeletal-overview.glb",
+        "sizeKB": 864.2,
+        "pieceCount": 38
+      },
+      {
+        "file": "skeletal-pelvis_lower_limb.glb",
+        "sizeKB": 318.4,
+        "pieceCount": 20
+      },
+      {
+        "file": "skeletal-shoulder_upper_limb.glb",
+        "sizeKB": 328.5,
+        "pieceCount": 16
+      },
+      {
+        "file": "skeletal-skull_hyoid.glb",
+        "sizeKB": 484.4,
+        "pieceCount": 21
+      },
+      {
+        "file": "skeletal-teeth.glb",
+        "sizeKB": 169.6,
+        "pieceCount": 28
+      },
+      {
+        "file": "skeletal-thoracic_cage.glb",
+        "sizeKB": 664.1,
+        "pieceCount": 38
+      },
+      {
+        "file": "skeletal-vertebral_column.glb",
+        "sizeKB": 631.4,
+        "pieceCount": 48
+      },
+      {
+        "file": "urinary-lower_urinary.glb",
+        "sizeKB": 5.4,
+        "pieceCount": 2
+      },
+      {
+        "file": "urinary-upper_urinary.glb",
+        "sizeKB": 37.4,
+        "pieceCount": 4
+      },
+      {
+        "file": "venous-thorax.glb",
+        "sizeKB": 1217.5,
+        "pieceCount": 144
+      },
+      {
+        "file": "venous-upper_limb.glb",
+        "sizeKB": 757.6,
+        "pieceCount": 64
+      }
+    ]
   },
   {
-    "id": "cardiovascular",
-    "rootId": "FMA7161",
-    "nameVi": "Hệ tim mạch",
-    "nameEn": "Cardiovascular system",
+    "id": "muscular",
+    "rootId": "",
+    "nameVi": "Hệ cơ",
+    "nameEn": "Muscular system",
+    "color": "#c2410c",
+    "isReferenceBones": false,
+    "legacy": false,
+    "overviewVi": "Hệ cơ vân gồm cơ hoành, cơ hô hấp, cơ dưới móng, cơ thanh quản, cơ thân mình, sàn chậu và các cơ chi trên/chi dưới giúp vận động và hô hấp.",
+    "priority": 1,
+    "conceptCount": 708,
+    "coreCount": 42,
+    "objCount": 440,
+    "ta2MatchedCount": 60,
+    "viMappedCount": 708,
+    "descVerifiedCount": 50,
+    "sizeMB": 9.52,
+    "shards": [
+      {
+        "file": "cardiac-heart_chambers_valves.glb",
+        "sizeKB": 163.0,
+        "pieceCount": 8
+      },
+      {
+        "file": "connective-membranes_fascia.glb",
+        "sizeKB": 144.7,
+        "pieceCount": 12
+      },
+      {
+        "file": "muscular-head_neck.glb",
+        "sizeKB": 1107.6,
+        "pieceCount": 74
+      },
+      {
+        "file": "muscular-larynx_neck.glb",
+        "sizeKB": 580.9,
+        "pieceCount": 36
+      },
+      {
+        "file": "muscular-lower_limb.glb",
+        "sizeKB": 882.9,
+        "pieceCount": 82
+      },
+      {
+        "file": "muscular-pelvic_floor.glb",
+        "sizeKB": 230.4,
+        "pieceCount": 16
+      },
+      {
+        "file": "muscular-thorax_resp-1.glb",
+        "sizeKB": 1339.6,
+        "pieceCount": 7
+      },
+      {
+        "file": "muscular-thorax_resp-2.glb",
+        "sizeKB": 1438.4,
+        "pieceCount": 6
+      },
+      {
+        "file": "muscular-thorax_resp-3.glb",
+        "sizeKB": 880.4,
+        "pieceCount": 14
+      },
+      {
+        "file": "muscular-trunk_back-1.glb",
+        "sizeKB": 1459.2,
+        "pieceCount": 34
+      },
+      {
+        "file": "muscular-trunk_back-2.glb",
+        "sizeKB": 616.8,
+        "pieceCount": 38
+      },
+      {
+        "file": "muscular-upper_limb.glb",
+        "sizeKB": 1208.0,
+        "pieceCount": 94
+      },
+      {
+        "file": "respiratory-overview.glb",
+        "sizeKB": 623.8,
+        "pieceCount": 12
+      },
+      {
+        "file": "skeletal-pelvis_lower_limb.glb",
+        "sizeKB": 318.4,
+        "pieceCount": 20
+      },
+      {
+        "file": "skeletal-shoulder_upper_limb.glb",
+        "sizeKB": 328.5,
+        "pieceCount": 16
+      }
+    ]
+  },
+  {
+    "id": "cardiac",
+    "rootId": "",
+    "nameVi": "Tim",
+    "nameEn": "Heart",
+    "color": "#fb7185",
+    "isReferenceBones": false,
+    "legacy": true,
+    "overviewVi": "Tim (phạm vi giữ nguyên theo Module Tim Mạch hiện tại): các buồng tim, thành cơ tim, cơ nhú, van ba lá và van động mạch phổi.",
+    "priority": 1,
+    "conceptCount": 32,
+    "coreCount": 16,
+    "objCount": 46,
+    "ta2MatchedCount": 6,
+    "viMappedCount": 32,
+    "descVerifiedCount": 31,
+    "sizeMB": 0.18,
+    "shards": [
+      {
+        "file": "arterial-coronary_vessels.glb",
+        "sizeKB": 170.3,
+        "pieceCount": 57
+      },
+      {
+        "file": "arterial-thorax.glb",
+        "sizeKB": 1555.9,
+        "pieceCount": 271
+      },
+      {
+        "file": "cardiac-heart_chambers_valves.glb",
+        "sizeKB": 163.0,
+        "pieceCount": 8
+      },
+      {
+        "file": "cardiac-pulmonary_circulation.glb",
+        "sizeKB": 18.8,
+        "pieceCount": 3
+      },
+      {
+        "file": "muscular-trunk_back-2.glb",
+        "sizeKB": 616.8,
+        "pieceCount": 38
+      },
+      {
+        "file": "venous-coronary_vessels.glb",
+        "sizeKB": 77.1,
+        "pieceCount": 29
+      },
+      {
+        "file": "venous-thorax.glb",
+        "sizeKB": 1217.5,
+        "pieceCount": 144
+      }
+    ]
+  },
+  {
+    "id": "arterial",
+    "rootId": "",
+    "nameVi": "Động mạch",
+    "nameEn": "Arterial system",
     "color": "#ef4444",
     "isReferenceBones": false,
-    "priority": 2,
-    "conceptCount": 293,
-    "coreCount": 15,
-    "objCount": 627,
-    "ta2MatchedCount": 45,
-    "viMappedCount": 0,
-    "descVerifiedCount": 0,
-    "sizeMB": 52.86
+    "legacy": false,
+    "overviewVi": "Hệ động mạch dẫn máu từ tim tới các cơ quan và mô: động mạch chủ, thân tạng, mạc treo, mạch vành, mạch phổi và các nhánh hệ thống.",
+    "priority": 1,
+    "conceptCount": 800,
+    "coreCount": 45,
+    "objCount": 734,
+    "ta2MatchedCount": 138,
+    "viMappedCount": 800,
+    "descVerifiedCount": 310,
+    "sizeMB": 4.01,
+    "shards": [
+      {
+        "file": "alimentary-biliary_pancreatic_ducts.glb",
+        "sizeKB": 74.8,
+        "pieceCount": 13
+      },
+      {
+        "file": "alimentary-general.glb",
+        "sizeKB": 41.9,
+        "pieceCount": 7
+      },
+      {
+        "file": "alimentary-hepatobiliary_pancreas.glb",
+        "sizeKB": 86.6,
+        "pieceCount": 9
+      },
+      {
+        "file": "arterial-abdomen_pelvis.glb",
+        "sizeKB": 722.0,
+        "pieceCount": 127
+      },
+      {
+        "file": "arterial-coronary_vessels.glb",
+        "sizeKB": 170.3,
+        "pieceCount": 57
+      },
+      {
+        "file": "arterial-head_neck.glb",
+        "sizeKB": 355.0,
+        "pieceCount": 64
+      },
+      {
+        "file": "arterial-lower_limb.glb",
+        "sizeKB": 593.5,
+        "pieceCount": 42
+      },
+      {
+        "file": "arterial-thorax.glb",
+        "sizeKB": 1555.9,
+        "pieceCount": 271
+      },
+      {
+        "file": "arterial-upper_limb.glb",
+        "sizeKB": 709.0,
+        "pieceCount": 85
+      },
+      {
+        "file": "cardiac-heart_chambers_valves.glb",
+        "sizeKB": 163.0,
+        "pieceCount": 8
+      },
+      {
+        "file": "cardiac-pulmonary_circulation.glb",
+        "sizeKB": 18.8,
+        "pieceCount": 3
+      },
+      {
+        "file": "muscular-head_neck.glb",
+        "sizeKB": 1107.6,
+        "pieceCount": 74
+      },
+      {
+        "file": "muscular-trunk_back-2.glb",
+        "sizeKB": 616.8,
+        "pieceCount": 38
+      },
+      {
+        "file": "respiratory-trachea_bronchi.glb",
+        "sizeKB": 356.0,
+        "pieceCount": 101
+      },
+      {
+        "file": "venous-abdomen_pelvis.glb",
+        "sizeKB": 942.8,
+        "pieceCount": 114
+      },
+      {
+        "file": "venous-coronary_vessels.glb",
+        "sizeKB": 77.1,
+        "pieceCount": 29
+      },
+      {
+        "file": "venous-thorax.glb",
+        "sizeKB": 1217.5,
+        "pieceCount": 144
+      },
+      {
+        "file": "venous-upper_limb.glb",
+        "sizeKB": 757.6,
+        "pieceCount": 64
+      }
+    ]
+  },
+  {
+    "id": "venous",
+    "rootId": "",
+    "nameVi": "Tĩnh mạch",
+    "nameEn": "Venous system",
+    "color": "#3b82f6",
+    "isReferenceBones": false,
+    "legacy": false,
+    "overviewVi": "Hệ tĩnh mạch thu máu từ mô về tim, bao gồm hệ tĩnh mạch chủ, tĩnh mạch cửa, các tĩnh mạch gan/phân thùy gan và tĩnh mạch nông – sâu.",
+    "priority": 1,
+    "conceptCount": 397,
+    "coreCount": 45,
+    "objCount": 438,
+    "ta2MatchedCount": 71,
+    "viMappedCount": 397,
+    "descVerifiedCount": 71,
+    "sizeMB": 3.89,
+    "shards": [
+      {
+        "file": "alimentary-biliary_pancreatic_ducts.glb",
+        "sizeKB": 74.8,
+        "pieceCount": 13
+      },
+      {
+        "file": "alimentary-hepatobiliary_pancreas.glb",
+        "sizeKB": 86.6,
+        "pieceCount": 9
+      },
+      {
+        "file": "arterial-abdomen_pelvis.glb",
+        "sizeKB": 722.0,
+        "pieceCount": 127
+      },
+      {
+        "file": "arterial-thorax.glb",
+        "sizeKB": 1555.9,
+        "pieceCount": 271
+      },
+      {
+        "file": "venous-abdomen_pelvis.glb",
+        "sizeKB": 942.8,
+        "pieceCount": 114
+      },
+      {
+        "file": "venous-coronary_vessels.glb",
+        "sizeKB": 77.1,
+        "pieceCount": 29
+      },
+      {
+        "file": "venous-head_neck.glb",
+        "sizeKB": 4.4,
+        "pieceCount": 2
+      },
+      {
+        "file": "venous-lower_limb.glb",
+        "sizeKB": 980.2,
+        "pieceCount": 51
+      },
+      {
+        "file": "venous-thorax.glb",
+        "sizeKB": 1217.5,
+        "pieceCount": 144
+      },
+      {
+        "file": "venous-upper_limb.glb",
+        "sizeKB": 757.6,
+        "pieceCount": 64
+      }
+    ]
   },
   {
     "id": "nervous",
-    "rootId": "FMA7157",
+    "rootId": "",
     "nameVi": "Hệ thần kinh",
     "nameEn": "Nervous system",
     "color": "#facc15",
     "isReferenceBones": false,
-    "priority": 2,
-    "conceptCount": 89,
+    "legacy": false,
+    "overviewVi": "Hệ thần kinh trung ương và ngoại biên gồm não bộ, thân não, tiểu não, tủy gai, màng não tủy, dây thần kinh sọ, hạch và đám rối ngoại biên.",
+    "priority": 1,
+    "conceptCount": 292,
+    "coreCount": 45,
+    "objCount": 147,
+    "ta2MatchedCount": 67,
+    "viMappedCount": 292,
+    "descVerifiedCount": 89,
+    "sizeMB": 2.02,
+    "shards": [
+      {
+        "file": "nervous-brain_cerebrum.glb",
+        "sizeKB": 888.4,
+        "pieceCount": 35
+      },
+      {
+        "file": "nervous-cranial_peripheral_nerves.glb",
+        "sizeKB": 215.4,
+        "pieceCount": 38
+      },
+      {
+        "file": "nervous-diencephalon_brainstem_cerebellum.glb",
+        "sizeKB": 252.2,
+        "pieceCount": 10
+      },
+      {
+        "file": "nervous-overview.glb",
+        "sizeKB": 634.2,
+        "pieceCount": 58
+      },
+      {
+        "file": "nervous-spinal_cord_meninges.glb",
+        "sizeKB": 78.1,
+        "pieceCount": 3
+      },
+      {
+        "file": "skeletal-skull_hyoid.glb",
+        "sizeKB": 484.4,
+        "pieceCount": 21
+      }
+    ]
+  },
+  {
+    "id": "respiratory",
+    "rootId": "",
+    "nameVi": "Hệ hô hấp",
+    "nameEn": "Respiratory system",
+    "color": "#7dd3fc",
+    "isReferenceBones": false,
+    "legacy": false,
+    "overviewVi": "Hệ hô hấp gồm mũi, thanh quản (sụn giáp, sụn nhẫn, nắp thanh môn...), khí quản, cây phế quản và hai phổi.",
+    "priority": 1,
+    "conceptCount": 166,
+    "coreCount": 35,
+    "objCount": 306,
+    "ta2MatchedCount": 16,
+    "viMappedCount": 166,
+    "descVerifiedCount": 96,
+    "sizeMB": 0.99,
+    "shards": [
+      {
+        "file": "alimentary-mouth_pharynx.glb",
+        "sizeKB": 10.8,
+        "pieceCount": 5
+      },
+      {
+        "file": "arterial-thorax.glb",
+        "sizeKB": 1555.9,
+        "pieceCount": 271
+      },
+      {
+        "file": "muscular-thorax_resp-3.glb",
+        "sizeKB": 880.4,
+        "pieceCount": 14
+      },
+      {
+        "file": "respiratory-mouth_pharynx.glb",
+        "sizeKB": 19.3,
+        "pieceCount": 1
+      },
+      {
+        "file": "respiratory-nose_larynx.glb",
+        "sizeKB": 9.6,
+        "pieceCount": 3
+      },
+      {
+        "file": "respiratory-overview.glb",
+        "sizeKB": 623.8,
+        "pieceCount": 12
+      },
+      {
+        "file": "respiratory-skull_hyoid.glb",
+        "sizeKB": 9.3,
+        "pieceCount": 2
+      },
+      {
+        "file": "respiratory-trachea_bronchi.glb",
+        "sizeKB": 356.0,
+        "pieceCount": 101
+      },
+      {
+        "file": "skeletal-overview.glb",
+        "sizeKB": 864.2,
+        "pieceCount": 38
+      },
+      {
+        "file": "venous-thorax.glb",
+        "sizeKB": 1217.5,
+        "pieceCount": 144
+      }
+    ]
+  },
+  {
+    "id": "alimentary",
+    "rootId": "",
+    "nameVi": "Hệ tiêu hóa",
+    "nameEn": "Digestive system",
+    "color": "#e07a5f",
+    "isReferenceBones": false,
+    "legacy": false,
+    "overviewVi": "Ống tiêu hóa và các tuyến tiêu hóa phụ thuộc (gan, túi mật, cây đường mật, tụy, tuyến nước bọt), kèm mạch máu mạc treo và phân thùy gan.",
+    "priority": 1,
+    "conceptCount": 201,
+    "coreCount": 26,
+    "objCount": 200,
+    "ta2MatchedCount": 54,
+    "viMappedCount": 201,
+    "descVerifiedCount": 171,
+    "sizeMB": 0.89,
+    "shards": [
+      {
+        "file": "alimentary-biliary_pancreatic_ducts.glb",
+        "sizeKB": 74.8,
+        "pieceCount": 13
+      },
+      {
+        "file": "alimentary-general.glb",
+        "sizeKB": 41.9,
+        "pieceCount": 7
+      },
+      {
+        "file": "alimentary-hepatobiliary_pancreas.glb",
+        "sizeKB": 86.6,
+        "pieceCount": 9
+      },
+      {
+        "file": "alimentary-large_intestine.glb",
+        "sizeKB": 288.5,
+        "pieceCount": 8
+      },
+      {
+        "file": "alimentary-liver_segments.glb",
+        "sizeKB": 3.3,
+        "pieceCount": 1
+      },
+      {
+        "file": "alimentary-mouth_pharynx.glb",
+        "sizeKB": 10.8,
+        "pieceCount": 5
+      },
+      {
+        "file": "alimentary-peritoneum.glb",
+        "sizeKB": 280.6,
+        "pieceCount": 3
+      },
+      {
+        "file": "alimentary-small_intestine.glb",
+        "sizeKB": 112.1,
+        "pieceCount": 56
+      },
+      {
+        "file": "alimentary-upper_gi.glb",
+        "sizeKB": 11.3,
+        "pieceCount": 2
+      },
+      {
+        "file": "arterial-abdomen_pelvis.glb",
+        "sizeKB": 722.0,
+        "pieceCount": 127
+      },
+      {
+        "file": "arterial-thorax.glb",
+        "sizeKB": 1555.9,
+        "pieceCount": 271
+      },
+      {
+        "file": "endocrine-adrenal.glb",
+        "sizeKB": 24.8,
+        "pieceCount": 2
+      },
+      {
+        "file": "endocrine-general.glb",
+        "sizeKB": 6.1,
+        "pieceCount": 1
+      },
+      {
+        "file": "muscular-head_neck.glb",
+        "sizeKB": 1107.6,
+        "pieceCount": 74
+      },
+      {
+        "file": "muscular-trunk_back-2.glb",
+        "sizeKB": 616.8,
+        "pieceCount": 38
+      },
+      {
+        "file": "respiratory-mouth_pharynx.glb",
+        "sizeKB": 19.3,
+        "pieceCount": 1
+      },
+      {
+        "file": "skeletal-mouth_pharynx.glb",
+        "sizeKB": 17.3,
+        "pieceCount": 2
+      },
+      {
+        "file": "skeletal-skull_hyoid.glb",
+        "sizeKB": 484.4,
+        "pieceCount": 21
+      },
+      {
+        "file": "venous-abdomen_pelvis.glb",
+        "sizeKB": 942.8,
+        "pieceCount": 114
+      },
+      {
+        "file": "venous-thorax.glb",
+        "sizeKB": 1217.5,
+        "pieceCount": 144
+      }
+    ]
+  },
+  {
+    "id": "urinary",
+    "rootId": "",
+    "nameVi": "Hệ tiết niệu",
+    "nameEn": "Urinary system",
+    "color": "#f2cc8f",
+    "isReferenceBones": false,
+    "legacy": false,
+    "overviewVi": "Hệ tiết niệu gồm hai thận, niệu quản, bàng quang, niệu đạo cùng động/tĩnh mạch thận.",
+    "priority": 1,
+    "conceptCount": 16,
+    "coreCount": 6,
+    "objCount": 19,
+    "ta2MatchedCount": 9,
+    "viMappedCount": 16,
+    "descVerifiedCount": 14,
+    "sizeMB": 0.04,
+    "shards": [
+      {
+        "file": "arterial-abdomen_pelvis.glb",
+        "sizeKB": 722.0,
+        "pieceCount": 127
+      },
+      {
+        "file": "urinary-lower_urinary.glb",
+        "sizeKB": 5.4,
+        "pieceCount": 2
+      },
+      {
+        "file": "urinary-upper_urinary.glb",
+        "sizeKB": 37.4,
+        "pieceCount": 4
+      },
+      {
+        "file": "venous-abdomen_pelvis.glb",
+        "sizeKB": 942.8,
+        "pieceCount": 114
+      }
+    ]
+  },
+  {
+    "id": "connective",
+    "rootId": "",
+    "nameVi": "Mô liên kết",
+    "nameEn": "Connective tissue",
+    "color": "#a3e635",
+    "isReferenceBones": false,
+    "legacy": false,
+    "overviewVi": "Các cấu trúc mô liên kết hỗ trợ và liên kết giải phẫu: đĩa gian đốt sống cổ/ngực/thắt lưng, dây chằng, mạc giữ gân và màng gian cốt.",
+    "priority": 1,
+    "conceptCount": 73,
     "coreCount": 30,
-    "objCount": 60,
-    "ta2MatchedCount": 13,
-    "viMappedCount": 0,
+    "objCount": 44,
+    "ta2MatchedCount": 21,
+    "viMappedCount": 73,
     "descVerifiedCount": 0,
-    "sizeMB": 20.69
+    "sizeMB": 0.54,
+    "shards": [
+      {
+        "file": "connective-ligaments.glb",
+        "sizeKB": 411.3,
+        "pieceCount": 32
+      },
+      {
+        "file": "connective-membranes_fascia.glb",
+        "sizeKB": 144.7,
+        "pieceCount": 12
+      }
+    ]
   },
   {
     "id": "endocrine",
-    "rootId": "FMA9668",
+    "rootId": "",
     "nameVi": "Hệ nội tiết",
     "nameEn": "Endocrine system",
     "color": "#c084fc",
     "isReferenceBones": false,
+    "legacy": true,
+    "overviewVi": "Các tuyến nội tiết đang giữ nguyên trong repo (tuyến yên, tuyến thượng thận phải/trái).",
     "priority": 2,
     "conceptCount": 4,
     "coreCount": 3,
     "objCount": 7,
     "ta2MatchedCount": 1,
-    "viMappedCount": 2,
-    "descVerifiedCount": 2,
-    "sizeMB": 1.7
+    "viMappedCount": 4,
+    "descVerifiedCount": 4,
+    "sizeMB": 0.03,
+    "shards": [
+      {
+        "file": "alimentary-biliary_pancreatic_ducts.glb",
+        "sizeKB": 74.8,
+        "pieceCount": 13
+      },
+      {
+        "file": "alimentary-general.glb",
+        "sizeKB": 41.9,
+        "pieceCount": 7
+      },
+      {
+        "file": "alimentary-hepatobiliary_pancreas.glb",
+        "sizeKB": 86.6,
+        "pieceCount": 9
+      },
+      {
+        "file": "endocrine-adrenal.glb",
+        "sizeKB": 24.8,
+        "pieceCount": 2
+      },
+      {
+        "file": "endocrine-general.glb",
+        "sizeKB": 6.1,
+        "pieceCount": 1
+      }
+    ]
   },
   {
     "id": "genital",
-    "rootId": "FMA7160",
+    "rootId": "",
     "nameVi": "Hệ sinh dục",
     "nameEn": "Genital system",
     "color": "#f472b6",
     "isReferenceBones": false,
+    "legacy": true,
+    "overviewVi": "Hệ sinh dục nam đang giữ nguyên trong repo (tuyến tiền liệt).",
     "priority": 2,
     "conceptCount": 2,
     "coreCount": 1,
     "objCount": 1,
     "ta2MatchedCount": 1,
-    "viMappedCount": 1,
-    "descVerifiedCount": 1,
-    "sizeMB": 0.02
+    "viMappedCount": 2,
+    "descVerifiedCount": 2,
+    "sizeMB": 0.0,
+    "shards": [
+      {
+        "file": "genital-general.glb",
+        "sizeKB": 3.2,
+        "pieceCount": 1
+      }
+    ]
   }
 ]

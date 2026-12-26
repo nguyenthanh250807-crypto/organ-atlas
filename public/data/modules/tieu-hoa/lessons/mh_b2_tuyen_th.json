@@ -1,0 +1,125 @@
+{
+  "id": "mh_b2_tuyen_th",
+  "moduleId": "tieu-hoa",
+  "folderId": "giai-phau-mo-phoi",
+  "title": "Cấu trúc vi thể của tuyến tiêu hóa",
+  "shortTitle": "MH Tuyến tiêu hóa",
+  "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+  "pageCount": 5,
+  "pdfPath": null,
+  "objectives": [
+    "Trình bày được cấu tạo vi thể của gan, tuyến tụy và tuyến nước bọt.",
+    "Giải thích được một số triệu chứng liên quan đến các bệnh về tiêu hóa (loét dạ dày – tá tràng, tiêu chảy cấp, táo bón)."
+  ],
+  "linkedFmaIds": [
+    "FMA7197",
+    "FMA14665",
+    "FMA68016",
+    "FMA7202",
+    "FMA14539",
+    "FMA14668",
+    "FMA7198",
+    "FMA63120",
+    "FMA63103",
+    "FMA10419",
+    "FMA59802",
+    "FMA59803",
+    "FMA59804",
+    "FMA59805"
+  ],
+  "toc": [
+    { "id": "gan-tieu-thuy", "label": "1. Gan & tiểu thùy cổ điển" },
+    { "id": "khoang-cua-chuc-nang", "label": "2. Khoảng cửa, đường mật & chức năng gan" },
+    { "id": "tuyen-tuy", "label": "3. Tuyến tụy" },
+    { "id": "tuyen-nuoc-bot", "label": "4. Tuyến nước bọt" }
+  ],
+  "sections": [
+    {
+      "id": "gan-tieu-thuy",
+      "heading": "1. Gan & cấu tạo tiểu thùy gan cổ điển",
+      "sourcePage": 1,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Có 3 quan điểm phân chia tiểu thùy gan: tiểu thùy gan cổ điển, tiểu thùy cửa và nang gan."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Tĩnh mạch trung tâm tiểu thùy (tr.1): lớn dần từ 50–500 µm, nhận máu từ mao mạch nan hoa và mở vào tĩnh mạch trên gan.",
+            "Mao mạch nan hoa (tr.1–2): nằm giữa các bè Remak, nhận máu từ ĐM gan và TM cửa dẫn tới TM trung tâm; phía ngoài nội mô không có màng đáy. Lợp bởi 2 loại tế bào: tế bào nội mô (có lỗ thủng lớn) và tế bào Kupffer (hình sao, thực bào mạnh, chứa sắt dạng hemosiderine, thuộc hệ thống đại thực bào – đơn nhân).",
+            "Bè Remak & tế bào gan (tr.2): dây tế bào gan hướng về TM trung tâm. Tế bào gan đa diện đường kính 20–30 µm, nhân cầu 1–2 hạt nhân; bộ Golgi thường nằm cạnh vi quản mật; hạt glycogen gồm đám α (100 nm) và đám β (20–30 nm); lưới nội bào không hạt phát triển ở vùng ngoại vi tiểu thùy.",
+            "Vi quản mật (tr.2): không có thành riêng, thành là màng bào tương tế bào gan có vi nhung mao; chỉ phát hiện bằng kính hiển vi điện tử.",
+            "Khoảng Disse (tr.2): phân cách mao mạch nan hoa với tế bào gan, chứa huyết tương, vi nhung mao tế bào gan, tế bào tích mỡ, sợi võng, collagen, sợi TK không myelin; chỉ phát hiện bằng kính hiển vi điện tử."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khoang-cua-chuc-nang",
+      "heading": "2. Khoảng cửa, đường mật & chức năng gan",
+      "sourcePage": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": ["Thành phần khoảng cửa (Kiernan, tr.2)", "Đặc điểm mô học phân biệt"],
+          "rows": [
+            ["Tĩnh mạch cửa", "Lòng rộng hơn ĐM gan, không đều, thành mỏng (nội mô + áo xơ chun mỏng)"],
+            ["Động mạch gan", "Hình tròn đều, thành dày, lòng hẹp hình sao, màng ngăn chun trong rõ"],
+            ["Ống mật & mạch bạch huyết", "Một hay nhiều ống mật cùng vài mao mạch bạch huyết"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Đường mật trong gan: ống trung gian Héring, ống quanh tiểu thùy và ống gian tiểu thùy.",
+            "Đường dẫn mật ngoài gan & túi mật (3 tầng mô): tầng niêm mạc, tầng xơ cơ và tầng vỏ ngoài.",
+            "Chức năng ngoại tiết: tiết mật (sắc tố mật, muối mật, cholesterol, chất nhầy) để nhũ tương hóa và xà phòng hóa chất mỡ.",
+            "Chức năng nội tiết & chuyển hóa: glucid (glucose ⇄ glycogen), protid (tạo urê), lipid (tổng hợp triglyceride và cholesterol), tích trữ sắt, tạo fibrinogen, prothrombin và heparin.",
+            "Chức năng khác: khử độc (chuyển hóa phần lớn thuốc) và tạo máu (tháng thứ 5 đến tháng thứ 7 của thai kỳ)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tuyen-tuy",
+      "heading": "3. Tuyến tụy",
+      "sourcePage": 4,
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Chung nguồn gốc nội bì, gồm 2 chức phận ngoại tiết (dịch tụy) và nội tiết (insulin, glucagon; tr.3).",
+            "Tụy ngoại tiết (nhiều ở đầu và thân tụy): tuyến túi chia nhánh kiểu chùm nho. Nang tuyến hình cầu lòng hẹp, lợp bởi 2 loại tế bào: tế bào chế tiết và tế bào trung tâm nang tuyến.",
+            "Hệ thống ống bài xuất tụy (tr.3–4): ống trung gian → ống bài xuất trong tiểu thùy → ống gian tiểu thùy → ống bài xuất lớn và 2 ống cái (ống Santorini và ống Wirsung).",
+            "Tụy nội tiết (tr.4): các tiểu đảo Langerhans nằm trong tiểu thùy, rải rác giữa đám nang tuyến."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tuyen-nuoc-bot",
+      "heading": "4. Tuyến nước bọt",
+      "sourcePage": 5,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Các tuyến nước bọt là tuyến ngoại tiết loại túi kiểu chùm nho, có vỏ liên kết chia thành các tiểu thùy (tr.4). Phần chế tiết gồm màng đáy, tế bào cơ – biểu mô tạo giỏ Boll và các tế bào chế tiết nước hoặc nhầy (tr.4–5)."
+        },
+        {
+          "type": "table",
+          "headers": ["Loại nang tuyến nước bọt", "Đặc điểm cấu tạo"],
+          "rows": [
+            ["Nang nước", "Hình bầu dục ngắn, lòng hẹp, thành dày"],
+            ["Nang nhầy", "Lòng nang tuyến rộng"],
+            ["Nang pha", "Chứa cả TB tiết nước (sẫm màu, phía ngoài tạo liềm Gianuzzi) và TB tiết nhầy (sáng màu, phía trong)"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Phần bài xuất gồm: ống trung gian (ống Boll), ống có vạch (ống Pfluger) và các ống bài xuất lớn."
+        }
+      ]
+    }
+  ]
+}

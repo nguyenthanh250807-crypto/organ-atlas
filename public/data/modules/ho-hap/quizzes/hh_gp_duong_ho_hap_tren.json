@@ -1,0 +1,291 @@
+{
+  "lessonId": "hh_gp_duong_ho_hap_tren",
+  "sourceFile": "Bài giảng Giải phẫu học Tập 1 — Nguyễn Quang Quyền",
+  "questions": [
+    {
+      "id": "hh_gp_duong_ho_hap_tren_q01",
+      "lessonId": "hh_gp_duong_ho_hap_tren",
+      "difficulty": "easy",
+      "question": "Theo Bài 22, nhiệm vụ chủ yếu của thanh quản là gì?",
+      "options": {
+        "A": "Dẫn khí là chủ yếu",
+        "B": "Phát âm là chủ yếu",
+        "C": "Lọc khí là chủ yếu",
+        "D": "Sưởi ẩm là chủ yếu"
+      },
+      "correctKey": "B",
+      "tags": ["thanh quản", "chức năng"],
+      "explanation": "Thanh quản có hai nhiệm vụ là phát âm và dẫn khí, trong đó nhiệm vụ phát âm là chủ yếu.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 1 — Nguyễn Quang Quyền",
+      "sourcePage": 381,
+      "sourceQuote": "có hai nhiệm vụ là phát âm và dẫn khí, trong đó nhiệm vụ phát âm là chủ yếu.",
+      "targetSectionId": "thanh-quan-dai-cuong"
+    },
+    {
+      "id": "hh_gp_duong_ho_hap_tren_q02",
+      "lessonId": "hh_gp_duong_ho_hap_tren",
+      "difficulty": "easy",
+      "question": "Ở phía trước cột sống, thanh quản kéo dài tương ứng với đoạn đốt sống cổ nào?",
+      "options": {
+        "A": "Từ đốt C1 đến C5",
+        "B": "Từ đốt C3 đến C7",
+        "C": "Từ đốt C4 đến N1",
+        "D": "Từ đốt C2 đến C6"
+      },
+      "correctKey": "D",
+      "tags": ["thanh quản", "vị trí"],
+      "explanation": "Thanh quản nằm phía trước cột sống, kéo dài từ đốt sống cổ C2 đến C6.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 1 — Nguyễn Quang Quyền",
+      "sourcePage": 381,
+      "sourceQuote": "Thanh quản ở phía trước cột sống, kéo dài từ đốt sống cổ C2 đến C6.",
+      "targetSectionId": "thanh-quan-dai-cuong"
+    },
+    {
+      "id": "hh_gp_duong_ho_hap_tren_q03",
+      "lessonId": "hh_gp_duong_ho_hap_tren",
+      "difficulty": "easy",
+      "question": "Sụn đơn lớn nhất trong các sụn cấu tạo nên thanh quản là sụn nào?",
+      "options": {
+        "A": "Sụn giáp",
+        "B": "Sụn nhẫn",
+        "C": "Sụn phễu",
+        "D": "Sụn sừng"
+      },
+      "correctKey": "A",
+      "tags": ["thanh quản", "sụn"],
+      "explanation": "Sụn giáp là sụn đơn lớn nhất của thanh quản, nằm dưới xương móng, trên sụn nhẫn và trước sụn nắp.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 1 — Nguyễn Quang Quyền",
+      "sourcePage": 383,
+      "sourceQuote": "là sụn đơn lớn nhất trong các sụn của thanh quản, nằm trên đường giữa",
+      "targetSectionId": "sun-co-thanh-quan"
+    },
+    {
+      "id": "hh_gp_duong_ho_hap_tren_q04",
+      "lessonId": "hh_gp_duong_ho_hap_tren",
+      "difficulty": "easy",
+      "question": "Khí quản gồm bao nhiêu sụn khí quản hình chữ C nối nhau bởi các dây chằng vòng?",
+      "options": {
+        "A": "Từ 10 đến 14 sụn",
+        "B": "Từ 12 đến 15 sụn",
+        "C": "Từ 16 đến 20 sụn",
+        "D": "Từ 22 đến 26 sụn"
+      },
+      "correctKey": "C",
+      "tags": ["khí quản", "cấu tạo"],
+      "explanation": "Khí quản bao gồm từ 16 đến 20 sụn khí quản hình chữ C nối nhau bởi một loạt dây chằng vòng.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 1 — Nguyễn Quang Quyền",
+      "sourcePage": 398,
+      "sourceQuote": "bao gồm từ 16 đến 20 sụn khí quản (cartilagines tracheales) hình chữ C",
+      "targetSectionId": "khi-quan-cau-tao"
+    },
+    {
+      "id": "hh_gp_duong_ho_hap_tren_q05",
+      "lessonId": "hh_gp_duong_ho_hap_tren",
+      "difficulty": "easy",
+      "question": "Ở người sống, chiều dài và đường kính người lớn của khí quản theo Bài 23 là bao nhiêu?",
+      "options": {
+        "A": "Dài 10,0 cm và rộng 8,0 mm",
+        "B": "Dài 15,0 cm và rộng 12,0 mm",
+        "C": "Dài 20,0 cm và rộng 16,0 mm",
+        "D": "Dài 12,0 cm và rộng 18,0 mm"
+      },
+      "correctKey": "B",
+      "tags": ["khí quản", "kích thước"],
+      "explanation": "Ở người sống, khí quản dài 15,0 cm, đường kính ở người lớn khoảng 12,0 mm và ở trẻ sơ sinh khoảng 1–7,0 mm.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 1 — Nguyễn Quang Quyền",
+      "sourcePage": 398,
+      "sourceQuote": "Ở người sống, khí quản dài 15,0cm, đường kính ở người lớn khoảng 12,0mm",
+      "targetSectionId": "khi-quan-cau-tao"
+    },
+    {
+      "id": "hh_gp_duong_ho_hap_tren_q06",
+      "lessonId": "hh_gp_duong_ho_hap_tren",
+      "difficulty": "easy",
+      "question": "Gờ dọc nằm trong lòng khí quản tại chỗ phân đôi giữa hai lỗ phế quản gọi là gì?",
+      "options": {
+        "A": "Cựa khí quản",
+        "B": "Thành màng sau",
+        "C": "Dây chằng vòng",
+        "D": "Mào giữa sau"
+      },
+      "correctKey": "A",
+      "tags": ["khí quản", "cựa khí quản"],
+      "explanation": "Ở chỗ phân đôi trong lòng khí quản có một gờ dọc giữa hai lỗ dẫn vào hai phế quản gọi là cựa khí quản.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 1 — Nguyễn Quang Quyền",
+      "sourcePage": 399,
+      "sourceQuote": "một gờ dọc giữa hai lỗ dẫn vào hai phế quản gọi là cựa khí quản (carina tracheae).",
+      "targetSectionId": "khi-quan-lien-quan"
+    },
+    {
+      "id": "hh_gp_duong_ho_hap_tren_q07",
+      "lessonId": "hh_gp_duong_ho_hap_tren",
+      "difficulty": "easy",
+      "question": "Dây thần kinh nào chi phối vận động cho các cơ của mũi ngoài?",
+      "options": {
+        "A": "Thần kinh sinh ba",
+        "B": "Thần kinh lang thang",
+        "C": "Thần kinh mặt",
+        "D": "Thần kinh hạ thiệt"
+      },
+      "correctKey": "C",
+      "tags": ["mũi ngoài", "thần kinh"],
+      "explanation": "Vận động của mũi ngoài do thần kinh mặt chi phối; cảm giác do các nhánh thuộc dây thần kinh sinh ba.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 1 — Nguyễn Quang Quyền",
+      "sourcePage": 408,
+      "sourceQuote": "Vận động : Thần kinh mặt. Cảm giác : Nhánh trán và mũi mi của dây mắt",
+      "targetSectionId": "mui-ngoai"
+    },
+    {
+      "id": "hh_gp_duong_ho_hap_tren_q08",
+      "lessonId": "hh_gp_duong_ho_hap_tren",
+      "difficulty": "medium",
+      "question": "Sự khác nhau về góc mở ra sau giữa hai mảnh sụn giáp ở nam và nữ được mô tả như thế nào?",
+      "options": {
+        "A": "Khoảng 120° ở nam và 90° ở nữ",
+        "B": "Khoảng 70° ở nam và 100° ở nữ",
+        "C": "Khoảng 80° ở nam và 140° ở nữ",
+        "D": "Khoảng 90° ở nam và 120° ở nữ"
+      },
+      "correctKey": "D",
+      "tags": ["sụn giáp", "so sánh"],
+      "explanation": "Hai mảnh giáp nối nhau tạo góc mở ra sau khoảng 90° ở nam tạo nên lồi thanh quản và khoảng 120° ở nữ.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 1 — Nguyễn Quang Quyền",
+      "sourcePage": 383,
+      "sourceQuote": "Góc này khoảng 90° ở nam tạo nên lồi thanh quản (prominentia laryngea), và 120° ở nữ.",
+      "targetSectionId": "sun-co-thanh-quan"
+    },
+    {
+      "id": "hh_gp_duong_ho_hap_tren_q09",
+      "lessonId": "hh_gp_duong_ho_hap_tren",
+      "difficulty": "medium",
+      "question": "Đặc điểm giải phẫu nào giải thích dị vật đường thở dễ rơi vào phế quản chính phải hơn bên trái?",
+      "options": {
+        "A": "Phế quản chính phải nhỏ hơn, ngang hơn và dài hơn bên trái",
+        "B": "Phế quản chính phải to hơn, chếch hơn và ngắn hơn bên trái",
+        "C": "Phế quản chính phải hẹp hơn, thẳng hơn và dài hơn bên trái",
+        "D": "Phế quản chính phải to hơn, ngang hơn và dài hơn bên trái"
+      },
+      "correctKey": "B",
+      "tags": ["phế quản chính", "lâm sàng"],
+      "explanation": "Hai phế quản chính hợp nhau góc 70°; phế quản chính phải to hơn, chếch hơn và ngắn hơn phế quản chính trái nên dị vật dễ rơi vào bên phải.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 1 — Nguyễn Quang Quyền",
+      "sourcePage": 399,
+      "sourceQuote": "Phế quản chính phải to hơn, chếch hơn và ngắn hơn phế quản chính trái.",
+      "targetSectionId": "khi-quan-lien-quan"
+    },
+    {
+      "id": "hh_gp_duong_ho_hap_tren_q10",
+      "lessonId": "hh_gp_duong_ho_hap_tren",
+      "difficulty": "medium",
+      "question": "Vì sao thành sau của khí quản được cấu tạo bằng lớp cơ trơn thay vì vòng sụn khép kín?",
+      "options": {
+        "A": "Để thành màng lõm vào khi thực quản phồng lên lúc nuốt thức ăn",
+        "B": "Để dây thần kinh quặt ngược thanh quản đi qua trong lòng khí quản",
+        "C": "Để eo tuyến giáp bám chặt vào mặt sau của khí quản ở cổ",
+        "D": "Để tăng góc hợp nhau giữa hai phế quản chính lên quá một góc vuông"
+      },
+      "correctKey": "A",
+      "tags": ["khí quản", "cơ chế"],
+      "explanation": "Thực quản nằm ngay sau khí quản (hơi lệch trái), nên thành sau khí quản là cơ để khi thức ăn đi qua làm thực quản phồng lên thì thành màng lõm vào.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 1 — Nguyễn Quang Quyền",
+      "sourcePage": 399,
+      "sourceQuote": "thực quản phồng lên và thành màng khí quản phía trước phải lõm vào để thức ăn đi xuống.",
+      "targetSectionId": "khi-quan-lien-quan"
+    },
+    {
+      "id": "hh_gp_duong_ho_hap_tren_q11",
+      "lessonId": "hh_gp_duong_ho_hap_tren",
+      "difficulty": "medium",
+      "question": "Ở vùng cổ phía trước khí quản, cặp cấu trúc nào có liên quan trực tiếp đúng theo mô tả Bài 23?",
+      "options": {
+        "A": "Eo tuyến giáp dính vòng sụn 5–6; thực quản băng chếch ở nền cổ",
+        "B": "Eo tuyến giáp dính vòng sụn 1–2; động mạch chủ băng qua nền cổ",
+        "C": "Eo tuyến giáp dính vòng sụn 2–4; tĩnh mạch tay đầu trái băng chếch",
+        "D": "Eo tuyến giáp dính vòng sụn 6–8; tĩnh mạch đơn băng qua nền cổ"
+      },
+      "correctKey": "C",
+      "tags": ["khí quản", "liên quan cổ"],
+      "explanation": "Phía trước eo tuyến giáp dính chắc vào các vòng sụn 2, 3, 4 và ở nền cổ tĩnh mạch tay đầu trái đôi khi băng chếch qua khí quản.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 1 — Nguyễn Quang Quyền",
+      "sourcePage": 399,
+      "sourceQuote": "Phía trước, eo tuyến giáp dính chắc vào khí quản ở các vòng sụn 2,3,4.",
+      "targetSectionId": "khi-quan-lien-quan"
+    },
+    {
+      "id": "hh_gp_duong_ho_hap_tren_q12",
+      "lessonId": "hh_gp_duong_ho_hap_tren",
+      "difficulty": "medium",
+      "question": "Trên mặt ngoài mỗi mảnh sụn giáp, đường chéo nối hai củ giáp chạy theo hướng nào?",
+      "options": {
+        "A": "Từ dưới lên trên và từ sau ra trước chia hai vùng",
+        "B": "Từ trên xuống dưới và từ trước ra sau chia hai vùng",
+        "C": "Từ dưới lên trên và từ giữa ra ngoài chia hai vùng",
+        "D": "Từ trên xuống dưới và từ sau ra trước chia hai vùng"
+      },
+      "correctKey": "D",
+      "tags": ["sụn giáp", "giải phẫu"],
+      "explanation": "Đường nối liền củ giáp trên và củ giáp dưới là đường chéo đi từ trên xuống dưới, từ sau ra trước chia mặt ngoài thành hai vùng.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 1 — Nguyễn Quang Quyền",
+      "sourcePage": 383,
+      "sourceQuote": "đường chéo (linea obliqua) đi từ trên xuống dưới, từ sau ra trước chia mặt ngoài làm hai vùng.",
+      "targetSectionId": "sun-co-thanh-quan"
+    },
+    {
+      "id": "hh_gp_duong_ho_hap_tren_q13",
+      "lessonId": "hh_gp_duong_ho_hap_tren",
+      "difficulty": "medium",
+      "question": "Hai bờ sau trên và sau dưới của sụn vách mũi khớp lần lượt với những cấu trúc xương nào?",
+      "options": {
+        "A": "Xương lá mía ở sau trên; xương sàng và xương trán ở sau dưới",
+        "B": "Mảnh đứng xương sàng ở sau trên; xương lá mía và xương hàm trên ở sau dưới",
+        "C": "Xương bướm ở sau trên; xương khẩu cái và xương mũi ở sau dưới",
+        "D": "Xương trán ở sau trên; mảnh đứng xương sàng và xương bướm ở sau dưới"
+      },
+      "correctKey": "B",
+      "tags": ["vách mũi", "xương sàng"],
+      "explanation": "Bờ sau trên sụn vách mũi khớp với mảnh thẳng đứng xương sàng; bờ sau dưới khớp với bờ trước xương lá mía và phần trước mào mũi xương hàm trên.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 1 — Nguyễn Quang Quyền",
+      "sourcePage": 408,
+      "sourceQuote": "Bờ sau trên khớp với mảnh thẳng đứng của xương sàng, bờ sau dưới khớp với bờ trước của xương lá mía",
+      "targetSectionId": "mui-ngoai"
+    },
+    {
+      "id": "hh_gp_duong_ho_hap_tren_q14",
+      "lessonId": "hh_gp_duong_ho_hap_tren",
+      "difficulty": "medium",
+      "question": "Cảm giác của vùng mũi ngoài do những nhánh thần kinh nào đảm nhận?",
+      "options": {
+        "A": "Nhánh trán, nhánh mũi mi của dây mắt và nhánh dưới ổ mắt",
+        "B": "Nhánh thái dương, nhánh gò má của dây mặt và nhánh tai lớn",
+        "C": "Nhánh lưỡi, nhánh cằm của dây hàm dưới và nhánh giáp móng",
+        "D": "Nhánh thanh quản trên, nhánh hầu và nhánh mũi sau của dây X"
+      },
+      "correctKey": "A",
+      "tags": ["mũi ngoài", "cảm giác"],
+      "explanation": "Cảm giác mũi ngoài do nhánh trán và mũi mi của dây mắt cùng nhánh dưới ổ mắt, đều thuộc dây thần kinh sinh ba.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 1 — Nguyễn Quang Quyền",
+      "sourcePage": 408,
+      "sourceQuote": "Cảm giác : Nhánh trán và mũi mi của dây mắt và nhánh dưới ổ mắt, đều thuộc dây thần kinh sinh ba.",
+      "targetSectionId": "mui-ngoai"
+    },
+    {
+      "id": "hh_gp_duong_ho_hap_tren_q15",
+      "lessonId": "hh_gp_duong_ho_hap_tren",
+      "difficulty": "medium",
+      "question": "Khí quản chạy hơi lệch sang phải và phân đôi ở mức đốt sống nào?",
+      "options": {
+        "A": "Lệch phải do thực quản đẩy; chia đôi ở mức N2 hoặc N3",
+        "B": "Lệch phải do tĩnh mạch chủ trên đẩy; chia đôi ở mức N6 hoặc N7",
+        "C": "Lệch phải do cung động mạch chủ đẩy; chia đôi ở mức N4 hoặc N5",
+        "D": "Lệch phải do tuyến ức đẩy; chia đôi ở mức N1 hoặc N2"
+      },
+      "correctKey": "C",
+      "tags": ["khí quản", "mốc đốt sống"],
+      "explanation": "Khí quản bắt đầu từ C6, hơi lệch sang phải do cung động mạch chủ đẩy, đến đốt sống ngực N4 hoặc N5 thì chia hai phế quản chính.",
+      "sourceFile": "Bài giảng Giải phẫu học Tập 1 — Nguyễn Quang Quyền",
+      "sourcePage": 398,
+      "sourceQuote": "hơi lệch sang phải (do cung động mạch chủ đẩy), đến đốt sống ngực N4 hoặc N5 thì chia làm hai phế quản chính",
+      "targetSectionId": "khi-quan-cau-tao"
+    }
+  ]
+}

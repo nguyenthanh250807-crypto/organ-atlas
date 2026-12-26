@@ -1,0 +1,336 @@
+{
+  "lessonId": "sl_b2_bai_tiet",
+  "sourceFile": "HOẠT_ĐỘNG_BÀI_TIẾT_VÀ_ĐIỀU_HÒA_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.1.pdf",
+  "questions": [
+    {
+      "id": "sl_b2_bai_tiet_q01",
+      "lessonId": "sl_b2_bai_tiet",
+      "difficulty": "easy",
+      "question": "Thể tích dịch vị dạ dày bài tiết mỗi ngày theo bài giảng sinh lý là khoảng bao nhiêu?",
+      "options": {
+        "A": "Khoảng 1000 ml mỗi ngày",
+        "B": "Khoảng 3000 ml mỗi ngày",
+        "C": "Khoảng 2000 ml mỗi ngày",
+        "D": "Khoảng 1500 ml mỗi ngày"
+      },
+      "correctKey": "B",
+      "tags": [
+        "dich-vi",
+        "tinh-chat"
+      ],
+      "explanation": "Dịch vị là chất lỏng không màu, hơi quánh, pH = 1 và mỗi ngày dạ dày bài tiết 3000 ml dịch.",
+      "sourceFile": "HOẠT_ĐỘNG_BÀI_TIẾT_VÀ_ĐIỀU_HÒA_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "Dịch vị là một chất lỏng không màu, hơi quành, pH = 1, mỗi ngày dạ dày bài tiết 3000 ml dịch.",
+      "targetSectionId": "tong-quan-cac-dich"
+    },
+    {
+      "id": "sl_b2_bai_tiet_q02",
+      "lessonId": "sl_b2_bai_tiet",
+      "difficulty": "easy",
+      "question": "Enzym amylase của nước bọt hoạt động tối ưu trong khoảng pH nào?",
+      "options": {
+        "A": "Khoảng pH bằng 1,6",
+        "B": "Khoảng pH bằng 3,2",
+        "C": "Khoảng pH bằng 6,5",
+        "D": "Khoảng pH bằng 8,4"
+      },
+      "correctKey": "C",
+      "tags": [
+        "nuoc-bot",
+        "enzym"
+      ],
+      "explanation": "Amylase trong nước bọt hoạt động ở môi trường pH = 6,5 để thủy phân tinh bột chín thành đường maltose.",
+      "sourceFile": "HOẠT_ĐỘNG_BÀI_TIẾT_VÀ_ĐIỀU_HÒA_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.1.pdf",
+      "sourcePage": 1,
+      "sourceQuote": "Một lượng rất nhỏ enzym amylase trong nước bọt, hoạt động trong môi trường pH = 6,5 có tác dụng thuỷ phân tinh bột chín thành đường maltose",
+      "targetSectionId": "bai-tiet-mieng"
+    },
+    {
+      "id": "sl_b2_bai_tiet_q03",
+      "lessonId": "sl_b2_bai_tiet",
+      "difficulty": "easy",
+      "question": "Yếu tố nội có bản chất hóa học là gì và do loại tế bào nào của dạ dày bài tiết?",
+      "options": {
+        "A": "Mucoprotein do tế bào viền bài tiết",
+        "B": "Glycoprotein do tế bào phụ bài tiết",
+        "C": "Polypeptid do tế bào G hang vị tiết",
+        "D": "Lipoprotein do tế bào H niêm mạc tiết"
+      },
+      "correctKey": "A",
+      "tags": [
+        "dich-vi",
+        "yeu-to-noi"
+      ],
+      "explanation": "Yếu tố nội có bản chất mucoprotein do tế bào viền bài tiết, tạo phức hợp với vitamin B12 để hấp thu ở hồi tràng.",
+      "sourceFile": "HOẠT_ĐỘNG_BÀI_TIẾT_VÀ_ĐIỀU_HÒA_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.1.pdf",
+      "sourcePage": 4,
+      "sourceQuote": "Yếu tố nội (Intrinsic Factor: IF) do tế bào viền bài tiết, bản chất là mucoprotein",
+      "targetSectionId": "bai-tiet-da-day-thanh-phan"
+    },
+    {
+      "id": "sl_b2_bai_tiet_q04",
+      "lessonId": "sl_b2_bai_tiet",
+      "difficulty": "easy",
+      "question": "Trong quá trình bài tiết dịch vị, giai đoạn dạ dày chiếm tỷ lệ bao nhiêu lượng dịch của một bữa ăn?",
+      "options": {
+        "A": "Chiếm khoảng 1/5 lượng dịch",
+        "B": "Chiếm khoảng 1/3 lượng dịch",
+        "C": "Chiếm khoảng 1/2 lượng dịch",
+        "D": "Chiếm khoảng 2/3 lượng dịch"
+      },
+      "correctKey": "D",
+      "tags": [
+        "dich-vi",
+        "giai-doan"
+      ],
+      "explanation": "Giai đoạn đầu chiếm 1/5 lượng dịch, giai đoạn dạ dày chiếm 2/3 lượng dịch và giai đoạn ruột tiết số lượng ít.",
+      "sourceFile": "HOẠT_ĐỘNG_BÀI_TIẾT_VÀ_ĐIỀU_HÒA_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.1.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "Lượng dịch bài tiết giai đoạn này chiếm 2/3 lượng dịch của một bữa ăn.",
+      "targetSectionId": "dieu-hoa-bai-tiet-da-day"
+    },
+    {
+      "id": "sl_b2_bai_tiet_q05",
+      "lessonId": "sl_b2_bai_tiet",
+      "difficulty": "easy",
+      "question": "Tiền men trypsinogen khi đổ vào lòng ruột non được hoạt hóa thành trypsin nhờ enzym nào của dịch ruột?",
+      "options": {
+        "A": "Aminopeptidase",
+        "B": "Enterokinase",
+        "C": "Chymotrypsin",
+        "D": "Carbonic anhydrase"
+      },
+      "correctKey": "B",
+      "tags": [
+        "dich-tuy",
+        "enzym"
+      ],
+      "explanation": "Trypsinogen khi vào lòng ruột được hoạt hóa bởi enterokinase của dịch ruột hoặc chính trypsin đã hoạt hóa ở pH = 7,9.",
+      "sourceFile": "HOẠT_ĐỘNG_BÀI_TIẾT_VÀ_ĐIỀU_HÒA_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.1.pdf",
+      "sourcePage": 7,
+      "sourceQuote": "tiền men này khi vào lòng ruột được hoạt hóa bởi enterokinase là enzym của dịch ruột",
+      "targetSectionId": "bai-tiet-dich-tuy"
+    },
+    {
+      "id": "sl_b2_bai_tiet_q06",
+      "lessonId": "sl_b2_bai_tiet",
+      "difficulty": "easy",
+      "question": "Hormon nào kích thích tuyến tụy bài tiết lượng lớn ion HCO3- và rất ít enzym?",
+      "options": {
+        "A": "Hormon histamin",
+        "B": "Hormon gastrin",
+        "C": "Hormon secretin",
+        "D": "Hormon adrenalin"
+      },
+      "correctKey": "C",
+      "tags": [
+        "dich-tuy",
+        "dieu-hoa"
+      ],
+      "explanation": "Secretin được niêm mạc tá tràng và hỗng tràng trên tiết khi HCl vào tá tràng, kích thích tụy tiết nhiều HCO3- và rất ít enzym.",
+      "sourceFile": "HOẠT_ĐỘNG_BÀI_TIẾT_VÀ_ĐIỀU_HÒA_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.1.pdf",
+      "sourcePage": 10,
+      "sourceQuote": "secretin, nó vào máu kích thích tuyến tụy bài tiết một lượng lớn ion HCO3- và rất ít enzym.",
+      "targetSectionId": "bai-tiet-dich-tuy"
+    },
+    {
+      "id": "sl_b2_bai_tiet_q07",
+      "lessonId": "sl_b2_bai_tiet",
+      "difficulty": "easy",
+      "question": "Thành phần nào trong dịch mật có tác dụng tiêu hóa lipid và hỗ trợ hấp thu vitamin tan trong mỡ?",
+      "options": {
+        "A": "Sắc tố mật",
+        "B": "Chất nhầy",
+        "C": "Lecithin",
+        "D": "Muối mật"
+      },
+      "correctKey": "D",
+      "tags": [
+        "dich-mat",
+        "tieu-hoa"
+      ],
+      "explanation": "Theo bài giảng, muối mật là thành phần duy nhất của dịch mật có tác dụng tiêu hóa qua nhũ tương hóa và tạo hạt micell hấp thu lipid.",
+      "sourceFile": "HOẠT_ĐỘNG_BÀI_TIẾT_VÀ_ĐIỀU_HÒA_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.1.pdf",
+      "sourcePage": 10,
+      "sourceQuote": "Muối mật là thành phần duy nhất có tác dụng tiêu hóa:",
+      "targetSectionId": "bai-tiet-dich-mat"
+    },
+    {
+      "id": "sl_b2_bai_tiet_q08",
+      "lessonId": "sl_b2_bai_tiet",
+      "difficulty": "medium",
+      "question": "Cơ chế thể dịch làm tăng bài tiết nước bọt liên quan trực tiếp đến chất trung gian nào?",
+      "options": {
+        "A": "Kallikrein biến kalinogen thành bradykinin gây giãn mạch",
+        "B": "Gastrin kích thích tuyến mang tai tăng tiết enzym",
+        "C": "Secretin kích thích tế bào nang tiết nhiều bicarbonat",
+        "D": "Histamin làm tăng độ kiềm và kết tủa muối phosphat"
+      },
+      "correctKey": "A",
+      "tags": [
+        "nuoc-bot",
+        "dieu-hoa"
+      ],
+      "explanation": "Khi hoạt động, tuyến nước bọt tiết kallikrein vào máu chuyển kalinogen thành bradykinin có tác dụng giãn mạch và tăng tiết nước bọt.",
+      "sourceFile": "HOẠT_ĐỘNG_BÀI_TIẾT_VÀ_ĐIỀU_HÒA_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.1.pdf",
+      "sourcePage": 2,
+      "sourceQuote": "các tuyến nước bọt bài tiết ra kallikrein, chất này vào máu làm biến đổi kalinogen, một chất có sẵn trong máu ở dạng không hoạt động thành bradykinin hoạt động có tác  dụng giãn mạch và làm tăng bài tiết nước bọt.",
+      "targetSectionId": "bai-tiet-mieng"
+    },
+    {
+      "id": "sl_b2_bai_tiet_q09",
+      "lessonId": "sl_b2_bai_tiet",
+      "difficulty": "medium",
+      "question": "Trong tế bào viền dạ dày, ion HCO3- tạo ra từ phản ứng carbonic anhydrase được vận chuyển như thế nào?",
+      "options": {
+        "A": "Bơm proton đẩy HCO3- thẳng vào lòng kênh dạ dày",
+        "B": "Kết hợp ngay với H+ để trung hòa acid trong kênh",
+        "C": "Trao đổi ngược chiều với ion Cl- ra dịch ngoại bào",
+        "D": "Khuếch tán thụ động sang tế bào phụ tiết chất nhầy"
+      },
+      "correctKey": "C",
+      "tags": [
+        "dich-vi",
+        "hcl"
+      ],
+      "explanation": "Ion HCO3- trong tế bào viền trao đổi ngược chiều với ion Cl- để đi ra dịch ngoại bào trong khi Cl- vào lòng kênh kết hợp H+ tạo HCl.",
+      "sourceFile": "HOẠT_ĐỘNG_BÀI_TIẾT_VÀ_ĐIỀU_HÒA_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.1.pdf",
+      "sourcePage": 3,
+      "sourceQuote": "Ion HCO3- được tạo ra trong tế bào viền sẽ trao đổi với ion Cl- theo cơ chế đồng vận chuyển ngược chiều để ra dịch ngoại bào.",
+      "targetSectionId": "bai-tiet-da-day-thanh-phan"
+    },
+    {
+      "id": "sl_b2_bai_tiet_q10",
+      "lessonId": "sl_b2_bai_tiet",
+      "difficulty": "medium",
+      "question": "Vì sao không dùng cortisol cho người đang bị viêm loét dạ dày–tá tràng theo bài giảng?",
+      "options": {
+        "A": "Vì thuốc làm giảm pepsinogen và tăng mạnh chất nhầy",
+        "B": "Vì thuốc tăng HCl, pepsinogen nhưng giảm tiết chất nhầy",
+        "C": "Vì thuốc làm tăng gastrin và kích hoạt yếu tố nội",
+        "D": "Vì thuốc ức chế dây thần kinh X và làm liệt môn vị"
+      },
+      "correctKey": "B",
+      "tags": [
+        "dich-vi",
+        "benh-ly"
+      ],
+      "explanation": "Các corticoid vỏ thượng thận làm tăng bài tiết HCl và pepsinogen nhưng giảm chất nhầy bảo vệ niêm mạc nên chống chỉ định trong loét dạ dày–tá tràng.",
+      "sourceFile": "HOẠT_ĐỘNG_BÀI_TIẾT_VÀ_ĐIỀU_HÒA_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.1.pdf",
+      "sourcePage": 6,
+      "sourceQuote": "Các corticoid của vỏ thượng thận có tác dụng làm tăng HCl và pepsionogen nhưng giảm bài tiết chất nhầy, vì vậy không dùng cortisol cho người bị loét dạ dày - tá tràng.",
+      "targetSectionId": "dieu-hoa-bai-tiet-da-day"
+    },
+    {
+      "id": "sl_b2_bai_tiet_q11",
+      "lessonId": "sl_b2_bai_tiet",
+      "difficulty": "medium",
+      "question": "Trypsin khác với chymotrypsin ở vị trí cắt đứt liên kết peptid trên phân tử protid như thế nào?",
+      "options": {
+        "A": "Trypsin cắt ở đầu -CO của acid amin nhân thơm",
+        "B": "Trypsin cắt liên kết giữa đường đơn và mạch lipid",
+        "C": "Trypsin cắt acid amin đứng ở đầu C của chuỗi dài",
+        "D": "Trypsin cắt ở đầu -CO của lysine và arginin"
+      },
+      "correctKey": "D",
+      "tags": [
+        "dich-tuy",
+        "enzym"
+      ],
+      "explanation": "Trypsin cắt liên kết peptid mà phần -CO thuộc acid amin kiềm như lysine và arginin, còn chymotrypsin cắt phần -CO thuộc acid amin nhân thơm.",
+      "sourceFile": "HOẠT_ĐỘNG_BÀI_TIẾT_VÀ_ĐIỀU_HÒA_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.1.pdf",
+      "sourcePage": 8,
+      "sourceQuote": "mà phần -CO thuộc về các acid amin kiềm (lysine, arginne).",
+      "targetSectionId": "bai-tiet-dich-tuy"
+    },
+    {
+      "id": "sl_b2_bai_tiet_q12",
+      "lessonId": "sl_b2_bai_tiet",
+      "difficulty": "medium",
+      "question": "Trong ba enzym tiêu hóa protid chính của dịch tụy, enzym nào tạo ra trực tiếp các acid amin tự do?",
+      "options": {
+        "A": "Trypsin",
+        "B": "Carboxypeptidase",
+        "C": "Chymotrypsin",
+        "D": "Lipase"
+      },
+      "correctKey": "B",
+      "tags": [
+        "dich-tuy",
+        "enzym"
+      ],
+      "explanation": "Trypsin và chymotrypsin phân giải protid thành các chuỗi polypeptid, còn carboxypeptidase cắt acid amin đầu C để tạo acid amin tự do.",
+      "sourceFile": "HOẠT_ĐỘNG_BÀI_TIẾT_VÀ_ĐIỀU_HÒA_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.1.pdf",
+      "sourcePage": 8,
+      "sourceQuote": "Enzym này hoạt động ở pH = 8, có tác dụng cắt đứt các acid amin đứng ở đầu C của chuỗi polypeptid, do đó nó phân giải polypeptid của thức ăn thành các acid amin tự do.",
+      "targetSectionId": "bai-tiet-dich-tuy"
+    },
+    {
+      "id": "sl_b2_bai_tiet_q13",
+      "lessonId": "sl_b2_bai_tiet",
+      "difficulty": "medium",
+      "question": "Khi so sánh khả năng tiêu hóa tinh bột, amylase dịch tụy khác amylase nước bọt ở đặc điểm nào?",
+      "options": {
+        "A": "Amylase tụy phân giải cả tinh bột sống và chín",
+        "B": "Amylase tụy thủy phân maltose thẳng thành đường glucose",
+        "C": "Amylase tụy cần môi trường acid mạnh ở pH 1,6",
+        "D": "Amylase tụy chỉ tác dụng khi có mặt của muối mật"
+      },
+      "correctKey": "A",
+      "tags": [
+        "dich-tuy",
+        "glucid"
+      ],
+      "explanation": "Amylase nước bọt chỉ thủy phân tinh bột chín ở pH 6,5; amylase dịch tụy hoạt động ở pH 7,1 phân giải cả tinh bột sống và tinh bột chín thành maltose.",
+      "sourceFile": "HOẠT_ĐỘNG_BÀI_TIẾT_VÀ_ĐIỀU_HÒA_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.1.pdf",
+      "sourcePage": 8,
+      "sourceQuote": "Enzym amylase hoạt động khi pH = 7,1 có tác dụng phân giải tinh bột sống và cả tinh bột chín thành maltose.",
+      "targetSectionId": "bai-tiet-dich-tuy"
+    },
+    {
+      "id": "sl_b2_bai_tiet_q14",
+      "lessonId": "sl_b2_bai_tiet",
+      "difficulty": "medium",
+      "question": "Trong tắc ống dẫn mật hoặc xơ gan làm mật không xuống được ruột, dấu hiệu nào xảy ra do sắc tố mật?",
+      "options": {
+        "A": "Phân nhuộm màu vàng sẫm và niêm mạc nhợt nhạt",
+        "B": "Dạ dày ngừng tiết acid và giảm tạo yếu tố nội",
+        "C": "Da và niêm mạc vàng kèm theo phân có màu trắng",
+        "D": "Nồng độ NaHCO3 trong nước bọt tăng mạnh tạo sỏi"
+      },
+      "correctKey": "C",
+      "tags": [
+        "dich-mat",
+        "benh-ly"
+      ],
+      "explanation": "Khi mật không xuống được ruột, sắc tố mật ứ lại trong máu làm vàng da và niêm mạc, đồng thời phân mất sắc tố có màu trắng.",
+      "sourceFile": "HOẠT_ĐỘNG_BÀI_TIẾT_VÀ_ĐIỀU_HÒA_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.1.pdf",
+      "sourcePage": 10,
+      "sourceQuote": "sắc tố mật không xuống được ruột mà ứ lại trong máu do đó da và niêm mạc có màu vàng,  phân có màu trắng.",
+      "targetSectionId": "bai-tiet-dich-mat"
+    },
+    {
+      "id": "sl_b2_bai_tiet_q15",
+      "lessonId": "sl_b2_bai_tiet",
+      "difficulty": "medium",
+      "question": "Enzym nào của dịch ruột phân giải đường lactose thành glucose và galactose?",
+      "options": {
+        "A": "Enzym lactase",
+        "B": "Enzym sucrase",
+        "C": "Enzym maltase",
+        "D": "Enzym amylase"
+      },
+      "correctKey": "A",
+      "tags": [
+        "dich-ruot",
+        "enzym"
+      ],
+      "explanation": "Trong dịch ruột, maltase phân giải maltose thành glucose, sucrase phân giải sucarose thành glucose và fructose, lactase phân giải lactose thành glucose và galactose.",
+      "sourceFile": "HOẠT_ĐỘNG_BÀI_TIẾT_VÀ_ĐIỀU_HÒA_BÀI_TIẾT_CỦA_HỆ_TIÊU_HÓA7.1.pdf",
+      "sourcePage": 11,
+      "sourceQuote": "Enzym lactase cú tỏc dụng phân giải lactose thành glucose và galactose.",
+      "targetSectionId": "bai-tiet-dich-ruot-va-ruot-gia"
+    }
+  ]
+}
