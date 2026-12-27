@@ -27,6 +27,7 @@ const CONTEXT_FILES = [
   'context_skeleton.glb',
   'context_diaphragm.glb',
   'abdominal_wall.glb',
+  'supplemental_organs.glb',
 ];
 const FORCE = process.argv.includes('--force');
 

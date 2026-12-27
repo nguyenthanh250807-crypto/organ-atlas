@@ -1,0 +1,395 @@
+{
+  "version": 1,
+  "glb": "supplemental_organs.glb",
+  "source": "Z-Anatomy (CC BY-SA 4.0)",
+  "alignment": {
+    "formula": "x_bp=1000*x_za, y_bp=-1000*z_za-100, z_bp=1000*y_za-68",
+    "measuredResidualMm": "0.5–1.5 mm (Liver/Stomach/Gallbladder)"
+  },
+  "items": [
+    {
+      "nodeName": "ZA_PLEURA",
+      "zaName": "Pleura",
+      "system": "respiratory",
+      "nameVi": "Màng phổi (Bao hai phổi)",
+      "nameEn": "Pleura",
+      "color": "#7dd3fc",
+      "opacity": 0.22,
+      "region": "lung_envelope",
+      "hint": "Lớp màng bọc ngoài 2 phổi (Z-Anatomy)",
+      "vertices": 3442,
+      "triangles": 6876,
+      "bboxMinMm": [
+        -131.7,
+        -202.7,
+        1098.6
+      ],
+      "bboxMaxMm": [
+        130.2,
+        -16.1,
+        1364.1
+      ],
+      "sizeMm": [
+        261.8,
+        186.6,
+        265.5
+      ],
+      "license": "CC BY-SA 4.0",
+      "source": "Z-Anatomy (Startup.glb)",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "nodeName": "ZA_THYROID",
+      "zaName": "Thyroid gland",
+      "system": "endocrine",
+      "nameVi": "Tuyến giáp",
+      "nameEn": "Thyroid gland",
+      "color": "#c084fc",
+      "opacity": 0.96,
+      "region": "endocrine_glands",
+      "hint": "Tuyến nội tiết trước khí quản (Z-Anatomy)",
+      "vertices": 168,
+      "triangles": 250,
+      "bboxMinMm": [
+        -21.9,
+        -134.9,
+        1387.3
+      ],
+      "bboxMaxMm": [
+        21.9,
+        -97.7,
+        1421.4
+      ],
+      "sizeMm": [
+        43.7,
+        37.2,
+        34.1
+      ],
+      "license": "CC BY-SA 4.0",
+      "source": "Z-Anatomy (Startup.glb)",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "nodeName": "ZA_PARATHYROID_SL",
+      "zaName": "Superior parathyroid gland.l",
+      "system": "endocrine",
+      "nameVi": "Tuyến cận giáp trên trái",
+      "nameEn": "Left superior parathyroid gland",
+      "color": "#e9d5ff",
+      "opacity": 1.0,
+      "region": "endocrine_glands",
+      "hint": null,
+      "vertices": 9,
+      "triangles": 8,
+      "bboxMinMm": [
+        14.3,
+        -98.4,
+        1410.0
+      ],
+      "bboxMaxMm": [
+        18.8,
+        -95.9,
+        1413.2
+      ],
+      "sizeMm": [
+        4.4,
+        2.5,
+        3.2
+      ],
+      "license": "CC BY-SA 4.0",
+      "source": "Z-Anatomy (Startup.glb)",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "nodeName": "ZA_PARATHYROID_SR",
+      "zaName": "Superior parathyroid gland.r",
+      "system": "endocrine",
+      "nameVi": "Tuyến cận giáp trên phải",
+      "nameEn": "Right superior parathyroid gland",
+      "color": "#e9d5ff",
+      "opacity": 1.0,
+      "region": "endocrine_glands",
+      "hint": null,
+      "vertices": 9,
+      "triangles": 8,
+      "bboxMinMm": [
+        -18.8,
+        -98.4,
+        1410.0
+      ],
+      "bboxMaxMm": [
+        -14.3,
+        -95.9,
+        1413.2
+      ],
+      "sizeMm": [
+        4.4,
+        2.5,
+        3.2
+      ],
+      "license": "CC BY-SA 4.0",
+      "source": "Z-Anatomy (Startup.glb)",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "nodeName": "ZA_PARATHYROID_IL",
+      "zaName": "Inferior parathyroid gland.l",
+      "system": "endocrine",
+      "nameVi": "Tuyến cận giáp dưới trái",
+      "nameEn": "Left inferior parathyroid gland",
+      "color": "#e9d5ff",
+      "opacity": 1.0,
+      "region": "endocrine_glands",
+      "hint": null,
+      "vertices": 9,
+      "triangles": 8,
+      "bboxMinMm": [
+        10.7,
+        -101.1,
+        1391.3
+      ],
+      "bboxMaxMm": [
+        12.0,
+        -97.0,
+        1394.3
+      ],
+      "sizeMm": [
+        1.3,
+        4.0,
+        3.0
+      ],
+      "license": "CC BY-SA 4.0",
+      "source": "Z-Anatomy (Startup.glb)",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "nodeName": "ZA_PARATHYROID_IR",
+      "zaName": "Inferior parathyroid gland.r",
+      "system": "endocrine",
+      "nameVi": "Tuyến cận giáp dưới phải",
+      "nameEn": "Right inferior parathyroid gland",
+      "color": "#e9d5ff",
+      "opacity": 1.0,
+      "region": "endocrine_glands",
+      "hint": null,
+      "vertices": 9,
+      "triangles": 8,
+      "bboxMinMm": [
+        -12.0,
+        -101.1,
+        1391.3
+      ],
+      "bboxMaxMm": [
+        -10.7,
+        -97.0,
+        1394.3
+      ],
+      "sizeMm": [
+        1.3,
+        4.0,
+        3.0
+      ],
+      "license": "CC BY-SA 4.0",
+      "source": "Z-Anatomy (Startup.glb)",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "nodeName": "ZA_PAROTID_L",
+      "zaName": "Parotid gland.l",
+      "system": "alimentary",
+      "nameVi": "Tuyến nước bọt mang tai trái",
+      "nameEn": "Left parotid gland",
+      "color": "#34d399",
+      "opacity": 0.94,
+      "region": "mouth_pharynx",
+      "hint": "Tuyến nước bọt lớn trước tai trái (Z-Anatomy)",
+      "vertices": 103,
+      "triangles": 170,
+      "bboxMinMm": [
+        35.1,
+        -136.5,
+        1460.7
+      ],
+      "bboxMaxMm": [
+        62.3,
+        -105.1,
+        1508.6
+      ],
+      "sizeMm": [
+        27.2,
+        31.4,
+        48.0
+      ],
+      "license": "CC BY-SA 4.0",
+      "source": "Z-Anatomy (Startup.glb)",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "nodeName": "ZA_PAROTID_R",
+      "zaName": "Parotid gland.r",
+      "system": "alimentary",
+      "nameVi": "Tuyến nước bọt mang tai phải",
+      "nameEn": "Right parotid gland",
+      "color": "#34d399",
+      "opacity": 0.94,
+      "region": "mouth_pharynx",
+      "hint": "Tuyến nước bọt lớn trước tai phải (Z-Anatomy)",
+      "vertices": 103,
+      "triangles": 170,
+      "bboxMinMm": [
+        -62.3,
+        -136.5,
+        1460.7
+      ],
+      "bboxMaxMm": [
+        -35.1,
+        -105.1,
+        1508.6
+      ],
+      "sizeMm": [
+        27.2,
+        31.4,
+        48.0
+      ],
+      "license": "CC BY-SA 4.0",
+      "source": "Z-Anatomy (Startup.glb)",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "nodeName": "ZA_PAROTID_ACC_L",
+      "zaName": "(Accessory parotid gland).l",
+      "system": "alimentary",
+      "nameVi": "Tuyến mang tai phụ trái",
+      "nameEn": "Left accessory parotid gland",
+      "color": "#6ee7b7",
+      "opacity": 0.95,
+      "region": "mouth_pharynx",
+      "hint": null,
+      "vertices": 14,
+      "triangles": 15,
+      "bboxMinMm": [
+        53.3,
+        -149.6,
+        1483.6
+      ],
+      "bboxMaxMm": [
+        59.1,
+        -138.0,
+        1492.8
+      ],
+      "sizeMm": [
+        5.8,
+        11.6,
+        9.2
+      ],
+      "license": "CC BY-SA 4.0",
+      "source": "Z-Anatomy (Startup.glb)",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "nodeName": "ZA_PAROTID_ACC_R",
+      "zaName": "(Accessory parotid gland).r",
+      "system": "alimentary",
+      "nameVi": "Tuyến mang tai phụ phải",
+      "nameEn": "Right accessory parotid gland",
+      "color": "#6ee7b7",
+      "opacity": 0.95,
+      "region": "mouth_pharynx",
+      "hint": null,
+      "vertices": 14,
+      "triangles": 15,
+      "bboxMinMm": [
+        -59.1,
+        -149.6,
+        1483.6
+      ],
+      "bboxMaxMm": [
+        -53.3,
+        -138.0,
+        1492.8
+      ],
+      "sizeMm": [
+        5.8,
+        11.6,
+        9.2
+      ],
+      "license": "CC BY-SA 4.0",
+      "source": "Z-Anatomy (Startup.glb)",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "nodeName": "ZA_PALATINE_TONSIL_L",
+      "zaName": "Palatine tonsil.l",
+      "system": "alimentary",
+      "nameVi": "Hạnh nhân khẩu cái (Amidan) trái",
+      "nameEn": "Left palatine tonsil",
+      "color": "#f472b6",
+      "opacity": 0.96,
+      "region": "mouth_pharynx",
+      "hint": "Amidan khẩu cái trái (Z-Anatomy)",
+      "vertices": 115,
+      "triangles": 168,
+      "bboxMinMm": [
+        24.0,
+        -134.4,
+        1482.4
+      ],
+      "bboxMaxMm": [
+        31.5,
+        -124.7,
+        1492.3
+      ],
+      "sizeMm": [
+        7.5,
+        9.7,
+        9.9
+      ],
+      "license": "CC BY-SA 4.0",
+      "source": "Z-Anatomy (Startup.glb)",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "nodeName": "ZA_PALATINE_TONSIL_R",
+      "zaName": "Palatine tonsil.r",
+      "system": "alimentary",
+      "nameVi": "Hạnh nhân khẩu cái (Amidan) phải",
+      "nameEn": "Right palatine tonsil",
+      "color": "#f472b6",
+      "opacity": 0.96,
+      "region": "mouth_pharynx",
+      "hint": "Amidan khẩu cái phải (Z-Anatomy)",
+      "vertices": 115,
+      "triangles": 168,
+      "bboxMinMm": [
+        -31.5,
+        -134.4,
+        1482.4
+      ],
+      "bboxMaxMm": [
+        -24.0,
+        -124.7,
+        1492.3
+      ],
+      "sizeMm": [
+        7.5,
+        9.7,
+        9.9
+      ],
+      "license": "CC BY-SA 4.0",
+      "source": "Z-Anatomy (Startup.glb)",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    }
+  ]
+}

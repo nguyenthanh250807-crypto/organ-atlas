@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "totalUniquePieces": 2202,
+  "totalUniquePieces": 2198,
   "totalShards": 60,
   "forbiddenSkinObjs": [
     "FJ2810.obj",
@@ -32,29 +32,15 @@
       ]
     },
     {
-      "file": "alimentary-general.glb",
-      "ownerSystem": "alimentary",
-      "region": "general",
-      "pieceCount": 7,
-      "files": [
-        "FJ2629.obj",
-        "FJ3135.obj",
-        "FJ3136.obj",
-        "FJ3140.obj",
-        "FJ3141.obj",
-        "FJ3150.obj",
-        "FJ3151.obj"
-      ]
-    },
-    {
       "file": "alimentary-hepatobiliary_pancreas.glb",
       "ownerSystem": "alimentary",
       "region": "hepatobiliary_pancreas",
-      "pieceCount": 9,
+      "pieceCount": 10,
       "files": [
         "FJ1895.obj",
         "FJ1896.obj",
         "FJ2561.obj",
+        "FJ2629.obj",
         "FJ2816.obj",
         "FJ2817.obj",
         "FJ3079.obj",
@@ -975,6 +961,16 @@
       "files": [
         "FJ3129.obj",
         "FJ3130.obj"
+      ]
+    },
+    {
+      "file": "endocrine-endocrine_glands.glb",
+      "ownerSystem": "endocrine",
+      "region": "endocrine_glands",
+      "pieceCount": 2,
+      "files": [
+        "FJ3150.obj",
+        "FJ3151.obj"
       ]
     },
     {

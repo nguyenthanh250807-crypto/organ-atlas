@@ -9,7 +9,6 @@
   "uniqueElementFiles": [
     "FJ1252.obj",
     "FJ1253.obj",
-    "FJ1796.obj",
     "FJ1883.obj",
     "FJ1893.obj",
     "FJ1895.obj",
@@ -164,14 +163,6 @@
     "FJ3126.obj",
     "FJ3127.obj",
     "FJ3128.obj",
-    "FJ3129.obj",
-    "FJ3130.obj",
-    "FJ3135.obj",
-    "FJ3136.obj",
-    "FJ3140.obj",
-    "FJ3141.obj",
-    "FJ3150.obj",
-    "FJ3151.obj",
     "FJ3289.obj",
     "FJ3396.obj",
     "FJ3397.obj",
@@ -211,7 +202,6 @@
   "pieceShardMap": {
     "FJ1252.obj": "skeletal-mouth_pharynx.glb",
     "FJ1253.obj": "skeletal-mouth_pharynx.glb",
-    "FJ1796.obj": "endocrine-general.glb",
     "FJ1883.obj": "alimentary-biliary_pancreatic_ducts.glb",
     "FJ1893.obj": "venous-abdomen_pelvis.glb",
     "FJ1895.obj": "alimentary-hepatobiliary_pancreas.glb",
@@ -299,7 +289,7 @@
     "FJ2626.obj": "alimentary-small_intestine.glb",
     "FJ2627.obj": "alimentary-small_intestine.glb",
     "FJ2628.obj": "alimentary-small_intestine.glb",
-    "FJ2629.obj": "alimentary-general.glb",
+    "FJ2629.obj": "alimentary-hepatobiliary_pancreas.glb",
     "FJ2630.obj": "alimentary-biliary_pancreatic_ducts.glb",
     "FJ2741.obj": "muscular-head_neck.glb",
     "FJ2748.obj": "muscular-head_neck.glb",
@@ -366,14 +356,6 @@
     "FJ3126.obj": "venous-abdomen_pelvis.glb",
     "FJ3127.obj": "venous-abdomen_pelvis.glb",
     "FJ3128.obj": "venous-abdomen_pelvis.glb",
-    "FJ3129.obj": "endocrine-adrenal.glb",
-    "FJ3130.obj": "endocrine-adrenal.glb",
-    "FJ3135.obj": "alimentary-general.glb",
-    "FJ3136.obj": "alimentary-general.glb",
-    "FJ3140.obj": "alimentary-general.glb",
-    "FJ3141.obj": "alimentary-general.glb",
-    "FJ3150.obj": "alimentary-general.glb",
-    "FJ3151.obj": "alimentary-general.glb",
     "FJ3289.obj": "skeletal-skull_hyoid.glb",
     "FJ3396.obj": "alimentary-peritoneum.glb",
     "FJ3397.obj": "alimentary-peritoneum.glb",
@@ -441,7 +423,7 @@
         "FJ2629.obj"
       ],
       "pieceCount": 1,
-      "glbShard": "alimentary-general.glb",
+      "glbShard": "alimentary-hepatobiliary_pancreas.glb",
       "source": "partof",
       "description": "Vừa là tuyến ngoại tiết (tiết dịch tụy) vừa là tuyến nội tiết (tiết Insulin và Glucagon). Dài ~15 cm, cao ~6 cm, dày ~3 cm, nặng ~80 g; đi từ phần xuống tá tràng đến cuống lách, chia 4 phần: đầu (có mỏm móc), cổ, thân và đuôi tụy.",
       "descriptionSource": "7.1. HỆ TIÊU HOÁ_1.pdf"
@@ -2388,115 +2370,6 @@
       "descriptionSource": null
     },
     {
-      "id": "FMA64989",
-      "bpId": "BP9091",
-      "ta2Id": null,
-      "nameEn": "heterogeneous cluster",
-      "nameLatin": null,
-      "nameVi": "Cụm không đồng nhất",
-      "aliases": [
-        "heterogeneous cluster"
-      ],
-      "hint": null,
-      "system": "alimentary",
-      "region": "general",
-      "layer": "middle",
-      "isCore": false,
-      "isLeaf": false,
-      "depth": 2,
-      "parentId": null,
-      "childrenIds": [],
-      "elementFiles": [
-        "FJ2761.obj",
-        "FJ2770.obj"
-      ],
-      "ownElementFiles": [
-        "FJ2761.obj",
-        "FJ2770.obj"
-      ],
-      "pieceCount": 2,
-      "glbShard": "alimentary-mouth_pharynx.glb",
-      "source": "isa",
-      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
-      "descriptionSource": null
-    },
-    {
-      "id": "FMA9668",
-      "bpId": "BP9654",
-      "ta2Id": null,
-      "nameEn": "endocrine system",
-      "nameLatin": null,
-      "nameVi": "Hệ nội tiết",
-      "aliases": [
-        "endocrine system",
-        "he noi tiet",
-        "hệ nội tiết"
-      ],
-      "hint": null,
-      "system": "alimentary",
-      "region": "general",
-      "layer": "middle",
-      "isCore": false,
-      "isLeaf": false,
-      "depth": 1,
-      "parentId": null,
-      "childrenIds": [],
-      "elementFiles": [
-        "FJ1796.obj",
-        "FJ1895.obj",
-        "FJ1896.obj",
-        "FJ2629.obj",
-        "FJ2630.obj",
-        "FJ3129.obj",
-        "FJ3130.obj"
-      ],
-      "ownElementFiles": [
-        "FJ1796.obj",
-        "FJ1895.obj",
-        "FJ1896.obj",
-        "FJ2629.obj",
-        "FJ2630.obj",
-        "FJ3129.obj",
-        "FJ3130.obj"
-      ],
-      "pieceCount": 7,
-      "glbShard": "endocrine-general.glb",
-      "source": "partof",
-      "description": "Hệ nội tiết (endocrine system) — cơ quan tuyến thuộc hệ nội tiết, phân nhóm vùng chung.",
-      "descriptionSource": "RASA Human Atlas (BodyParts3D 4.0 / FMA) & TA2"
-    },
-    {
-      "id": "FMA45732",
-      "bpId": "BP9200",
-      "ta2Id": null,
-      "nameEn": "parenchyma",
-      "nameLatin": null,
-      "nameVi": "Nhu mô",
-      "aliases": [
-        "parenchyma"
-      ],
-      "hint": null,
-      "system": "alimentary",
-      "region": "general",
-      "layer": "middle",
-      "isCore": false,
-      "isLeaf": true,
-      "depth": 2,
-      "parentId": null,
-      "childrenIds": [],
-      "elementFiles": [
-        "FJ2629.obj"
-      ],
-      "ownElementFiles": [
-        "FJ2629.obj"
-      ],
-      "pieceCount": 1,
-      "glbShard": "alimentary-general.glb",
-      "source": "isa",
-      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
-      "descriptionSource": null
-    },
-    {
       "id": "FMA83563",
       "bpId": "BP8555",
       "ta2Id": null,
@@ -2532,41 +2405,6 @@
       "descriptionSource": null
     },
     {
-      "id": "FMA82478",
-      "bpId": "BP8669",
-      "ta2Id": null,
-      "nameEn": "lobular organ component",
-      "nameLatin": null,
-      "nameVi": "Thành phần cơ quan tiểu thùy",
-      "aliases": [
-        "lobular organ component"
-      ],
-      "hint": null,
-      "system": "alimentary",
-      "region": "general",
-      "layer": "middle",
-      "isCore": false,
-      "isLeaf": false,
-      "depth": 2,
-      "parentId": null,
-      "childrenIds": [],
-      "elementFiles": [
-        "FJ2816.obj",
-        "FJ3150.obj",
-        "FJ3151.obj"
-      ],
-      "ownElementFiles": [
-        "FJ2816.obj",
-        "FJ3150.obj",
-        "FJ3151.obj"
-      ],
-      "pieceCount": 3,
-      "glbShard": "alimentary-hepatobiliary_pancreas.glb",
-      "source": "isa",
-      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
-      "descriptionSource": null
-    },
-    {
       "id": "FMA64796",
       "bpId": "BP9013",
       "ta2Id": null,
@@ -2597,84 +2435,6 @@
       ],
       "pieceCount": 3,
       "glbShard": "alimentary-peritoneum.glb",
-      "source": "isa",
-      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
-      "descriptionSource": null
-    },
-    {
-      "id": "FMA82494",
-      "bpId": "BP8729",
-      "ta2Id": null,
-      "nameEn": "lobular segment",
-      "nameLatin": null,
-      "nameVi": "Đoạn tiểu thùy",
-      "aliases": [
-        "lobular segment"
-      ],
-      "hint": null,
-      "system": "alimentary",
-      "region": "general",
-      "layer": "middle",
-      "isCore": false,
-      "isLeaf": true,
-      "depth": 2,
-      "parentId": null,
-      "childrenIds": [],
-      "elementFiles": [
-        "FJ2816.obj"
-      ],
-      "ownElementFiles": [
-        "FJ2816.obj"
-      ],
-      "pieceCount": 1,
-      "glbShard": "alimentary-hepatobiliary_pancreas.glb",
-      "source": "isa",
-      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
-      "descriptionSource": null
-    },
-    {
-      "id": "FMA30320",
-      "bpId": "BP8143",
-      "ta2Id": null,
-      "nameEn": "duct",
-      "nameLatin": null,
-      "nameVi": "Ống",
-      "aliases": [
-        "duct"
-      ],
-      "hint": null,
-      "system": "alimentary",
-      "region": "general",
-      "layer": "middle",
-      "isCore": false,
-      "isLeaf": false,
-      "depth": 1,
-      "parentId": null,
-      "childrenIds": [],
-      "elementFiles": [
-        "FJ1896.obj",
-        "FJ3079.obj",
-        "FJ3080.obj",
-        "FJ3096.obj",
-        "FJ3123.obj",
-        "FJ3135.obj",
-        "FJ3136.obj",
-        "FJ3140.obj",
-        "FJ3141.obj"
-      ],
-      "ownElementFiles": [
-        "FJ1896.obj",
-        "FJ3079.obj",
-        "FJ3080.obj",
-        "FJ3096.obj",
-        "FJ3123.obj",
-        "FJ3135.obj",
-        "FJ3136.obj",
-        "FJ3140.obj",
-        "FJ3141.obj"
-      ],
-      "pieceCount": 9,
-      "glbShard": "alimentary-hepatobiliary_pancreas.glb",
       "source": "isa",
       "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
       "descriptionSource": null
@@ -7966,41 +7726,6 @@
       "nameVi": "Vùng phúc mạc",
       "aliases": [
         "region of peritoneum"
-      ],
-      "hint": null,
-      "system": "alimentary",
-      "region": "peritoneum",
-      "layer": "middle",
-      "isCore": false,
-      "isLeaf": false,
-      "depth": 2,
-      "parentId": null,
-      "childrenIds": [],
-      "elementFiles": [
-        "FJ3396.obj",
-        "FJ3397.obj",
-        "FJ3398.obj"
-      ],
-      "ownElementFiles": [
-        "FJ3396.obj",
-        "FJ3397.obj",
-        "FJ3398.obj"
-      ],
-      "pieceCount": 3,
-      "glbShard": "alimentary-peritoneum.glb",
-      "source": "isa",
-      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
-      "descriptionSource": null
-    },
-    {
-      "id": "FMA20593",
-      "bpId": "BP9011",
-      "ta2Id": null,
-      "nameEn": "region of visceral peritoneum",
-      "nameLatin": null,
-      "nameVi": "Vùng phúc mạc tạng",
-      "aliases": [
-        "region of visceral peritoneum"
       ],
       "hint": null,
       "system": "alimentary",

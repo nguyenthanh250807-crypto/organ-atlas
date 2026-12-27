@@ -229,6 +229,8 @@ export default function App({
   const [enabledMuscleTags, setEnabledMuscleTags] =
     useState<Record<MuscleTagId, boolean>>(DEFAULT_MUSCLE_TAGS);
   const [distinctColors, setDistinctColors] = useState<boolean>(() => loadDistinctColors());
+  const [showPleura, setShowPleura] = useState<boolean>(true);
+  const [showTeeth, setShowTeeth] = useState<boolean>(false);
   const [highlightedColorGroupId, setHighlightedColorGroupId] = useState<string | null>(null);
   const [quickHideMode, setQuickHideMode] = useState<boolean>(false);
   const [hiddenHistory, setHiddenHistory] = useState<string[]>([]);
@@ -2322,6 +2324,8 @@ export default function App({
               bonesLevel={panelLayout.bonesLevel}
               diaphragmLevel={panelLayout.diaphragmLevel}
               abdominalWallLevel={panelLayout.abdominalWallLevel}
+              showPleura={showPleura}
+              showTeeth={showTeeth}
               activeSystemId={activeSystemId}
               scope={scope}
               regionFilter={regionFilter}
@@ -2644,6 +2648,38 @@ export default function App({
             <Palette className="h-3 w-3" />
             Tô màu phân biệt
           </button>
+
+          {visibleSystemIds.includes('respiratory') && (
+            <button
+              type="button"
+              onClick={() => setShowPleura((v) => !v)}
+              title="Bật/tắt lớp màng phổi mờ bọc 2 phổi (Z-Anatomy)"
+              className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 font-semibold transition ${
+                showPleura
+                  ? 'border-sky-400/80 bg-sky-500/20 text-sky-200'
+                  : 'border-slate-700 bg-slate-900/70 text-slate-200 hover:border-sky-400/70'
+              }`}
+            >
+              <Layers className="h-3 w-3" />
+              Bao phổi mờ
+            </button>
+          )}
+
+          {visibleSystemIds.includes('alimentary') && !visibleSystemIds.includes('skeletal') && (
+            <button
+              type="button"
+              onClick={() => setShowTeeth((v) => !v)}
+              title="Bật/tắt nhanh 28 răng (tải riêng skeletal-teeth.glb 170 KB)"
+              className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 font-semibold transition ${
+                showTeeth
+                  ? 'border-yellow-300/80 bg-yellow-400/20 text-yellow-100'
+                  : 'border-slate-700 bg-slate-900/70 text-slate-200 hover:border-yellow-300/70'
+              }`}
+            >
+              <Layers className="h-3 w-3" />
+              Hiện Răng
+            </button>
+          )}
 
           <button
             type="button"

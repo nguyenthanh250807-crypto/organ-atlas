@@ -9,11 +9,11 @@
     "legacy": false,
     "overviewVi": "Hệ xương tạo khung nâng đỡ cơ thể, bảo vệ nội tạng và phối hợp hệ cơ tạo vận động. Bao gồm xương sọ, cột sống, lồng ngực, đai vai/chi trên, khung chậu/chi dưới và răng.",
     "priority": 1,
-    "conceptCount": 581,
+    "conceptCount": 580,
     "coreCount": 45,
     "objCount": 311,
     "ta2MatchedCount": 75,
-    "viMappedCount": 581,
+    "viMappedCount": 580,
     "descVerifiedCount": 116,
     "sizeMB": 3.36,
     "shards": [
@@ -253,14 +253,9 @@
         "pieceCount": 13
       },
       {
-        "file": "alimentary-general.glb",
-        "sizeKB": 41.9,
-        "pieceCount": 7
-      },
-      {
         "file": "alimentary-hepatobiliary_pancreas.glb",
-        "sizeKB": 86.6,
-        "pieceCount": 9
+        "sizeKB": 102.3,
+        "pieceCount": 10
       },
       {
         "file": "arterial-abdomen_pelvis.glb",
@@ -301,6 +296,11 @@
         "file": "cardiac-pulmonary_circulation.glb",
         "sizeKB": 18.8,
         "pieceCount": 3
+      },
+      {
+        "file": "endocrine-endocrine_glands.glb",
+        "sizeKB": 10.7,
+        "pieceCount": 2
       },
       {
         "file": "muscular-head_neck.glb",
@@ -364,8 +364,8 @@
       },
       {
         "file": "alimentary-hepatobiliary_pancreas.glb",
-        "sizeKB": 86.6,
-        "pieceCount": 9
+        "sizeKB": 102.3,
+        "pieceCount": 10
       },
       {
         "file": "arterial-abdomen_pelvis.glb",
@@ -469,19 +469,14 @@
     "legacy": false,
     "overviewVi": "Hệ hô hấp gồm mũi, thanh quản (sụn giáp, sụn nhẫn, nắp thanh môn...), khí quản, cây phế quản và hai phổi.",
     "priority": 1,
-    "conceptCount": 166,
-    "coreCount": 35,
-    "objCount": 306,
-    "ta2MatchedCount": 16,
-    "viMappedCount": 166,
+    "conceptCount": 168,
+    "coreCount": 38,
+    "objCount": 305,
+    "ta2MatchedCount": 17,
+    "viMappedCount": 168,
     "descVerifiedCount": 96,
     "sizeMB": 0.99,
     "shards": [
-      {
-        "file": "alimentary-mouth_pharynx.glb",
-        "sizeKB": 10.8,
-        "pieceCount": 5
-      },
       {
         "file": "arterial-thorax.glb",
         "sizeKB": 1555.9,
@@ -539,13 +534,13 @@
     "legacy": false,
     "overviewVi": "Ống tiêu hóa và các tuyến tiêu hóa phụ thuộc (gan, túi mật, cây đường mật, tụy, tuyến nước bọt), kèm mạch máu mạc treo và phân thùy gan.",
     "priority": 1,
-    "conceptCount": 201,
+    "conceptCount": 194,
     "coreCount": 26,
-    "objCount": 200,
+    "objCount": 191,
     "ta2MatchedCount": 54,
-    "viMappedCount": 201,
-    "descVerifiedCount": 171,
-    "sizeMB": 0.89,
+    "viMappedCount": 194,
+    "descVerifiedCount": 170,
+    "sizeMB": 0.86,
     "shards": [
       {
         "file": "alimentary-biliary_pancreatic_ducts.glb",
@@ -553,14 +548,9 @@
         "pieceCount": 13
       },
       {
-        "file": "alimentary-general.glb",
-        "sizeKB": 41.9,
-        "pieceCount": 7
-      },
-      {
         "file": "alimentary-hepatobiliary_pancreas.glb",
-        "sizeKB": 86.6,
-        "pieceCount": 9
+        "sizeKB": 102.3,
+        "pieceCount": 10
       },
       {
         "file": "alimentary-large_intestine.glb",
@@ -601,16 +591,6 @@
         "file": "arterial-thorax.glb",
         "sizeKB": 1555.9,
         "pieceCount": 271
-      },
-      {
-        "file": "endocrine-adrenal.glb",
-        "sizeKB": 24.8,
-        "pieceCount": 2
-      },
-      {
-        "file": "endocrine-general.glb",
-        "sizeKB": 6.1,
-        "pieceCount": 1
       },
       {
         "file": "muscular-head_neck.glb",
@@ -729,13 +709,13 @@
     "legacy": true,
     "overviewVi": "Các tuyến nội tiết đang giữ nguyên trong repo (tuyến yên, tuyến thượng thận phải/trái).",
     "priority": 2,
-    "conceptCount": 4,
-    "coreCount": 3,
-    "objCount": 7,
-    "ta2MatchedCount": 1,
-    "viMappedCount": 4,
+    "conceptCount": 7,
+    "coreCount": 6,
+    "objCount": 9,
+    "ta2MatchedCount": 4,
+    "viMappedCount": 7,
     "descVerifiedCount": 4,
-    "sizeMB": 0.03,
+    "sizeMB": 0.04,
     "shards": [
       {
         "file": "alimentary-biliary_pancreatic_ducts.glb",
@@ -743,18 +723,18 @@
         "pieceCount": 13
       },
       {
-        "file": "alimentary-general.glb",
-        "sizeKB": 41.9,
-        "pieceCount": 7
-      },
-      {
         "file": "alimentary-hepatobiliary_pancreas.glb",
-        "sizeKB": 86.6,
-        "pieceCount": 9
+        "sizeKB": 102.3,
+        "pieceCount": 10
       },
       {
         "file": "endocrine-adrenal.glb",
         "sizeKB": 24.8,
+        "pieceCount": 2
+      },
+      {
+        "file": "endocrine-endocrine_glands.glb",
+        "sizeKB": 10.7,
         "pieceCount": 2
       },
       {

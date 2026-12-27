@@ -32,6 +32,8 @@ interface Viewport3DProps {
   bonesLevel: LayerLevel;
   diaphragmLevel: LayerLevel;
   abdominalWallLevel: LayerLevel;
+  showPleura?: boolean;
+  showTeeth?: boolean;
   activeSystemId: string;
   scope: ScopeMode;
   regionFilter: string;
@@ -235,6 +237,8 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
     bonesLevel,
     diaphragmLevel,
     abdominalWallLevel,
+    showPleura = true,
+    showTeeth = false,
     activeSystemId,
     scope,
     regionFilter,
@@ -268,6 +272,21 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
   const contextBonesGroupRef = useRef<THREE.Group | null>(null);
   const contextDiaphragmGroupRef = useRef<THREE.Group | null>(null);
   const abdominalWallGroupRef = useRef<THREE.Group | null>(null);
+  const supplementalGroupRef = useRef<THREE.Group | null>(null);
+  const supplementalMetaRef = useRef<
+    Map<
+      string,
+      {
+        nodeName: string;
+        system: string;
+        nameVi: string;
+        nameEn: string;
+        color: string;
+        opacity: number;
+      }
+    >
+  >(new Map());
+  const teethContextGroupRef = useRef<THREE.Group | null>(null);
   const camGoalRef = useRef<{ pos: THREE.Vector3; target: THREE.Vector3 } | null>(null);
 
   const [meshVersion, setMeshVersion] = useState(0);
@@ -278,6 +297,11 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
   const [webglError, setWebglError] = useState<string | null>(null);
   const [hoverInfo, setHoverInfo] = useState<{ label: string; x: number; y: number } | null>(null);
   const [legendExpanded, setLegendExpanded] = useState<boolean>(true);
+
+  // Auto-collapse color legend when InfoCard opens to avoid top-left overlap at 1440x900
+  useEffect(() => {
+    if (selectedItem) setLegendExpanded(false);
+  }, [selectedItem?.id]);
 
   const visibleSet = useMemo(() => new Set(visibleSystemIds), [visibleSystemIds]);
   const suppressedSet = useMemo(() => new Set(suppressedFiles ?? []), [suppressedFiles]);
@@ -635,6 +659,34 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
       }
       const fileName = pickHit(e.clientX, e.clientY);
       if (!fileName) {
+        if (supplementalGroupRef.current?.visible) {
+          const rectS = renderer.domElement.getBoundingClientRect();
+          if (rectS.width > 0 && rectS.height > 0) {
+            pointer.x = ((e.clientX - rectS.left) / rectS.width) * 2 - 1;
+            pointer.y = -((e.clientY - rectS.top) / rectS.height) * 2 + 1;
+            raycaster.setFromCamera(pointer, camera);
+            const suppTargets: THREE.Object3D[] = [];
+            supplementalGroupRef.current.traverse((child) => {
+              if (child instanceof THREE.Mesh && child.visible && !child.userData.isContextOnly) {
+                suppTargets.push(child);
+              }
+            });
+            const hits = raycaster.intersectObjects(suppTargets, false);
+            if (hits.length > 0) {
+              const lbl = hits[0].object.userData.suppLabel as string | undefined;
+              if (lbl) {
+                const hRect = host.getBoundingClientRect();
+                renderer.domElement.style.cursor = 'help';
+                setHoverInfo({
+                  label: `${lbl} (Z-Anatomy)`,
+                  x: e.clientX - hRect.left,
+                  y: e.clientY - hRect.top,
+                });
+                return;
+              }
+            }
+          }
+        }
         setHoverInfo(null);
         renderer.domElement.style.cursor = isQH ? 'crosshair' : 'grab';
         return;
@@ -718,6 +770,8 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
         contextBonesGroupRef,
         contextDiaphragmGroupRef,
         abdominalWallGroupRef,
+        supplementalGroupRef,
+        teethContextGroupRef,
       ]) {
         if (ctxRef.current) {
           ctxRef.current.traverse((child) => {
@@ -982,6 +1036,126 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
     };
   }, [abdominalWallLevel, visibleSet]);
 
+  // 2c) Lazy-load Z-Anatomy supplemental organs (Pleura, Thyroid, Parathyroids, Parotid, Tonsils; 39 KB)
+  useEffect(() => {
+    const root = anatomyRootRef.current;
+    if (!root) return;
+    const needSupp =
+      visibleSet.has('respiratory') ||
+      visibleSet.has('alimentary') ||
+      visibleSet.has('endocrine');
+    if (!needSupp || supplementalGroupRef.current) return;
+
+    let cancelled = false;
+    (async () => {
+      try {
+        const [metaRes, gltf] = await Promise.all([
+          fetch(`${BASE}data/supplemental_organs.json`),
+          gltfLoader.loadAsync(`${BASE}models/supplemental_organs.glb`),
+        ]);
+        if (cancelled || supplementalGroupRef.current || !metaRes.ok) return;
+        const metaData = (await metaRes.json()) as {
+          items: Array<{
+            nodeName: string;
+            system: string;
+            nameVi: string;
+            nameEn: string;
+            color: string;
+            opacity: number;
+          }>;
+        };
+        const metaMap = new Map(metaData.items.map((it) => [it.nodeName, it]));
+        supplementalMetaRef.current = metaMap;
+
+        gltf.scene.updateMatrixWorld(true);
+        const grp = new THREE.Group();
+        grp.name = 'supplemental_organs.glb';
+        gltf.scene.traverse((child) => {
+          if (!(child instanceof THREE.Mesh) || !child.geometry) return;
+          const nodeName =
+            (typeof child.userData?.name === 'string' && child.userData.name) ||
+            child.name ||
+            child.parent?.name ||
+            '';
+          const meta = metaMap.get(nodeName);
+          if (!meta) return;
+          const geo = cloneBakedFloatGeometry(child);
+          const isPleura = nodeName === 'ZA_PLEURA';
+          const mat = new THREE.MeshStandardMaterial({
+            color: new THREE.Color(meta.color),
+            roughness: isPleura ? 0.55 : 0.48,
+            metalness: 0.04,
+            transparent: meta.opacity < 0.99,
+            opacity: meta.opacity,
+            depthWrite: meta.opacity >= 0.99,
+            side: THREE.DoubleSide,
+          });
+          const mesh = new THREE.Mesh(geo, mat);
+          mesh.name = nodeName;
+          mesh.renderOrder = isPleura ? 3 : 0;
+          mesh.userData = {
+            suppNodeName: nodeName,
+            suppSystem: meta.system,
+            suppLabel: meta.nameVi,
+            isContextOnly: isPleura,
+          };
+          grp.add(mesh);
+        });
+        root.add(grp);
+        supplementalGroupRef.current = grp;
+        setContextVersion((v) => v + 1);
+      } catch {
+        // Supplemental layer is optional — fail silently so core BP3D atlas remains usable
+      }
+    })();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [visibleSet]);
+
+  // 2d) Lazy-load BP3D teeth shard (169 KB) on demand when toggled alongside Hệ tiêu hóa
+  useEffect(() => {
+    const root = anatomyRootRef.current;
+    if (!root) return;
+    if (!showTeeth || visibleSet.has('skeletal') || teethContextGroupRef.current) return;
+
+    let cancelled = false;
+    setContextLoadingLabel('Đang nạp răng 3D...');
+    loadGlbGeometries('systems/skeletal-teeth.glb')
+      .then((geos) => {
+        if (cancelled || teethContextGroupRef.current) return;
+        const grp = new THREE.Group();
+        grp.name = 'skeletal-teeth.glb';
+        for (const geo of geos) {
+          const mat = new THREE.MeshStandardMaterial({
+            color: 0xfef9c3,
+            roughness: 0.35,
+            metalness: 0.05,
+            transparent: false,
+            opacity: 1,
+            side: THREE.DoubleSide,
+          });
+          const mesh = new THREE.Mesh(geo, mat);
+          mesh.userData = { isContextOnly: true };
+          grp.add(mesh);
+        }
+        root.add(grp);
+        teethContextGroupRef.current = grp;
+        setContextVersion((v) => v + 1);
+      })
+      .catch(() => {
+        // Fail silently
+      })
+      .finally(() => {
+        if (!cancelled) setContextLoadingLabel(null);
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [showTeeth, visibleSet]);
+
   // 3) Update visibility, colors, explode offsets & piece highlight
   useEffect(() => {
     const activeTargetFiles = new Set<string>();
@@ -1078,6 +1252,32 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
           }
         });
       }
+    }
+
+    // Z-Anatomy supplemental organs visibility & subtle opacity during quiz
+    if (supplementalGroupRef.current) {
+      supplementalGroupRef.current.visible = !isolatedItemId;
+      supplementalGroupRef.current.traverse((child) => {
+        if (!(child instanceof THREE.Mesh)) return;
+        const sys = child.userData.suppSystem as string | undefined;
+        const nodeName = child.userData.suppNodeName as string | undefined;
+        const meta = nodeName ? supplementalMetaRef.current.get(nodeName) : undefined;
+        if (!sys || !meta) return;
+        if (nodeName === 'ZA_PLEURA') {
+          child.visible = visibleSet.has('respiratory') && showPleura && !peelInside;
+          const mat = child.material as THREE.MeshStandardMaterial;
+          mat.opacity = isQuizActive ? 0.1 : meta.opacity;
+          mat.needsUpdate = true;
+        } else {
+          child.visible = visibleSet.has(sys) && !isQuizActive;
+        }
+      });
+    }
+
+    // Optional BP3D Teeth overlay (169 KB) when studying Digestive without full Skeletal
+    if (teethContextGroupRef.current) {
+      teethContextGroupRef.current.visible =
+        Boolean(showTeeth) && !visibleSet.has('skeletal') && !isolatedItemId;
     }
 
     const sysCentroid = new THREE.Vector3();
@@ -1247,6 +1447,8 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
     bonesLevel,
     diaphragmLevel,
     abdominalWallLevel,
+    showPleura,
+    showTeeth,
     fileOwnerMap,
     activeSystemId,
     activePoolItems,

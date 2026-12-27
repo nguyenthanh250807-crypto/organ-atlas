@@ -22,6 +22,7 @@ const GROUPS = {
   pancreas: { groupId: 'pancreas', labelVi: 'Tụy & Ống tụy', hex: '#fde047', order: 12 },
   spleen: { groupId: 'spleen', labelVi: 'Lách', hex: '#a855f7', order: 13 },
   mouth_pharynx: { groupId: 'mouth_pharynx', labelVi: 'Miệng – Lưỡi – Hầu', hex: '#34d399', order: 14 },
+  teeth: { groupId: 'teeth', labelVi: 'Răng', hex: '#fef9c3', order: 14.5 },
   esophagus: { groupId: 'esophagus', labelVi: 'Thực quản', hex: '#f472b6', order: 15 },
   stomach: { groupId: 'stomach', labelVi: 'Dạ dày', hex: '#fb923c', order: 16 },
   duodenum: { groupId: 'duodenum', labelVi: 'Tá tràng', hex: '#f59e0b', order: 17 },
@@ -108,6 +109,9 @@ export function getDistinctAnatomyColor(
   // 5) Pancreas & Spleen
   if (/\b(pancreas|pancreatic|wirsung|santorini)\b/.test(en)) return GROUPS.pancreas;
   if (/\bspleen\b/.test(en)) return GROUPS.spleen;
+
+  // 5.5) Teeth (distinct ivory shade when toggled with digestive or skeletal)
+  if (/\b(tooth|teeth|molar|incisor|canine|premolar)\b/.test(en)) return GROUPS.teeth;
 
   // 6) GI tract loops (each segment gets its own unmistakable hue)
   if (/\b(esophagus|esophageal|oesophagus|oesophageal)\b/.test(en)) return GROUPS.esophagus;

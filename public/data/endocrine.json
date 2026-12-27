@@ -13,16 +13,20 @@
     "FJ2629.obj",
     "FJ2630.obj",
     "FJ3129.obj",
-    "FJ3130.obj"
+    "FJ3130.obj",
+    "FJ3150.obj",
+    "FJ3151.obj"
   ],
   "pieceShardMap": {
     "FJ1796.obj": "endocrine-general.glb",
     "FJ1895.obj": "alimentary-hepatobiliary_pancreas.glb",
     "FJ1896.obj": "alimentary-hepatobiliary_pancreas.glb",
-    "FJ2629.obj": "alimentary-general.glb",
+    "FJ2629.obj": "alimentary-hepatobiliary_pancreas.glb",
     "FJ2630.obj": "alimentary-biliary_pancreatic_ducts.glb",
     "FJ3129.obj": "endocrine-adrenal.glb",
-    "FJ3130.obj": "endocrine-adrenal.glb"
+    "FJ3130.obj": "endocrine-adrenal.glb",
+    "FJ3150.obj": "endocrine-endocrine_glands.glb",
+    "FJ3151.obj": "endocrine-endocrine_glands.glb"
   },
   "items": [
     {
@@ -88,6 +92,103 @@
       "source": "partof",
       "description": "Cùng thận trái được bao bọc trong mạc thận (ngăn cách nhau bởi trẽ ngang của mạc thận), liên quan với đầu trên và phần trên bờ trong thận trái.",
       "descriptionSource": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf"
+    },
+    {
+      "id": "FMA71194",
+      "bpId": "BP10204",
+      "ta2Id": "7223",
+      "nameEn": "right lobe of thymus",
+      "nameLatin": "Lobus thymi dextri",
+      "nameVi": "Thùy phải tuyến ức",
+      "aliases": [
+        "lobus thymi dextri",
+        "right lobe of thymus"
+      ],
+      "hint": null,
+      "system": "endocrine",
+      "region": "endocrine_glands",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3151.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3151.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "endocrine-endocrine_glands.glb",
+      "source": "partof",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA71195",
+      "bpId": "BP9901",
+      "ta2Id": "7224",
+      "nameEn": "left lobe of thymus",
+      "nameLatin": "Lobus thymi sinistri",
+      "nameVi": "Thùy trái tuyến ức",
+      "aliases": [
+        "left lobe of thymus",
+        "lobus thymi sinistri"
+      ],
+      "hint": null,
+      "system": "endocrine",
+      "region": "endocrine_glands",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": true,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3150.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3150.obj"
+      ],
+      "pieceCount": 1,
+      "glbShard": "endocrine-endocrine_glands.glb",
+      "source": "partof",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
+    },
+    {
+      "id": "FMA9607",
+      "bpId": "BP9902",
+      "ta2Id": "5152",
+      "nameEn": "thymus",
+      "nameLatin": "Thymus",
+      "nameVi": "Tuyến ức",
+      "aliases": [
+        "thymus"
+      ],
+      "hint": null,
+      "system": "endocrine",
+      "region": "endocrine_glands",
+      "layer": "middle",
+      "isCore": true,
+      "isLeaf": false,
+      "depth": 2,
+      "parentId": null,
+      "childrenIds": [],
+      "elementFiles": [
+        "FJ3150.obj",
+        "FJ3151.obj"
+      ],
+      "ownElementFiles": [
+        "FJ3150.obj",
+        "FJ3151.obj"
+      ],
+      "pieceCount": 2,
+      "glbShard": "endocrine-endocrine_glands.glb",
+      "source": "partof",
+      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
+      "descriptionSource": null
     },
     {
       "id": "FMA13889",

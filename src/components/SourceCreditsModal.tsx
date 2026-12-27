@@ -20,10 +20,10 @@ const CITATIONS = [
     id: 'ta2',
     title: 'Terminologia Anatomica 2 (TA2) / Z-Anatomy',
     license: 'CC BY-SA 4.0',
-    meta: 'Danh pháp giải phẫu Latin & tiếng Anh chuẩn quốc tế',
+    meta: 'Danh pháp Latin/Anh & mô hình bổ sung supplemental_organs.glb (~40 KB)',
     citation:
-      'FIPAT / Z-Anatomy TA2 nomenclature table (CC BY-SA 4.0). Used for Latin and English anatomical identifiers.',
-    note: 'Đối chiếu danh pháp Latin và mã TA2 trên từng cấu trúc giải phẫu.',
+      'FIPAT / Z-Anatomy TA2 nomenclature table & Startup.glb supplemental organs (Pleura, Thyroid, Parathyroid, Parotid, Palatine tonsils). License: CC BY-SA 4.0.',
+    note: 'Đối chiếu danh pháp Latin/mã TA2 và bổ sung các cấu trúc nhỏ còn thiếu trong BodyParts3D 4.0 (Màng phổi mờ, Tuyến giáp, 4 Cận giáp, Tuyến mang tai & phụ mang tai, Amidan khẩu cái). Đã căn chỉnh hệ tọa độ cứng với sai số đo ~0.5–1.5 mm.',
   },
   {
     id: 'rasa',

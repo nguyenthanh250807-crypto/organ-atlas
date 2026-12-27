@@ -79,6 +79,14 @@ EXCLUDED_MEGA_CONTAINERS = {
     "FMA5018", "FMA5022", "FMA7474", "FMA45621",
     "FMA10427", "FMA10428", "FMA10429", "FMA10430",
     "FMA9337", "FMA9338", "FMA9669", "FMA67618",
+    # Abstract wrappers / clusters that stole picks in alimentary, respiratory & skeletal
+    "FMA82478",  # lobular organ component (lumped caudate lobe of liver + left/right thymus)
+    "FMA82494",  # lobular segment (shadowed caudate lobe of liver FJ2816)
+    "FMA64989",  # heterogeneous cluster (shadowed tongue FJ2761 + epiglottis FJ2770)
+    "FMA45732",  # generic parenchyma (shadowed pancreas parenchyma FJ2629)
+    "FMA30320",  # generic duct (shadowed pancreatic duct FJ1896)
+    "FMA20593",  # generic region of visceral peritoneum
+    "FMA7538",   # generic cartilage organ component
 }
 
 ABSTRACT_ONTOLOGY_NAMES = {
@@ -121,6 +129,24 @@ ABSTRACT_ONTOLOGY_NAMES = {
     "organ cavity subdivision",
     "anatomical conduit space",
     "musculoskeletal system",
+    "lobular organ component",
+    "lobular segment",
+    "heterogeneous cluster",
+    "parenchyma",
+    "duct",
+    "region of visceral peritoneum",
+    "cartilage organ component",
+}
+
+# Explicit Vietnamese labels & system overrides for missing BP3D structures we restore cleanly
+FORCED_VI_OVERRIDES: dict[str, tuple[str, str, bool]] = {
+    # fma_id: (nameVi, region, isCore)
+    "FMA7310": ("Phổi trái", "lung_left", True),
+    "FMA7370": ("Thùy trên phổi trái", "lung_left", True),
+    "FMA7371": ("Thùy dưới phổi trái", "lung_left", True),
+    "FMA9607": ("Tuyến ức", "endocrine_glands", True),
+    "FMA71194": ("Thùy phải tuyến ức", "endocrine_glands", True),
+    "FMA71195": ("Thùy trái tuyến ức", "endocrine_glands", True),
 }
 
 CARDIAC_CORE_IDS = {
@@ -723,6 +749,16 @@ def build_data() -> int:
     system_fmas["skeletal"] -= DROP_FROM_SKEL
     system_fmas["muscular"] -= DROP_FROM_MUSC
 
+    # Remove leaked umbrella endocrine system concept from alimentary
+    system_fmas["alimentary"].discard("FMA9668")
+    # Remove any abstract wrapper concepts that might have slipped in from legacy/coverage
+    for sid_k in list(system_fmas.keys()):
+        system_fmas[sid_k] -= EXCLUDED_MEGA_CONTAINERS
+    # Restore missing Left lung & lobes in respiratory (all 124 OBJs already exist in BP3D shards)
+    system_fmas["respiratory"].update({"FMA7310", "FMA7370", "FMA7371"})
+    # Restore Thymus (FJ3150/FJ3151) properly under endocrine (freed from FMA82478 wrapper)
+    system_fmas["endocrine"].update({"FMA9607", "FMA71194", "FMA71195"})
+
     # Build raw items per system & enforce strict skin exclusion
     system_items_raw: dict[str, list[dict[str, Any]]] = {}
     system_unique_objs: dict[str, list[str]] = {}
@@ -785,6 +821,15 @@ def build_data() -> int:
                 # Strict honesty rule: NO invented descriptions!
                 description = NO_VERIFIED_DESC
                 description_source = None
+
+            if fid in FORCED_VI_OVERRIDES:
+                ov_vi, ov_reg, ov_core = FORCED_VI_OVERRIDES[fid]
+                name_vi = ov_vi
+                region = ov_reg
+                is_core = ov_core
+                if not (cur and cur.get("descriptionSource")):
+                    description = NO_VERIFIED_DESC
+                    description_source = None
 
             if not name_vi or not name_vi.strip():
                 raise RuntimeError(f"Missing nameVi for {sid}/{fid} ({name_en})")
