@@ -34,6 +34,7 @@ interface Viewport3DProps {
   abdominalWallLevel: LayerLevel;
   showPleura?: boolean;
   showTeeth?: boolean;
+  deepSpotlight?: boolean;
   activeSystemId: string;
   scope: ScopeMode;
   regionFilter: string;
@@ -239,6 +240,7 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
     abdominalWallLevel,
     showPleura = true,
     showTeeth = false,
+    deepSpotlight = true,
     activeSystemId,
     scope,
     regionFilter,
@@ -287,6 +289,7 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
     >
   >(new Map());
   const teethContextGroupRef = useRef<THREE.Group | null>(null);
+  const spotlightSpriteRef = useRef<THREE.Sprite | null>(null);
   const camGoalRef = useRef<{ pos: THREE.Vector3; target: THREE.Vector3 } | null>(null);
 
   const [meshVersion, setMeshVersion] = useState(0);
@@ -579,6 +582,36 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
     ring.position.y = -4.2;
     scene.add(ring);
 
+    // Soft pale radial glow sprite for highlighting tiny deep ducts/organs
+    const haloCanvas = document.createElement('canvas');
+    haloCanvas.width = 128;
+    haloCanvas.height = 128;
+    const hctx = haloCanvas.getContext('2d');
+    if (hctx) {
+      const grad = hctx.createRadialGradient(64, 64, 4, 64, 64, 62);
+      grad.addColorStop(0.0, 'rgba(255, 244, 214, 0.92)');
+      grad.addColorStop(0.32, 'rgba(255, 222, 173, 0.48)');
+      grad.addColorStop(0.68, 'rgba(254, 215, 170, 0.14)');
+      grad.addColorStop(1.0, 'rgba(254, 215, 170, 0.0)');
+      hctx.fillStyle = grad;
+      hctx.fillRect(0, 0, 128, 128);
+    }
+    const haloTex = new THREE.CanvasTexture(haloCanvas);
+    const haloMat = new THREE.SpriteMaterial({
+      map: haloTex,
+      transparent: true,
+      opacity: 0.48,
+      depthTest: false,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending,
+    });
+    const spotlightSprite = new THREE.Sprite(haloMat);
+    spotlightSprite.visible = false;
+    spotlightSprite.renderOrder = 8;
+    spotlightSprite.raycast = () => {};
+    scene.add(spotlightSprite);
+    spotlightSpriteRef.current = spotlightSprite;
+
     const raycaster = new THREE.Raycaster();
     const pointer = new THREE.Vector2();
     let downX = 0;
@@ -784,6 +817,9 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
       }
       ringGeo.dispose();
       ringMat.dispose();
+      haloTex.dispose();
+      haloMat.dispose();
+      spotlightSpriteRef.current = null;
       renderer.dispose();
       if (renderer.domElement.parentNode === host) {
         host.removeChild(renderer.domElement);
@@ -1299,6 +1335,10 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
       }
     }
     const isIsolatedActive = isolatedFiles.size > 0 && mode === 'study';
+    const focusHaloBox = new THREE.Box3();
+    const useQuizSpotlight = deepSpotlight && isQuizActive && activeTargetFiles.size > 0;
+    const useStudySpotlight =
+      deepSpotlight && !isQuizActive && !isIsolatedActive && activeSelectedFiles.size > 0;
 
     for (const [fileName, grp] of meshGroupsRef.current.entries()) {
       const ownerInfo = fileOwnerMap.get(fileName);
@@ -1348,6 +1388,7 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
       let opacity = 1;
       let transparent = false;
       let depthWrite = true;
+      let depthTest = true;
       let renderOrder = 0;
       let customColor: THREE.Color | null = null;
 
@@ -1359,9 +1400,13 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
         transparent = true;
         depthWrite = false;
       } else if (isTarget) {
-        colorHex = 0xef4444;
-        emissiveHex = 0x5c1111;
-        renderOrder = 2;
+        colorHex = useQuizSpotlight ? 0xff4f4f : 0xef4444;
+        emissiveHex = useQuizSpotlight ? 0x8f1d1d : 0x5c1111;
+        renderOrder = useQuizSpotlight ? 12 : 2;
+        if (useQuizSpotlight) {
+          depthTest = false;
+          focusHaloBox.expandByObject(grp);
+        }
       } else if (isPieceHighlighted) {
         colorHex = 0xfbbf24;
         emissiveHex = 0x78350f;
@@ -1384,8 +1429,12 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
         }
       } else if (isSelected) {
         colorHex = 0x38bdf8;
-        emissiveHex = 0x0c4a6e;
-        renderOrder = 1;
+        emissiveHex = useStudySpotlight ? 0x0369a1 : 0x0c4a6e;
+        renderOrder = useStudySpotlight ? 12 : 1;
+        if (useStudySpotlight) {
+          depthTest = false;
+          focusHaloBox.expandByObject(grp);
+        }
       } else {
         const dGroup = distinctColors ? distinctGroupMap.get(fileName) : undefined;
         if (dGroup) {
@@ -1412,7 +1461,13 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
           emissiveHex = 0x1e293b;
           renderOrder = 2;
         } else if (isQuizActive || dimmedByXray || outsideRegion || outsideColorGroup) {
-          opacity = isQuizActive ? 0.18 : outsideColorGroup ? 0.1 : 0.14;
+          opacity = isQuizActive
+            ? useQuizSpotlight
+              ? 0.08
+              : 0.18
+            : outsideColorGroup
+              ? 0.1
+              : 0.14;
           transparent = true;
           depthWrite = false;
         } else if (modelOpacity < 0.99) {
@@ -1435,9 +1490,35 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
           mat.opacity = opacity;
           mat.transparent = transparent;
           mat.depthWrite = depthWrite;
+          mat.depthTest = depthTest;
           mat.needsUpdate = true;
         }
       });
+    }
+
+    // Update soft pale radial glow halo around the tiny deep target / selected structure
+    const sprite = spotlightSpriteRef.current;
+    if (sprite) {
+      if ((useQuizSpotlight || useStudySpotlight) && !focusHaloBox.isEmpty()) {
+        const ctr = focusHaloBox.getCenter(new THREE.Vector3());
+        const sz = focusHaloBox.getSize(new THREE.Vector3());
+        const maxDim = Math.max(sz.x, sz.y, sz.z);
+        const haloSize = Math.max(maxDim * 2.8, 0.55);
+        sprite.position.copy(ctr);
+        sprite.scale.set(haloSize, haloSize, 1);
+        const smat = sprite.material as THREE.SpriteMaterial;
+        if (useQuizSpotlight) {
+          smat.color.setHex(0xffedd5);
+          smat.opacity = 0.5;
+        } else {
+          smat.color.setHex(0xbae6fd);
+          smat.opacity = 0.3;
+        }
+        smat.needsUpdate = true;
+        sprite.visible = true;
+      } else {
+        sprite.visible = false;
+      }
     }
   }, [
     meshVersion,
@@ -1449,6 +1530,7 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
     abdominalWallLevel,
     showPleura,
     showTeeth,
+    deepSpotlight,
     fileOwnerMap,
     activeSystemId,
     activePoolItems,

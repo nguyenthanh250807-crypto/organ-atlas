@@ -26,6 +26,7 @@ import {
   Search,
   Share2,
   SlidersHorizontal,
+  Sparkles,
   Undo2,
   Upload,
   Volume2,
@@ -229,6 +230,23 @@ export default function App({
   const [enabledMuscleTags, setEnabledMuscleTags] =
     useState<Record<MuscleTagId, boolean>>(DEFAULT_MUSCLE_TAGS);
   const [distinctColors, setDistinctColors] = useState<boolean>(() => loadDistinctColors());
+  const [deepSpotlight, setDeepSpotlight] = useState<boolean>(() => {
+    if (typeof window === 'undefined' || !window.localStorage) return true;
+    const raw = window.localStorage.getItem('organ-atlas:deep-spotlight:v1');
+    if (raw === '0' || raw === 'false') return false;
+    return true;
+  });
+  const toggleDeepSpotlight = useCallback(() => {
+    setDeepSpotlight((prev) => {
+      const next = !prev;
+      try {
+        window.localStorage.setItem('organ-atlas:deep-spotlight:v1', next ? '1' : '0');
+      } catch {
+        // ignore storage errors
+      }
+      return next;
+    });
+  }, []);
   const [showPleura, setShowPleura] = useState<boolean>(true);
   const [showTeeth, setShowTeeth] = useState<boolean>(false);
   const [highlightedColorGroupId, setHighlightedColorGroupId] = useState<string | null>(null);
@@ -1347,6 +1365,9 @@ export default function App({
           );
           return next;
         });
+      } else if ((e.key === 'g' || e.key === 'G') && mode !== 'test') {
+        e.preventDefault();
+        toggleDeepSpotlight();
       } else if (e.key === 'r' || e.key === 'R') {
         e.preventDefault();
         handleResetAll();
@@ -1391,6 +1412,7 @@ export default function App({
     flyToFiles,
     handleResetAll,
     handleSelectRegion,
+    toggleDeepSpotlight,
     stepSelected,
     hiddenHistory.length,
     hiddenItemIds.length,
@@ -2326,6 +2348,7 @@ export default function App({
               abdominalWallLevel={panelLayout.abdominalWallLevel}
               showPleura={showPleura}
               showTeeth={showTeeth}
+              deepSpotlight={deepSpotlight}
               activeSystemId={activeSystemId}
               scope={scope}
               regionFilter={regionFilter}
@@ -2636,6 +2659,20 @@ export default function App({
       {/* Bottom Lab Footer Bar (RASA parity) */}
       <footer className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-t border-slate-800 bg-[#0f1623] px-3 py-1.5 text-[11px]">
         <div className="flex flex-wrap items-center gap-2.5">
+          <button
+            type="button"
+            onClick={toggleDeepSpotlight}
+            title="Bật/tắt đèn soi sâu: hiện nổi xuyên lớp và phát vùng sáng nhạt quanh ống/bộ phận nhỏ (phím G ngoài ô nhập tên)"
+            className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 font-semibold transition ${
+              deepSpotlight
+                ? 'border-amber-300/80 bg-amber-400/20 text-amber-100'
+                : 'border-slate-700 bg-slate-900/70 text-slate-200 hover:border-amber-300/70'
+            }`}
+          >
+            <Sparkles className="h-3 w-3" />
+            Soi sâu
+          </button>
+
           <button
             type="button"
             onClick={toggleDistinctColors}
