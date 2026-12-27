@@ -1,0 +1,20 @@
+{
+  "plateId": "mh1_gi_wall",
+  "title": "Cấu tạo mô học chung thành ống tiêu hóa (Hình 1)",
+  "image": "sections/images/mh1_gi_wall.png",
+  "width": 475,
+  "height": 289,
+  "fmaIds": [
+    "FMA7131",
+    "FMA7148",
+    "FMA7207",
+    "FMA7208"
+  ],
+  "category": "histology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 1",
+  "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+  "sourcePage": 1,
+  "labels": []
+}

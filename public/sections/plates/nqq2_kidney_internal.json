@@ -1,0 +1,20 @@
+{
+  "plateId": "nqq2_kidney_internal",
+  "title": "Hình thể trong của thận (Hình 40.8)",
+  "image": "sections/images/nqq2_kidney_internal.png",
+  "width": 667,
+  "height": 687,
+  "fmaIds": [
+    "FMA7204",
+    "FMA7205",
+    "FMA15571",
+    "FMA15572"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 192 (PDF tr. 193, Hình 40.8)",
+  "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+  "sourcePage": 193,
+  "labels": []
+}

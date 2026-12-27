@@ -1,0 +1,51 @@
+{
+  "plateId": "th71_omental_bursa",
+  "title": "Túi mạc nối (Hình 5)",
+  "image": "sections/images/th71_omental_bursa.png",
+  "width": 522,
+  "height": 346,
+  "fmaIds": [
+    "FMA63120",
+    "FMA7202",
+    "FMA7197",
+    "FMA7148"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "7.1. HỆ TIÊU HOÁ_1.pdf (TBUMP - Module 2 - GP), tr. 11",
+  "sourceFile": "7.1. HỆ TIÊU HOÁ_1.pdf",
+  "sourcePage": 11,
+  "labels": [
+    {
+      "id": "th71_omental_bursa_l1",
+      "text": "1. Mạc nối nhỏ (đã cắt)",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 11"
+    },
+    {
+      "id": "th71_omental_bursa_l2",
+      "text": "2. Thân tụy",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 11"
+    },
+    {
+      "id": "th71_omental_bursa_l3",
+      "text": "3. Dây chằng tròn gan",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 11"
+    },
+    {
+      "id": "th71_omental_bursa_l4",
+      "text": "4. Túi mật",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 11"
+    },
+    {
+      "id": "th71_omental_bursa_l5",
+      "text": "5. Dây chằng gan tá tràng",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 11"
+    }
+  ]
+}

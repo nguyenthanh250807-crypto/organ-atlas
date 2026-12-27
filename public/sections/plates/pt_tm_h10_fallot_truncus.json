@@ -1,0 +1,51 @@
+{
+  "plateId": "pt_tm_h10_fallot_truncus",
+  "title": "Tứ chứng Fallot & Tật còn thân động mạch chung (H.10)",
+  "image": "sections/images/pt_tm_h10_fallot_truncus.png",
+  "width": 367,
+  "height": 282,
+  "fmaIds": [
+    "FMA7088",
+    "FMA8612",
+    "FMA3736",
+    "FMA7246"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 14 (H.10)",
+  "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+  "sourcePage": 14,
+  "labels": [
+    {
+      "id": "pt_tm_h10_fallot_truncus_l1",
+      "text": "1. Hẹp ĐM phổi",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 14"
+    },
+    {
+      "id": "pt_tm_h10_fallot_truncus_l2",
+      "text": "2. Thông liên thất",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 14"
+    },
+    {
+      "id": "pt_tm_h10_fallot_truncus_l3",
+      "text": "3. ĐM chủ",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 14"
+    },
+    {
+      "id": "pt_tm_h10_fallot_truncus_l4",
+      "text": "4. ĐM phổi",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 14"
+    },
+    {
+      "id": "pt_tm_h10_fallot_truncus_l5",
+      "text": "5. Thân ĐM chung",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 14"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "plateId": "pt_tm_septum_secundum",
+  "title": "Sự tạo vách thứ phát và lỗ bầu dục (C–D)",
+  "image": "sections/images/pt_tm_septum_secundum.png",
+  "width": 422,
+  "height": 289,
+  "fmaIds": [
+    "FMA7088",
+    "FMA7096"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 7",
+  "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+  "sourcePage": 7,
+  "labels": []
+}

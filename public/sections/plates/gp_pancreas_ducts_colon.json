@@ -1,0 +1,76 @@
+{
+  "plateId": "gp_pancreas_ducts_colon",
+  "title": "Ống tụy, mạch máu tụy – lách và khung đại tràng",
+  "image": "sections/images/gp_pancreas_ducts_colon.png",
+  "width": 900,
+  "height": 674,
+  "fmaIds": [
+    "FMA63120",
+    "FMA10419",
+    "FMA14545",
+    "FMA14542",
+    "FMA7208"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 31",
+  "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+  "sourcePage": 31,
+  "labels": [
+    {
+      "id": "gp_pancreas_ducts_colon_l1",
+      "text": "1. Đại tràng xích-ma",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31"
+    },
+    {
+      "id": "gp_pancreas_ducts_colon_l3",
+      "text": "3. Động mạch lách",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31"
+    },
+    {
+      "id": "gp_pancreas_ducts_colon_l5",
+      "text": "5. Tĩnh mạch mạc treo tràng dưới",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31"
+    },
+    {
+      "id": "gp_pancreas_ducts_colon_l6",
+      "text": "6. Cổ tụy",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31"
+    },
+    {
+      "id": "gp_pancreas_ducts_colon_l7",
+      "text": "7. Ống tụy phụ",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31"
+    },
+    {
+      "id": "gp_pancreas_ducts_colon_l8",
+      "text": "8. Ống tụy chính",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31"
+    },
+    {
+      "id": "gp_pancreas_ducts_colon_l9",
+      "text": "9. Đại tràng lên",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31"
+    },
+    {
+      "id": "gp_pancreas_ducts_colon_l10",
+      "text": "10. Ruột thừa",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31"
+    },
+    {
+      "id": "gp_pancreas_ducts_colon_l11",
+      "text": "11. Hồi tràng",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31"
+    }
+  ]
+}

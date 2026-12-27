@@ -1,0 +1,22 @@
+{
+  "plateId": "pt_h1_primitive_gut",
+  "title": "Phôi 28 ngày tuổi: ống ruột nguyên thủy 3 đoạn (Hình 1)",
+  "image": "sections/images/pt_h1_primitive_gut.png",
+  "width": 477,
+  "height": 280,
+  "fmaIds": [
+    "FMA7131",
+    "FMA7148",
+    "FMA7197",
+    "FMA7207",
+    "FMA7208",
+    "FMA14544"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 1 (chú thích in sẵn trên hình)",
+  "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+  "sourcePage": 1,
+  "labels": []
+}

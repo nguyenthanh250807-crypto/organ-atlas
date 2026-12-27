@@ -1,0 +1,72 @@
+{
+  "plateId": "gp_stomach_parts",
+  "title": "Các phần giải phẫu của dạ dày",
+  "image": "sections/images/gp_stomach_parts.png",
+  "width": 769,
+  "height": 812,
+  "fmaIds": [
+    "FMA7148"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 12",
+  "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+  "sourcePage": 12,
+  "labels": [
+    {
+      "id": "gp_stomach_parts_l1",
+      "text": "1. Khuyết tâm vị",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 12"
+    },
+    {
+      "id": "gp_stomach_parts_l2",
+      "text": "2. Đáy vị",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 12"
+    },
+    {
+      "id": "gp_stomach_parts_l3",
+      "text": "3. Thân vị",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 12"
+    },
+    {
+      "id": "gp_stomach_parts_l4",
+      "text": "4. Bờ cong lớn",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 12"
+    },
+    {
+      "id": "gp_stomach_parts_l5",
+      "text": "5. Hang môn vị",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 12"
+    },
+    {
+      "id": "gp_stomach_parts_l6",
+      "text": "6. Ống môn vị",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 12"
+    },
+    {
+      "id": "gp_stomach_parts_l7",
+      "text": "7. Khuyết góc",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 12"
+    },
+    {
+      "id": "gp_stomach_parts_l8",
+      "text": "8. Bờ cong nhỏ",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 12"
+    },
+    {
+      "id": "gp_stomach_parts_l9",
+      "text": "9. Tâm vị",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 12"
+    }
+  ]
+}

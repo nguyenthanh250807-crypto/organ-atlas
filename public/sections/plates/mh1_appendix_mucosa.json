@@ -1,0 +1,17 @@
+{
+  "plateId": "mh1_appendix_mucosa",
+  "title": "Cấu tạo vi thể của ruột thừa (Hình 15)",
+  "image": "sections/images/mh1_appendix_mucosa.png",
+  "width": 375,
+  "height": 315,
+  "fmaIds": [
+    "FMA14542"
+  ],
+  "category": "histology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 9",
+  "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+  "sourcePage": 9,
+  "labels": []
+}

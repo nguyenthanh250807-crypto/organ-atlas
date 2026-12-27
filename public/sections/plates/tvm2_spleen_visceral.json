@@ -1,0 +1,17 @@
+{
+  "plateId": "tvm2_spleen_visceral",
+  "title": "Hình thể ngoài lách — nhìn mặt tạng (Hình 18.4)",
+  "image": "sections/images/tvm2_spleen_visceral.png",
+  "width": 602,
+  "height": 418,
+  "fmaIds": [
+    "FMA7196"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Giải phẫu người Tập 2 — GS.TS.BS Trịnh Văn Minh, tr. 295 (PDF tr. 285, Hình 18.4)",
+  "sourceFile": "Giải phẫu người tập 2-Trịnh Văn Minh.pdf",
+  "sourcePage": 285,
+  "labels": []
+}

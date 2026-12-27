@@ -1,0 +1,18 @@
+{
+  "plateId": "pt_tm_venous_system",
+  "title": "Hệ thống tĩnh mạch chính trước – sau (phôi thai)",
+  "image": "sections/images/pt_tm_venous_system.png",
+  "width": 332,
+  "height": 365,
+  "fmaIds": [
+    "FMA4720",
+    "FMA10951"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 11",
+  "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+  "sourcePage": 11,
+  "labels": []
+}

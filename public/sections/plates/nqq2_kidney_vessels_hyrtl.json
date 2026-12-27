@@ -1,0 +1,20 @@
+{
+  "plateId": "nqq2_kidney_vessels_hyrtl",
+  "title": "Thiết đồ cắt ngang thận & đường vô mạch Hyrtl (Hình 40.11)",
+  "image": "sections/images/nqq2_kidney_vessels_hyrtl.png",
+  "width": 773,
+  "height": 438,
+  "fmaIds": [
+    "FMA7204",
+    "FMA7205",
+    "FMA15571",
+    "FMA15572"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 195 (PDF tr. 196, Hình 40.11)",
+  "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+  "sourcePage": 196,
+  "labels": []
+}

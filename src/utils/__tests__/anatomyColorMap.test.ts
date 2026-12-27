@@ -73,4 +73,15 @@ describe('anatomyColorMap', () => {
       }).groupId,
     ).toBe('peritoneum');
   });
+
+  it('keeps skeletal mouth_pharynx structures (jaws/teeth) in skeletal color group', () => {
+    expect(
+      getDistinctAnatomyColor({
+        id: 'FMA54398',
+        nameEn: 'lower jaw',
+        system: 'skeletal',
+        region: 'mouth_pharynx',
+      }).groupId,
+    ).toBe('skeletal');
+  });
 });

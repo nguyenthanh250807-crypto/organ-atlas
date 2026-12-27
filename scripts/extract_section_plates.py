@@ -1,0 +1,1461 @@
+"""
+Cụm 0: Trích xuất hình giải phẫu sạch + chú thích tiếng Việt nguyên văn từ các PDF
+đã gửi vào public/sections/{images,plates}/ và sinh public/sections/index.json.
+
+Nguyên tắc:
+- Chỉ trích ảnh gốc nhúng trong PDF (không render cả trang chữ).
+- Giữ nguyên văn nhãn tiếng Việt & sourceFile/sourcePage/attribution.
+- KHÔNG tự đoán tọa độ box (gán box = null để người dùng gắn trong tab Editor).
+- Bỏ qua các số bị bỏ trống trong PDF gốc (vd: mục 8 của Gp p.15, mục 2/4 của Gp p.31).
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import re
+from pathlib import Path
+from typing import Any
+
+import pymupdf
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+OUT_ROOT = REPO_ROOT / "public" / "sections"
+IMG_DIR = OUT_ROOT / "images"
+PLATE_DIR = OUT_ROOT / "plates"
+DATA_DIR = REPO_ROOT / "public" / "data"
+
+DL_DIR = Path(r"C:\Users\LENOVO\Downloads\Tiêu hoá Tiết Niệu")
+UP_DIR = Path(r"C:\Users\LENOVO\.gemini\antigravity\brain\168f2549-a72c-4a32-a2d2-fed6d6d1ca22\.user_uploaded")
+
+PDF_GP = "Gp he tieu hoa chua hoan thien_1.pdf"
+PDF_71 = "7.1. HỆ TIÊU HOÁ_1.pdf"
+PDF_72 = "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf"
+PDF_PT = "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf"
+PDF_MH1 = "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf"
+PDF_MH2 = "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf"
+PDF_CDHA1 = "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf"
+PDF_NQQ2 = "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf"
+PDF_TVM2 = "Giải phẫu người tập 2-Trịnh Văn Minh.pdf"
+PDF_NQQ1 = "409748836-Bai-Giảng-Giải-Phẫu-Học-Tập-1-Nguyễn-Quang-Quyền.pdf"
+PDF_PT_TM = "1.Phôi thai học hệ tim mạch mới.pdf"
+
+PDF_PATHS: dict[str, Path] = {
+    PDF_GP: DL_DIR / PDF_GP,
+    PDF_71: DL_DIR / PDF_71,
+    PDF_72: DL_DIR / PDF_72,
+    PDF_PT: UP_DIR / "media_1798227431720_53785279.pdf",
+    PDF_MH1: UP_DIR / "media_1798227431720_bf387506.pdf",
+    PDF_MH2: UP_DIR / "media_1798227442422_4d7ff34a.pdf",
+    PDF_CDHA1: UP_DIR / "media_1798227570230_9421058d.pdf",
+    PDF_NQQ2: DL_DIR / PDF_NQQ2,
+    PDF_TVM2: DL_DIR / PDF_TVM2,
+    PDF_NQQ1: DL_DIR / PDF_NQQ1,
+    PDF_PT_TM: Path(r"C:\Users\LENOVO\Downloads") / PDF_PT_TM,
+}
+
+SPECS: list[dict[str, Any]] = [
+    # --- 7.1. HỆ TIÊU HOÁ_1.pdf (6 hình) ---
+    {
+        "plateId": "th71_gi_wall",
+        "title": "Cấu tạo thành ống tiêu hóa (Hình 1)",
+        "pdf": PDF_71,
+        "page": 2,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA7148", "FMA7206", "FMA7207", "FMA7208", "FMA14546"],
+        "attribution": "7.1. HỆ TIÊU HOÁ_1.pdf (TBUMP - Module 2 - GP), tr. 2",
+        "labels": [
+            ("1", "Lớp thanh mạc"),
+            ("2", "Tấm dưới thanh mạc"),
+            ("3", "Lớp cơ"),
+            ("4", "Lớp dưới niêm mạc"),
+            ("5", "Lớp niêm mạc"),
+        ],
+    },
+    {
+        "plateId": "th71_duodenum_pancreas",
+        "title": "Hình thể ngoài khối tá tụy (Hình 2)",
+        "pdf": PDF_71,
+        "page": 5,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA63120", "FMA10419", "FMA7206"],
+        "attribution": "7.1. HỆ TIÊU HOÁ_1.pdf (TBUMP - Module 2 - GP), tr. 5",
+        "labels": [
+            ("1", "Mỏm móc"),
+            ("2", "Ống tụy chính"),
+            ("3", "Ống tụy phụ"),
+            ("4", "Đầu tuỵ"),
+            ("5", "Thân tuỵ"),
+            ("6", "Đuôi tuỵ"),
+            ("7", "Khuyết tuỵ"),
+        ],
+    },
+    {
+        "plateId": "th71_liver_surface",
+        "title": "Mặt tạng gan (Hình 3 — ghi chú PDF gốc)",
+        "pdf": PDF_71,
+        "page": 7,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA7197", "FMA13362", "FMA13363", "FMA7202"],
+        "attribution": "7.1. HỆ TIÊU HOÁ_1.pdf (TBUMP - Module 2 - GP), tr. 7",
+        "labels": [
+            ("1", "Cơ hoành"),
+            ("2", "Dây chằng tam giác phải"),
+            ("3", "Thùy phải"),
+            ("4", "Bờ dưới"),
+            ("5", "Túi mật"),
+            ("6", "Dây chằng tròn gan"),
+            ("7", "Thùy trái"),
+            ("8", "Dc liềm"),
+            ("9", "Dây chằng tam giác trái"),
+            ("10", "Dây chằng vành"),
+        ],
+    },
+    {
+        "plateId": "th71_omenta",
+        "title": "Mạc nối nhỏ và mạc nối lớn (Hình 4)",
+        "pdf": PDF_71,
+        "page": 10,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA7148", "FMA7197", "FMA7206"],
+        "attribution": "7.1. HỆ TIÊU HOÁ_1.pdf (TBUMP - Module 2 - GP), tr. 10",
+        "labels": [
+            ("1", "Mạc nối nhỏ"),
+            ("2", "Dây chằng gan tá tràng"),
+            ("3", "Mạc nối lớn"),
+            ("4", "Bờ cong vị nhỏ"),
+            ("5", "Bờ cong vị lớn"),
+        ],
+    },
+    {
+        "plateId": "th71_omental_bursa",
+        "title": "Túi mạc nối (Hình 5)",
+        "pdf": PDF_71,
+        "page": 11,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA63120", "FMA7202", "FMA7197", "FMA7148"],
+        "attribution": "7.1. HỆ TIÊU HOÁ_1.pdf (TBUMP - Module 2 - GP), tr. 11",
+        "labels": [
+            ("1", "Mạc nối nhỏ (đã cắt)"),
+            ("2", "Thân tụy"),
+            ("3", "Dây chằng tròn gan"),
+            ("4", "Túi mật"),
+            ("5", "Dây chằng gan tá tràng"),
+        ],
+    },
+    {
+        "plateId": "th71_peritoneal_cavity",
+        "title": "Ổ phúc mạc — tầng dưới mạc treo kết tràng ngang (Hình 8)",
+        "pdf": PDF_71,
+        "page": 12,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA14546", "FMA7207", "FMA7208", "FMA14545", "FMA14547"],
+        "attribution": "7.1. HỆ TIÊU HOÁ_1.pdf (TBUMP - Module 2 - GP), tr. 12",
+        "labels": [
+            ("1", "Mạc nối lớn"),
+            ("2", "Kết tràng ngang"),
+            ("3", "Mạc treo kết tràng ngang"),
+            ("4", "Góc tá hỗng tràng"),
+            ("5", "Mạc treo ruột"),
+            ("6", "Kết tràng xích ma"),
+            ("7", "Đoạn cuối hồi tràng"),
+        ],
+    },
+    # --- 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf (2 hình tiết niệu) ---
+    {
+        "plateId": "tn72_renal_fascia",
+        "title": "Mạc thận (Hình 1)",
+        "pdf": PDF_72,
+        "page": 2,
+        "imgIndex": 0,
+        "system": "urinary",
+        "category": "anatomy",
+        "fmaIds": ["FMA7204", "FMA7205"],
+        "attribution": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 2)",
+        "labels": [],  # Chú thích in sẵn trực tiếp trên hình Netter
+    },
+    {
+        "plateId": "tn72_male_urethra",
+        "title": "Các đoạn của niệu đạo nam (Hình 2)",
+        "pdf": PDF_72,
+        "page": 5,
+        "imgIndex": 0,
+        "system": "urinary",
+        "category": "anatomy",
+        "fmaIds": ["FMA19667", "FMA15900"],
+        "attribution": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 5)",
+        "labels": [],  # Chú thích in sẵn trực tiếp trên hình Netter
+    },
+    # --- Gp he tieu hoa chua hoan thien_1.pdf (9 trang có nhãn -> 10 ảnh) ---
+    {
+        "plateId": "gp_oral_palate",
+        "title": "Ổ miệng, khẩu cái mềm và eo họng",
+        "pdf": PDF_GP,
+        "page": 1,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA55021", "FMA54640", "FMA54877"],
+        "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 1",
+        "labels": [
+            ("1", "Khẩu cái mềm"),
+            ("2", "Cơ khẩu cái-hầu"),
+            ("3", "Lưỡi gà"),
+            ("4", "Cung khẩu cái hầu"),
+            ("5", "Cung khẩu cái lưỡi"),
+            ("6", "Hạnh nhâu khẩu cái"),  # nguyên văn PDF
+            ("7", "Lưng lưỡi"),
+            ("8", "Khẩu hầu"),
+        ],
+    },
+    {
+        "plateId": "gp_tongue_muscles_a",
+        "title": "Cơ lưỡi và sàn miệng (hình A)",
+        "pdf": PDF_GP,
+        "page": 2,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA54640"],
+        "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 2",
+        "labels": [
+            ("1", "Cơ cằm lưỡi"),
+            ("2", "Cơ hàm móng"),
+            ("3", "Cơ móng lưỡi"),
+        ],
+    },
+    {
+        "plateId": "gp_tongue_muscles_b",
+        "title": "Cơ ngoại lai của lưỡi (hình B)",
+        "pdf": PDF_GP,
+        "page": 2,
+        "imgIndex": 1,
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA54640"],
+        "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 2",
+        "labels": [
+            ("1", "Lưng lưỡi"),
+            ("2", "Cơ khẩu cái lưỡi"),
+            ("3", "Cơ trâm lưỡi"),
+            ("4", "Rễ lưỡi"),
+            ("5", "Cơ móng lưỡi"),
+            ("6", "Cơ cằm lưỡi"),
+        ],
+    },
+    {
+        "plateId": "gp_submandibular_gland",
+        "title": "Tuyến nước bọt dưới hàm và dưới lưỡi",
+        "pdf": PDF_GP,
+        "page": 3,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA59802", "FMA59803", "FMA59804", "FMA59805", "FMA54640"],
+        "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 3",
+        "labels": [
+            ("1", "Ống tuyến dưới hàm"),
+            ("2", "Cơ móng lưỡi"),
+            ("3", "Cơ cằm lưỡi"),
+            ("4", "Phần nông của tuyến dưới hàm"),
+            ("5", "Phần sâu của tuyến dưới hàm"),
+            ("6", "Thần kinh lưỡi"),
+            ("7", "Tuyến nước bọt dưới lưỡi"),
+        ],
+    },
+    {
+        "plateId": "gp_lingual_nerve_vessels",
+        "title": "Thần kinh và động mạch vùng lưỡi – dưới hàm",
+        "pdf": PDF_GP,
+        "page": 4,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA54640", "FMA59802", "FMA59803"],
+        "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 4",
+        "labels": [
+            ("1", "thần kinh lưỡi"),
+            ("2", "thần kinh thừng nhĩ"),
+            ("3", "hạch dưới hàm"),
+            ("4", "thần kinh hạ thiệt"),
+            ("5", "ĐM lưỡi"),
+        ],
+    },
+    {
+        "plateId": "gp_upper_abdomen_omenta",
+        "title": "Liên quan gan – dạ dày – mạc nối nhỏ – đại tràng",
+        "pdf": PDF_GP,
+        "page": 11,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA13363", "FMA7148", "FMA7202", "FMA7206", "FMA14545", "FMA14547"],
+        "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 11",
+        "labels": [
+            ("1", "Thùy gan trái"),
+            ("2", "Mạc nối nhỏ"),
+            ("3", "Bờ cong nhỏ"),
+            ("4", "Thân vị"),
+            ("5", "Đại tràng xuống"),
+            ("6", "Đại tràng lên"),
+            ("7", "Hành tá tràng"),
+            ("8", "Dây chằng gan tá tràng"),
+            ("9", "Túi mật"),
+        ],
+    },
+    {
+        "plateId": "gp_stomach_parts",
+        "title": "Các phần giải phẫu của dạ dày",
+        "pdf": PDF_GP,
+        "page": 12,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA7148"],
+        "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 12",
+        "labels": [
+            ("1", "Khuyết tâm vị"),
+            ("2", "Đáy vị"),
+            ("3", "Thân vị"),
+            ("4", "Bờ cong lớn"),
+            ("5", "Hang môn vị"),
+            ("6", "Ống môn vị"),
+            ("7", "Khuyết góc"),
+            ("8", "Bờ cong nhỏ"),
+            ("9", "Tâm vị"),
+        ],
+    },
+    {
+        "plateId": "gp_retroperitoneum_duodenum_pancreas",
+        "title": "Tá tràng, tụy và các tạng sau phúc mạc",
+        "pdf": PDF_GP,
+        "page": 13,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA7206", "FMA63120", "FMA7131", "FMA7196", "FMA7202", "FMA14668", "FMA7204", "FMA7205"],
+        "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 13",
+        "labels": [
+            ("1", "Tĩnh mạch chủ dưới"),
+            ("2", "Thực quản đoạn bụng"),
+            ("3", "Lá lách"),
+            ("4", "Thân tụy"),
+            ("5", "Thận"),
+            ("6", "ĐM và TM mạc treo tràng trên"),
+            ("7", "Nếp bán nguyệt"),
+            ("8", "Tá tràng lên"),
+            ("9", "ĐM chủ bụng"),
+            ("10", "Đại tràng lên"),
+            ("11", "Tá tràng ngang"),
+            ("12", "Góc tá tràng dưới"),
+            ("13", "Tá tràng xuống"),
+            ("14", "Góc tá tràng trên"),
+            ("15", "Thận p"),
+            ("16", "Túi mật"),
+            ("17", "Lỗ môn vị"),
+            ("18", "Tuyến thượng thận"),
+            ("19", "Ống gan chung"),
+            ("20", "TM cửa"),
+        ],
+    },
+    {
+        "plateId": "gp_liver_visceral_surface",
+        "title": "Mặt tạng gan và túi mật",
+        "pdf": PDF_GP,
+        "page": 15,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA7197", "FMA13362", "FMA13363", "FMA13365", "FMA7202", "FMA14668"],
+        "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 15",
+        "labels": [
+            ("1", "Thùy vuông"),
+            ("2", "Ống gan riêng P và T"),
+            ("3", "Khe dây chằng tròn"),
+            ("4", "Thùy gan trái"),
+            ("5", "Khe dây chằng tĩnh mạch"),
+            ("6", "Thùy đuôi"),
+            ("7", "Cửa gan"),
+            # mục 8 để trống trong PDF gốc -> không tự điền
+            ("9", "Cổ túi mật"),
+            ("10", "Thân túi mật"),
+            ("11", "Đáy túi mật"),
+        ],
+    },
+    {
+        "plateId": "gp_pancreas_ducts_colon",
+        "title": "Ống tụy, mạch máu tụy – lách và khung đại tràng",
+        "pdf": PDF_GP,
+        "page": 31,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA63120", "FMA10419", "FMA14545", "FMA14542", "FMA7208"],
+        "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 31",
+        "labels": [
+            ("1", "Đại tràng xích-ma"),
+            # mục 2 để trống trong PDF gốc
+            ("3", "Động mạch lách"),
+            # mục 4 để trống trong PDF gốc
+            ("5", "Tĩnh mạch mạc treo tràng dưới"),
+            ("6", "Cổ tụy"),
+            ("7", "Ống tụy phụ"),
+            ("8", "Ống tụy chính"),
+            ("9", "Đại tràng lên"),
+            ("10", "Ruột thừa"),
+            ("11", "Hồi tràng"),
+        ],
+    },
+    # --- Gp he tieu hoa chua hoan thien_1.pdf (bổ sung 2 hình đại thể độ nét cao) ---
+    {
+        "plateId": "gp_abdomen_9_regions",
+        "title": "Phân khu 9 vùng ổ bụng (đánh số 1–12)",
+        "pdf": PDF_GP,
+        "page": 8,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA7148", "FMA7197", "FMA14545", "FMA14546", "FMA14547", "FMA7207", "FMA7208"],
+        "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 8 (hình đánh số chưa kèm text đáp án trong PDF gốc)",
+        "labels": [],
+    },
+    {
+        "plateId": "gp_celiac_sma_ima_arteries",
+        "title": "ĐM thân tạng, ĐM mạc treo tràng trên & dưới (đánh số 1–40)",
+        "pdf": PDF_GP,
+        "page": 18,
+        "imgIndex": 0,
+        "system": "arterial",
+        "category": "anatomy",
+        "fmaIds": ["FMA14812", "FMA14749", "FMA14750", "FMA7148", "FMA7206", "FMA7196", "FMA14545", "FMA14547"],
+        "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 18 (hình đánh số chưa kèm text đáp án trong PDF gốc)",
+        "labels": [],
+    },
+    # --- PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf (9 hình phôi thai — đầy đủ Hình 1..9) ---
+    {
+        "plateId": "pt_h1_primitive_gut",
+        "title": "Phôi 28 ngày tuổi: ống ruột nguyên thủy 3 đoạn (Hình 1)",
+        "pdf": PDF_PT,
+        "page": 1,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "embryology",
+        "fmaIds": ["FMA7131", "FMA7148", "FMA7197", "FMA7207", "FMA7208", "FMA14544"],
+        "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 1 (chú thích in sẵn trên hình)",
+        "labels": [],
+    },
+    {
+        "plateId": "pt_h2_stomach_rotation",
+        "title": "Hướng xoay của dạ dày (Hình 2)",
+        "pdf": PDF_PT,
+        "page": 2,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "embryology",
+        "fmaIds": ["FMA7148"],
+        "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 2 (chú thích in sẵn trên hình)",
+        "labels": [],
+    },
+    {
+        "plateId": "pt_h3_duodenum",
+        "title": "Sự tạo tá tràng hình chữ U (Hình 3)",
+        "pdf": PDF_PT,
+        "page": 3,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "embryology",
+        "fmaIds": ["FMA7206", "FMA7148", "FMA7131", "FMA63120"],
+        "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 3 (chú thích in sẵn trên hình)",
+        "labels": [],
+    },
+    {
+        "plateId": "pt_h4_gallbladder_pancreas",
+        "title": "Vị trí xuất hiện mầm gan, túi mật và tụy (Hình 4)",
+        "pdf": PDF_PT,
+        "page": 4,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "embryology",
+        "fmaIds": ["FMA7197", "FMA7202", "FMA63120", "FMA7148"],
+        "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+        "labels": [],
+    },
+    {
+        "plateId": "pt_h5_stomach_liver_pancreas",
+        "title": "Hình thành dạ dày, gan, đường mật và tụy: ngày 30–42 (Hình 5)",
+        "pdf": PDF_PT,
+        "page": 4,
+        "imgIndex": 1,
+        "system": "alimentary",
+        "category": "embryology",
+        "fmaIds": ["FMA7148", "FMA7197", "FMA7202", "FMA63120", "FMA10419", "FMA14668"],
+        "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+        "labels": [],
+    },
+    {
+        "plateId": "pt_h6_midgut_dev",
+        "title": "Sự phát triển của ruột giữa và quai ruột nguyên thủy (Hình 6)",
+        "pdf": PDF_PT,
+        "page": 5,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "embryology",
+        "fmaIds": ["FMA7206", "FMA7207", "FMA7208", "FMA14541", "FMA14542", "FMA14545"],
+        "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 5",
+        "labels": [],
+    },
+    {
+        "plateId": "pt_h7_midgut_rotation",
+        "title": "Quá trình xoay 270° quanh ĐM mạc treo tràng trên (Hình 7)",
+        "pdf": PDF_PT,
+        "page": 6,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "embryology",
+        "fmaIds": ["FMA7206", "FMA7207", "FMA7208", "FMA14749", "FMA14541"],
+        "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
+        "labels": [],
+    },
+    {
+        "plateId": "pt_h8_midgut_return",
+        "title": "Quá trình thụt trở về ổ bụng của các quai ruột (Hình 8)",
+        "pdf": PDF_PT,
+        "page": 6,
+        "imgIndex": 1,
+        "system": "alimentary",
+        "category": "embryology",
+        "fmaIds": ["FMA7207", "FMA7208", "FMA14541", "FMA14542", "FMA14545", "FMA14546", "FMA14547"],
+        "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
+        "labels": [],
+    },
+    {
+        "plateId": "pt_h9_hindgut",
+        "title": "Sự phát triển của ruột sau và vách niệu – trực tràng (Hình 9)",
+        "pdf": PDF_PT,
+        "page": 7,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "embryology",
+        "fmaIds": ["FMA14544", "FMA14547", "FMA15900"],
+        "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
+        "labels": [],
+    },
+    # --- CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf (6 hình mô học ống TH) ---
+    {
+        "plateId": "mh1_gi_wall",
+        "title": "Cấu tạo mô học chung thành ống tiêu hóa (Hình 1)",
+        "pdf": PDF_MH1,
+        "page": 1,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "histology",
+        "fmaIds": ["FMA7131", "FMA7148", "FMA7207", "FMA7208"],
+        "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 1",
+        "labels": [],
+    },
+    {
+        "plateId": "mh1_stomach_mucosa",
+        "title": "Cấu tạo vi thể niêm mạc dạ dày vùng đáy vị (Hình 3)",
+        "pdf": PDF_MH1,
+        "page": 3,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "histology",
+        "fmaIds": ["FMA7148"],
+        "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 3",
+        "labels": [],
+    },
+    {
+        "plateId": "mh1_villus",
+        "title": "Cấu tạo vi thể của nhung mao ruột (Hình 8)",
+        "pdf": PDF_MH1,
+        "page": 6,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "histology",
+        "fmaIds": ["FMA7207", "FMA7208"],
+        "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 6",
+        "labels": [],
+    },
+    {
+        "plateId": "mh1_duodenum_mucosa",
+        "title": "Cấu tạo vi thể niêm mạc tá tràng (Hình 12)",
+        "pdf": PDF_MH1,
+        "page": 7,
+        "imgIndex": 1,
+        "system": "alimentary",
+        "category": "histology",
+        "fmaIds": ["FMA7206"],
+        "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 7",
+        "labels": [],
+    },
+    {
+        "plateId": "mh1_colon_mucosa",
+        "title": "Cấu tạo vi thể của ruột già (Hình 14)",
+        "pdf": PDF_MH1,
+        "page": 8,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "histology",
+        "fmaIds": ["FMA14545", "FMA14546", "FMA14547"],
+        "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 8",
+        "labels": [],
+    },
+    {
+        "plateId": "mh1_appendix_mucosa",
+        "title": "Cấu tạo vi thể của ruột thừa (Hình 15)",
+        "pdf": PDF_MH1,
+        "page": 9,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "histology",
+        "fmaIds": ["FMA14542"],
+        "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 9",
+        "labels": [],
+    },
+    # --- CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf (3 hình mô học tuyến TH) ---
+    {
+        "plateId": "mh2_liver_sinusoid",
+        "title": "Siêu cấu trúc tế bào gan và mao mạch nan hoa (Hình 1)",
+        "pdf": PDF_MH2,
+        "page": 1,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "histology",
+        "fmaIds": ["FMA7197", "FMA13362", "FMA13363"],
+        "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf, tr. 1",
+        "labels": [],
+    },
+    {
+        "plateId": "mh2_liver_portal_triad",
+        "title": "Khoảng cửa gan người (Hình 2)",
+        "pdf": PDF_MH2,
+        "page": 2,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "histology",
+        "fmaIds": ["FMA7197", "FMA14329"],
+        "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf, tr. 2",
+        "labels": [
+            ("1", "Tĩnh mạch cửa"),
+            ("2", "Động mạch gan"),
+            ("3", "ống mật"),
+        ],
+    },
+    {
+        "plateId": "mh2_pancreas_acinus",
+        "title": "Nang tụy ngoại tiết (Hình 4)",
+        "pdf": PDF_MH2,
+        "page": 4,
+        "imgIndex": 4,
+        "system": "alimentary",
+        "category": "histology",
+        "fmaIds": ["FMA63120"],
+        "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf, tr. 4",
+        "labels": [],
+    },
+    # --- CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf (5 hình siêu âm/CT gan) ---
+    {
+        "plateId": "cdha_liver_couinaud_diagram",
+        "title": "Sơ đồ phân thùy gan Couinaud I–VIII & TM trên gan (Hình 1)",
+        "pdf": PDF_CDHA1,
+        "page": 2,
+        "imgIndex": 3,
+        "system": "alimentary",
+        "category": "radiology",
+        "fmaIds": ["FMA7197", "FMA13365", "FMA15739", "FMA15741", "FMA15742", "FMA15743", "FMA15744", "FMA15745", "FMA15746"],
+        "attribution": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+        "labels": [],
+    },
+    {
+        "plateId": "cdha_liver_couinaud_us",
+        "title": "Siêu âm phân thùy gan II, IV, VII, VIII (Hình 1)",
+        "pdf": PDF_CDHA1,
+        "page": 2,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "radiology",
+        "fmaIds": ["FMA15739", "FMA15742", "FMA15745", "FMA15746", "FMA10951"],
+        "attribution": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+        "labels": [],
+    },
+    {
+        "plateId": "cdha_liver_couinaud_ct",
+        "title": "CLVT phân thùy gan II, IV, VII, VIII (Hình 1)",
+        "pdf": PDF_CDHA1,
+        "page": 2,
+        "imgIndex": 1,
+        "system": "alimentary",
+        "category": "radiology",
+        "fmaIds": ["FMA15739", "FMA15742", "FMA15745", "FMA15746", "FMA10951"],
+        "attribution": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+        "labels": [],
+    },
+    {
+        "plateId": "cdha_liver_hepatic_veins_us",
+        "title": "Siêu âm qua tĩnh mạch trên gan (Hình 2)",
+        "pdf": PDF_CDHA1,
+        "page": 3,
+        "imgIndex": 0,
+        "system": "alimentary",
+        "category": "radiology",
+        "fmaIds": ["FMA7197", "FMA13362", "FMA13363"],
+        "attribution": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 3 (chú thích in sẵn trên hình)",
+        "labels": [],
+    },
+    {
+        "plateId": "cdha_portal_vein_us",
+        "title": "Siêu âm qua tĩnh mạch cửa & hạ phân thùy I (Hình 3)",
+        "pdf": PDF_CDHA1,
+        "page": 3,
+        "imgIndex": 1,
+        "system": "alimentary",
+        "category": "radiology",
+        "fmaIds": ["FMA14329", "FMA50735", "FMA13365", "FMA10951"],
+        "attribution": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 3 (chú thích in sẵn trên hình)",
+        "labels": [],
+    },
+    # --- Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền (16 hình chọn lọc, crop gọn) ---
+    {
+        "plateId": "nqq2_diaphragm_crura",
+        "title": "Các cột trụ và dây chằng của cơ hoành (Hình 29.20)",
+        "pdf": PDF_NQQ2,
+        "page": 46,
+        "crop": (0.04, 0.31, 0.96, 0.78),
+        "system": "muscular",
+        "category": "anatomy",
+        "fmaIds": ["FMA13295"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 45 (PDF tr. 46, Hình 29.20)",
+        "labels": [],
+    },
+    {
+        "plateId": "nqq2_lung_tree_bronchi",
+        "title": "Cây phế quản và các phế quản phân thùy (Hình 31.5)",
+        "pdf": PDF_NQQ2,
+        "page": 67,
+        "crop": (0.06, 0.08, 0.94, 0.60),
+        "system": "respiratory",
+        "category": "anatomy",
+        "fmaIds": ["FMA7394", "FMA7395", "FMA7396", "FMA7309"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 66 (PDF tr. 67, Hình 31.5)",
+        "labels": [],
+    },
+    {
+        "plateId": "nqq2_heart_anterior",
+        "title": "Mặt ức sườn và mạch vành của tim (Hình 32.2)",
+        "pdf": PDF_NQQ2,
+        "page": 78,
+        "crop": (0.05, 0.31, 0.95, 0.80),
+        "system": "cardiac",
+        "category": "anatomy",
+        "fmaIds": ["FMA7088", "FMA7098"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 77 (PDF tr. 78, Hình 32.2)",
+        "labels": [],
+    },
+    {
+        "plateId": "nqq2_heart_chambers",
+        "title": "Sơ đồ hình thể trong của tim (Hình 32.4)",
+        "pdf": PDF_NQQ2,
+        "page": 80,
+        "crop": (0.08, 0.04, 0.92, 0.37),
+        "system": "cardiac",
+        "category": "anatomy",
+        "fmaIds": ["FMA7088", "FMA7096", "FMA7098"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 79 (PDF tr. 80, Hình 32.4)",
+        "labels": [],
+    },
+    {
+        "plateId": "nqq2_heart_right_atrium",
+        "title": "Hình thể trong tâm nhĩ phải (Hình 32.5)",
+        "pdf": PDF_NQQ2,
+        "page": 80,
+        "crop": (0.05, 0.49, 0.95, 0.88),
+        "system": "cardiac",
+        "category": "anatomy",
+        "fmaIds": ["FMA7096", "FMA7088"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 79 (PDF tr. 80, Hình 32.5)",
+        "labels": [],
+    },
+    {
+        "plateId": "nqq2_heart_conduction",
+        "title": "Sơ đồ hệ thống dẫn truyền của tim (Hình 32.13)",
+        "pdf": PDF_NQQ2,
+        "page": 87,
+        "crop": (0.08, 0.06, 0.95, 0.56),
+        "system": "cardiac",
+        "category": "anatomy",
+        "fmaIds": ["FMA7088", "FMA7096", "FMA7098"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 86 (PDF tr. 87, Hình 32.13)",
+        "labels": [],
+    },
+    {
+        "plateId": "nqq2_stomach_arteries",
+        "title": "Sơ đồ động mạch dạ dày (Hình 34.7)",
+        "pdf": PDF_NQQ2,
+        "page": 110,
+        "crop": (0.03, 0.09, 0.97, 0.56),
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA7148", "FMA14812", "FMA7196"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 109 (PDF tr. 110, Hình 34.7)",
+        "labels": [],
+    },
+    {
+        "plateId": "nqq2_pancreas_embryo",
+        "title": "Sơ đồ phát triển phôi thai của tụy (Hình 36.5)",
+        "pdf": PDF_NQQ2,
+        "page": 125,
+        "crop": (0.14, 0.60, 0.86, 0.89),
+        "system": "alimentary",
+        "category": "embryology",
+        "fmaIds": ["FMA63120", "FMA10419", "FMA7206"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 124 (PDF tr. 125, Hình 36.5)",
+        "labels": [],
+    },
+    {
+        "plateId": "nqq2_duodenum_pancreas_arteries",
+        "title": "Sơ đồ động mạch của tá tràng và tụy (Hình 36.7)",
+        "pdf": PDF_NQQ2,
+        "page": 131,
+        "crop": (0.03, 0.06, 0.97, 0.49),
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA7206", "FMA63120", "FMA14812", "FMA14749", "FMA14329"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 130 (PDF tr. 131, Hình 36.7)",
+        "labels": [],
+    },
+    {
+        "plateId": "nqq2_liver_segments",
+        "title": "Sơ đồ phân thùy và hạ phân thùy gan I–VIII (Hình 37.8)",
+        "pdf": PDF_NQQ2,
+        "page": 144,
+        "crop": (0.04, 0.21, 0.96, 0.90),
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA7197", "FMA13362", "FMA13363", "FMA13365", "FMA15739", "FMA15741", "FMA15742", "FMA15743", "FMA15744", "FMA15745", "FMA15746"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 143 (PDF tr. 144, Hình 37.8)",
+        "labels": [],
+    },
+    {
+        "plateId": "nqq2_biliary_extrahepatic",
+        "title": "Sơ đồ đường dẫn mật ngoài gan (Hình 37.11)",
+        "pdf": PDF_NQQ2,
+        "page": 150,
+        "crop": (0.10, 0.06, 0.90, 0.56),
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA7202", "FMA14539", "FMA14668", "FMA10419"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 149 (PDF tr. 150, Hình 37.11)",
+        "labels": [],
+    },
+    {
+        "plateId": "nqq2_mesentery_root",
+        "title": "Rễ của mạc treo ruột non (Hình 38.5)",
+        "pdf": PDF_NQQ2,
+        "page": 161,
+        "crop": (0.06, 0.06, 0.92, 0.59),
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA7207", "FMA7208", "FMA7206", "FMA14545", "FMA14749", "FMA14332"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 160 (PDF tr. 161, Hình 38.5)",
+        "labels": [],
+    },
+    {
+        "plateId": "nqq2_rectum_anal_canal",
+        "title": "Cấu tạo và hình thể trong trực tràng & ống hậu môn (Hình 39.6)",
+        "pdf": PDF_NQQ2,
+        "page": 177,
+        "crop": (0.04, 0.51, 0.96, 0.93),
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA14544"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 176 (PDF tr. 177, Hình 39.6)",
+        "labels": [],
+    },
+    {
+        "plateId": "nqq2_kidney_internal",
+        "title": "Hình thể trong của thận (Hình 40.8)",
+        "pdf": PDF_NQQ2,
+        "page": 193,
+        "crop": (0.12, 0.17, 0.88, 0.72),
+        "system": "urinary",
+        "category": "anatomy",
+        "fmaIds": ["FMA7204", "FMA7205", "FMA15571", "FMA15572"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 192 (PDF tr. 193, Hình 40.8)",
+        "labels": [],
+    },
+    {
+        "plateId": "nqq2_kidney_vessels_hyrtl",
+        "title": "Thiết đồ cắt ngang thận & đường vô mạch Hyrtl (Hình 40.11)",
+        "pdf": PDF_NQQ2,
+        "page": 196,
+        "crop": (0.06, 0.54, 0.94, 0.89),
+        "system": "urinary",
+        "category": "anatomy",
+        "fmaIds": ["FMA7204", "FMA7205", "FMA15571", "FMA15572"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 195 (PDF tr. 196, Hình 40.11)",
+        "labels": [],
+    },
+    {
+        "plateId": "nqq2_bladder_interior",
+        "title": "Mặt trong bàng quang và niệu đạo tiền liệt (Hình 41.11)",
+        "pdf": PDF_NQQ2,
+        "page": 213,
+        "crop": (0.06, 0.05, 0.94, 0.53),
+        "system": "urinary",
+        "category": "anatomy",
+        "fmaIds": ["FMA15900", "FMA19667", "FMA15571", "FMA15572"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 212 (PDF tr. 213, Hình 41.11)",
+        "labels": [],
+    },
+    # --- Giải phẫu người Tập 2 — GS.TS.BS Trịnh Văn Minh (6 hình đặc sắc) ---
+    {
+        "plateId": "tvm2_rectus_sheath",
+        "title": "Bao cơ thẳng bụng cắt ngang trên rốn và dưới rốn (Hình 6.5)",
+        "pdf": PDF_TVM2,
+        "page": 85,
+        "crop": (0.04, 0.40, 0.96, 0.82),
+        "system": "muscular",
+        "category": "anatomy",
+        "fmaIds": ["FMA20278", "FMA13335", "FMA13336", "FMA13337"],
+        "attribution": "Giải phẫu người Tập 2 — GS.TS.BS Trịnh Văn Minh, tr. 92 (PDF tr. 85, Hình 6.5)",
+        "labels": [],
+    },
+    {
+        "plateId": "tvm2_embryo_splanchnic",
+        "title": "Phôi thai phúc mạc: tiến triển lớp trung bì tạng (Hình 16.6)",
+        "pdf": PDF_TVM2,
+        "page": 224,
+        "crop": (0.04, 0.35, 0.96, 0.92),
+        "system": "alimentary",
+        "category": "embryology",
+        "fmaIds": ["FMA7148", "FMA7207", "FMA7208"],
+        "attribution": "Giải phẫu người Tập 2 — GS.TS.BS Trịnh Văn Minh, tr. 234 (PDF tr. 224, Hình 16.6)",
+        "labels": [],
+    },
+    {
+        "plateId": "tvm2_embryo_omental_bursa",
+        "title": "Phôi thai phúc mạc: hình thành túi mạc nối và mạc nối lớn (Hình 16.11)",
+        "pdf": PDF_TVM2,
+        "page": 232,
+        "crop": (0.03, 0.23, 0.97, 0.94),
+        "system": "alimentary",
+        "category": "embryology",
+        "fmaIds": ["FMA7148", "FMA7197", "FMA7196", "FMA14546", "FMA14547"],
+        "attribution": "Giải phẫu người Tập 2 — GS.TS.BS Trịnh Văn Minh, tr. 242 (PDF tr. 232, Hình 16.11)",
+        "labels": [],
+    },
+    {
+        "plateId": "tvm2_embryo_pancreas_buds",
+        "title": "Các nụ tụy và nụ gan ở 2 giai đoạn sơ khai tá tràng (Hình 16.15)",
+        "pdf": PDF_TVM2,
+        "page": 238,
+        "crop": (0.12, 0.44, 0.88, 0.88),
+        "system": "alimentary",
+        "category": "embryology",
+        "fmaIds": ["FMA63120", "FMA7206", "FMA7197", "FMA7202", "FMA7148"],
+        "attribution": "Giải phẫu người Tập 2 — GS.TS.BS Trịnh Văn Minh, tr. 248 (PDF tr. 238, Hình 16.15)",
+        "labels": [],
+    },
+    {
+        "plateId": "tvm2_abdomen_fascia_section",
+        "title": "Thiết đồ cắt ngang ổ bụng dưới mạc treo đại tràng ngang (Hình 16.17)",
+        "pdf": PDF_TVM2,
+        "page": 240,
+        "crop": (0.03, 0.29, 0.97, 0.73),
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA7206", "FMA63120", "FMA14545", "FMA14547", "FMA14749", "FMA10951"],
+        "attribution": "Giải phẫu người Tập 2 — GS.TS.BS Trịnh Văn Minh, tr. 250 (PDF tr. 240, Hình 16.17)",
+        "labels": [],
+    },
+    {
+        "plateId": "tvm2_spleen_visceral",
+        "title": "Hình thể ngoài lách — nhìn mặt tạng (Hình 18.4)",
+        "pdf": PDF_TVM2,
+        "page": 285,
+        "crop": (0.05, 0.06, 0.95, 0.49),
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA7196"],
+        "attribution": "Giải phẫu người Tập 2 — GS.TS.BS Trịnh Văn Minh, tr. 295 (PDF tr. 285, Hình 18.4)",
+        "labels": [],
+    },
+    # --- Bài Giảng Giải Phẫu Học Tập 1 — GS. Nguyễn Quang Quyền (5 hình hầu/thanh quản/khí quản/giáp/mũi) ---
+    {
+        "plateId": "nqq1_pharynx_muscles",
+        "title": "Các cơ của hầu — nhìn bên (Hình 21.3)",
+        "pdf": PDF_NQQ1,
+        "page": 370,
+        "crop": (0.05, 0.25, 0.95, 0.81),
+        "system": "alimentary",
+        "category": "anatomy",
+        "fmaIds": ["FMA54877"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 1 — GS. Nguyễn Quang Quyền, tr. 369 (PDF tr. 370, Hình 21.3)",
+        "labels": [],
+    },
+    {
+        "plateId": "nqq1_larynx_cartilages_muscles",
+        "title": "Các sụn và cơ của thanh quản (Hình 22.4 & 22.5)",
+        "pdf": PDF_NQQ1,
+        "page": 386,
+        "crop": (0.04, 0.04, 0.96, 0.92),
+        "system": "respiratory",
+        "category": "anatomy",
+        "fmaIds": ["FMA7394"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 1 — GS. Nguyễn Quang Quyền, tr. 385 (PDF tr. 386, Hình 22.4 & 22.5)",
+        "labels": [],
+    },
+    {
+        "plateId": "nqq1_trachea_relations",
+        "title": "Hình thể ngoài và liên quan của khí quản (Hình 23.1)",
+        "pdf": PDF_NQQ1,
+        "page": 399,
+        "crop": (0.08, 0.14, 0.92, 0.56),
+        "system": "respiratory",
+        "category": "anatomy",
+        "fmaIds": ["FMA7394", "FMA7396", "FMA7395"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 1 — GS. Nguyễn Quang Quyền, tr. 398 (PDF tr. 399, Hình 23.1)",
+        "labels": [],
+    },
+    {
+        "plateId": "nqq1_thyroid_arteries",
+        "title": "Tuyến giáp và các động mạch cấp máu (Hình 23.4)",
+        "pdf": PDF_NQQ1,
+        "page": 401,
+        "crop": (0.05, 0.55, 0.95, 0.92),
+        "system": "endocrine",
+        "category": "anatomy",
+        "fmaIds": ["FMA9668", "FMA7394"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 1 — GS. Nguyễn Quang Quyền, tr. 400 (PDF tr. 401, Hình 23.4)",
+        "labels": [],
+    },
+    {
+        "plateId": "nqq1_nasal_wall_sinuses",
+        "title": "Thành mũi ngoài và hình chiếu các xoang cạnh mũi (Hình 24.3)",
+        "pdf": PDF_NQQ1,
+        "page": 409,
+        "crop": (0.04, 0.05, 0.96, 0.44),
+        "system": "respiratory",
+        "category": "anatomy",
+        "fmaIds": ["FMA54736"],
+        "attribution": "Bài Giảng Giải Phẫu Học Tập 1 — GS. Nguyễn Quang Quyền, tr. 408 (PDF tr. 409, Hình 24.3)",
+        "labels": [],
+    },
+    # --- 1.Phôi thai học hệ tim mạch mới.pdf (17 hình phôi thai tim mạch) ---
+    {
+        "plateId": "pt_tm_h1_embryo_1_4mm",
+        "title": "Diện tim ở phôi khoảng 1,4 mm (H.1)",
+        "pdf": PDF_PT_TM,
+        "page": 2,
+        "imgIndex": 0,
+        "system": "cardiac",
+        "category": "embryology",
+        "fmaIds": ["FMA7088"],
+        "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 2 (H.1)",
+        "labels": [],
+    },
+    {
+        "plateId": "pt_tm_h2_endocardial_tube",
+        "title": "Cắt ngang diện tim: tạo ống tim nội mô duy nhất (H.2, ngày 17–22)",
+        "pdf": PDF_PT_TM,
+        "page": 3,
+        "imgIndex": 0,
+        "system": "cardiac",
+        "category": "embryology",
+        "fmaIds": ["FMA7088"],
+        "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 3 (H.2)",
+        "labels": [],
+    },
+    {
+        "plateId": "pt_tm_tube_folding_ab_cd",
+        "title": "Sự dài ra và gấp khúc của ống tim nguyên thủy (A–D)",
+        "pdf": PDF_PT_TM,
+        "page": 4,
+        "crop": (0.11, 0.112, 0.88, 0.512),
+        "system": "cardiac",
+        "category": "embryology",
+        "fmaIds": ["FMA7088", "FMA7096", "FMA7098"],
+        "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 4",
+        "labels": [],
+    },
+    {
+        "plateId": "pt_tm_h3_cardiac_loop",
+        "title": "Sự gấp khúc và hình thành các buồng tim qua các giai đoạn (H.3)",
+        "pdf": PDF_PT_TM,
+        "page": 5,
+        "imgIndex": 0,
+        "system": "cardiac",
+        "category": "embryology",
+        "fmaIds": ["FMA7088", "FMA7096", "FMA7098", "FMA4706"],
+        "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 5 (H.3)",
+        "labels": [
+            ("1", "hành tim"),
+            ("2", "Tâm thất"),
+            ("3", "Tâm nhĩ"),
+            ("4", "Xoang TM"),
+            ("5", "Rễ ĐM"),
+            ("6", "Màng ngoài tim"),
+            ("7", "Khoang màng ngoài tim"),
+            ("8", "Rãnh hành thất"),
+            ("9", "Nhĩ trái"),
+            ("10", "tâm thất trái"),
+            ("11", "Thân ĐM"),
+            ("12", "Nhĩ phải"),
+            ("13", "Nón ĐM"),
+            ("14", "Phần vách thất phải"),
+            ("15", "Rãnh liên thất"),
+        ],
+    },
+    {
+        "plateId": "pt_tm_av_canal",
+        "title": "Ngăn ống nhĩ thất và gờ nội tâm mạc",
+        "pdf": PDF_PT_TM,
+        "page": 6,
+        "imgIndex": 1,
+        "system": "cardiac",
+        "category": "embryology",
+        "fmaIds": ["FMA7088", "FMA7234"],
+        "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 6",
+        "labels": [],
+    },
+    {
+        "plateId": "pt_tm_septum_primum",
+        "title": "Sự tạo vách nguyên phát và lỗ thứ phát (A–B)",
+        "pdf": PDF_PT_TM,
+        "page": 6,
+        "imgIndex": 0,
+        "system": "cardiac",
+        "category": "embryology",
+        "fmaIds": ["FMA7088", "FMA7096"],
+        "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 6",
+        "labels": [],
+    },
+    {
+        "plateId": "pt_tm_septum_secundum",
+        "title": "Sự tạo vách thứ phát và lỗ bầu dục (C–D)",
+        "pdf": PDF_PT_TM,
+        "page": 7,
+        "imgIndex": 0,
+        "system": "cardiac",
+        "category": "embryology",
+        "fmaIds": ["FMA7088", "FMA7096"],
+        "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 7",
+        "labels": [],
+    },
+    {
+        "plateId": "pt_tm_ventricular_septum",
+        "title": "Sự ngăn tâm thất nguyên thủy (A–B)",
+        "pdf": PDF_PT_TM,
+        "page": 7,
+        "imgIndex": 1,
+        "system": "cardiac",
+        "category": "embryology",
+        "fmaIds": ["FMA7088", "FMA7098", "FMA8612", "FMA3736"],
+        "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 7",
+        "labels": [],
+    },
+    {
+        "plateId": "pt_tm_aortic_arches",
+        "title": "Các cung động mạch chủ phôi thai và biến đổi (A–D)",
+        "pdf": PDF_PT_TM,
+        "page": 9,
+        "imgIndex": 0,
+        "system": "arterial",
+        "category": "embryology",
+        "fmaIds": ["FMA3768", "FMA3932", "FMA4058", "FMA4694", "FMA50872"],
+        "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 9",
+        "labels": [],
+    },
+    {
+        "plateId": "pt_tm_venous_3pairs",
+        "title": "Ba cặp tĩnh mạch ở phôi người 4 mm (tuần thứ 4)",
+        "pdf": PDF_PT_TM,
+        "page": 11,
+        "imgIndex": 0,
+        "system": "venous",
+        "category": "embryology",
+        "fmaIds": ["FMA7088", "FMA4706"],
+        "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 11",
+        "labels": [],
+    },
+    {
+        "plateId": "pt_tm_venous_system",
+        "title": "Hệ thống tĩnh mạch chính trước – sau (phôi thai)",
+        "pdf": PDF_PT_TM,
+        "page": 11,
+        "imgIndex": 1,
+        "system": "venous",
+        "category": "embryology",
+        "fmaIds": ["FMA4720", "FMA10951"],
+        "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 11",
+        "labels": [],
+    },
+    {
+        "plateId": "pt_tm_h7_asd",
+        "title": "Dị tật bất thường vách nhĩ (H.7)",
+        "pdf": PDF_PT_TM,
+        "page": 13,
+        "imgIndex": 0,
+        "system": "cardiac",
+        "category": "embryology",
+        "fmaIds": ["FMA7088", "FMA7096"],
+        "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 13 (H.7)",
+        "labels": [
+            ("1", "vách thứ phát"),
+            ("2", "TM phổi"),
+            ("3", "vách nguyên phát"),
+        ],
+    },
+    {
+        "plateId": "pt_tm_h8_avsd",
+        "title": "Tật còn ống nhĩ thất chung (H.8)",
+        "pdf": PDF_PT_TM,
+        "page": 13,
+        "imgIndex": 1,
+        "system": "cardiac",
+        "category": "embryology",
+        "fmaIds": ["FMA7088", "FMA7234"],
+        "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 13 (H.8)",
+        "labels": [
+            ("1", "Thiếu vách nhĩ"),
+            ("2", "Vách nhĩ"),
+            ("3", "Lá van"),
+            ("4", "Thiếu vách thất"),
+            ("5", "Vách thất"),
+            ("6", "Lá trước van mũ"),
+            ("7", "Lá thành van 3 lá"),
+            ("8", "Còn ống nhĩ thất chung"),
+            ("9", "Vách thứ phát"),
+            ("10", "Vách nguyên phát"),
+            ("11", "Còn lỗ nguyên phát"),
+        ],
+    },
+    {
+        "plateId": "pt_tm_h9_tricuspid_vsd",
+        "title": "Tịt van 3 lá & Bất sản đoạn màng vách liên thất (H.9)",
+        "pdf": PDF_PT_TM,
+        "page": 14,
+        "imgIndex": 0,
+        "system": "cardiac",
+        "category": "embryology",
+        "fmaIds": ["FMA7088", "FMA7234", "FMA7246"],
+        "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 14 (H.9)",
+        "labels": [],
+    },
+    {
+        "plateId": "pt_tm_h10_fallot_truncus",
+        "title": "Tứ chứng Fallot & Tật còn thân động mạch chung (H.10)",
+        "pdf": PDF_PT_TM,
+        "page": 14,
+        "imgIndex": 1,
+        "system": "cardiac",
+        "category": "embryology",
+        "fmaIds": ["FMA7088", "FMA8612", "FMA3736", "FMA7246"],
+        "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 14 (H.10)",
+        "labels": [
+            ("1", "Hẹp ĐM phổi"),
+            ("2", "Thông liên thất"),
+            ("3", "ĐM chủ"),
+            ("4", "ĐM phổi"),
+            ("5", "Thân ĐM chung"),
+        ],
+    },
+    {
+        "plateId": "pt_tm_h11_tga_pulm",
+        "title": "Chuyển chỗ các mạch máu lớn & Tịt van ĐM phổi (H.11)",
+        "pdf": PDF_PT_TM,
+        "page": 16,
+        "imgIndex": 0,
+        "system": "cardiac",
+        "category": "embryology",
+        "fmaIds": ["FMA7088", "FMA7246", "FMA8612", "FMA3736"],
+        "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 16 (H.11)",
+        "labels": [
+            ("1", "ĐM chủ"),
+            ("2", "Còn ống ĐM"),
+            ("3", "ĐM phổi"),
+            ("4", "Tịt van ĐM phổi"),
+            ("5", "Còn lỗ bầu dục"),
+        ],
+    },
+    {
+        "plateId": "pt_tm_h12_aortic_valve",
+        "title": "Hẹp van ĐM chủ & Tịt van ĐM chủ (H.12)",
+        "pdf": PDF_PT_TM,
+        "page": 17,
+        "imgIndex": 0,
+        "system": "cardiac",
+        "category": "embryology",
+        "fmaIds": ["FMA7088", "FMA3736"],
+        "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 17 (H.12)",
+        "labels": [
+            ("1", "còn ống ĐM"),
+            ("2", "Còn lỗ bầu dục"),
+            ("3", "Hẹp van ĐM chủ"),
+            ("4", "Tịt van ĐM chủ"),
+        ],
+    },
+]
+
+
+def load_valid_fma_ids() -> set[str]:
+    valid: set[str] = set()
+    for p in DATA_DIR.glob("*.json"):
+        if p.name in ("systems.json", "search_index.json", "organ_bundles.json", "reference_3d_models.json"):
+            continue
+        data = json.loads(p.read_text(encoding="utf-8"))
+        for item in data.get("items", []):
+            if isinstance(item, dict) and item.get("id"):
+                valid.add(item["id"])
+    return valid
+
+
+def save_embedded_image_png(doc: pymupdf.Document, page_num: int, img_index: int, out_path: Path) -> tuple[int, int]:
+    page = doc[page_num - 1]
+    imgs = page.get_images(full=True)
+    if img_index >= len(imgs):
+        raise RuntimeError(f"Page {page_num} only has {len(imgs)} images; requested index {img_index}")
+    xref, smask = imgs[img_index][0], imgs[img_index][1]
+    if smask != 0:
+        # Ảnh có mask trong suốt: render vùng bbox trên nền trắng để không bị đen nền
+        rects = page.get_image_rects(xref)
+        if rects:
+            clip = pymupdf.Rect(rects[0])
+            pix = page.get_pixmap(clip=clip, dpi=180, alpha=False)
+            pix.save(str(out_path))
+            return pix.width, pix.height
+    pix = pymupdf.Pixmap(doc, xref)
+    if pix.colorspace and pix.colorspace.n > 3:
+        pix = pymupdf.Pixmap(pymupdf.csRGB, pix)
+    if pix.alpha:
+        pix = pymupdf.Pixmap(pix, 0)
+    pix.save(str(out_path))
+    return pix.width, pix.height
+
+
+def save_cropped_page_png(
+    doc: pymupdf.Document,
+    page_num: int,
+    crop_frac: tuple[float, float, float, float],
+    out_path: Path,
+    dpi: int = 120,
+) -> tuple[int, int]:
+    page = doc[page_num - 1]
+    r = page.rect
+    x0 = r.x0 + r.width * crop_frac[0]
+    y0 = r.y0 + r.height * crop_frac[1]
+    x1 = r.x0 + r.width * crop_frac[2]
+    y1 = r.y0 + r.height * crop_frac[3]
+    clip = pymupdf.Rect(x0, y0, x1, y1)
+    # Grayscale saves ~60% file size while keeping line-art & Vietnamese labels super crisp
+    pix = page.get_pixmap(clip=clip, dpi=dpi, colorspace=pymupdf.csGRAY, alpha=False)
+    pix.save(str(out_path))
+    return pix.width, pix.height
+
+
+def main() -> None:
+    IMG_DIR.mkdir(parents=True, exist_ok=True)
+    PLATE_DIR.mkdir(parents=True, exist_ok=True)
+
+    valid_fmas = load_valid_fma_ids()
+    docs: dict[str, pymupdf.Document] = {}
+    index_entries: list[dict[str, Any]] = []
+    total_bytes = 0
+    total_labels = 0
+
+    try:
+        for spec in SPECS:
+            pdf_name = spec["pdf"]
+            if pdf_name not in docs:
+                pdf_path = PDF_PATHS[pdf_name]
+                if not pdf_path.exists():
+                    raise FileNotFoundError(f"Missing PDF: {pdf_path}")
+                docs[pdf_name] = pymupdf.open(str(pdf_path))
+
+            # Verify FMA IDs
+            missing_fmas = [fid for fid in spec["fmaIds"] if fid not in valid_fmas]
+            if missing_fmas:
+                raise ValueError(f"{spec['plateId']}: invalid FMA IDs {missing_fmas}")
+
+            plate_id = spec["plateId"]
+            img_name = f"{plate_id}.png"
+            img_out = IMG_DIR / img_name
+            if "crop" in spec:
+                w, h = save_cropped_page_png(docs[pdf_name], spec["page"], spec["crop"], img_out)
+            else:
+                w, h = save_embedded_image_png(docs[pdf_name], spec["page"], spec["imgIndex"], img_out)
+            size_b = img_out.stat().st_size
+            total_bytes += size_b
+
+            labels = []
+            for num, text in spec["labels"]:
+                labels.append(
+                    {
+                        "id": f"{plate_id}_l{num}",
+                        "text": f"{num}. {text}",
+                        "box": None,
+                        "source": f"{pdf_name} · tr. {spec['page']}",
+                    }
+                )
+            total_labels += len(labels)
+
+            plate_json = {
+                "plateId": plate_id,
+                "title": spec["title"],
+                "image": f"sections/images/{img_name}",
+                "width": w,
+                "height": h,
+                "fmaIds": spec["fmaIds"],
+                "category": spec["category"],
+                "localOnly": False,
+                "license": "user-provided",
+                "attribution": spec["attribution"],
+                "sourceFile": pdf_name,
+                "sourcePage": spec["page"],
+                "labels": labels,
+            }
+            (PLATE_DIR / f"{plate_id}.json").write_text(
+                json.dumps(plate_json, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+            )
+
+            index_entries.append(
+                {
+                    "plateId": plate_id,
+                    "title": spec["title"],
+                    "fmaIds": spec["fmaIds"],
+                    "system": spec["system"],
+                    "category": spec["category"],
+                    "localOnly": False,
+                    "license": "user-provided",
+                    "hasDeepDiveGlb": False,
+                }
+            )
+            print(f"OK {plate_id:38s} {w:4d}x{h:<4d} {size_b/1024:6.1f} KB  labels={len(labels):2d}  fmas={len(spec['fmaIds'])}")
+    finally:
+        for d in docs.values():
+            d.close()
+
+    index_payload = {"version": 1, "plates": index_entries}
+    (OUT_ROOT / "index.json").write_text(
+        json.dumps(index_payload, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    print(f"\nDONE: {len(index_entries)} plates, {total_labels} labels, total images = {total_bytes / (1024*1024):.2f} MB")
+
+
+if __name__ == "__main__":
+    main()

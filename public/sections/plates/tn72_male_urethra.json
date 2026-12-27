@@ -1,0 +1,18 @@
+{
+  "plateId": "tn72_male_urethra",
+  "title": "Các đoạn của niệu đạo nam (Hình 2)",
+  "image": "sections/images/tn72_male_urethra.png",
+  "width": 733,
+  "height": 466,
+  "fmaIds": [
+    "FMA19667",
+    "FMA15900"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 5)",
+  "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+  "sourcePage": 5,
+  "labels": []
+}

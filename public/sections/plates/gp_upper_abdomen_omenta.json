@@ -1,0 +1,77 @@
+{
+  "plateId": "gp_upper_abdomen_omenta",
+  "title": "Liên quan gan – dạ dày – mạc nối nhỏ – đại tràng",
+  "image": "sections/images/gp_upper_abdomen_omenta.png",
+  "width": 767,
+  "height": 963,
+  "fmaIds": [
+    "FMA13363",
+    "FMA7148",
+    "FMA7202",
+    "FMA7206",
+    "FMA14545",
+    "FMA14547"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 11",
+  "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+  "sourcePage": 11,
+  "labels": [
+    {
+      "id": "gp_upper_abdomen_omenta_l1",
+      "text": "1. Thùy gan trái",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11"
+    },
+    {
+      "id": "gp_upper_abdomen_omenta_l2",
+      "text": "2. Mạc nối nhỏ",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11"
+    },
+    {
+      "id": "gp_upper_abdomen_omenta_l3",
+      "text": "3. Bờ cong nhỏ",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11"
+    },
+    {
+      "id": "gp_upper_abdomen_omenta_l4",
+      "text": "4. Thân vị",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11"
+    },
+    {
+      "id": "gp_upper_abdomen_omenta_l5",
+      "text": "5. Đại tràng xuống",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11"
+    },
+    {
+      "id": "gp_upper_abdomen_omenta_l6",
+      "text": "6. Đại tràng lên",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11"
+    },
+    {
+      "id": "gp_upper_abdomen_omenta_l7",
+      "text": "7. Hành tá tràng",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11"
+    },
+    {
+      "id": "gp_upper_abdomen_omenta_l8",
+      "text": "8. Dây chằng gan tá tràng",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11"
+    },
+    {
+      "id": "gp_upper_abdomen_omenta_l9",
+      "text": "9. Túi mật",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11"
+    }
+  ]
+}

@@ -5,6 +5,7 @@ import {
   Box,
   CheckCircle2,
   ClipboardCopy,
+  Clock,
   FolderOpen,
   HelpCircle,
   RotateCcw,
@@ -165,13 +166,24 @@ export default function HubDashboard({
               {manifest.subtitle}. {manifest.difficultyPolicy.removedNote}
             </p>
           </div>
-          <a
-            href={`#/atlas?system=${systemId}`}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-sky-400/50 bg-sky-500/15 px-3.5 py-2 text-xs font-bold text-[#7DD1FF] transition hover:border-[#7DD1FF] hover:bg-sky-500/25"
-          >
-            <Box className="h-4 w-4" />
-            Mở 3D Organ Atlas →
-          </a>
+          <div className="flex flex-wrap items-center gap-2">
+            {(moduleId === 'tieu-hoa' || moduleId === 'tim-mach') && (
+              <a
+                href={`#/embryology/${moduleId}`}
+                className="inline-flex items-center gap-1.5 rounded-xl border border-amber-400/50 bg-amber-500/15 px-3.5 py-2 text-xs font-bold text-amber-200 transition hover:border-amber-300 hover:bg-amber-500/25"
+              >
+                <Clock className="h-4 w-4" />
+                Timeline Phôi thai →
+              </a>
+            )}
+            <a
+              href={`#/atlas?system=${systemId}`}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-sky-400/50 bg-sky-500/15 px-3.5 py-2 text-xs font-bold text-[#7DD1FF] transition hover:border-[#7DD1FF] hover:bg-sky-500/25"
+            >
+              <Box className="h-4 w-4" />
+              Mở 3D Organ Atlas →
+            </a>
+          </div>
         </div>
 
         <div className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-4">

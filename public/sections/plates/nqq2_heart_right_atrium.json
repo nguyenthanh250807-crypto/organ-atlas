@@ -1,0 +1,18 @@
+{
+  "plateId": "nqq2_heart_right_atrium",
+  "title": "Hình thể trong tâm nhĩ phải (Hình 32.5)",
+  "image": "sections/images/nqq2_heart_right_atrium.png",
+  "width": 784,
+  "height": 489,
+  "fmaIds": [
+    "FMA7096",
+    "FMA7088"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 79 (PDF tr. 80, Hình 32.5)",
+  "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+  "sourcePage": 80,
+  "labels": []
+}

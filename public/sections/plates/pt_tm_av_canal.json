@@ -1,0 +1,18 @@
+{
+  "plateId": "pt_tm_av_canal",
+  "title": "Ngăn ống nhĩ thất và gờ nội tâm mạc",
+  "image": "sections/images/pt_tm_av_canal.png",
+  "width": 251,
+  "height": 308,
+  "fmaIds": [
+    "FMA7088",
+    "FMA7234"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 6",
+  "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+  "sourcePage": 6,
+  "labels": []
+}

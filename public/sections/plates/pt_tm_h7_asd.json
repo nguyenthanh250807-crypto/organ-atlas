@@ -1,0 +1,37 @@
+{
+  "plateId": "pt_tm_h7_asd",
+  "title": "Dị tật bất thường vách nhĩ (H.7)",
+  "image": "sections/images/pt_tm_h7_asd.png",
+  "width": 398,
+  "height": 293,
+  "fmaIds": [
+    "FMA7088",
+    "FMA7096"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 13 (H.7)",
+  "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+  "sourcePage": 13,
+  "labels": [
+    {
+      "id": "pt_tm_h7_asd_l1",
+      "text": "1. vách thứ phát",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+    },
+    {
+      "id": "pt_tm_h7_asd_l2",
+      "text": "2. TM phổi",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+    },
+    {
+      "id": "pt_tm_h7_asd_l3",
+      "text": "3. vách nguyên phát",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+    }
+  ]
+}

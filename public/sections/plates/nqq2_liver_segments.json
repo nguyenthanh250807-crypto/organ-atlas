@@ -1,0 +1,27 @@
+{
+  "plateId": "nqq2_liver_segments",
+  "title": "Sơ đồ phân thùy và hạ phân thùy gan I–VIII (Hình 37.8)",
+  "image": "sections/images/nqq2_liver_segments.png",
+  "width": 800,
+  "height": 863,
+  "fmaIds": [
+    "FMA7197",
+    "FMA13362",
+    "FMA13363",
+    "FMA13365",
+    "FMA15739",
+    "FMA15741",
+    "FMA15742",
+    "FMA15743",
+    "FMA15744",
+    "FMA15745",
+    "FMA15746"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 143 (PDF tr. 144, Hình 37.8)",
+  "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+  "sourcePage": 144,
+  "labels": []
+}

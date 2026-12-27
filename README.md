@@ -36,6 +36,17 @@ Kiểm tra lại toàn vẹn dữ liệu 3D, GLB tham chiếu & JSON:
 ```bash
 python scripts/build_index.py --verify
 python scripts/build_context_glbs.py --verify
+npm run sections:validate
+```
+
+## Mặt cắt 2D (Image Occlusion) & Deep-Dive GLB
+
+* Chọn bất kỳ cơ quan nào trên 3D → chuyển sang tab **`Mặt cắt`** trong thẻ thông tin:
+  * **Học (`Study`):** xem ảnh mặt cắt, bật/tắt lớp ô che và đọc chú thích kèm nguồn.
+  * **Che nhãn (`Occlusion`):** chế độ *Hide All, Test One* & *Click-to-Reveal*, phím tắt `Space` (lật), `1` (Nhớ), `2` (Ôn lại), lưu tiến độ vào `localStorage`.
+  * **Editor:** kéo chuột/chạm vẽ hoặc gắn ô che cho các nhãn `box: null`, sửa text/ghi chú/FMA, **Export JSON**, và hỗ trợ **Nạp ảnh / JSON cục bộ** (hoặc đặt riêng trong `public/sections/local/`, đã `.gitignore`).
+* Đặc tả kỹ thuật: [docs/HYBRID_SECTION_SPEC.md](docs/HYBRID_SECTION_SPEC.md).
+* Quy trình phối hợp Antigravity ↔ Gemini Web: [GEMINI_WORKFLOW.md](GEMINI_WORKFLOW.md).
 ```
 
 ## Đưa lên GitHub & Deploy HTTPS miễn phí

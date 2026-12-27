@@ -1,5 +1,7 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
 import ModuleHubApp, { type HubRoute } from './components/hub/ModuleHubApp';
+import EmbryologyTimeline from './components/hub/EmbryologyTimeline';
+import type { EmbryologySystemId } from './data/embryologyTimeline';
 import type { LessonTab } from './components/hub/LessonReader';
 import type { AtlasUrlState } from './types/anatomy';
 import { parseAtlasUrlState } from './utils/atlasUrlState';
@@ -9,7 +11,8 @@ const AtlasApp = lazy(() => import('./App'));
 
 type ParsedRoute =
   | { view: 'atlas'; urlState: AtlasUrlState }
-  | { view: 'hub'; hubRoute: HubRoute };
+  | { view: 'hub'; hubRoute: HubRoute }
+  | { view: 'embryology'; systemId: EmbryologySystemId };
 
 const VALID_TABS = new Set<LessonTab>(['summary', 'pdf', 'split', 'quiz', 'retry']);
 
@@ -59,6 +62,12 @@ function parseHash(rawHash: string): ParsedRoute {
   if (retryMatch) {
     return { view: 'hub', hubRoute: { kind: 'retry', moduleId: decodeURIComponent(retryMatch[1]) } };
   }
+  const embryoMatch = path.match(/^\/embryology(?:\/([^/]+))?/);
+  if (embryoMatch) {
+    const rawSys = embryoMatch[1] ? decodeURIComponent(embryoMatch[1]) : 'tieu-hoa';
+    const systemId: EmbryologySystemId = rawSys === 'tim-mach' ? 'tim-mach' : 'tieu-hoa';
+    return { view: 'embryology', systemId };
+  }
 
   return {
     view: 'atlas',
@@ -81,6 +90,9 @@ export default function RootRouter() {
 
   if (parsed.view === 'hub') {
     return <ModuleHubApp route={parsed.hubRoute} />;
+  }
+  if (parsed.view === 'embryology') {
+    return <EmbryologyTimeline systemId={parsed.systemId} />;
   }
 
   return (

@@ -126,8 +126,10 @@ export function getDistinctAnatomyColor(
   }
 
   if (
-    item.region === 'mouth_pharynx' ||
-    /\b(mouth|oral|tongue|salivary|parotid|submandibular|sublingual|pharynx|palate)\b/.test(en)
+    item.system !== 'skeletal' &&
+    item.system !== 'respiratory' &&
+    (item.region === 'mouth_pharynx' ||
+      /\b(mouth|oral|tongue|salivary|parotid|submandibular|sublingual|pharynx|palate)\b/.test(en))
   ) {
     return GROUPS.mouth_pharynx;
   }

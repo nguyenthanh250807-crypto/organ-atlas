@@ -1,0 +1,19 @@
+{
+  "plateId": "pt_tm_tube_folding_ab_cd",
+  "title": "Sự dài ra và gấp khúc của ống tim nguyên thủy (A–D)",
+  "image": "sections/images/pt_tm_tube_folding_ab_cd.png",
+  "width": 1147,
+  "height": 843,
+  "fmaIds": [
+    "FMA7088",
+    "FMA7096",
+    "FMA7098"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 4",
+  "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+  "sourcePage": 4,
+  "labels": []
+}

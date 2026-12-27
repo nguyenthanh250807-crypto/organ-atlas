@@ -9,29 +9,14 @@
     "legacy": false,
     "overviewVi": "Hệ xương tạo khung nâng đỡ cơ thể, bảo vệ nội tạng và phối hợp hệ cơ tạo vận động. Bao gồm xương sọ, cột sống, lồng ngực, đai vai/chi trên, khung chậu/chi dưới và răng.",
     "priority": 1,
-    "conceptCount": 582,
+    "conceptCount": 581,
     "coreCount": 45,
-    "objCount": 326,
+    "objCount": 311,
     "ta2MatchedCount": 75,
-    "viMappedCount": 582,
+    "viMappedCount": 581,
     "descVerifiedCount": 116,
     "sizeMB": 3.36,
     "shards": [
-      {
-        "file": "alimentary-hepatobiliary_pancreas.glb",
-        "sizeKB": 86.6,
-        "pieceCount": 9
-      },
-      {
-        "file": "alimentary-large_intestine.glb",
-        "sizeKB": 288.5,
-        "pieceCount": 8
-      },
-      {
-        "file": "alimentary-upper_gi.glb",
-        "sizeKB": 11.3,
-        "pieceCount": 2
-      },
       {
         "file": "respiratory-nose_larynx.glb",
         "sizeKB": 9.6,
@@ -96,16 +81,6 @@
         "file": "skeletal-vertebral_column.glb",
         "sizeKB": 631.4,
         "pieceCount": 48
-      },
-      {
-        "file": "urinary-lower_urinary.glb",
-        "sizeKB": 5.4,
-        "pieceCount": 2
-      },
-      {
-        "file": "urinary-upper_urinary.glb",
-        "sizeKB": 37.4,
-        "pieceCount": 4
       },
       {
         "file": "venous-thorax.glb",

@@ -1,0 +1,24 @@
+{
+  "plateId": "gp_celiac_sma_ima_arteries",
+  "title": "ĐM thân tạng, ĐM mạc treo tràng trên & dưới (đánh số 1–40)",
+  "image": "sections/images/gp_celiac_sma_ima_arteries.png",
+  "width": 702,
+  "height": 997,
+  "fmaIds": [
+    "FMA14812",
+    "FMA14749",
+    "FMA14750",
+    "FMA7148",
+    "FMA7206",
+    "FMA7196",
+    "FMA14545",
+    "FMA14547"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 18 (hình đánh số chưa kèm text đáp án trong PDF gốc)",
+  "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+  "sourcePage": 18,
+  "labels": []
+}

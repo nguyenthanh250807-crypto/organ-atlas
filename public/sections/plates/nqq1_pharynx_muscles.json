@@ -1,0 +1,17 @@
+{
+  "plateId": "nqq1_pharynx_muscles",
+  "title": "Các cơ của hầu — nhìn bên (Hình 21.3)",
+  "image": "sections/images/nqq1_pharynx_muscles.png",
+  "width": 776,
+  "height": 699,
+  "fmaIds": [
+    "FMA54877"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Bài Giảng Giải Phẫu Học Tập 1 — GS. Nguyễn Quang Quyền, tr. 369 (PDF tr. 370, Hình 21.3)",
+  "sourceFile": "409748836-Bai-Giảng-Giải-Phẫu-Học-Tập-1-Nguyễn-Quang-Quyền.pdf",
+  "sourcePage": 370,
+  "labels": []
+}

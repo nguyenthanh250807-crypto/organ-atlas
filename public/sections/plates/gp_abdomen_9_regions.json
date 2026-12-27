@@ -1,0 +1,23 @@
+{
+  "plateId": "gp_abdomen_9_regions",
+  "title": "Phân khu 9 vùng ổ bụng (đánh số 1–12)",
+  "image": "sections/images/gp_abdomen_9_regions.png",
+  "width": 768,
+  "height": 955,
+  "fmaIds": [
+    "FMA7148",
+    "FMA7197",
+    "FMA14545",
+    "FMA14546",
+    "FMA14547",
+    "FMA7207",
+    "FMA7208"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 8 (hình đánh số chưa kèm text đáp án trong PDF gốc)",
+  "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+  "sourcePage": 8,
+  "labels": []
+}

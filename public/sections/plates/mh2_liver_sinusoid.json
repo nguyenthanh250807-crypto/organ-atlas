@@ -1,0 +1,19 @@
+{
+  "plateId": "mh2_liver_sinusoid",
+  "title": "Siêu cấu trúc tế bào gan và mao mạch nan hoa (Hình 1)",
+  "image": "sections/images/mh2_liver_sinusoid.png",
+  "width": 732,
+  "height": 537,
+  "fmaIds": [
+    "FMA7197",
+    "FMA13362",
+    "FMA13363"
+  ],
+  "category": "histology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf, tr. 1",
+  "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+  "sourcePage": 1,
+  "labels": []
+}

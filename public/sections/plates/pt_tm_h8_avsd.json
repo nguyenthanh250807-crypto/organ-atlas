@@ -1,0 +1,85 @@
+{
+  "plateId": "pt_tm_h8_avsd",
+  "title": "Tật còn ống nhĩ thất chung (H.8)",
+  "image": "sections/images/pt_tm_h8_avsd.png",
+  "width": 429,
+  "height": 365,
+  "fmaIds": [
+    "FMA7088",
+    "FMA7234"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 13 (H.8)",
+  "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+  "sourcePage": 13,
+  "labels": [
+    {
+      "id": "pt_tm_h8_avsd_l1",
+      "text": "1. Thiếu vách nhĩ",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+    },
+    {
+      "id": "pt_tm_h8_avsd_l2",
+      "text": "2. Vách nhĩ",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+    },
+    {
+      "id": "pt_tm_h8_avsd_l3",
+      "text": "3. Lá van",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+    },
+    {
+      "id": "pt_tm_h8_avsd_l4",
+      "text": "4. Thiếu vách thất",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+    },
+    {
+      "id": "pt_tm_h8_avsd_l5",
+      "text": "5. Vách thất",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+    },
+    {
+      "id": "pt_tm_h8_avsd_l6",
+      "text": "6. Lá trước van mũ",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+    },
+    {
+      "id": "pt_tm_h8_avsd_l7",
+      "text": "7. Lá thành van 3 lá",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+    },
+    {
+      "id": "pt_tm_h8_avsd_l8",
+      "text": "8. Còn ống nhĩ thất chung",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+    },
+    {
+      "id": "pt_tm_h8_avsd_l9",
+      "text": "9. Vách thứ phát",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+    },
+    {
+      "id": "pt_tm_h8_avsd_l10",
+      "text": "10. Vách nguyên phát",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+    },
+    {
+      "id": "pt_tm_h8_avsd_l11",
+      "text": "11. Còn lỗ nguyên phát",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+    }
+  ]
+}

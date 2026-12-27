@@ -1,0 +1,81 @@
+{
+  "plateId": "th71_liver_surface",
+  "title": "Mặt tạng gan (Hình 3 — ghi chú PDF gốc)",
+  "image": "sections/images/th71_liver_surface.png",
+  "width": 537,
+  "height": 371,
+  "fmaIds": [
+    "FMA7197",
+    "FMA13362",
+    "FMA13363",
+    "FMA7202"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "7.1. HỆ TIÊU HOÁ_1.pdf (TBUMP - Module 2 - GP), tr. 7",
+  "sourceFile": "7.1. HỆ TIÊU HOÁ_1.pdf",
+  "sourcePage": 7,
+  "labels": [
+    {
+      "id": "th71_liver_surface_l1",
+      "text": "1. Cơ hoành",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7"
+    },
+    {
+      "id": "th71_liver_surface_l2",
+      "text": "2. Dây chằng tam giác phải",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7"
+    },
+    {
+      "id": "th71_liver_surface_l3",
+      "text": "3. Thùy phải",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7"
+    },
+    {
+      "id": "th71_liver_surface_l4",
+      "text": "4. Bờ dưới",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7"
+    },
+    {
+      "id": "th71_liver_surface_l5",
+      "text": "5. Túi mật",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7"
+    },
+    {
+      "id": "th71_liver_surface_l6",
+      "text": "6. Dây chằng tròn gan",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7"
+    },
+    {
+      "id": "th71_liver_surface_l7",
+      "text": "7. Thùy trái",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7"
+    },
+    {
+      "id": "th71_liver_surface_l8",
+      "text": "8. Dc liềm",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7"
+    },
+    {
+      "id": "th71_liver_surface_l9",
+      "text": "9. Dây chằng tam giác trái",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7"
+    },
+    {
+      "id": "th71_liver_surface_l10",
+      "text": "10. Dây chằng vành",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7"
+    }
+  ]
+}

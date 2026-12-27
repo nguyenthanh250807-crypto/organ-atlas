@@ -1,0 +1,20 @@
+{
+  "plateId": "pt_tm_ventricular_septum",
+  "title": "Sự ngăn tâm thất nguyên thủy (A–B)",
+  "image": "sections/images/pt_tm_ventricular_septum.png",
+  "width": 533,
+  "height": 273,
+  "fmaIds": [
+    "FMA7088",
+    "FMA7098",
+    "FMA8612",
+    "FMA3736"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 7",
+  "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+  "sourcePage": 7,
+  "labels": []
+}

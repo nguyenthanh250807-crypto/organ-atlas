@@ -1,0 +1,21 @@
+{
+  "plateId": "cdha_liver_couinaud_us",
+  "title": "Siêu âm phân thùy gan II, IV, VII, VIII (Hình 1)",
+  "image": "sections/images/cdha_liver_couinaud_us.png",
+  "width": 345,
+  "height": 254,
+  "fmaIds": [
+    "FMA15739",
+    "FMA15742",
+    "FMA15745",
+    "FMA15746",
+    "FMA10951"
+  ],
+  "category": "radiology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+  "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+  "sourcePage": 2,
+  "labels": []
+}

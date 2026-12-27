@@ -1,0 +1,64 @@
+{
+  "plateId": "th71_peritoneal_cavity",
+  "title": "Ổ phúc mạc — tầng dưới mạc treo kết tràng ngang (Hình 8)",
+  "image": "sections/images/th71_peritoneal_cavity.png",
+  "width": 398,
+  "height": 441,
+  "fmaIds": [
+    "FMA14546",
+    "FMA7207",
+    "FMA7208",
+    "FMA14545",
+    "FMA14547"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "7.1. HỆ TIÊU HOÁ_1.pdf (TBUMP - Module 2 - GP), tr. 12",
+  "sourceFile": "7.1. HỆ TIÊU HOÁ_1.pdf",
+  "sourcePage": 12,
+  "labels": [
+    {
+      "id": "th71_peritoneal_cavity_l1",
+      "text": "1. Mạc nối lớn",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12"
+    },
+    {
+      "id": "th71_peritoneal_cavity_l2",
+      "text": "2. Kết tràng ngang",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12"
+    },
+    {
+      "id": "th71_peritoneal_cavity_l3",
+      "text": "3. Mạc treo kết tràng ngang",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12"
+    },
+    {
+      "id": "th71_peritoneal_cavity_l4",
+      "text": "4. Góc tá hỗng tràng",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12"
+    },
+    {
+      "id": "th71_peritoneal_cavity_l5",
+      "text": "5. Mạc treo ruột",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12"
+    },
+    {
+      "id": "th71_peritoneal_cavity_l6",
+      "text": "6. Kết tràng xích ma",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12"
+    },
+    {
+      "id": "th71_peritoneal_cavity_l7",
+      "text": "7. Đoạn cuối hồi tràng",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12"
+    }
+  ]
+}

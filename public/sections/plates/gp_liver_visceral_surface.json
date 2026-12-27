@@ -1,0 +1,83 @@
+{
+  "plateId": "gp_liver_visceral_surface",
+  "title": "Mặt tạng gan và túi mật",
+  "image": "sections/images/gp_liver_visceral_surface.png",
+  "width": 766,
+  "height": 599,
+  "fmaIds": [
+    "FMA7197",
+    "FMA13362",
+    "FMA13363",
+    "FMA13365",
+    "FMA7202",
+    "FMA14668"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 15",
+  "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+  "sourcePage": 15,
+  "labels": [
+    {
+      "id": "gp_liver_visceral_surface_l1",
+      "text": "1. Thùy vuông",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15"
+    },
+    {
+      "id": "gp_liver_visceral_surface_l2",
+      "text": "2. Ống gan riêng P và T",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15"
+    },
+    {
+      "id": "gp_liver_visceral_surface_l3",
+      "text": "3. Khe dây chằng tròn",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15"
+    },
+    {
+      "id": "gp_liver_visceral_surface_l4",
+      "text": "4. Thùy gan trái",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15"
+    },
+    {
+      "id": "gp_liver_visceral_surface_l5",
+      "text": "5. Khe dây chằng tĩnh mạch",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15"
+    },
+    {
+      "id": "gp_liver_visceral_surface_l6",
+      "text": "6. Thùy đuôi",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15"
+    },
+    {
+      "id": "gp_liver_visceral_surface_l7",
+      "text": "7. Cửa gan",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15"
+    },
+    {
+      "id": "gp_liver_visceral_surface_l9",
+      "text": "9. Cổ túi mật",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15"
+    },
+    {
+      "id": "gp_liver_visceral_surface_l10",
+      "text": "10. Thân túi mật",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15"
+    },
+    {
+      "id": "gp_liver_visceral_surface_l11",
+      "text": "11. Đáy túi mật",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15"
+    }
+  ]
+}

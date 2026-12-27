@@ -1,0 +1,25 @@
+{
+  "plateId": "cdha_liver_couinaud_diagram",
+  "title": "Sơ đồ phân thùy gan Couinaud I–VIII & TM trên gan (Hình 1)",
+  "image": "sections/images/cdha_liver_couinaud_diagram.png",
+  "width": 494,
+  "height": 401,
+  "fmaIds": [
+    "FMA7197",
+    "FMA13365",
+    "FMA15739",
+    "FMA15741",
+    "FMA15742",
+    "FMA15743",
+    "FMA15744",
+    "FMA15745",
+    "FMA15746"
+  ],
+  "category": "radiology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+  "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+  "sourcePage": 2,
+  "labels": []
+}

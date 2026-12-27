@@ -1,0 +1,20 @@
+{
+  "plateId": "pt_h4_gallbladder_pancreas",
+  "title": "Vị trí xuất hiện mầm gan, túi mật và tụy (Hình 4)",
+  "image": "sections/images/pt_h4_gallbladder_pancreas.png",
+  "width": 493,
+  "height": 441,
+  "fmaIds": [
+    "FMA7197",
+    "FMA7202",
+    "FMA63120",
+    "FMA7148"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+  "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+  "sourcePage": 4,
+  "labels": []
+}

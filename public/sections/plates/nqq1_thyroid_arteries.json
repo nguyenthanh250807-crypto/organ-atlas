@@ -1,0 +1,18 @@
+{
+  "plateId": "nqq1_thyroid_arteries",
+  "title": "Tuyến giáp và các động mạch cấp máu (Hình 23.4)",
+  "image": "sections/images/nqq1_thyroid_arteries.png",
+  "width": 768,
+  "height": 459,
+  "fmaIds": [
+    "FMA9668",
+    "FMA7394"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Bài Giảng Giải Phẫu Học Tập 1 — GS. Nguyễn Quang Quyền, tr. 400 (PDF tr. 401, Hình 23.4)",
+  "sourceFile": "409748836-Bai-Giảng-Giải-Phẫu-Học-Tập-1-Nguyễn-Quang-Quyền.pdf",
+  "sourcePage": 401,
+  "labels": []
+}

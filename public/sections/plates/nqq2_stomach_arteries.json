@@ -1,0 +1,19 @@
+{
+  "plateId": "nqq2_stomach_arteries",
+  "title": "Sơ đồ động mạch dạ dày (Hình 34.7)",
+  "image": "sections/images/nqq2_stomach_arteries.png",
+  "width": 818,
+  "height": 588,
+  "fmaIds": [
+    "FMA7148",
+    "FMA14812",
+    "FMA7196"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 109 (PDF tr. 110, Hình 34.7)",
+  "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+  "sourcePage": 110,
+  "labels": []
+}

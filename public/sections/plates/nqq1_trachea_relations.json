@@ -1,0 +1,19 @@
+{
+  "plateId": "nqq1_trachea_relations",
+  "title": "Hình thể ngoài và liên quan của khí quản (Hình 23.1)",
+  "image": "sections/images/nqq1_trachea_relations.png",
+  "width": 722,
+  "height": 523,
+  "fmaIds": [
+    "FMA7394",
+    "FMA7396",
+    "FMA7395"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Bài Giảng Giải Phẫu Học Tập 1 — GS. Nguyễn Quang Quyền, tr. 398 (PDF tr. 399, Hình 23.1)",
+  "sourceFile": "409748836-Bai-Giảng-Giải-Phẫu-Học-Tập-1-Nguyễn-Quang-Quyền.pdf",
+  "sourcePage": 399,
+  "labels": []
+}

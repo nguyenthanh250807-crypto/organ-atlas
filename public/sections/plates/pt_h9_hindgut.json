@@ -1,0 +1,19 @@
+{
+  "plateId": "pt_h9_hindgut",
+  "title": "Sự phát triển của ruột sau và vách niệu – trực tràng (Hình 9)",
+  "image": "sections/images/pt_h9_hindgut.png",
+  "width": 846,
+  "height": 283,
+  "fmaIds": [
+    "FMA14544",
+    "FMA14547",
+    "FMA15900"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
+  "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+  "sourcePage": 7,
+  "labels": []
+}

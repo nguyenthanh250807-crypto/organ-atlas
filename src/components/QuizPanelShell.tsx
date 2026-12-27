@@ -242,36 +242,38 @@ export default function QuizPanelShell({
           className="flex shrink-0 items-center gap-1"
           onPointerDown={(e) => e.stopPropagation()}
         >
-          {/* Dock mode switcher (desktop) */}
-          <div className="hidden items-center gap-0.5 rounded-md border border-slate-800 bg-slate-950/60 p-0.5 lg:inline-flex">
-            <button
-              type="button"
-              onClick={() => onChangeDockMode('side')}
-              title="Đặt khung câu hỏi ở cạnh phải (không che 3D)"
-              className={modeBtnClass(dockMode === 'side')}
-            >
-              <PanelRight className="h-3 w-3" />
-              Cạnh
-            </button>
-            <button
-              type="button"
-              onClick={() => onChangeDockMode('bottom')}
-              title="Đặt khung câu hỏi ở phía dưới (không che 3D)"
-              className={modeBtnClass(dockMode === 'bottom')}
-            >
-              <PanelBottom className="h-3 w-3" />
-              Dưới
-            </button>
-            <button
-              type="button"
-              onClick={() => onChangeDockMode('float')}
-              title="Kéo thả & đổi kích thước tự do"
-              className={modeBtnClass(dockMode === 'float')}
-            >
-              <Move className="h-3 w-3" />
-              Tự do
-            </button>
-          </div>
+          {/* Dock mode switcher (desktop, hidden when collapsed so close X never clips) */}
+          {!collapsed && (
+            <div className="hidden items-center gap-0.5 rounded-md border border-slate-800 bg-slate-950/60 p-0.5 lg:inline-flex">
+              <button
+                type="button"
+                onClick={() => onChangeDockMode('side')}
+                title="Đặt khung câu hỏi ở cạnh phải (không che 3D)"
+                className={modeBtnClass(dockMode === 'side')}
+              >
+                <PanelRight className="h-3 w-3" />
+                Cạnh
+              </button>
+              <button
+                type="button"
+                onClick={() => onChangeDockMode('bottom')}
+                title="Đặt khung câu hỏi ở phía dưới (không che 3D)"
+                className={modeBtnClass(dockMode === 'bottom')}
+              >
+                <PanelBottom className="h-3 w-3" />
+                Dưới
+              </button>
+              <button
+                type="button"
+                onClick={() => onChangeDockMode('float')}
+                title="Kéo thả & đổi kích thước tự do"
+                className={modeBtnClass(dockMode === 'float')}
+              >
+                <Move className="h-3 w-3" />
+                Tự do
+              </button>
+            </div>
+          )}
 
           {effectiveDockMode === 'float' && (
             <button

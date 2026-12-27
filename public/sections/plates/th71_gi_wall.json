@@ -1,0 +1,52 @@
+{
+  "plateId": "th71_gi_wall",
+  "title": "Cấu tạo thành ống tiêu hóa (Hình 1)",
+  "image": "sections/images/th71_gi_wall.png",
+  "width": 388,
+  "height": 339,
+  "fmaIds": [
+    "FMA7148",
+    "FMA7206",
+    "FMA7207",
+    "FMA7208",
+    "FMA14546"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "7.1. HỆ TIÊU HOÁ_1.pdf (TBUMP - Module 2 - GP), tr. 2",
+  "sourceFile": "7.1. HỆ TIÊU HOÁ_1.pdf",
+  "sourcePage": 2,
+  "labels": [
+    {
+      "id": "th71_gi_wall_l1",
+      "text": "1. Lớp thanh mạc",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 2"
+    },
+    {
+      "id": "th71_gi_wall_l2",
+      "text": "2. Tấm dưới thanh mạc",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 2"
+    },
+    {
+      "id": "th71_gi_wall_l3",
+      "text": "3. Lớp cơ",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 2"
+    },
+    {
+      "id": "th71_gi_wall_l4",
+      "text": "4. Lớp dưới niêm mạc",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 2"
+    },
+    {
+      "id": "th71_gi_wall_l5",
+      "text": "5. Lớp niêm mạc",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 2"
+    }
+  ]
+}

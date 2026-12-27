@@ -1,0 +1,21 @@
+{
+  "plateId": "pt_tm_aortic_arches",
+  "title": "Các cung động mạch chủ phôi thai và biến đổi (A–D)",
+  "image": "sections/images/pt_tm_aortic_arches.png",
+  "width": 492,
+  "height": 559,
+  "fmaIds": [
+    "FMA3768",
+    "FMA3932",
+    "FMA4058",
+    "FMA4694",
+    "FMA50872"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 9",
+  "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+  "sourcePage": 9,
+  "labels": []
+}

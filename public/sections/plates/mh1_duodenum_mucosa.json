@@ -1,0 +1,17 @@
+{
+  "plateId": "mh1_duodenum_mucosa",
+  "title": "Cấu tạo vi thể niêm mạc tá tràng (Hình 12)",
+  "image": "sections/images/mh1_duodenum_mucosa.png",
+  "width": 427,
+  "height": 493,
+  "fmaIds": [
+    "FMA7206"
+  ],
+  "category": "histology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 7",
+  "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+  "sourcePage": 7,
+  "labels": []
+}

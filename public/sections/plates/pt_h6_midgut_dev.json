@@ -1,0 +1,22 @@
+{
+  "plateId": "pt_h6_midgut_dev",
+  "title": "Sự phát triển của ruột giữa và quai ruột nguyên thủy (Hình 6)",
+  "image": "sections/images/pt_h6_midgut_dev.png",
+  "width": 409,
+  "height": 240,
+  "fmaIds": [
+    "FMA7206",
+    "FMA7207",
+    "FMA7208",
+    "FMA14541",
+    "FMA14542",
+    "FMA14545"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 5",
+  "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+  "sourcePage": 5,
+  "labels": []
+}

@@ -1,0 +1,20 @@
+{
+  "plateId": "tvm2_rectus_sheath",
+  "title": "Bao cơ thẳng bụng cắt ngang trên rốn và dưới rốn (Hình 6.5)",
+  "image": "sections/images/tvm2_rectus_sheath.png",
+  "width": 606,
+  "height": 405,
+  "fmaIds": [
+    "FMA20278",
+    "FMA13335",
+    "FMA13336",
+    "FMA13337"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Giải phẫu người Tập 2 — GS.TS.BS Trịnh Văn Minh, tr. 92 (PDF tr. 85, Hình 6.5)",
+  "sourceFile": "Giải phẫu người tập 2-Trịnh Văn Minh.pdf",
+  "sourcePage": 85,
+  "labels": []
+}

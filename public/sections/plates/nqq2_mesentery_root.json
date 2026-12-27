@@ -1,0 +1,22 @@
+{
+  "plateId": "nqq2_mesentery_root",
+  "title": "Rễ của mạc treo ruột non (Hình 38.5)",
+  "image": "sections/images/nqq2_mesentery_root.png",
+  "width": 750,
+  "height": 662,
+  "fmaIds": [
+    "FMA7207",
+    "FMA7208",
+    "FMA7206",
+    "FMA14545",
+    "FMA14749",
+    "FMA14332"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 160 (PDF tr. 161, Hình 38.5)",
+  "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+  "sourcePage": 161,
+  "labels": []
+}

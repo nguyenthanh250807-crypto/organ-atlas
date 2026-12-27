@@ -1,0 +1,50 @@
+{
+  "plateId": "th71_omenta",
+  "title": "Mạc nối nhỏ và mạc nối lớn (Hình 4)",
+  "image": "sections/images/th71_omenta.png",
+  "width": 529,
+  "height": 394,
+  "fmaIds": [
+    "FMA7148",
+    "FMA7197",
+    "FMA7206"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "7.1. HỆ TIÊU HOÁ_1.pdf (TBUMP - Module 2 - GP), tr. 10",
+  "sourceFile": "7.1. HỆ TIÊU HOÁ_1.pdf",
+  "sourcePage": 10,
+  "labels": [
+    {
+      "id": "th71_omenta_l1",
+      "text": "1. Mạc nối nhỏ",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 10"
+    },
+    {
+      "id": "th71_omenta_l2",
+      "text": "2. Dây chằng gan tá tràng",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 10"
+    },
+    {
+      "id": "th71_omenta_l3",
+      "text": "3. Mạc nối lớn",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 10"
+    },
+    {
+      "id": "th71_omenta_l4",
+      "text": "4. Bờ cong vị nhỏ",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 10"
+    },
+    {
+      "id": "th71_omenta_l5",
+      "text": "5. Bờ cong vị lớn",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 10"
+    }
+  ]
+}

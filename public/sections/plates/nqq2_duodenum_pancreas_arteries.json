@@ -1,0 +1,21 @@
+{
+  "plateId": "nqq2_duodenum_pancreas_arteries",
+  "title": "Sơ đồ động mạch của tá tràng và tụy (Hình 36.7)",
+  "image": "sections/images/nqq2_duodenum_pancreas_arteries.png",
+  "width": 817,
+  "height": 537,
+  "fmaIds": [
+    "FMA7206",
+    "FMA63120",
+    "FMA14812",
+    "FMA14749",
+    "FMA14329"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 130 (PDF tr. 131, Hình 36.7)",
+  "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+  "sourcePage": 131,
+  "labels": []
+}

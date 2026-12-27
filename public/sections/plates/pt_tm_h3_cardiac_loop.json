@@ -1,0 +1,111 @@
+{
+  "plateId": "pt_tm_h3_cardiac_loop",
+  "title": "Sự gấp khúc và hình thành các buồng tim qua các giai đoạn (H.3)",
+  "image": "sections/images/pt_tm_h3_cardiac_loop.png",
+  "width": 448,
+  "height": 615,
+  "fmaIds": [
+    "FMA7088",
+    "FMA7096",
+    "FMA7098",
+    "FMA4706"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 5 (H.3)",
+  "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+  "sourcePage": 5,
+  "labels": [
+    {
+      "id": "pt_tm_h3_cardiac_loop_l1",
+      "text": "1. hành tim",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+    },
+    {
+      "id": "pt_tm_h3_cardiac_loop_l2",
+      "text": "2. Tâm thất",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+    },
+    {
+      "id": "pt_tm_h3_cardiac_loop_l3",
+      "text": "3. Tâm nhĩ",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+    },
+    {
+      "id": "pt_tm_h3_cardiac_loop_l4",
+      "text": "4. Xoang TM",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+    },
+    {
+      "id": "pt_tm_h3_cardiac_loop_l5",
+      "text": "5. Rễ ĐM",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+    },
+    {
+      "id": "pt_tm_h3_cardiac_loop_l6",
+      "text": "6. Màng ngoài tim",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+    },
+    {
+      "id": "pt_tm_h3_cardiac_loop_l7",
+      "text": "7. Khoang màng ngoài tim",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+    },
+    {
+      "id": "pt_tm_h3_cardiac_loop_l8",
+      "text": "8. Rãnh hành thất",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+    },
+    {
+      "id": "pt_tm_h3_cardiac_loop_l9",
+      "text": "9. Nhĩ trái",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+    },
+    {
+      "id": "pt_tm_h3_cardiac_loop_l10",
+      "text": "10. tâm thất trái",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+    },
+    {
+      "id": "pt_tm_h3_cardiac_loop_l11",
+      "text": "11. Thân ĐM",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+    },
+    {
+      "id": "pt_tm_h3_cardiac_loop_l12",
+      "text": "12. Nhĩ phải",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+    },
+    {
+      "id": "pt_tm_h3_cardiac_loop_l13",
+      "text": "13. Nón ĐM",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+    },
+    {
+      "id": "pt_tm_h3_cardiac_loop_l14",
+      "text": "14. Phần vách thất phải",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+    },
+    {
+      "id": "pt_tm_h3_cardiac_loop_l15",
+      "text": "15. Rãnh liên thất",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+    }
+  ]
+}

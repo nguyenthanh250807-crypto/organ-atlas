@@ -1,0 +1,68 @@
+{
+  "plateId": "gp_oral_palate",
+  "title": "Ổ miệng, khẩu cái mềm và eo họng",
+  "image": "sections/images/gp_oral_palate.png",
+  "width": 586,
+  "height": 781,
+  "fmaIds": [
+    "FMA55021",
+    "FMA54640",
+    "FMA54877"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 1",
+  "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+  "sourcePage": 1,
+  "labels": [
+    {
+      "id": "gp_oral_palate_l1",
+      "text": "1. Khẩu cái mềm",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1"
+    },
+    {
+      "id": "gp_oral_palate_l2",
+      "text": "2. Cơ khẩu cái-hầu",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1"
+    },
+    {
+      "id": "gp_oral_palate_l3",
+      "text": "3. Lưỡi gà",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1"
+    },
+    {
+      "id": "gp_oral_palate_l4",
+      "text": "4. Cung khẩu cái hầu",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1"
+    },
+    {
+      "id": "gp_oral_palate_l5",
+      "text": "5. Cung khẩu cái lưỡi",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1"
+    },
+    {
+      "id": "gp_oral_palate_l6",
+      "text": "6. Hạnh nhâu khẩu cái",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1"
+    },
+    {
+      "id": "gp_oral_palate_l7",
+      "text": "7. Lưng lưỡi",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1"
+    },
+    {
+      "id": "gp_oral_palate_l8",
+      "text": "8. Khẩu hầu",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1"
+    }
+  ]
+}

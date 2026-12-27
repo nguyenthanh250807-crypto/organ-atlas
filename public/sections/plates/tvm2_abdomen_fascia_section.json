@@ -1,0 +1,22 @@
+{
+  "plateId": "tvm2_abdomen_fascia_section",
+  "title": "Thiết đồ cắt ngang ổ bụng dưới mạc treo đại tràng ngang (Hình 16.17)",
+  "image": "sections/images/tvm2_abdomen_fascia_section.png",
+  "width": 636,
+  "height": 431,
+  "fmaIds": [
+    "FMA7206",
+    "FMA63120",
+    "FMA14545",
+    "FMA14547",
+    "FMA14749",
+    "FMA10951"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Giải phẫu người Tập 2 — GS.TS.BS Trịnh Văn Minh, tr. 250 (PDF tr. 240, Hình 16.17)",
+  "sourceFile": "Giải phẫu người tập 2-Trịnh Văn Minh.pdf",
+  "sourcePage": 240,
+  "labels": []
+}

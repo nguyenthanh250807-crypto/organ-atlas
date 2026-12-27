@@ -1,0 +1,62 @@
+{
+  "plateId": "th71_duodenum_pancreas",
+  "title": "Hình thể ngoài khối tá tụy (Hình 2)",
+  "image": "sections/images/th71_duodenum_pancreas.png",
+  "width": 321,
+  "height": 292,
+  "fmaIds": [
+    "FMA63120",
+    "FMA10419",
+    "FMA7206"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "7.1. HỆ TIÊU HOÁ_1.pdf (TBUMP - Module 2 - GP), tr. 5",
+  "sourceFile": "7.1. HỆ TIÊU HOÁ_1.pdf",
+  "sourcePage": 5,
+  "labels": [
+    {
+      "id": "th71_duodenum_pancreas_l1",
+      "text": "1. Mỏm móc",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 5"
+    },
+    {
+      "id": "th71_duodenum_pancreas_l2",
+      "text": "2. Ống tụy chính",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 5"
+    },
+    {
+      "id": "th71_duodenum_pancreas_l3",
+      "text": "3. Ống tụy phụ",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 5"
+    },
+    {
+      "id": "th71_duodenum_pancreas_l4",
+      "text": "4. Đầu tuỵ",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 5"
+    },
+    {
+      "id": "th71_duodenum_pancreas_l5",
+      "text": "5. Thân tuỵ",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 5"
+    },
+    {
+      "id": "th71_duodenum_pancreas_l6",
+      "text": "6. Đuôi tuỵ",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 5"
+    },
+    {
+      "id": "th71_duodenum_pancreas_l7",
+      "text": "7. Khuyết tuỵ",
+      "box": null,
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 5"
+    }
+  ]
+}

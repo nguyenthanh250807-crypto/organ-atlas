@@ -1,0 +1,19 @@
+{
+  "plateId": "nqq2_heart_conduction",
+  "title": "Sơ đồ hệ thống dẫn truyền của tim (Hình 32.13)",
+  "image": "sections/images/nqq2_heart_conduction.png",
+  "width": 761,
+  "height": 624,
+  "fmaIds": [
+    "FMA7088",
+    "FMA7096",
+    "FMA7098"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 86 (PDF tr. 87, Hình 32.13)",
+  "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+  "sourcePage": 87,
+  "labels": []
+}

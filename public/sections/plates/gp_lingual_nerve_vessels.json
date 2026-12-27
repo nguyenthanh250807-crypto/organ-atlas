@@ -1,0 +1,50 @@
+{
+  "plateId": "gp_lingual_nerve_vessels",
+  "title": "Thần kinh và động mạch vùng lưỡi – dưới hàm",
+  "image": "sections/images/gp_lingual_nerve_vessels.png",
+  "width": 471,
+  "height": 779,
+  "fmaIds": [
+    "FMA54640",
+    "FMA59802",
+    "FMA59803"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 4",
+  "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+  "sourcePage": 4,
+  "labels": [
+    {
+      "id": "gp_lingual_nerve_vessels_l1",
+      "text": "1. thần kinh lưỡi",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 4"
+    },
+    {
+      "id": "gp_lingual_nerve_vessels_l2",
+      "text": "2. thần kinh thừng nhĩ",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 4"
+    },
+    {
+      "id": "gp_lingual_nerve_vessels_l3",
+      "text": "3. hạch dưới hàm",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 4"
+    },
+    {
+      "id": "gp_lingual_nerve_vessels_l4",
+      "text": "4. thần kinh hạ thiệt",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 4"
+    },
+    {
+      "id": "gp_lingual_nerve_vessels_l5",
+      "text": "5. ĐM lưỡi",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 4"
+    }
+  ]
+}

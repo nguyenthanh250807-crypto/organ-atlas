@@ -1,0 +1,20 @@
+{
+  "plateId": "nqq2_lung_tree_bronchi",
+  "title": "Cây phế quản và các phế quản phân thùy (Hình 31.5)",
+  "image": "sections/images/nqq2_lung_tree_bronchi.png",
+  "width": 769,
+  "height": 649,
+  "fmaIds": [
+    "FMA7394",
+    "FMA7395",
+    "FMA7396",
+    "FMA7309"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 66 (PDF tr. 67, Hình 31.5)",
+  "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+  "sourcePage": 67,
+  "labels": []
+}

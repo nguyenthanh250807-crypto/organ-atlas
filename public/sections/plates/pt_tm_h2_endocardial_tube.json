@@ -1,0 +1,17 @@
+{
+  "plateId": "pt_tm_h2_endocardial_tube",
+  "title": "Cắt ngang diện tim: tạo ống tim nội mô duy nhất (H.2, ngày 17–22)",
+  "image": "sections/images/pt_tm_h2_endocardial_tube.png",
+  "width": 621,
+  "height": 450,
+  "fmaIds": [
+    "FMA7088"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 3 (H.2)",
+  "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+  "sourcePage": 3,
+  "labels": []
+}

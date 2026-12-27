@@ -1,0 +1,19 @@
+{
+  "plateId": "nqq2_pancreas_embryo",
+  "title": "Sơ đồ phát triển phôi thai của tụy (Hình 36.5)",
+  "image": "sections/images/nqq2_pancreas_embryo.png",
+  "width": 626,
+  "height": 362,
+  "fmaIds": [
+    "FMA63120",
+    "FMA10419",
+    "FMA7206"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 124 (PDF tr. 125, Hình 36.5)",
+  "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+  "sourcePage": 125,
+  "labels": []
+}

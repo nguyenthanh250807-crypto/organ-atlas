@@ -10,3 +10,10 @@ scripts/vi_refs/
 scripts/module_sources/
 scripts/__pycache__/
 public/models/*.obj
+
+# File tạm cho quy trình Antigravity <-> Gemini Web
+task_brief.md
+SETUP_GEMINI_WORKFLOW.md
+
+# Ảnh/JSON mặt cắt cá nhân (tùy chọn không đưa lên Git)
+public/sections/local/

@@ -1,0 +1,18 @@
+{
+  "plateId": "tn72_renal_fascia",
+  "title": "Mạc thận (Hình 1)",
+  "image": "sections/images/tn72_renal_fascia.png",
+  "width": 648,
+  "height": 498,
+  "fmaIds": [
+    "FMA7204",
+    "FMA7205"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 2)",
+  "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+  "sourcePage": 2,
+  "labels": []
+}

@@ -1,0 +1,22 @@
+{
+  "plateId": "pt_h5_stomach_liver_pancreas",
+  "title": "Hình thành dạ dày, gan, đường mật và tụy: ngày 30–42 (Hình 5)",
+  "image": "sections/images/pt_h5_stomach_liver_pancreas.png",
+  "width": 887,
+  "height": 535,
+  "fmaIds": [
+    "FMA7148",
+    "FMA7197",
+    "FMA7202",
+    "FMA63120",
+    "FMA10419",
+    "FMA14668"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+  "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+  "sourcePage": 4,
+  "labels": []
+}

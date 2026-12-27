@@ -1,0 +1,17 @@
+{
+  "plateId": "nqq2_diaphragm_crura",
+  "title": "Các cột trụ và dây chằng của cơ hoành (Hình 29.20)",
+  "image": "sections/images/nqq2_diaphragm_crura.png",
+  "width": 803,
+  "height": 589,
+  "fmaIds": [
+    "FMA13295"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 45 (PDF tr. 46, Hình 29.20)",
+  "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+  "sourcePage": 46,
+  "labels": []
+}

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   Box,
+  Clock,
   Download,
   Info,
   Layers,
@@ -290,6 +291,15 @@ export default function ModuleHubApp({ route }: ModuleHubAppProps) {
           </div>
 
           <div className="flex items-center gap-1.5">
+            <a
+              href={`#/embryology/${activeModuleId === 'tim-mach' ? 'tim-mach' : 'tieu-hoa'}`}
+              className="hidden items-center gap-1 rounded-full border border-amber-400/40 bg-amber-500/10 px-2.5 py-1 text-[11px] font-bold text-amber-200 transition hover:bg-amber-500/20 md:inline-flex"
+              title="Timeline Phôi thai học (Tiêu hóa & Tim mạch)"
+            >
+              <Clock className="h-3 w-3" />
+              Phôi thai
+            </a>
+
             <button
               type="button"
               onClick={() => {

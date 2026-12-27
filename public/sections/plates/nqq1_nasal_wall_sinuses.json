@@ -1,0 +1,17 @@
+{
+  "plateId": "nqq1_nasal_wall_sinuses",
+  "title": "Thành mũi ngoài và hình chiếu các xoang cạnh mũi (Hình 24.3)",
+  "image": "sections/images/nqq1_nasal_wall_sinuses.png",
+  "width": 787,
+  "height": 485,
+  "fmaIds": [
+    "FMA54736"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Bài Giảng Giải Phẫu Học Tập 1 — GS. Nguyễn Quang Quyền, tr. 408 (PDF tr. 409, Hình 24.3)",
+  "sourceFile": "409748836-Bai-Giảng-Giải-Phẫu-Học-Tập-1-Nguyễn-Quang-Quyền.pdf",
+  "sourcePage": 409,
+  "labels": []
+}

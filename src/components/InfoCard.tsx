@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import {
   BookOpen,
   ChevronDown,
@@ -9,13 +9,18 @@ import {
   ExternalLink,
   EyeOff,
   Focus,
+  Layers,
   Link2,
   Microscope,
   X,
 } from 'lucide-react';
 import type { OrganItem } from '../types/anatomy';
 import type { HistologyEmbryologyEntry, HistologyEmbryologyMap } from '../types/moduleHub';
+import type { SectionIndex, SectionPlate } from '../types/sections';
+import { loadSectionIndex, matchPlatesForOrgan } from '../utils/sectionsLoader';
 import type { LiveQuizFormat } from './QuizFormatBar';
+import SectionPanel from './SectionPanel';
+import DeepDiveViewerModal from './DeepDiveViewerModal';
 
 const BASE = import.meta.env.BASE_URL;
 let cachedHeMap: HistologyEmbryologyMap | null = null;
@@ -57,6 +62,7 @@ interface InfoCardProps {
   matchingBundle?: { id: string; nameVi: string } | null;
   isBundleActive?: boolean;
   onEnterBundle?: (bundleId: string) => void;
+  onOpenDeepDive?: (plate: SectionPlate) => void;
 }
 
 export default function InfoCard({
@@ -81,10 +87,69 @@ export default function InfoCard({
   matchingBundle,
   isBundleActive,
   onEnterBundle,
+  onOpenDeepDive,
 }: InfoCardProps) {
-  const [cardTab, setCardTab] = useState<'macro' | 'micro'>('macro');
+  const [cardTab, setCardTab] = useState<'macro' | 'micro' | 'sections'>('macro');
   const [piecesOpen, setPiecesOpen] = useState<boolean>(false);
   const [heMap, setHeMap] = useState<HistologyEmbryologyMap | null>(cachedHeMap);
+  const [sectionIndex, setSectionIndex] = useState<SectionIndex | null>(null);
+  const [sectionIndexLoading, setSectionIndexLoading] = useState(false);
+  const [sectionIndexError, setSectionIndexError] = useState<string | null>(null);
+  const [deepDivePlate, setDeepDivePlate] = useState<SectionPlate | null>(null);
+
+  const handleOpenDeepDive = useCallback(
+    (plate: SectionPlate) => {
+      if (onOpenDeepDive) {
+        onOpenDeepDive(plate);
+      } else {
+        setDeepDivePlate(plate);
+      }
+    },
+    [onOpenDeepDive],
+  );
+
+  const fetchSectionIndex = useCallback(() => {
+    setSectionIndexLoading(true);
+    setSectionIndexError(null);
+    loadSectionIndex()
+      .then((index) => {
+        setSectionIndex(index);
+        setSectionIndexLoading(false);
+      })
+      .catch((error: unknown) => {
+        setSectionIndexError(
+          error instanceof Error
+            ? error.message
+            : 'Không thể tải danh mục mặt cắt 2D.',
+        );
+        setSectionIndexLoading(false);
+      });
+  }, []);
+
+  useEffect(() => {
+    if (
+      cardTab === 'sections' &&
+      sectionIndex === null &&
+      !sectionIndexLoading &&
+      sectionIndexError === null
+    ) {
+      fetchSectionIndex();
+    }
+  }, [
+    cardTab,
+    sectionIndex,
+    sectionIndexLoading,
+    sectionIndexError,
+    fetchSectionIndex,
+  ]);
+
+  const matchedSectionCount = useMemo(() => {
+    if (!sectionIndex || !item) {
+      return 0;
+    }
+    return matchPlatesForOrgan(sectionIndex.plates, item.id, item.parentId).plates
+      .length;
+  }, [sectionIndex, item]);
 
   useEffect(() => {
     setPiecesOpen(false);
@@ -169,34 +234,49 @@ export default function InfoCard({
         </span>
       </div>
 
-      {/* Tabs: Đại thể 3D | Vi thể & Mô phôi */}
-      <div className="mt-2.5 grid grid-cols-2 gap-1 rounded-lg border border-slate-800 bg-slate-950/70 p-0.5">
+      {/* Tabs: Đại thể | Vi thể | Mặt cắt */}
+      <div className="mt-2.5 grid grid-cols-3 gap-1 rounded-lg border border-slate-800 bg-slate-950/70 p-0.5">
         <button
           type="button"
           onClick={() => setCardTab('macro')}
-          className={`rounded-md px-2 py-1 text-[11px] font-semibold transition ${
+          className={`rounded-md px-1.5 py-1 text-[11px] font-semibold transition ${
             cardTab === 'macro'
               ? 'bg-[#1E2024] text-[#7DD1FF] shadow'
               : 'text-slate-400 hover:text-slate-200'
           }`}
         >
-          Đại thể 3D
+          Đại thể
         </button>
         <button
           type="button"
           onClick={() => setCardTab('micro')}
-          className={`flex items-center justify-center gap-1 rounded-md px-2 py-1 text-[11px] font-semibold transition ${
+          className={`flex items-center justify-center gap-1 rounded-md px-1.5 py-1 text-[11px] font-semibold transition ${
             cardTab === 'micro'
               ? 'bg-[#1E2024] text-[#7DD1FF] shadow'
               : 'text-slate-400 hover:text-slate-200'
           }`}
         >
-          <Microscope className="h-3 w-3" />
-          Vi thể &amp; Mô phôi
+          <Microscope className="h-3 w-3 shrink-0" />
+          Vi thể
+        </button>
+        <button
+          type="button"
+          onClick={() => setCardTab('sections')}
+          className={`flex items-center justify-center gap-1 rounded-md px-1.5 py-1 text-[11px] font-semibold transition ${
+            cardTab === 'sections'
+              ? 'bg-[#1E2024] text-[#7DD1FF] shadow'
+              : 'text-slate-400 hover:text-slate-200'
+          }`}
+        >
+          <Layers className="h-3 w-3 shrink-0" />
+          <span>Mặt cắt</span>
+          {sectionIndex !== null && matchedSectionCount > 0 && (
+            <span className="text-[10px] text-[#7DD1FF]">({matchedSectionCount})</span>
+          )}
         </button>
       </div>
 
-      {cardTab === 'macro' ? (
+      {cardTab === 'macro' && (
         <>
           {hintsOn && item.hint && (
             <div className="mt-2 rounded-md border border-amber-500/30 bg-amber-500/10 px-2.5 py-1.5 text-xs text-amber-200">
@@ -212,7 +292,9 @@ export default function InfoCard({
             Nguồn: {item.descriptionSource ?? 'Chưa có trong PDF đối chiếu'}
           </p>
         </>
-      ) : (
+      )}
+
+      {cardTab === 'micro' && (
         <div className="mt-2 max-h-40 space-y-2 overflow-y-auto pr-0.5 text-xs">
           {isParentFallback && (
             <p className="text-[10px] italic text-amber-300/90">
@@ -267,6 +349,19 @@ export default function InfoCard({
             </div>
           )}
         </div>
+      )}
+
+      {cardTab === 'sections' && (
+        <SectionPanel
+          organId={item.id}
+          organParentId={item.parentId}
+          organNameVi={item.nameVi ?? item.nameEn}
+          sectionIndex={sectionIndex}
+          indexLoading={sectionIndexLoading}
+          indexError={sectionIndexError}
+          onRetryIndex={fetchSectionIndex}
+          onOpenDeepDive={handleOpenDeepDive}
+        />
       )}
 
       {heEntry && heEntry.linkedLessons.length > 0 && (
@@ -448,6 +543,13 @@ export default function InfoCard({
           </button>
         </div>
       </div>
+
+      {deepDivePlate && (
+        <DeepDiveViewerModal
+          plate={deepDivePlate}
+          onClose={() => setDeepDivePlate(null)}
+        />
+      )}
     </div>
   );
 }

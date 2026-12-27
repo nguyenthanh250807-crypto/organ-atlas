@@ -1,0 +1,21 @@
+{
+  "plateId": "pt_h7_midgut_rotation",
+  "title": "Quá trình xoay 270° quanh ĐM mạc treo tràng trên (Hình 7)",
+  "image": "sections/images/pt_h7_midgut_rotation.png",
+  "width": 654,
+  "height": 307,
+  "fmaIds": [
+    "FMA7206",
+    "FMA7207",
+    "FMA7208",
+    "FMA14749",
+    "FMA14541"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
+  "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+  "sourcePage": 6,
+  "labels": []
+}

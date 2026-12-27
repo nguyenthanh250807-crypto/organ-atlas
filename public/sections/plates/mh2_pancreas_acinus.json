@@ -1,0 +1,17 @@
+{
+  "plateId": "mh2_pancreas_acinus",
+  "title": "Nang tụy ngoại tiết (Hình 4)",
+  "image": "sections/images/mh2_pancreas_acinus.png",
+  "width": 800,
+  "height": 385,
+  "fmaIds": [
+    "FMA63120"
+  ],
+  "category": "histology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf, tr. 4",
+  "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+  "sourcePage": 4,
+  "labels": []
+}

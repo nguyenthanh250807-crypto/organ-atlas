@@ -1,0 +1,20 @@
+{
+  "plateId": "nqq2_bladder_interior",
+  "title": "Mặt trong bàng quang và niệu đạo tiền liệt (Hình 41.11)",
+  "image": "sections/images/nqq2_bladder_interior.png",
+  "width": 777,
+  "height": 598,
+  "fmaIds": [
+    "FMA15900",
+    "FMA19667",
+    "FMA15571",
+    "FMA15572"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 212 (PDF tr. 213, Hình 41.11)",
+  "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+  "sourcePage": 213,
+  "labels": []
+}

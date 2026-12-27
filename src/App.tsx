@@ -2283,7 +2283,7 @@ export default function App({
       )}
 
       {statusNotice && (
-        <div className="pointer-events-none fixed left-1/2 top-14 z-50 -translate-x-1/2 rounded-full border border-sky-400/50 bg-slate-950/92 px-4 py-1.5 text-xs font-medium text-sky-200 shadow-lg">
+        <div className="pointer-events-none fixed bottom-20 left-1/2 z-50 -translate-x-1/2 rounded-full border border-sky-400/50 bg-slate-950/92 px-4 py-1.5 text-xs font-medium text-sky-200 shadow-lg">
           {statusNotice}
         </div>
       )}

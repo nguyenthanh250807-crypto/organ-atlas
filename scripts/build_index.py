@@ -139,6 +139,7 @@ DROP_FROM_SKEL = {
     "FMA58743", "FMA51044", "FMA51045", "FMA58421", "FMA58420", "FMA58741", "FMA7185",
     "FMA7186", "FMA24880", "FMA24881", "FMA13413", "FMA13414", "FMA13415", "FMA32519",
     "FMA32540", "FMA32541", "FMA11345", "FMA33642", "FMA87542", "FMA73103", "FMA61681",
+    "FMA55672",  # generic "organ with organ cavity" leaked stomach/esophagus/appendix/gallbladder/urinary/veins into skeletal
 }
 DROP_FROM_MUSC = {
     "FMA33644", "FMA33645", "FMA33646", "FMA33647", "FMA61472", "FMA61473", "FMA23218", "FMA23219",

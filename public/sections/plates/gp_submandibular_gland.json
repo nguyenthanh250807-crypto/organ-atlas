@@ -1,0 +1,64 @@
+{
+  "plateId": "gp_submandibular_gland",
+  "title": "Tuyến nước bọt dưới hàm và dưới lưỡi",
+  "image": "sections/images/gp_submandibular_gland.png",
+  "width": 587,
+  "height": 459,
+  "fmaIds": [
+    "FMA59802",
+    "FMA59803",
+    "FMA59804",
+    "FMA59805",
+    "FMA54640"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 3",
+  "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+  "sourcePage": 3,
+  "labels": [
+    {
+      "id": "gp_submandibular_gland_l1",
+      "text": "1. Ống tuyến dưới hàm",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3"
+    },
+    {
+      "id": "gp_submandibular_gland_l2",
+      "text": "2. Cơ móng lưỡi",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3"
+    },
+    {
+      "id": "gp_submandibular_gland_l3",
+      "text": "3. Cơ cằm lưỡi",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3"
+    },
+    {
+      "id": "gp_submandibular_gland_l4",
+      "text": "4. Phần nông của tuyến dưới hàm",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3"
+    },
+    {
+      "id": "gp_submandibular_gland_l5",
+      "text": "5. Phần sâu của tuyến dưới hàm",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3"
+    },
+    {
+      "id": "gp_submandibular_gland_l6",
+      "text": "6. Thần kinh lưỡi",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3"
+    },
+    {
+      "id": "gp_submandibular_gland_l7",
+      "text": "7. Tuyến nước bọt dưới lưỡi",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3"
+    }
+  ]
+}

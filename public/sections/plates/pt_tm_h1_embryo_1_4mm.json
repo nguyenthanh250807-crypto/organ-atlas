@@ -1,0 +1,17 @@
+{
+  "plateId": "pt_tm_h1_embryo_1_4mm",
+  "title": "Diện tim ở phôi khoảng 1,4 mm (H.1)",
+  "image": "sections/images/pt_tm_h1_embryo_1_4mm.png",
+  "width": 448,
+  "height": 326,
+  "fmaIds": [
+    "FMA7088"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 2 (H.1)",
+  "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+  "sourcePage": 2,
+  "labels": []
+}

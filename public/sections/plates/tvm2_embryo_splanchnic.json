@@ -1,0 +1,19 @@
+{
+  "plateId": "tvm2_embryo_splanchnic",
+  "title": "Phôi thai phúc mạc: tiến triển lớp trung bì tạng (Hình 16.6)",
+  "image": "sections/images/tvm2_embryo_splanchnic.png",
+  "width": 620,
+  "height": 556,
+  "fmaIds": [
+    "FMA7148",
+    "FMA7207",
+    "FMA7208"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Giải phẫu người Tập 2 — GS.TS.BS Trịnh Văn Minh, tr. 234 (PDF tr. 224, Hình 16.6)",
+  "sourceFile": "Giải phẫu người tập 2-Trịnh Văn Minh.pdf",
+  "sourcePage": 224,
+  "labels": []
+}

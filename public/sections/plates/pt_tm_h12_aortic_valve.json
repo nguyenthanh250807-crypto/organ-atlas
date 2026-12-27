@@ -1,0 +1,43 @@
+{
+  "plateId": "pt_tm_h12_aortic_valve",
+  "title": "Hẹp van ĐM chủ & Tịt van ĐM chủ (H.12)",
+  "image": "sections/images/pt_tm_h12_aortic_valve.png",
+  "width": 356,
+  "height": 308,
+  "fmaIds": [
+    "FMA7088",
+    "FMA3736"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 17 (H.12)",
+  "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+  "sourcePage": 17,
+  "labels": [
+    {
+      "id": "pt_tm_h12_aortic_valve_l1",
+      "text": "1. còn ống ĐM",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 17"
+    },
+    {
+      "id": "pt_tm_h12_aortic_valve_l2",
+      "text": "2. Còn lỗ bầu dục",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 17"
+    },
+    {
+      "id": "pt_tm_h12_aortic_valve_l3",
+      "text": "3. Hẹp van ĐM chủ",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 17"
+    },
+    {
+      "id": "pt_tm_h12_aortic_valve_l4",
+      "text": "4. Tịt van ĐM chủ",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 17"
+    }
+  ]
+}

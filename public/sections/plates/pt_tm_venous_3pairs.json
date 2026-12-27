@@ -1,0 +1,18 @@
+{
+  "plateId": "pt_tm_venous_3pairs",
+  "title": "Ba cặp tĩnh mạch ở phôi người 4 mm (tuần thứ 4)",
+  "image": "sections/images/pt_tm_venous_3pairs.png",
+  "width": 415,
+  "height": 263,
+  "fmaIds": [
+    "FMA7088",
+    "FMA4706"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 11",
+  "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+  "sourcePage": 11,
+  "labels": []
+}

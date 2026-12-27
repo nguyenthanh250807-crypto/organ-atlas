@@ -1,0 +1,18 @@
+{
+  "plateId": "nqq2_heart_anterior",
+  "title": "Mặt ức sườn và mạch vành của tim (Hình 32.2)",
+  "image": "sections/images/nqq2_heart_anterior.png",
+  "width": 784,
+  "height": 614,
+  "fmaIds": [
+    "FMA7088",
+    "FMA7098"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 77 (PDF tr. 78, Hình 32.2)",
+  "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+  "sourcePage": 78,
+  "labels": []
+}

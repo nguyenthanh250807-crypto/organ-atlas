@@ -3,6 +3,7 @@ import {
   ArrowLeft,
   Box,
   CheckCircle2,
+  Clock,
   Columns2,
   FileText,
   HelpCircle,
@@ -273,6 +274,18 @@ export default function LessonReader({
           Nguồn: <span className="font-mono text-slate-300">{lesson.sourceFile}</span> ·{' '}
           {lesson.pageCount} trang · {questions.length} câu trắc nghiệm (Dễ &amp; Trung bình)
         </p>
+
+        {lesson.id === 'pt_b1_tieu_hoa' && (
+          <div className="mt-2.5">
+            <a
+              href="#/embryology/tieu-hoa"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-amber-400/50 bg-amber-500/15 px-3 py-1 text-xs font-bold text-amber-200 transition hover:bg-amber-500/25"
+            >
+              <Clock className="h-3.5 w-3.5" />
+              Mở Timeline Phôi thai tương tác (6 buổi · 13 hình) →
+            </a>
+          </div>
+        )}
 
         {lesson.linkedFmaIds.length > 0 && (
           <div className="mt-3 flex flex-wrap items-center gap-1.5">

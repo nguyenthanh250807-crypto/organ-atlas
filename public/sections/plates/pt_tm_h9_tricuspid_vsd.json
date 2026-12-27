@@ -1,0 +1,19 @@
+{
+  "plateId": "pt_tm_h9_tricuspid_vsd",
+  "title": "Tịt van 3 lá & Bất sản đoạn màng vách liên thất (H.9)",
+  "image": "sections/images/pt_tm_h9_tricuspid_vsd.png",
+  "width": 387,
+  "height": 286,
+  "fmaIds": [
+    "FMA7088",
+    "FMA7234",
+    "FMA7246"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 14 (H.9)",
+  "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+  "sourcePage": 14,
+  "labels": []
+}

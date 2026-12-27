@@ -1,0 +1,51 @@
+{
+  "plateId": "pt_tm_h11_tga_pulm",
+  "title": "Chuyển chỗ các mạch máu lớn & Tịt van ĐM phổi (H.11)",
+  "image": "sections/images/pt_tm_h11_tga_pulm.png",
+  "width": 343,
+  "height": 286,
+  "fmaIds": [
+    "FMA7088",
+    "FMA7246",
+    "FMA8612",
+    "FMA3736"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "1.Phôi thai học hệ tim mạch mới.pdf, tr. 16 (H.11)",
+  "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+  "sourcePage": 16,
+  "labels": [
+    {
+      "id": "pt_tm_h11_tga_pulm_l1",
+      "text": "1. ĐM chủ",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 16"
+    },
+    {
+      "id": "pt_tm_h11_tga_pulm_l2",
+      "text": "2. Còn ống ĐM",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 16"
+    },
+    {
+      "id": "pt_tm_h11_tga_pulm_l3",
+      "text": "3. ĐM phổi",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 16"
+    },
+    {
+      "id": "pt_tm_h11_tga_pulm_l4",
+      "text": "4. Tịt van ĐM phổi",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 16"
+    },
+    {
+      "id": "pt_tm_h11_tga_pulm_l5",
+      "text": "5. Còn lỗ bầu dục",
+      "box": null,
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 16"
+    }
+  ]
+}

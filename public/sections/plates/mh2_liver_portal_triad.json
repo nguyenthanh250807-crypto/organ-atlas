@@ -1,0 +1,37 @@
+{
+  "plateId": "mh2_liver_portal_triad",
+  "title": "Khoảng cửa gan người (Hình 2)",
+  "image": "sections/images/mh2_liver_portal_triad.png",
+  "width": 487,
+  "height": 341,
+  "fmaIds": [
+    "FMA7197",
+    "FMA14329"
+  ],
+  "category": "histology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf, tr. 2",
+  "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+  "sourcePage": 2,
+  "labels": [
+    {
+      "id": "mh2_liver_portal_triad_l1",
+      "text": "1. Tĩnh mạch cửa",
+      "box": null,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf · tr. 2"
+    },
+    {
+      "id": "mh2_liver_portal_triad_l2",
+      "text": "2. Động mạch gan",
+      "box": null,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf · tr. 2"
+    },
+    {
+      "id": "mh2_liver_portal_triad_l3",
+      "text": "3. ống mật",
+      "box": null,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf · tr. 2"
+    }
+  ]
+}

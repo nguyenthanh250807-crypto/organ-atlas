@@ -1,0 +1,21 @@
+{
+  "plateId": "tvm2_embryo_pancreas_buds",
+  "title": "Các nụ tụy và nụ gan ở 2 giai đoạn sơ khai tá tràng (Hình 16.15)",
+  "image": "sections/images/tvm2_embryo_pancreas_buds.png",
+  "width": 509,
+  "height": 429,
+  "fmaIds": [
+    "FMA63120",
+    "FMA7206",
+    "FMA7197",
+    "FMA7202",
+    "FMA7148"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Giải phẫu người Tập 2 — GS.TS.BS Trịnh Văn Minh, tr. 248 (PDF tr. 238, Hình 16.15)",
+  "sourceFile": "Giải phẫu người tập 2-Trịnh Văn Minh.pdf",
+  "sourcePage": 238,
+  "labels": []
+}

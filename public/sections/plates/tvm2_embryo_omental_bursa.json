@@ -1,0 +1,21 @@
+{
+  "plateId": "tvm2_embryo_omental_bursa",
+  "title": "Phôi thai phúc mạc: hình thành túi mạc nối và mạc nối lớn (Hình 16.11)",
+  "image": "sections/images/tvm2_embryo_omental_bursa.png",
+  "width": 627,
+  "height": 690,
+  "fmaIds": [
+    "FMA7148",
+    "FMA7197",
+    "FMA7196",
+    "FMA14546",
+    "FMA14547"
+  ],
+  "category": "embryology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Giải phẫu người Tập 2 — GS.TS.BS Trịnh Văn Minh, tr. 242 (PDF tr. 232, Hình 16.11)",
+  "sourceFile": "Giải phẫu người tập 2-Trịnh Văn Minh.pdf",
+  "sourcePage": 232,
+  "labels": []
+}

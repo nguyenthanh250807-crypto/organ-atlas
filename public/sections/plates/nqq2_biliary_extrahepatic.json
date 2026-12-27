@@ -1,0 +1,20 @@
+{
+  "plateId": "nqq2_biliary_extrahepatic",
+  "title": "Sơ đồ đường dẫn mật ngoài gan (Hình 37.11)",
+  "image": "sections/images/nqq2_biliary_extrahepatic.png",
+  "width": 696,
+  "height": 625,
+  "fmaIds": [
+    "FMA7202",
+    "FMA14539",
+    "FMA14668",
+    "FMA10419"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 149 (PDF tr. 150, Hình 37.11)",
+  "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+  "sourcePage": 150,
+  "labels": []
+}

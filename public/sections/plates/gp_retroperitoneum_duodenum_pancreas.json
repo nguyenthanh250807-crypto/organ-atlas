@@ -1,0 +1,145 @@
+{
+  "plateId": "gp_retroperitoneum_duodenum_pancreas",
+  "title": "Tá tràng, tụy và các tạng sau phúc mạc",
+  "image": "sections/images/gp_retroperitoneum_duodenum_pancreas.png",
+  "width": 767,
+  "height": 957,
+  "fmaIds": [
+    "FMA7206",
+    "FMA63120",
+    "FMA7131",
+    "FMA7196",
+    "FMA7202",
+    "FMA14668",
+    "FMA7204",
+    "FMA7205"
+  ],
+  "category": "anatomy",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Gp he tieu hoa chua hoan thien_1.pdf, tr. 13",
+  "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+  "sourcePage": 13,
+  "labels": [
+    {
+      "id": "gp_retroperitoneum_duodenum_pancreas_l1",
+      "text": "1. Tĩnh mạch chủ dưới",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 13"
+    },
+    {
+      "id": "gp_retroperitoneum_duodenum_pancreas_l2",
+      "text": "2. Thực quản đoạn bụng",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 13"
+    },
+    {
+      "id": "gp_retroperitoneum_duodenum_pancreas_l3",
+      "text": "3. Lá lách",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 13"
+    },
+    {
+      "id": "gp_retroperitoneum_duodenum_pancreas_l4",
+      "text": "4. Thân tụy",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 13"
+    },
+    {
+      "id": "gp_retroperitoneum_duodenum_pancreas_l5",
+      "text": "5. Thận",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 13"
+    },
+    {
+      "id": "gp_retroperitoneum_duodenum_pancreas_l6",
+      "text": "6. ĐM và TM mạc treo tràng trên",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 13"
+    },
+    {
+      "id": "gp_retroperitoneum_duodenum_pancreas_l7",
+      "text": "7. Nếp bán nguyệt",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 13"
+    },
+    {
+      "id": "gp_retroperitoneum_duodenum_pancreas_l8",
+      "text": "8. Tá tràng lên",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 13"
+    },
+    {
+      "id": "gp_retroperitoneum_duodenum_pancreas_l9",
+      "text": "9. ĐM chủ bụng",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 13"
+    },
+    {
+      "id": "gp_retroperitoneum_duodenum_pancreas_l10",
+      "text": "10. Đại tràng lên",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 13"
+    },
+    {
+      "id": "gp_retroperitoneum_duodenum_pancreas_l11",
+      "text": "11. Tá tràng ngang",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 13"
+    },
+    {
+      "id": "gp_retroperitoneum_duodenum_pancreas_l12",
+      "text": "12. Góc tá tràng dưới",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 13"
+    },
+    {
+      "id": "gp_retroperitoneum_duodenum_pancreas_l13",
+      "text": "13. Tá tràng xuống",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 13"
+    },
+    {
+      "id": "gp_retroperitoneum_duodenum_pancreas_l14",
+      "text": "14. Góc tá tràng trên",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 13"
+    },
+    {
+      "id": "gp_retroperitoneum_duodenum_pancreas_l15",
+      "text": "15. Thận p",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 13"
+    },
+    {
+      "id": "gp_retroperitoneum_duodenum_pancreas_l16",
+      "text": "16. Túi mật",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 13"
+    },
+    {
+      "id": "gp_retroperitoneum_duodenum_pancreas_l17",
+      "text": "17. Lỗ môn vị",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 13"
+    },
+    {
+      "id": "gp_retroperitoneum_duodenum_pancreas_l18",
+      "text": "18. Tuyến thượng thận",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 13"
+    },
+    {
+      "id": "gp_retroperitoneum_duodenum_pancreas_l19",
+      "text": "19. Ống gan chung",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 13"
+    },
+    {
+      "id": "gp_retroperitoneum_duodenum_pancreas_l20",
+      "text": "20. TM cửa",
+      "box": null,
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 13"
+    }
+  ]
+}
