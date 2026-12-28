@@ -21,44 +21,115 @@
     {
       "id": "gp_submandibular_gland_l1",
       "text": "1. Ống tuyến dưới hàm",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3"
+      "box": {
+        "x": 0.466,
+        "y": 0.032,
+        "w": 0.04,
+        "h": 0.052
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3",
+      "pin": {
+        "x": 0.485,
+        "y": 0.398
+      },
+      "core": true
     },
     {
       "id": "gp_submandibular_gland_l2",
       "text": "2. Cơ móng lưỡi",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3"
+      "box": {
+        "x": 0.716,
+        "y": 0.858,
+        "w": 0.044,
+        "h": 0.052
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3",
+      "pin": {
+        "x": 0.638,
+        "y": 0.778
+      },
+      "core": true
     },
     {
       "id": "gp_submandibular_gland_l3",
       "text": "3. Cơ cằm lưỡi",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3"
+      "box": {
+        "x": 0.528,
+        "y": 0.93,
+        "w": 0.044,
+        "h": 0.052
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3",
+      "pin": {
+        "x": 0.548,
+        "y": 0.692
+      },
+      "core": true
     },
     {
       "id": "gp_submandibular_gland_l4",
       "text": "4. Phần nông của tuyến dưới hàm",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3"
+      "box": {
+        "x": 0.188,
+        "y": 0.848,
+        "w": 0.044,
+        "h": 0.052
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3",
+      "pin": {
+        "x": 0.335,
+        "y": 0.678
+      },
+      "core": true
     },
     {
       "id": "gp_submandibular_gland_l5",
       "text": "5. Phần sâu của tuyến dưới hàm",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3"
+      "box": {
+        "x": 0.112,
+        "y": 0.778,
+        "w": 0.044,
+        "h": 0.052
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3",
+      "pin": {
+        "x": 0.305,
+        "y": 0.595
+      },
+      "core": true
     },
     {
       "id": "gp_submandibular_gland_l6",
       "text": "6. Thần kinh lưỡi",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3"
+      "box": {
+        "x": 0.022,
+        "y": 0.422,
+        "w": 0.042,
+        "h": 0.052
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3",
+      "pin": {
+        "x": 0.252,
+        "y": 0.448
+      },
+      "core": true
     },
     {
       "id": "gp_submandibular_gland_l7",
       "text": "7. Tuyến nước bọt dưới lưỡi",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3"
+      "box": {
+        "x": 0.41,
+        "y": 0.002,
+        "w": 0.04,
+        "h": 0.048
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 3",
+      "pin": {
+        "x": 0.43,
+        "y": 0.425
+      },
+      "core": true
     }
-  ]
+  ],
+  "atlasGroup": "glands_hepatobiliary"
 }

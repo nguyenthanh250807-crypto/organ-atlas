@@ -1,0 +1,302 @@
+{
+  "plateId": "netter_p35_stomach_mucosa",
+  "title": "Niêm mạc dạ dày",
+  "image": "sections/images/netter_p35_stomach_mucosa.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7148"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "gi_organs",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 35,
+  "labels": [
+    {
+      "id": "netter_p35_stomach_mucosa_l1",
+      "text": "Vùng tâm vị",
+      "box": {
+        "x": 0.6274,
+        "y": 0.1168,
+        "w": 0.0529,
+        "h": 0.0255
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35"
+    },
+    {
+      "id": "netter_p35_stomach_mucosa_l2",
+      "text": "Đường zíc-zắc (đường chữ Z)",
+      "box": {
+        "x": 0.1798,
+        "y": 0.1518,
+        "w": 0.3262,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35",
+      "synonyms": [
+        "Đường Z"
+      ]
+    },
+    {
+      "id": "netter_p35_stomach_mucosa_l3",
+      "text": "Lỗ tâm vị",
+      "box": {
+        "x": 0.4331,
+        "y": 0.1962,
+        "w": 0.0728,
+        "h": 0.0167
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35"
+    },
+    {
+      "id": "netter_p35_stomach_mucosa_l4",
+      "text": "Các nếp dạ dày",
+      "box": {
+        "x": 0.3864,
+        "y": 0.2332,
+        "w": 0.1205,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35",
+      "synonyms": [
+        "Nếp niêm mạc dạ dày"
+      ]
+    },
+    {
+      "id": "netter_p35_stomach_mucosa_l5",
+      "text": "Lỗ môn vị",
+      "box": {
+        "x": 0.1683,
+        "y": 0.2628,
+        "w": 0.0767,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35"
+    },
+    {
+      "id": "netter_p35_stomach_mucosa_l6",
+      "text": "Ống vị",
+      "box": {
+        "x": 0.4512,
+        "y": 0.2669,
+        "w": 0.0547,
+        "h": 0.0208
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35",
+      "synonyms": [
+        "Ống môn vị"
+      ]
+    },
+    {
+      "id": "netter_p35_stomach_mucosa_l7",
+      "text": "Phần trên (thứ nhất) của tá tràng (hành tá tràng)",
+      "box": {
+        "x": 0.096,
+        "y": 0.2944,
+        "w": 0.1281,
+        "h": 0.0652
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35",
+      "synonyms": [
+        "Hành tá tràng"
+      ]
+    },
+    {
+      "id": "netter_p35_stomach_mucosa_l8",
+      "text": "Cơ thắt môn vị",
+      "box": {
+        "x": 0.3502,
+        "y": 0.3241,
+        "w": 0.1119,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35"
+    },
+    {
+      "id": "netter_p35_stomach_mucosa_l9",
+      "text": "Các vùng thân và đáy vị",
+      "box": {
+        "x": 0.8407,
+        "y": 0.4102,
+        "w": 0.123,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35"
+    },
+    {
+      "id": "netter_p35_stomach_mucosa_l10",
+      "text": "Vùng môn vị",
+      "box": {
+        "x": 0.2855,
+        "y": 0.5179,
+        "w": 0.0976,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35"
+    },
+    {
+      "id": "netter_p35_stomach_mucosa_l11",
+      "text": "Tế bào thượng bì bề mặt",
+      "box": {
+        "x": 0.4512,
+        "y": 0.571,
+        "w": 0.1814,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35",
+      "synonyms": [
+        "Tế bào biểu mô bề mặt"
+      ]
+    },
+    {
+      "id": "netter_p35_stomach_mucosa_l12",
+      "text": "Tế bào nhầy",
+      "box": {
+        "x": 0.4931,
+        "y": 0.6222,
+        "w": 0.0976,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35",
+      "synonyms": [
+        "Tế bào cổ tuyến"
+      ]
+    },
+    {
+      "id": "netter_p35_stomach_mucosa_l13",
+      "text": "Tế bào thành",
+      "box": {
+        "x": 0.4598,
+        "y": 0.713,
+        "w": 0.1652,
+        "h": 0.0396
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35",
+      "synonyms": [
+        "Tế bào viền"
+      ]
+    },
+    {
+      "id": "netter_p35_stomach_mucosa_l14",
+      "text": "Tế bào sinh men",
+      "box": {
+        "x": 0.4788,
+        "y": 0.7938,
+        "w": 0.1262,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35",
+      "synonyms": [
+        "Tế bào chính"
+      ]
+    },
+    {
+      "id": "netter_p35_stomach_mucosa_l15",
+      "text": "Nang (nốt) bạch huyết đơn độc",
+      "box": {
+        "x": 0.4264,
+        "y": 0.8146,
+        "w": 0.2244,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35",
+      "synonyms": [
+        "Nang bạch huyết"
+      ]
+    },
+    {
+      "id": "netter_p35_stomach_mucosa_l16",
+      "text": "Tế bào ái bạc",
+      "box": {
+        "x": 0.4855,
+        "y": 0.8355,
+        "w": 0.1053,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35",
+      "synonyms": [
+        "Tế bào nội tiết đường ruột"
+      ]
+    },
+    {
+      "id": "netter_p35_stomach_mucosa_l17",
+      "text": "Cơ niêm mạc",
+      "box": {
+        "x": 0.4864,
+        "y": 0.8604,
+        "w": 0.1034,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35",
+      "synonyms": [
+        "Cơ niêm"
+      ]
+    },
+    {
+      "id": "netter_p35_stomach_mucosa_l18",
+      "text": "Dưới niêm mạc",
+      "box": {
+        "x": 0.4798,
+        "y": 0.8786,
+        "w": 0.1176,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35",
+      "synonyms": [
+        "Tầng dưới niêm mạc"
+      ]
+    },
+    {
+      "id": "netter_p35_stomach_mucosa_l19",
+      "text": "Các tuyến dạ dày (đáy vị)",
+      "box": {
+        "x": 0.7045,
+        "y": 0.8786,
+        "w": 0.1891,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35",
+      "synonyms": [
+        "Tuyến đáy vị"
+      ]
+    },
+    {
+      "id": "netter_p35_stomach_mucosa_l20",
+      "text": "Các tuyến môn vị",
+      "box": {
+        "x": 0.2283,
+        "y": 0.8792,
+        "w": 0.131,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 35",
+      "synonyms": [
+        "Tuyến môn vị"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "plateId": "netter_p12_oral_pharynx_innervation",
+  "title": "Chi phối thần kinh hướng vào miệng và hầu",
+  "image": "sections/images/netter_p12_oral_pharynx_innervation.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA49184",
+    "FMA54877"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "oral_pharynx_peritoneum",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 12",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 12,
+  "labels": []
+}

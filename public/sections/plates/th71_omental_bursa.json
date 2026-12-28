@@ -20,32 +20,83 @@
     {
       "id": "th71_omental_bursa_l1",
       "text": "1. Mạc nối nhỏ (đã cắt)",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 11"
+      "box": {
+        "x": 0.902,
+        "y": 0.456,
+        "w": 0.044,
+        "h": 0.058
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 11",
+      "pin": {
+        "x": 0.562,
+        "y": 0.485
+      },
+      "core": true
     },
     {
       "id": "th71_omental_bursa_l2",
       "text": "2. Thân tụy",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 11"
+      "box": {
+        "x": 0.902,
+        "y": 0.596,
+        "w": 0.046,
+        "h": 0.058
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 11",
+      "pin": {
+        "x": 0.515,
+        "y": 0.625
+      },
+      "core": true
     },
     {
       "id": "th71_omental_bursa_l3",
       "text": "3. Dây chằng tròn gan",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 11"
+      "box": {
+        "x": 0.026,
+        "y": 0.242,
+        "w": 0.044,
+        "h": 0.058
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 11",
+      "pin": {
+        "x": 0.335,
+        "y": 0.27
+      },
+      "core": true
     },
     {
       "id": "th71_omental_bursa_l4",
       "text": "4. Túi mật",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 11"
+      "box": {
+        "x": 0.026,
+        "y": 0.44,
+        "w": 0.044,
+        "h": 0.058
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 11",
+      "pin": {
+        "x": 0.215,
+        "y": 0.47
+      },
+      "core": true
     },
     {
       "id": "th71_omental_bursa_l5",
       "text": "5. Dây chằng gan tá tràng",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 11"
+      "box": {
+        "x": 0.026,
+        "y": 0.502,
+        "w": 0.044,
+        "h": 0.058
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 11",
+      "pin": {
+        "x": 0.382,
+        "y": 0.53
+      },
+      "core": true
     }
-  ]
+  ],
+  "atlasGroup": "oral_pharynx_peritoneum"
 }

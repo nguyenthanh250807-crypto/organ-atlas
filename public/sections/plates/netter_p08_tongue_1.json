@@ -1,0 +1,342 @@
+{
+  "plateId": "netter_p08_tongue_1",
+  "title": "Lưỡi — hình thể và cơ",
+  "image": "sections/images/netter_p08_tongue_1.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA54640",
+    "FMA46689"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "oral_pharynx_peritoneum",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 8,
+  "labels": [
+    {
+      "id": "netter_p08_tongue_1_l1",
+      "text": "Lưng lưỡi",
+      "box": {
+        "x": 0.4302,
+        "y": 0.0892,
+        "w": 0.0795,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8"
+    },
+    {
+      "id": "netter_p08_tongue_1_l2",
+      "text": "Nắp thanh môn",
+      "box": {
+        "x": 0.6769,
+        "y": 0.0912,
+        "w": 0.1195,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8"
+    },
+    {
+      "id": "netter_p08_tongue_1_l3",
+      "text": "Nếp lưỡi - nắp thanh môn giữa",
+      "box": {
+        "x": 0.6769,
+        "y": 0.1107,
+        "w": 0.2262,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8"
+    },
+    {
+      "id": "netter_p08_tongue_1_l4",
+      "text": "Nếp lưỡi - nắp thanh môn bên",
+      "box": {
+        "x": 0.6769,
+        "y": 0.1302,
+        "w": 0.2233,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8"
+    },
+    {
+      "id": "netter_p08_tongue_1_l5",
+      "text": "Thung lũng (nắp thanh môn)",
+      "box": {
+        "x": 0.676,
+        "y": 0.1511,
+        "w": 0.0881,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8",
+      "synonyms": [
+        "Thung lũng"
+      ]
+    },
+    {
+      "id": "netter_p08_tongue_1_l6",
+      "text": "Cung và cơ khẩu cái hầu (cắt)",
+      "box": {
+        "x": 0.676,
+        "y": 0.1699,
+        "w": 0.2175,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8",
+      "synonyms": [
+        "Cung khẩu cái hầu"
+      ]
+    },
+    {
+      "id": "netter_p08_tongue_1_l7",
+      "text": "Hạnh nhân lưỡi (nang lưỡi)",
+      "box": {
+        "x": 0.6769,
+        "y": 0.2103,
+        "w": 0.1977,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8",
+      "synonyms": [
+        "Hạnh nhân lưỡi"
+      ]
+    },
+    {
+      "id": "netter_p08_tongue_1_l8",
+      "text": "Rễ lưỡi",
+      "box": {
+        "x": 0.2493,
+        "y": 0.2224,
+        "w": 0.0271,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8",
+      "synonyms": [
+        "Rễ"
+      ]
+    },
+    {
+      "id": "netter_p08_tongue_1_l9",
+      "text": "Cung và cơ khẩu cái lưỡi (cắt)",
+      "box": {
+        "x": 0.676,
+        "y": 0.2292,
+        "w": 0.2175,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8",
+      "synonyms": [
+        "Cung khẩu cái lưỡi"
+      ]
+    },
+    {
+      "id": "netter_p08_tongue_1_l10",
+      "text": "Lỗ tịt",
+      "box": {
+        "x": 0.6769,
+        "y": 0.248,
+        "w": 0.0471,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8"
+    },
+    {
+      "id": "netter_p08_tongue_1_l11",
+      "text": "Rãnh tận cùng",
+      "box": {
+        "x": 0.6769,
+        "y": 0.2689,
+        "w": 0.1109,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8"
+    },
+    {
+      "id": "netter_p08_tongue_1_l12",
+      "text": "Nhú đài",
+      "box": {
+        "x": 0.6769,
+        "y": 0.2891,
+        "w": 0.0653,
+        "h": 0.0147
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8"
+    },
+    {
+      "id": "netter_p08_tongue_1_l13",
+      "text": "Nhú lá",
+      "box": {
+        "x": 0.6769,
+        "y": 0.3193,
+        "w": 0.0557,
+        "h": 0.0147
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8"
+    },
+    {
+      "id": "netter_p08_tongue_1_l14",
+      "text": "Nhú chỉ",
+      "box": {
+        "x": 0.6769,
+        "y": 0.349,
+        "w": 0.0653,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8"
+    },
+    {
+      "id": "netter_p08_tongue_1_l15",
+      "text": "Thân lưỡi",
+      "box": {
+        "x": 0.2312,
+        "y": 0.3745,
+        "w": 0.0443,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8",
+      "synonyms": [
+        "Thân"
+      ]
+    },
+    {
+      "id": "netter_p08_tongue_1_l16",
+      "text": "Nhú nấm",
+      "box": {
+        "x": 0.6769,
+        "y": 0.3792,
+        "w": 0.0738,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8"
+    },
+    {
+      "id": "netter_p08_tongue_1_l17",
+      "text": "Rãnh giữa",
+      "box": {
+        "x": 0.676,
+        "y": 0.4102,
+        "w": 0.0795,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8",
+      "synonyms": [
+        "Rãnh giữa lưỡi"
+      ]
+    },
+    {
+      "id": "netter_p08_tongue_1_l18",
+      "text": "Cơ nội tại (lưỡi)",
+      "box": {
+        "x": 0.1979,
+        "y": 0.6794,
+        "w": 0.0766,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8",
+      "synonyms": [
+        "Cơ nội tại"
+      ]
+    },
+    {
+      "id": "netter_p08_tongue_1_l19",
+      "text": "Nang bạch huyết",
+      "box": {
+        "x": 0.7883,
+        "y": 0.752,
+        "w": 0.129,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8"
+    },
+    {
+      "id": "netter_p08_tongue_1_l20",
+      "text": "Tế bào đỡ (nụ vị giác)",
+      "box": {
+        "x": 0.336,
+        "y": 0.7615,
+        "w": 0.0814,
+        "h": 0.0167
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8",
+      "synonyms": [
+        "Tế bào đỡ"
+      ]
+    },
+    {
+      "id": "netter_p08_tongue_1_l21",
+      "text": "Tuyến nhầy",
+      "box": {
+        "x": 0.7579,
+        "y": 0.7695,
+        "w": 0.0928,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8"
+    },
+    {
+      "id": "netter_p08_tongue_1_l22",
+      "text": "Tế bào vị giác",
+      "box": {
+        "x": 0.336,
+        "y": 0.7884,
+        "w": 0.109,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8"
+    },
+    {
+      "id": "netter_p08_tongue_1_l23",
+      "text": "Các nụ vị giác",
+      "box": {
+        "x": 0.6988,
+        "y": 0.8072,
+        "w": 0.111,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8",
+      "synonyms": [
+        "Nụ vị giác"
+      ]
+    },
+    {
+      "id": "netter_p08_tongue_1_l24",
+      "text": "Các tuyến lưỡi (tuyến thanh dịch Ebner)",
+      "box": {
+        "x": 0.6321,
+        "y": 0.8415,
+        "w": 0.2891,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 8",
+      "synonyms": [
+        "Tuyến Ebner"
+      ]
+    }
+  ]
+}

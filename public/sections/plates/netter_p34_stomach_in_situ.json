@@ -1,0 +1,349 @@
+{
+  "plateId": "netter_p34_stomach_in_situ",
+  "title": "Dạ dày ở tại chỗ",
+  "image": "sections/images/netter_p34_stomach_in_situ.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7148",
+    "FMA7197",
+    "FMA7202"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "gi_organs",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 34,
+  "labels": [
+    {
+      "id": "netter_p34_l1",
+      "text": "Thùy trái gan",
+      "box": {
+        "x": 0.214,
+        "y": 0.111,
+        "w": 0.124,
+        "h": 0.026
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34",
+      "fmaId": "FMA13363"
+    },
+    {
+      "id": "netter_p34_l2",
+      "text": "Dây chằng gan - tá tràng",
+      "box": {
+        "x": 0.41,
+        "y": 0.111,
+        "w": 0.194,
+        "h": 0.024
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l3",
+      "text": "Dây chằng gan - vị",
+      "box": {
+        "x": 0.436,
+        "y": 0.133,
+        "w": 0.156,
+        "h": 0.022
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l4",
+      "text": "Mạc nối nhỏ",
+      "box": {
+        "x": 0.606,
+        "y": 0.121,
+        "w": 0.112,
+        "h": 0.024
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l5",
+      "text": "Thực quản đoạn bụng",
+      "box": {
+        "x": 0.502,
+        "y": 0.154,
+        "w": 0.098,
+        "h": 0.036
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l6",
+      "text": "Khuyết tâm vị",
+      "box": {
+        "x": 0.6,
+        "y": 0.154,
+        "w": 0.138,
+        "h": 0.025
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l7",
+      "text": "Đáy vị",
+      "box": {
+        "x": 0.674,
+        "y": 0.174,
+        "w": 0.088,
+        "h": 0.024
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l8",
+      "text": "Cơ hoành",
+      "box": {
+        "x": 0.738,
+        "y": 0.191,
+        "w": 0.096,
+        "h": 0.021
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l9",
+      "text": "Lách",
+      "box": {
+        "x": 0.794,
+        "y": 0.208,
+        "w": 0.064,
+        "h": 0.022
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l10",
+      "text": "Dây chằng liềm",
+      "box": {
+        "x": 0.015,
+        "y": 0.162,
+        "w": 0.112,
+        "h": 0.036
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l11",
+      "text": "Dây chằng tròn gan (tĩnh mạch rốn đã bịt)",
+      "box": {
+        "x": 0.015,
+        "y": 0.202,
+        "w": 0.122,
+        "h": 0.068
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l12",
+      "text": "Viền dưới của gan",
+      "box": {
+        "x": 0.015,
+        "y": 0.27,
+        "w": 0.11,
+        "h": 0.036
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l13",
+      "text": "Thùy vuông của gan",
+      "box": {
+        "x": 0.015,
+        "y": 0.31,
+        "w": 0.11,
+        "h": 0.036
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l14",
+      "text": "Thùy phải gan",
+      "box": {
+        "x": 0.02,
+        "y": 0.349,
+        "w": 0.104,
+        "h": 0.036
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34",
+      "fmaId": "FMA13362"
+    },
+    {
+      "id": "netter_p34_l15",
+      "text": "Túi mật",
+      "box": {
+        "x": 0.032,
+        "y": 0.388,
+        "w": 0.092,
+        "h": 0.024
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34",
+      "fmaId": "FMA7202"
+    },
+    {
+      "id": "netter_p34_l16",
+      "text": "Lỗ mạc nối (Winslow)",
+      "box": {
+        "x": 0.014,
+        "y": 0.424,
+        "w": 0.116,
+        "h": 0.038
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l17",
+      "text": "Môn vị",
+      "box": {
+        "x": 0.04,
+        "y": 0.474,
+        "w": 0.088,
+        "h": 0.025
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l18",
+      "text": "Tá tràng",
+      "box": {
+        "x": 0.026,
+        "y": 0.504,
+        "w": 0.1,
+        "h": 0.025
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l19",
+      "text": "Thận phải (sau phúc mạc)",
+      "box": {
+        "x": 0.016,
+        "y": 0.535,
+        "w": 0.112,
+        "h": 0.049
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l20",
+      "text": "Kết tràng phải (góc gan)",
+      "box": {
+        "x": 0.016,
+        "y": 0.588,
+        "w": 0.112,
+        "h": 0.052
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l21",
+      "text": "Phần tâm - dạ dày",
+      "box": {
+        "x": 0.558,
+        "y": 0.292,
+        "w": 0.098,
+        "h": 0.036
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l22",
+      "text": "Thân vị",
+      "box": {
+        "x": 0.614,
+        "y": 0.388,
+        "w": 0.08,
+        "h": 0.026
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l23",
+      "text": "Khuyết góc",
+      "box": {
+        "x": 0.434,
+        "y": 0.405,
+        "w": 0.096,
+        "h": 0.026
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l24",
+      "text": "Ống môn vị",
+      "box": {
+        "x": 0.398,
+        "y": 0.435,
+        "w": 0.076,
+        "h": 0.042
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l25",
+      "text": "Hang môn vị",
+      "box": {
+        "x": 0.47,
+        "y": 0.511,
+        "w": 0.084,
+        "h": 0.042
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l26",
+      "text": "Mạc nối lớn",
+      "box": {
+        "x": 0.466,
+        "y": 0.662,
+        "w": 0.112,
+        "h": 0.026
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    },
+    {
+      "id": "netter_p34_l27",
+      "text": "Góc kết tràng trái (góc lách)",
+      "box": {
+        "x": 0.674,
+        "y": 0.662,
+        "w": 0.222,
+        "h": 0.026
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 34"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "plateId": "netter_p28_greater_omentum",
+  "title": "Các mạc nối lớn và tạng bụng",
+  "image": "sections/images/netter_p28_greater_omentum.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA9584",
+    "FMA7148",
+    "FMA14546"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "oral_pharynx_peritoneum",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 28",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 28,
+  "labels": []
+}

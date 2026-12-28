@@ -1,0 +1,21 @@
+{
+  "plateId": "netter_p29_mesentery_relations_1",
+  "title": "Các liên quan mạc treo ruột",
+  "image": "sections/images/netter_p29_mesentery_relations_1.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA9584",
+    "FMA14647",
+    "FMA7200"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "oral_pharynx_peritoneum",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 29,
+  "labels": []
+}

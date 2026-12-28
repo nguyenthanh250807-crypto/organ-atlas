@@ -1,0 +1,446 @@
+{
+  "plateId": "netter_p60_arteries_liver_pancreas_spleen",
+  "title": "Các động mạch của gan, tụy, tá tràng và lá lách",
+  "image": "sections/images/netter_p60_arteries_liver_pancreas_spleen.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA14812",
+    "FMA14772",
+    "FMA14773"
+  ],
+  "system": "arterial",
+  "category": "anatomy",
+  "atlasGroup": "vascular",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 60,
+  "labels": [
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l1",
+      "text": "Động mạch gan giữa",
+      "box": {
+        "x": 0.1474,
+        "y": 0.1154,
+        "w": 0.1538,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l2",
+      "text": "Động mạch gan trái",
+      "box": {
+        "x": 0.3712,
+        "y": 0.1175,
+        "w": 0.1481,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l3",
+      "text": "Các động mạch hoành dưới phải và trái",
+      "box": {
+        "x": 0.694,
+        "y": 0.1168,
+        "w": 0.2025,
+        "h": 0.0409
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l4",
+      "text": "Động mạch gan riêng",
+      "box": {
+        "x": 0.1036,
+        "y": 0.143,
+        "w": 0.1614,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l5",
+      "text": "Tĩnh mạch cửa",
+      "box": {
+        "x": 0.4331,
+        "y": 0.145,
+        "w": 0.1147,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l6",
+      "text": "Động mạch thân tạng",
+      "box": {
+        "x": 0.7798,
+        "y": 0.1605,
+        "w": 0.0909,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l7",
+      "text": "Động mạch gan phải",
+      "box": {
+        "x": 0.0712,
+        "y": 0.1733,
+        "w": 0.1557,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l8",
+      "text": "Động mạch gan chung",
+      "box": {
+        "x": 0.4617,
+        "y": 0.172,
+        "w": 0.0919,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l9",
+      "text": "Động mạch chủ bụng",
+      "box": {
+        "x": 0.8036,
+        "y": 0.1935,
+        "w": 0.0909,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l10",
+      "text": "Động mạch túi mật",
+      "box": {
+        "x": 0.035,
+        "y": 0.2022,
+        "w": 0.1443,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l11",
+      "text": "Túi mật",
+      "box": {
+        "x": 0.0502,
+        "y": 0.2305,
+        "w": 0.0634,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l12",
+      "text": "Động mạch vị trái",
+      "box": {
+        "x": 0.495,
+        "y": 0.2245,
+        "w": 0.0909,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l13",
+      "text": "Các động mạch vị ngắn",
+      "box": {
+        "x": 0.8464,
+        "y": 0.2292,
+        "w": 0.0909,
+        "h": 0.0403
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l14",
+      "text": "Tam giác túi mật - gan (Calot)",
+      "box": {
+        "x": 0.0188,
+        "y": 0.4068,
+        "w": 0.1157,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60",
+      "synonyms": [
+        "Tam giác Calot",
+        "Tam giác gan mật"
+      ]
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l15",
+      "text": "Ống túi mật",
+      "box": {
+        "x": 0.0426,
+        "y": 0.4425,
+        "w": 0.0919,
+        "h": 0.0215
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l16",
+      "text": "Ống gan chung",
+      "box": {
+        "x": 0.0588,
+        "y": 0.4708,
+        "w": 0.1148,
+        "h": 0.0208
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l17",
+      "text": "Ống mật chủ",
+      "box": {
+        "x": 0.0731,
+        "y": 0.499,
+        "w": 0.0995,
+        "h": 0.0215
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l18",
+      "text": "Động mạch vị phải",
+      "box": {
+        "x": 0.0302,
+        "y": 0.53,
+        "w": 0.1424,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l19",
+      "text": "Động mạch trên tá tràng",
+      "box": {
+        "x": 0.0047,
+        "y": 0.5593,
+        "w": 0.1337,
+        "h": 0.0315
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l20",
+      "text": "Động mạch vị - mạc nối trái",
+      "box": {
+        "x": 0.7779,
+        "y": 0.5603,
+        "w": 0.1214,
+        "h": 0.0282
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l21",
+      "text": "Động mạch vị - tá tràng",
+      "box": {
+        "x": 0.0464,
+        "y": 0.6,
+        "w": 0.0909,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l22",
+      "text": "Động mạch tụy đuôi",
+      "box": {
+        "x": 0.758,
+        "y": 0.5969,
+        "w": 0.1461,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l23",
+      "text": "Động mạch tụy lớn",
+      "box": {
+        "x": 0.7551,
+        "y": 0.6218,
+        "w": 0.1376,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l24",
+      "text": "Động mạch lách",
+      "box": {
+        "x": 0.736,
+        "y": 0.6484,
+        "w": 0.1252,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l25",
+      "text": "Động mạch tụy lưng (trên)",
+      "box": {
+        "x": 0.7102,
+        "y": 0.674,
+        "w": 0.1929,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l26",
+      "text": "Động mạch tụy dưới (ngang)",
+      "box": {
+        "x": 0.6912,
+        "y": 0.7002,
+        "w": 0.2072,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l27",
+      "text": "Nhánh nối",
+      "box": {
+        "x": 0.6683,
+        "y": 0.7251,
+        "w": 0.0834,
+        "h": 0.0161
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l28",
+      "text": "Động mạch kết tràng giữa (đã cắt)",
+      "box": {
+        "x": 0.614,
+        "y": 0.7507,
+        "w": 0.25,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l29",
+      "text": "Động mạch tá - tụy trên sau",
+      "box": {
+        "x": 0.0509,
+        "y": 0.7699,
+        "w": 0.1256,
+        "h": 0.0428
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l30",
+      "text": "Động mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.5607,
+        "y": 0.779,
+        "w": 0.23,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l31",
+      "text": "Động mạch tá - tụy dưới (chung)",
+      "box": {
+        "x": 0.5198,
+        "y": 0.8045,
+        "w": 0.2357,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l32",
+      "text": "Động mạch tá - tụy trên trước",
+      "box": {
+        "x": 0.1081,
+        "y": 0.8237,
+        "w": 0.136,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l33",
+      "text": "Động mạch tá - tụy dưới sau",
+      "box": {
+        "x": 0.4845,
+        "y": 0.8315,
+        "w": 0.2062,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l34",
+      "text": "Động mạch tá - tụy dưới trước",
+      "box": {
+        "x": 0.436,
+        "y": 0.859,
+        "w": 0.2185,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    },
+    {
+      "id": "netter_p60_arteries_liver_pancreas_spleen_l35",
+      "text": "Động mạch vị - mạc nối phải",
+      "box": {
+        "x": 0.2017,
+        "y": 0.8664,
+        "w": 0.129,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 60"
+    }
+  ]
+}

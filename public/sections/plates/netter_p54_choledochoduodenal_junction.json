@@ -1,0 +1,249 @@
+{
+  "plateId": "netter_p54_choledochoduodenal_junction",
+  "title": "Chỗ nối ống mật chủ – tá tràng",
+  "image": "sections/images/netter_p54_choledochoduodenal_junction.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA14665",
+    "FMA7206",
+    "FMA10419"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "glands_hepatobiliary",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 54",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 54,
+  "labels": [
+    {
+      "id": "netter_p54_choledochoduodenal_junction_l1",
+      "text": "Ống mật chủ (ống Choledoc)",
+      "box": {
+        "x": 0.7531,
+        "y": 0.1121,
+        "w": 0.1128,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 54",
+      "synonyms": [
+        "Ống mật chủ"
+      ]
+    },
+    {
+      "id": "netter_p54_choledochoduodenal_junction_l2",
+      "text": "Nhú tá bé",
+      "box": {
+        "x": 0.0617,
+        "y": 0.1551,
+        "w": 0.0443,
+        "h": 0.0269
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 54"
+    },
+    {
+      "id": "netter_p54_choledochoduodenal_junction_l3",
+      "text": "Cơ dọc của tá tràng",
+      "box": {
+        "x": 0.754,
+        "y": 0.143,
+        "w": 0.0919,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 54"
+    },
+    {
+      "id": "netter_p54_choledochoduodenal_junction_l4",
+      "text": "Cơ vòng của tá tràng",
+      "box": {
+        "x": 0.755,
+        "y": 0.1733,
+        "w": 0.0919,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 54"
+    },
+    {
+      "id": "netter_p54_choledochoduodenal_junction_l5",
+      "text": "Các nếp vòng tá tràng",
+      "box": {
+        "x": 0.015,
+        "y": 0.194,
+        "w": 0.095,
+        "h": 0.028
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 54"
+    },
+    {
+      "id": "netter_p54_choledochoduodenal_junction_l6",
+      "text": "Ống tụy",
+      "box": {
+        "x": 0.7979,
+        "y": 0.1996,
+        "w": 0.0633,
+        "h": 0.0208
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 54"
+    },
+    {
+      "id": "netter_p54_choledochoduodenal_junction_l7",
+      "text": "Cơ thắt của ống mật chủ",
+      "box": {
+        "x": 0.7693,
+        "y": 0.2197,
+        "w": 0.0957,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 54"
+    },
+    {
+      "id": "netter_p54_choledochoduodenal_junction_l8",
+      "text": "Nhú tá lớn",
+      "box": {
+        "x": 0.036,
+        "y": 0.254,
+        "w": 0.088,
+        "h": 0.02
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 54"
+    },
+    {
+      "id": "netter_p54_choledochoduodenal_junction_l9",
+      "text": "Bó dọc",
+      "box": {
+        "x": 0.7417,
+        "y": 0.2507,
+        "w": 0.0567,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 54"
+    },
+    {
+      "id": "netter_p54_choledochoduodenal_junction_l10",
+      "text": "Cơ thắt của ống tụy",
+      "box": {
+        "x": 0.7407,
+        "y": 0.2682,
+        "w": 0.09,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 54"
+    },
+    {
+      "id": "netter_p54_choledochoduodenal_junction_l11",
+      "text": "Niêm mạc tá tràng",
+      "box": {
+        "x": 0.5379,
+        "y": 0.3873,
+        "w": 0.1404,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 54"
+    },
+    {
+      "id": "netter_p54_choledochoduodenal_junction_l12",
+      "text": "Tụy",
+      "box": {
+        "x": 0.3502,
+        "y": 0.4129,
+        "w": 0.0357,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 54"
+    },
+    {
+      "id": "netter_p54_choledochoduodenal_junction_l13",
+      "text": "Vòng tá tràng",
+      "box": {
+        "x": 0.34,
+        "y": 0.443,
+        "w": 0.13,
+        "h": 0.02
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 54"
+    },
+    {
+      "id": "netter_p54_choledochoduodenal_junction_l14",
+      "text": "Cơ thắt của bóng gan tụy",
+      "box": {
+        "x": 0.5779,
+        "y": 0.5623,
+        "w": 0.0995,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 54",
+      "synonyms": [
+        "Cơ vòng Oddi",
+        "Cơ thắt Oddi"
+      ]
+    },
+    {
+      "id": "netter_p54_choledochoduodenal_junction_l15",
+      "text": "Bóng gan tụy (kênh chung)",
+      "box": {
+        "x": 0.5798,
+        "y": 0.7049,
+        "w": 0.0985,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 54",
+      "synonyms": [
+        "Bóng Vater",
+        "Bóng gan tụy"
+      ]
+    },
+    {
+      "id": "netter_p54_choledochoduodenal_junction_l16",
+      "text": "Kênh chung ngắn",
+      "box": {
+        "x": 0.0379,
+        "y": 0.8685,
+        "w": 0.1299,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 54"
+    },
+    {
+      "id": "netter_p54_choledochoduodenal_junction_l17",
+      "text": "Không có kênh chung",
+      "box": {
+        "x": 0.2369,
+        "y": 0.8691,
+        "w": 0.1605,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 54"
+    },
+    {
+      "id": "netter_p54_choledochoduodenal_junction_l18",
+      "text": "Kênh chung dài",
+      "box": {
+        "x": 0.4426,
+        "y": 0.8698,
+        "w": 0.1167,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 54"
+    }
+  ]
+}

@@ -19,32 +19,83 @@
     {
       "id": "th71_omenta_l1",
       "text": "1. Mạc nối nhỏ",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 10"
+      "box": {
+        "x": 0.03,
+        "y": 0.285,
+        "w": 0.042,
+        "h": 0.058
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 10",
+      "pin": {
+        "x": 0.478,
+        "y": 0.312
+      },
+      "core": true
     },
     {
       "id": "th71_omenta_l2",
       "text": "2. Dây chằng gan tá tràng",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 10"
+      "box": {
+        "x": 0.03,
+        "y": 0.408,
+        "w": 0.042,
+        "h": 0.058
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 10",
+      "pin": {
+        "x": 0.352,
+        "y": 0.435
+      },
+      "core": true
     },
     {
       "id": "th71_omenta_l3",
       "text": "3. Mạc nối lớn",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 10"
+      "box": {
+        "x": 0.038,
+        "y": 0.66,
+        "w": 0.044,
+        "h": 0.058
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 10",
+      "pin": {
+        "x": 0.345,
+        "y": 0.655
+      },
+      "core": true
     },
     {
       "id": "th71_omenta_l4",
       "text": "4. Bờ cong vị nhỏ",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 10"
+      "box": {
+        "x": 0.902,
+        "y": 0.365,
+        "w": 0.044,
+        "h": 0.058
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 10",
+      "pin": {
+        "x": 0.548,
+        "y": 0.388
+      },
+      "core": true
     },
     {
       "id": "th71_omenta_l5",
       "text": "5. Bờ cong vị lớn",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 10"
+      "box": {
+        "x": 0.902,
+        "y": 0.594,
+        "w": 0.044,
+        "h": 0.058
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 10",
+      "pin": {
+        "x": 0.648,
+        "y": 0.62
+      },
+      "core": true
     }
-  ]
+  ],
+  "atlasGroup": "oral_pharynx_peritoneum"
 }

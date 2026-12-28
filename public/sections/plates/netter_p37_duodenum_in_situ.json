@@ -1,0 +1,394 @@
+{
+  "plateId": "netter_p37_duodenum_in_situ",
+  "title": "Tá tràng ở tại chỗ",
+  "image": "sections/images/netter_p37_duodenum_in_situ.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7206",
+    "FMA7198"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "gi_organs",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 37,
+  "labels": [
+    {
+      "id": "netter_p37_duodenum_in_situ_l1",
+      "text": "Tĩnh mạch cửa",
+      "box": {
+        "x": 0.2807,
+        "y": 0.1154,
+        "w": 0.1138,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l2",
+      "text": "Đầu tụy",
+      "box": {
+        "x": 0.5163,
+        "y": 0.1181,
+        "w": 0.045,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l3",
+      "text": "Tuyến thượng thận trái",
+      "box": {
+        "x": 0.7683,
+        "y": 0.1141,
+        "w": 0.1396,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37",
+      "synonyms": [
+        "Tuyến thượng thận"
+      ]
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l4",
+      "text": "Động mạch gan riêng",
+      "box": {
+        "x": 0.2121,
+        "y": 0.143,
+        "w": 0.1519,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l5",
+      "text": "Các mạch máu mạc treo tràng trên",
+      "box": {
+        "x": 0.5321,
+        "y": 0.1356,
+        "w": 0.1424,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l6",
+      "text": "Thân tụy",
+      "box": {
+        "x": 0.776,
+        "y": 0.1356,
+        "w": 0.0443,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l7",
+      "text": "Mạc treo kết tràng ngang và các mép cắt của nó",
+      "box": {
+        "x": 0.7902,
+        "y": 0.1545,
+        "w": 0.1843,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l8",
+      "text": "Ống mật chủ",
+      "box": {
+        "x": 0.256,
+        "y": 0.1666,
+        "w": 0.0985,
+        "h": 0.0208
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l9",
+      "text": "Động mạch thân tạng",
+      "box": {
+        "x": 0.5617,
+        "y": 0.1659,
+        "w": 0.1614,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l10",
+      "text": "Bờ tự do bên phải của mạc nối nhỏ (dây chằng gan - tá tràng)",
+      "box": {
+        "x": 0.0674,
+        "y": 0.1948,
+        "w": 0.2557,
+        "h": 0.0303
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l11",
+      "text": "Động mạch lách",
+      "box": {
+        "x": 0.5883,
+        "y": 0.1834,
+        "w": 0.1253,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l12",
+      "text": "Kết tràng ngang (đã cắt)",
+      "box": {
+        "x": 0.8083,
+        "y": 0.1861,
+        "w": 0.1776,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l13",
+      "text": "Góc kết tràng trái (góc lách)",
+      "box": {
+        "x": 0.8569,
+        "y": 0.2076,
+        "w": 0.132,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l14",
+      "text": "Môn vị",
+      "box": {
+        "x": 0.0788,
+        "y": 0.3133,
+        "w": 0.0576,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l15",
+      "text": "Thận phải",
+      "box": {
+        "x": 0.0921,
+        "y": 0.3415,
+        "w": 0.0443,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37",
+      "synonyms": [
+        "Thận"
+      ]
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l16",
+      "text": "Góc kết tràng phải (góc gan)",
+      "box": {
+        "x": 0.056,
+        "y": 0.4398,
+        "w": 0.0814,
+        "h": 0.0416
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l17",
+      "text": "Kết tràng lên",
+      "box": {
+        "x": 0.0645,
+        "y": 0.5986,
+        "w": 0.072,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l18",
+      "text": "Cơ thắt lưng lớn",
+      "box": {
+        "x": 0.0721,
+        "y": 0.6565,
+        "w": 0.0653,
+        "h": 0.0302
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l19",
+      "text": "Kết tràng xuống",
+      "box": {
+        "x": 0.7902,
+        "y": 0.7453,
+        "w": 0.1196,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l20",
+      "text": "Phần trên (thứ nhất) tá tràng",
+      "box": {
+        "x": 0.2017,
+        "y": 0.7568,
+        "w": 0.149,
+        "h": 0.0167
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37",
+      "synonyms": [
+        "Tá tràng trên",
+        "Đoạn D1"
+      ]
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l21",
+      "text": "Nếp và hố tá tràng dưới",
+      "box": {
+        "x": 0.7207,
+        "y": 0.7702,
+        "w": 0.1757,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l22",
+      "text": "Phần xuống (thứ hai) tá tràng",
+      "box": {
+        "x": 0.2302,
+        "y": 0.7769,
+        "w": 0.1529,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37",
+      "synonyms": [
+        "Tá tràng xuống",
+        "Đoạn D2"
+      ]
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l23",
+      "text": "Góc tá - hỗng tràng và hỗng tràng (đã cắt)",
+      "box": {
+        "x": 0.6636,
+        "y": 0.7944,
+        "w": 0.3061,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37",
+      "synonyms": [
+        "Góc tá hỗng tràng"
+      ]
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l24",
+      "text": "Phần ngang (thứ ba) tá tràng",
+      "box": {
+        "x": 0.2302,
+        "y": 0.7965,
+        "w": 0.1491,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37",
+      "synonyms": [
+        "Tá tràng ngang",
+        "Đoạn D3"
+      ]
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l25",
+      "text": "Phần lên (thứ tư) tá tràng",
+      "box": {
+        "x": 0.2531,
+        "y": 0.8173,
+        "w": 0.1252,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37",
+      "synonyms": [
+        "Tá tràng lên",
+        "Đoạn D4"
+      ]
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l26",
+      "text": "Động mạch mạc treo tràng dưới",
+      "box": {
+        "x": 0.6093,
+        "y": 0.8234,
+        "w": 0.2319,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l27",
+      "text": "Rễ mạc treo ruột non (mép cắt)",
+      "box": {
+        "x": 0.2217,
+        "y": 0.8503,
+        "w": 0.2271,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l28",
+      "text": "Động mạch chủ bụng",
+      "box": {
+        "x": 0.5455,
+        "y": 0.8503,
+        "w": 0.1604,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    },
+    {
+      "id": "netter_p37_duodenum_in_situ_l29",
+      "text": "Tĩnh mạch chủ dưới",
+      "box": {
+        "x": 0.4836,
+        "y": 0.8745,
+        "w": 0.1499,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 37"
+    }
+  ]
+}

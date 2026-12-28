@@ -21,32 +21,83 @@
     {
       "id": "th71_gi_wall_l1",
       "text": "1. Lớp thanh mạc",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 2"
+      "box": {
+        "x": 0.862,
+        "y": 0.128,
+        "w": 0.044,
+        "h": 0.056
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 2",
+      "pin": {
+        "x": 0.602,
+        "y": 0.158
+      },
+      "core": true
     },
     {
       "id": "th71_gi_wall_l2",
       "text": "2. Tấm dưới thanh mạc",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 2"
+      "box": {
+        "x": 0.862,
+        "y": 0.232,
+        "w": 0.046,
+        "h": 0.056
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 2",
+      "pin": {
+        "x": 0.692,
+        "y": 0.26
+      },
+      "core": true
     },
     {
       "id": "th71_gi_wall_l3",
       "text": "3. Lớp cơ",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 2"
+      "box": {
+        "x": 0.862,
+        "y": 0.34,
+        "w": 0.046,
+        "h": 0.056
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 2",
+      "pin": {
+        "x": 0.722,
+        "y": 0.368
+      },
+      "core": true
     },
     {
       "id": "th71_gi_wall_l4",
       "text": "4. Lớp dưới niêm mạc",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 2"
+      "box": {
+        "x": 0.862,
+        "y": 0.496,
+        "w": 0.046,
+        "h": 0.056
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 2",
+      "pin": {
+        "x": 0.735,
+        "y": 0.525
+      },
+      "core": true
     },
     {
       "id": "th71_gi_wall_l5",
       "text": "5. Lớp niêm mạc",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 2"
+      "box": {
+        "x": 0.862,
+        "y": 0.654,
+        "w": 0.046,
+        "h": 0.056
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 2",
+      "pin": {
+        "x": 0.6,
+        "y": 0.68
+      },
+      "core": true
     }
-  ]
+  ],
+  "atlasGroup": "gi_organs"
 }

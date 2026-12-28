@@ -1,0 +1,333 @@
+{
+  "plateId": "netter_p70_veins_large_intestine",
+  "title": "Các tĩnh mạch ruột già",
+  "image": "sections/images/netter_p70_veins_large_intestine.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA14332",
+    "FMA15391"
+  ],
+  "system": "venous",
+  "category": "anatomy",
+  "atlasGroup": "vascular",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 70,
+  "labels": [
+    {
+      "id": "netter_p70_veins_large_intestine_l1",
+      "text": "Tĩnh mạch cửa",
+      "box": {
+        "x": 0.036,
+        "y": 0.1154,
+        "w": 0.0852,
+        "h": 0.0262
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l2",
+      "text": "Tĩnh mạch vị trái",
+      "box": {
+        "x": 0.8083,
+        "y": 0.1181,
+        "w": 0.13,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l3",
+      "text": "Các tĩnh mạch vị ngắn",
+      "box": {
+        "x": 0.8312,
+        "y": 0.1868,
+        "w": 0.1119,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l4",
+      "text": "Tĩnh mạch trước môn vị",
+      "box": {
+        "x": 0.0245,
+        "y": 0.2514,
+        "w": 0.0967,
+        "h": 0.0282
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l5",
+      "text": "Tĩnh mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.036,
+        "y": 0.285,
+        "w": 0.0862,
+        "h": 0.041
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l6",
+      "text": "Tĩnh mạch tụy lưng (trên)",
+      "box": {
+        "x": 0.8026,
+        "y": 0.3012,
+        "w": 0.1462,
+        "h": 0.0282
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l7",
+      "text": "Tĩnh mạch vị - mạc nối phải",
+      "box": {
+        "x": 0.0331,
+        "y": 0.3315,
+        "w": 0.129,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l8",
+      "text": "Tĩnh mạch mạc treo tràng dưới",
+      "box": {
+        "x": 0.8026,
+        "y": 0.3389,
+        "w": 0.1205,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l9",
+      "text": "Tĩnh mạch tụy - tá tràng trên trước",
+      "box": {
+        "x": 0.0426,
+        "y": 0.3644,
+        "w": 0.171,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l10",
+      "text": "Các tĩnh mạch ruột non (hỗng tràng và hồi tràng)",
+      "box": {
+        "x": 0.8017,
+        "y": 0.3792,
+        "w": 0.1395,
+        "h": 0.041
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l11",
+      "text": "Tĩnh mạch tụy - tá tràng dưới sau",
+      "box": {
+        "x": 0.0502,
+        "y": 0.421,
+        "w": 0.1615,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l12",
+      "text": "Tĩnh mạch kết tràng trái",
+      "box": {
+        "x": 0.8017,
+        "y": 0.4304,
+        "w": 0.0995,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l13",
+      "text": "Tĩnh mạch tụy - tá tràng dưới trước",
+      "box": {
+        "x": 0.0388,
+        "y": 0.4546,
+        "w": 0.1738,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l14",
+      "text": "Tĩnh mạch kết tràng giữa (đã cắt)",
+      "box": {
+        "x": 0.0464,
+        "y": 0.4876,
+        "w": 0.1529,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l15",
+      "text": "Tĩnh mạch kết tràng phải",
+      "box": {
+        "x": 0.0112,
+        "y": 0.5219,
+        "w": 0.1862,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l16",
+      "text": "Tĩnh mạch hồi kết tràng",
+      "box": {
+        "x": 0.0198,
+        "y": 0.5434,
+        "w": 0.1795,
+        "h": 0.0189
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l17",
+      "text": "Các tĩnh mạch xích - ma",
+      "box": {
+        "x": 0.8121,
+        "y": 0.5542,
+        "w": 0.1129,
+        "h": 0.0269
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l18",
+      "text": "Tĩnh mạch manh tràng trước",
+      "box": {
+        "x": 0.0702,
+        "y": 0.5663,
+        "w": 0.1281,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l19",
+      "text": "Tĩnh mạch manh tràng sau",
+      "box": {
+        "x": 0.0826,
+        "y": 0.5993,
+        "w": 0.1157,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l20",
+      "text": "Tĩnh mạch ruột thừa",
+      "box": {
+        "x": 0.0464,
+        "y": 0.6329,
+        "w": 0.1519,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l21",
+      "text": "Tĩnh mạch trực tràng trên",
+      "box": {
+        "x": 0.8036,
+        "y": 0.6302,
+        "w": 0.1081,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l22",
+      "text": "Đám rối trực tràng quanh cơ",
+      "box": {
+        "x": 0.7064,
+        "y": 0.7164,
+        "w": 0.21,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l23",
+      "text": "Tĩnh mạch trực tràng giữa trái",
+      "box": {
+        "x": 0.7055,
+        "y": 0.7433,
+        "w": 0.2204,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l24",
+      "text": "Đám rối trực tràng ngoài",
+      "box": {
+        "x": 0.7064,
+        "y": 0.8059,
+        "w": 0.1824,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l25",
+      "text": "Tĩnh mạch trực tràng giữa phải",
+      "box": {
+        "x": 0.0226,
+        "y": 0.8476,
+        "w": 0.2271,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    },
+    {
+      "id": "netter_p70_veins_large_intestine_l26",
+      "text": "Tĩnh mạch trực tràng dưới phải (đến TM thẹn trong)",
+      "box": {
+        "x": 0.0226,
+        "y": 0.8691,
+        "w": 0.2281,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 70"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "plateId": "netter_p67_colic_artery_variations",
+  "title": "Các dạng động mạch của kết tràng",
+  "image": "sections/images/netter_p67_colic_artery_variations.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA14810",
+    "FMA14811",
+    "FMA14826",
+    "FMA14830"
+  ],
+  "system": "arterial",
+  "category": "anatomy",
+  "atlasGroup": "vascular",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 67",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 67,
+  "labels": []
+}

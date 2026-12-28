@@ -1,0 +1,348 @@
+{
+  "plateId": "netter_p13_pharynx_sagittal",
+  "title": "Hầu — thiết đồ đứng dọc",
+  "image": "sections/images/netter_p13_pharynx_sagittal.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA54877",
+    "FMA49184"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "oral_pharynx_peritoneum",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 13,
+  "labels": [
+    {
+      "id": "netter_p13_pharynx_sagittal_l1",
+      "text": "Lỗ hầu vòi tai (Eustachi)",
+      "box": {
+        "x": 0.5413,
+        "y": 0.1309,
+        "w": 0.1846,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l2",
+      "text": "Hầu mũi",
+      "box": {
+        "x": 0.1169,
+        "y": 0.1874,
+        "w": 0.0691,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13",
+      "synonyms": [
+        "Tỵ hầu"
+      ]
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l3",
+      "text": "Hạnh nhân hầu",
+      "box": {
+        "x": 0.6321,
+        "y": 0.1854,
+        "w": 0.1206,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l4",
+      "text": "Khẩu cái mềm",
+      "box": {
+        "x": 0.0626,
+        "y": 0.207,
+        "w": 0.111,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l5",
+      "text": "Các tuyến khẩu cái",
+      "box": {
+        "x": 0.0188,
+        "y": 0.2265,
+        "w": 0.1443,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l6",
+      "text": "Mạc hầu - nền",
+      "box": {
+        "x": 0.7217,
+        "y": 0.2393,
+        "w": 0.1129,
+        "h": 0.0167
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l7",
+      "text": "Khẩu cái cứng",
+      "box": {
+        "x": 0.035,
+        "y": 0.246,
+        "w": 0.109,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l8",
+      "text": "Ổ miệng",
+      "box": {
+        "x": 0.0474,
+        "y": 0.2642,
+        "w": 0.07,
+        "h": 0.0221
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l9",
+      "text": "Hạnh nhân khẩu cái",
+      "box": {
+        "x": 0.0283,
+        "y": 0.3059,
+        "w": 0.0881,
+        "h": 0.0282
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l10",
+      "text": "Thân lưỡi",
+      "box": {
+        "x": 0.0845,
+        "y": 0.3389,
+        "w": 0.0767,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l11",
+      "text": "Hầu miệng",
+      "box": {
+        "x": 0.075,
+        "y": 0.357,
+        "w": 0.0871,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13",
+      "synonyms": [
+        "Khẩu hầu"
+      ]
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l12",
+      "text": "Lỗ tịt",
+      "box": {
+        "x": 0.1179,
+        "y": 0.3765,
+        "w": 0.0443,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l13",
+      "text": "Hạnh nhân lưỡi",
+      "box": {
+        "x": 0.0417,
+        "y": 0.3974,
+        "w": 0.1186,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l14",
+      "text": "Cơ cằm - lưỡi",
+      "box": {
+        "x": 0.0579,
+        "y": 0.4156,
+        "w": 0.1024,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13",
+      "synonyms": [
+        "Cơ cằm lưỡi"
+      ]
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l15",
+      "text": "Rễ lưỡi",
+      "box": {
+        "x": 0.1036,
+        "y": 0.4351,
+        "w": 0.0576,
+        "h": 0.0167
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l16",
+      "text": "Nắp thanh môn",
+      "box": {
+        "x": 0.0417,
+        "y": 0.4553,
+        "w": 0.1195,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l17",
+      "text": "Các cơ khít hầu",
+      "box": {
+        "x": 0.8102,
+        "y": 0.4499,
+        "w": 0.1196,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l18",
+      "text": "Cơ cằm - móng",
+      "box": {
+        "x": 0.0436,
+        "y": 0.4943,
+        "w": 0.1185,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13",
+      "synonyms": [
+        "Cơ cằm móng"
+      ]
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l19",
+      "text": "Khoang sau hầu",
+      "box": {
+        "x": 0.8112,
+        "y": 0.499,
+        "w": 0.1186,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l20",
+      "text": "Xương móng",
+      "box": {
+        "x": 0.0655,
+        "y": 0.5152,
+        "w": 0.0966,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l21",
+      "text": "Hầu thanh quản (hạ hầu)",
+      "box": {
+        "x": 0.2055,
+        "y": 0.5717,
+        "w": 0.1852,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13",
+      "synonyms": [
+        "Thanh hầu"
+      ]
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l22",
+      "text": "Đường vào thanh quản",
+      "box": {
+        "x": 0.2217,
+        "y": 0.5926,
+        "w": 0.169,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l23",
+      "text": "Sụn nhẫn",
+      "box": {
+        "x": 0.315,
+        "y": 0.6699,
+        "w": 0.0757,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l24",
+      "text": "Khí quản",
+      "box": {
+        "x": 0.3188,
+        "y": 0.6901,
+        "w": 0.0719,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l25",
+      "text": "Thực quản",
+      "box": {
+        "x": 0.3064,
+        "y": 0.7097,
+        "w": 0.0843,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    },
+    {
+      "id": "netter_p13_pharynx_sagittal_l26",
+      "text": "Các cơ thực quản",
+      "box": {
+        "x": 0.2579,
+        "y": 0.7292,
+        "w": 0.1328,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 13"
+    }
+  ]
+}

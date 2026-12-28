@@ -21,56 +21,147 @@
     {
       "id": "gp_pancreas_ducts_colon_l1",
       "text": "1. Đại tràng xích-ma",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31"
+      "box": {
+        "x": 0.908,
+        "y": 0.742,
+        "w": 0.09,
+        "h": 0.168
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31",
+      "pin": {
+        "x": 0.672,
+        "y": 0.805
+      },
+      "core": true
     },
     {
       "id": "gp_pancreas_ducts_colon_l3",
       "text": "3. Động mạch lách",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31"
+      "box": {
+        "x": 0.662,
+        "y": 0.004,
+        "w": 0.092,
+        "h": 0.168
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31",
+      "pin": {
+        "x": 0.632,
+        "y": 0.155
+      },
+      "core": true
     },
     {
       "id": "gp_pancreas_ducts_colon_l5",
       "text": "5. Tĩnh mạch mạc treo tràng dưới",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31"
+      "box": {
+        "x": 0.19,
+        "y": 0.0,
+        "w": 0.092,
+        "h": 0.155
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31",
+      "pin": {
+        "x": 0.48,
+        "y": 0.435
+      },
+      "core": true
     },
     {
       "id": "gp_pancreas_ducts_colon_l6",
       "text": "6. Cổ tụy",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31"
+      "box": {
+        "x": 0.022,
+        "y": 0.098,
+        "w": 0.092,
+        "h": 0.168
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31",
+      "pin": {
+        "x": 0.415,
+        "y": 0.245
+      },
+      "core": true
     },
     {
       "id": "gp_pancreas_ducts_colon_l7",
       "text": "7. Ống tụy phụ",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31"
+      "box": {
+        "x": 0.042,
+        "y": 0.275,
+        "w": 0.092,
+        "h": 0.168
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31",
+      "pin": {
+        "x": 0.405,
+        "y": 0.285
+      },
+      "core": true
     },
     {
       "id": "gp_pancreas_ducts_colon_l8",
       "text": "8. Ống tụy chính",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31"
+      "box": {
+        "x": 0.022,
+        "y": 0.468,
+        "w": 0.092,
+        "h": 0.168
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31",
+      "pin": {
+        "x": 0.422,
+        "y": 0.305
+      },
+      "core": true
     },
     {
       "id": "gp_pancreas_ducts_colon_l9",
       "text": "9. Đại tràng lên",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31"
+      "box": {
+        "x": 0.026,
+        "y": 0.68,
+        "w": 0.092,
+        "h": 0.168
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31",
+      "pin": {
+        "x": 0.282,
+        "y": 0.62
+      },
+      "core": true
     },
     {
       "id": "gp_pancreas_ducts_colon_l10",
       "text": "10. Ruột thừa",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31"
+      "box": {
+        "x": 0.106,
+        "y": 0.84,
+        "w": 0.118,
+        "h": 0.16
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31",
+      "pin": {
+        "x": 0.326,
+        "y": 0.878
+      },
+      "core": true
     },
     {
       "id": "gp_pancreas_ducts_colon_l11",
       "text": "11. Hồi tràng",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31"
+      "box": {
+        "x": 0.352,
+        "y": 0.862,
+        "w": 0.118,
+        "h": 0.138
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 31",
+      "pin": {
+        "x": 0.376,
+        "y": 0.728
+      },
+      "core": true
     }
-  ]
+  ],
+  "atlasGroup": "glands_hepatobiliary"
 }

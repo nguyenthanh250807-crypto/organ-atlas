@@ -1188,16 +1188,16 @@ export default function SectionPanel({
 
                   if (mode === 'occlusion') {
                     if (isActiveTarget && !isCardRevealed) {
-                      fill = 'rgba(245, 158, 11, 0.88)';
-                      stroke = '#FDE68A';
+                      fill = '#ef4444';
+                      stroke = '#FCA5A5';
                       strokeWidth = 2.6;
                     } else if (isActiveTarget && isCardRevealed) {
                       fill = 'rgba(16, 185, 129, 0.25)';
                       stroke = '#34D399';
                       strokeWidth = 2.6;
                     } else if (!isRevealed) {
-                      fill = 'rgba(15, 22, 35, 0.92)';
-                      stroke = isSelected ? '#7DD1FF' : '#64748B';
+                      fill = '#111827';
+                      stroke = isSelected ? '#7DD1FF' : '#475569';
                       strokeWidth = isSelected ? 2.2 : 1.4;
                     } else {
                       fill = 'rgba(16, 185, 129, 0.18)';
@@ -2000,6 +2000,15 @@ export default function SectionPanel({
             })}
           </div>
 
+          {!expanded && activePlate && !activePlate.localOnly && (
+            <a
+              href={`#/atlas-2d/${encodeURIComponent(activePlate.plateId)}`}
+              title="Mở tấm ảnh này trong Atlas 2D (Test Name It & Editor)"
+              className="flex min-h-[36px] shrink-0 items-center justify-center rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-2 text-[10px] font-semibold text-emerald-200 transition hover:border-emerald-300 hover:bg-emerald-500/20"
+            >
+              Atlas 2D →
+            </a>
+          )}
           {!expanded && (
             <button
               type="button"

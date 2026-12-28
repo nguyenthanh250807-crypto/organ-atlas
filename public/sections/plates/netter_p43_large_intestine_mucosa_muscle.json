@@ -1,0 +1,305 @@
+{
+  "plateId": "netter_p43_large_intestine_mucosa_muscle",
+  "title": "Niêm mạc và cơ ruột già",
+  "image": "sections/images/netter_p43_large_intestine_mucosa_muscle.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA14545",
+    "FMA14546",
+    "FMA14547"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "gi_organs",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 43,
+  "labels": [
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l1",
+      "text": "Góc kết tràng phải (góc gan)",
+      "box": {
+        "x": 0.1245,
+        "y": 0.1531,
+        "w": 0.1405,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l2",
+      "text": "Mạc nối lớn (đã cắt)",
+      "box": {
+        "x": 0.4855,
+        "y": 0.1491,
+        "w": 0.1519,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l3",
+      "text": "Góc kết tràng trái (góc lách)",
+      "box": {
+        "x": 0.8283,
+        "y": 0.1484,
+        "w": 0.1329,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l4",
+      "text": "Mạc treo kết tràng ngang",
+      "box": {
+        "x": 0.4693,
+        "y": 0.1767,
+        "w": 0.1852,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l5",
+      "text": "Kết tràng ngang",
+      "box": {
+        "x": 0.5026,
+        "y": 0.2009,
+        "w": 0.1196,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l6",
+      "text": "Dải mạc nối",
+      "box": {
+        "x": 0.514,
+        "y": 0.2245,
+        "w": 0.0958,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l7",
+      "text": "Bờm mỡ ruột thừa (túi thừa mạc nối)",
+      "box": {
+        "x": 0.0693,
+        "y": 0.2864,
+        "w": 0.0957,
+        "h": 0.0416
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43",
+      "synonyms": [
+        "Màng nối ruột thừa",
+        "Bờm mỡ"
+      ]
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l8",
+      "text": "Các túi phình kết tràng",
+      "box": {
+        "x": 0.0607,
+        "y": 0.3409,
+        "w": 0.1043,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43",
+      "synonyms": [
+        "Bướu kết tràng"
+      ]
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l9",
+      "text": "Kết tràng xuống",
+      "box": {
+        "x": 0.9102,
+        "y": 0.4041,
+        "w": 0.0729,
+        "h": 0.0303
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l10",
+      "text": "Dải tự do",
+      "box": {
+        "x": 0.355,
+        "y": 0.4445,
+        "w": 0.0747,
+        "h": 0.0167
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l11",
+      "text": "Dải mạc treo",
+      "box": {
+        "x": 0.8912,
+        "y": 0.456,
+        "w": 0.1005,
+        "h": 0.0389
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l12",
+      "text": "Kết tràng lên",
+      "box": {
+        "x": 0.0931,
+        "y": 0.4674,
+        "w": 0.0729,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l13",
+      "text": "Các nếp bán nguyệt",
+      "box": {
+        "x": 0.414,
+        "y": 0.4997,
+        "w": 0.151,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l14",
+      "text": "Chỗ nối trực tràng - xích ma",
+      "box": {
+        "x": 0.5512,
+        "y": 0.5192,
+        "w": 0.2195,
+        "h": 0.0417
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l15",
+      "text": "Hồi tràng",
+      "box": {
+        "x": 0.4569,
+        "y": 0.5367,
+        "w": 0.0757,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l16",
+      "text": "Lỗ hồi - manh tràng",
+      "box": {
+        "x": 0.0699,
+        "y": 0.5623,
+        "w": 0.0971,
+        "h": 0.0308
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l17",
+      "text": "Manh tràng",
+      "box": {
+        "x": 0.1369,
+        "y": 0.6612,
+        "w": 0.091,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l18",
+      "text": "Ruột thừa",
+      "box": {
+        "x": 0.2398,
+        "y": 0.6955,
+        "w": 0.0757,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l19",
+      "text": "Trực tràng",
+      "box": {
+        "x": 0.3445,
+        "y": 0.7359,
+        "w": 0.0824,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l20",
+      "text": "Kết tràng xích - ma",
+      "box": {
+        "x": 0.8017,
+        "y": 0.7675,
+        "w": 0.1443,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l21",
+      "text": "Mạc treo kết tràng xích - ma",
+      "box": {
+        "x": 0.7179,
+        "y": 0.7938,
+        "w": 0.2091,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l22",
+      "text": "Cơ nâng hậu môn",
+      "box": {
+        "x": 0.2912,
+        "y": 0.8133,
+        "w": 0.1338,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    },
+    {
+      "id": "netter_p43_large_intestine_mucosa_muscle_l23",
+      "text": "Cơ thắt ngoài hậu môn",
+      "box": {
+        "x": 0.256,
+        "y": 0.849,
+        "w": 0.17,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 43"
+    }
+  ]
+}

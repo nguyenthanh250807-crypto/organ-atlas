@@ -1,0 +1,338 @@
+{
+  "plateId": "netter_p71_portal_vein_anastomoses",
+  "title": "Các nhánh tĩnh mạch cửa gan: các vòng nối cửa – chủ",
+  "image": "sections/images/netter_p71_portal_vein_anastomoses.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA14329",
+    "FMA50735",
+    "FMA10951"
+  ],
+  "system": "venous",
+  "category": "anatomy",
+  "atlasGroup": "vascular",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 71,
+  "labels": [
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l1",
+      "text": "Các tĩnh mạch thực quản",
+      "box": {
+        "x": 0.6179,
+        "y": 0.1074,
+        "w": 0.1871,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71"
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l2",
+      "text": "Các dây chằng liềm và tròn",
+      "box": {
+        "x": 0.1312,
+        "y": 0.1114,
+        "w": 0.1995,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71",
+      "synonyms": [
+        "Dây chằng liềm",
+        "Dây chằng tròn"
+      ]
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l3",
+      "text": "Các tĩnh mạch cạnh rốn",
+      "box": {
+        "x": 0.0721,
+        "y": 0.1417,
+        "w": 0.1805,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71"
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l4",
+      "text": "Tĩnh mạch vị phải",
+      "box": {
+        "x": 0.0521,
+        "y": 0.2137,
+        "w": 0.0853,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71"
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l5",
+      "text": "Tĩnh mạch vị trái",
+      "box": {
+        "x": 0.8045,
+        "y": 0.2453,
+        "w": 0.13,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71"
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l6",
+      "text": "Tĩnh mạch cửa",
+      "box": {
+        "x": 0.0521,
+        "y": 0.2594,
+        "w": 0.0862,
+        "h": 0.0269
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71"
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l7",
+      "text": "Các tĩnh mạch vị ngắn",
+      "box": {
+        "x": 0.8902,
+        "y": 0.2729,
+        "w": 0.0805,
+        "h": 0.0403
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71"
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l8",
+      "text": "Các tĩnh mạch tá - tụy trên sau và trước",
+      "box": {
+        "x": 0.0626,
+        "y": 0.3059,
+        "w": 0.0758,
+        "h": 0.0504
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71"
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l9",
+      "text": "Tĩnh mạch vị - mạc nối trái",
+      "box": {
+        "x": 0.8892,
+        "y": 0.3318,
+        "w": 0.0967,
+        "h": 0.0403
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71"
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l10",
+      "text": "Tĩnh mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.1179,
+        "y": 0.4277,
+        "w": 0.1205,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71"
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l11",
+      "text": "Tĩnh mạch lách",
+      "box": {
+        "x": 0.856,
+        "y": 0.4459,
+        "w": 0.1195,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71"
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l12",
+      "text": "Các tĩnh mạch tá - tụy dưới sau và trước",
+      "box": {
+        "x": 0.0626,
+        "y": 0.4687,
+        "w": 0.0748,
+        "h": 0.0498
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71"
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l13",
+      "text": "Tĩnh mạch vị - mạc nối phải",
+      "box": {
+        "x": 0.856,
+        "y": 0.4714,
+        "w": 0.1128,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71"
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l14",
+      "text": "Tĩnh mạch mạc treo tràng dưới",
+      "box": {
+        "x": 0.856,
+        "y": 0.5199,
+        "w": 0.1205,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71"
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l15",
+      "text": "Tĩnh mạch kết tràng giữa",
+      "box": {
+        "x": 0.0531,
+        "y": 0.5596,
+        "w": 0.0852,
+        "h": 0.0409
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71"
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l16",
+      "text": "Tĩnh mạch kết tràng trái",
+      "box": {
+        "x": 0.856,
+        "y": 0.569,
+        "w": 0.0995,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71"
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l17",
+      "text": "Tĩnh mạch kết tràng phải",
+      "box": {
+        "x": 0.0531,
+        "y": 0.606,
+        "w": 0.0852,
+        "h": 0.041
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71"
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l18",
+      "text": "Các tĩnh mạch xích - ma và trực tràng xích - ma",
+      "box": {
+        "x": 0.8569,
+        "y": 0.6053,
+        "w": 0.1119,
+        "h": 0.0505
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71",
+      "synonyms": [
+        "Các tĩnh mạch xích ma"
+      ]
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l19",
+      "text": "Tĩnh mạch hồi - kết tràng",
+      "box": {
+        "x": 0.0531,
+        "y": 0.6525,
+        "w": 0.0852,
+        "h": 0.0416
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71"
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l20",
+      "text": "Các tĩnh mạch trực tràng trên phải và trái",
+      "box": {
+        "x": 0.8569,
+        "y": 0.6807,
+        "w": 0.1129,
+        "h": 0.0417
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71",
+      "synonyms": [
+        "Tĩnh mạch trực tràng trên"
+      ]
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l21",
+      "text": "Các tĩnh mạch manh tràng trước và sau",
+      "box": {
+        "x": 0.0502,
+        "y": 0.7022,
+        "w": 0.0882,
+        "h": 0.0505
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71"
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l22",
+      "text": "Tĩnh mạch ruột thừa",
+      "box": {
+        "x": 0.0674,
+        "y": 0.7669,
+        "w": 0.0843,
+        "h": 0.0281
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71"
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l23",
+      "text": "Các tĩnh mạch trực tràng giữa",
+      "box": {
+        "x": 0.734,
+        "y": 0.7944,
+        "w": 0.2205,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71",
+      "synonyms": [
+        "Tĩnh mạch trực tràng giữa"
+      ]
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l24",
+      "text": "Cơ nâng hậu môn",
+      "box": {
+        "x": 0.735,
+        "y": 0.8234,
+        "w": 0.1338,
+        "h": 0.0175
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71"
+    },
+    {
+      "id": "netter_p71_portal_vein_anastomoses_l25",
+      "text": "Các tĩnh mạch trực tràng dưới",
+      "box": {
+        "x": 0.735,
+        "y": 0.8516,
+        "w": 0.2196,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 71",
+      "synonyms": [
+        "Tĩnh mạch trực tràng dưới"
+      ]
+    }
+  ]
+}

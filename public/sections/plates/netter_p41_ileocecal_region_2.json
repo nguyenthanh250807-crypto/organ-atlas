@@ -1,0 +1,163 @@
+{
+  "plateId": "netter_p41_ileocecal_region_2",
+  "title": "Vùng hồi – manh tràng (tiếp theo)",
+  "image": "sections/images/netter_p41_ileocecal_region_2.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7208",
+    "FMA14541",
+    "FMA14542"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "gi_organs",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 41",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 41,
+  "labels": [
+    {
+      "id": "netter_p41_ileocecal_region_2_l1",
+      "text": "Dải tự do",
+      "box": {
+        "x": 0.596,
+        "y": 0.1323,
+        "w": 0.0747,
+        "h": 0.0167
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 41"
+    },
+    {
+      "id": "netter_p41_ileocecal_region_2_l2",
+      "text": "Dạng môi của cơ thắt hồi - manh tràng",
+      "box": {
+        "x": 0.596,
+        "y": 0.1922,
+        "w": 0.2852,
+        "h": 0.0429
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 41",
+      "synonyms": [
+        "Van hồi manh tràng"
+      ]
+    },
+    {
+      "id": "netter_p41_ileocecal_region_2_l3",
+      "text": "Phần tận cùng của hồi tràng",
+      "box": {
+        "x": 0.5969,
+        "y": 0.2803,
+        "w": 0.21,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 41",
+      "synonyms": [
+        "Đoạn cuối hồi tràng"
+      ]
+    },
+    {
+      "id": "netter_p41_ileocecal_region_2_l4",
+      "text": "Lỗ ruột thừa",
+      "box": {
+        "x": 0.5979,
+        "y": 0.3389,
+        "w": 0.0928,
+        "h": 0.0167
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 41"
+    },
+    {
+      "id": "netter_p41_ileocecal_region_2_l5",
+      "text": "Hãm (van hồi manh tràng)",
+      "box": {
+        "x": 0.1474,
+        "y": 0.4903,
+        "w": 0.0433,
+        "h": 0.0147
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 41",
+      "synonyms": [
+        "Hãm"
+      ]
+    },
+    {
+      "id": "netter_p41_ileocecal_region_2_l6",
+      "text": "Ruột thừa",
+      "box": {
+        "x": 0.3083,
+        "y": 0.5643,
+        "w": 0.0757,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 41"
+    },
+    {
+      "id": "netter_p41_ileocecal_region_2_l7",
+      "text": "Cơ vòng của kết tràng",
+      "box": {
+        "x": 0.2369,
+        "y": 0.6067,
+        "w": 0.1643,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 41"
+    },
+    {
+      "id": "netter_p41_ileocecal_region_2_l8",
+      "text": "Dải mạc treo",
+      "box": {
+        "x": 0.275,
+        "y": 0.6262,
+        "w": 0.1015,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 41"
+    },
+    {
+      "id": "netter_p41_ileocecal_region_2_l9",
+      "text": "Các sợi chạy quanh chỗ nối hồi - manh tràng",
+      "box": {
+        "x": 0.295,
+        "y": 0.6787,
+        "w": 0.1852,
+        "h": 0.0295
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 41"
+    },
+    {
+      "id": "netter_p41_ileocecal_region_2_l10",
+      "text": "Cơ vòng của hồi tràng",
+      "box": {
+        "x": 0.3912,
+        "y": 0.7379,
+        "w": 0.1652,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 41"
+    },
+    {
+      "id": "netter_p41_ileocecal_region_2_l11",
+      "text": "Cơ nhú của cơ thắt hồi - manh tràng",
+      "box": {
+        "x": 0.7198,
+        "y": 0.7971,
+        "w": 0.1957,
+        "h": 0.041
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 41"
+    }
+  ]
+}

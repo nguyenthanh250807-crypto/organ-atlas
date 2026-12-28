@@ -13,5 +13,62 @@
   "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 3",
   "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
   "sourcePage": 3,
-  "labels": []
+  "labels": [
+    {
+      "id": "mh1_stomach_mucosa_l1",
+      "text": "Biểu mô lợp",
+      "box": null,
+      "pin": {
+        "x": 0.365,
+        "y": 0.145
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 3"
+    },
+    {
+      "id": "mh1_stomach_mucosa_l2",
+      "text": "Lớp đệm",
+      "box": null,
+      "pin": {
+        "x": 0.31,
+        "y": 0.25
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 3"
+    },
+    {
+      "id": "mh1_stomach_mucosa_l3",
+      "text": "Tuyến đáy vị",
+      "box": null,
+      "pin": {
+        "x": 0.485,
+        "y": 0.65
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 3"
+    },
+    {
+      "id": "mh1_stomach_mucosa_l4",
+      "text": "Phễu dạ dày",
+      "box": null,
+      "pin": {
+        "x": 0.382,
+        "y": 0.36
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 3"
+    },
+    {
+      "id": "mh1_stomach_mucosa_l5",
+      "text": "Cơ niêm",
+      "box": null,
+      "pin": {
+        "x": 0.26,
+        "y": 0.955
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 3"
+    }
+  ],
+  "atlasGroup": "histology"
 }

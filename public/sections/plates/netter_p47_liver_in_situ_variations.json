@@ -1,0 +1,20 @@
+{
+  "plateId": "netter_p47_liver_in_situ_variations",
+  "title": "Gan ở tại chỗ và những dạng hình thái",
+  "image": "sections/images/netter_p47_liver_in_situ_variations.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7197",
+    "FMA7202"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "glands_hepatobiliary",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 47,
+  "labels": []
+}

@@ -1,0 +1,20 @@
+{
+  "plateId": "netter_p86_nerves_liver_biliary",
+  "title": "Chi phối thần kinh gan và đường mật: sơ đồ",
+  "image": "sections/images/netter_p86_nerves_liver_biliary.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7197",
+    "FMA7202"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "other_systems",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 86,
+  "labels": []
+}

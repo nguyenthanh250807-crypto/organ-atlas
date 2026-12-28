@@ -22,62 +22,163 @@
     {
       "id": "gp_liver_visceral_surface_l1",
       "text": "1. Thùy vuông",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15"
+      "box": {
+        "x": 0.526,
+        "y": 0.042,
+        "w": 0.042,
+        "h": 0.046
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15",
+      "pin": {
+        "x": 0.518,
+        "y": 0.278
+      },
+      "core": true
     },
     {
       "id": "gp_liver_visceral_surface_l2",
       "text": "2. Ống gan riêng P và T",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15"
+      "box": {
+        "x": 0.63,
+        "y": 0.092,
+        "w": 0.048,
+        "h": 0.046
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15",
+      "pin": {
+        "x": 0.482,
+        "y": 0.46
+      },
+      "core": true
     },
     {
       "id": "gp_liver_visceral_surface_l3",
       "text": "3. Khe dây chằng tròn",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15"
+      "box": {
+        "x": 0.72,
+        "y": 0.145,
+        "w": 0.048,
+        "h": 0.046
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15",
+      "pin": {
+        "x": 0.595,
+        "y": 0.378
+      },
+      "core": true
     },
     {
       "id": "gp_liver_visceral_surface_l4",
       "text": "4. Thùy gan trái",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15"
+      "box": {
+        "x": 0.942,
+        "y": 0.268,
+        "w": 0.044,
+        "h": 0.046
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15",
+      "pin": {
+        "x": 0.825,
+        "y": 0.405
+      },
+      "core": true
     },
     {
       "id": "gp_liver_visceral_surface_l5",
       "text": "5. Khe dây chằng tĩnh mạch",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15"
+      "box": {
+        "x": 0.65,
+        "y": 0.77,
+        "w": 0.044,
+        "h": 0.052
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15",
+      "pin": {
+        "x": 0.615,
+        "y": 0.665
+      },
+      "core": true
     },
     {
       "id": "gp_liver_visceral_surface_l6",
       "text": "6. Thùy đuôi",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15"
+      "box": {
+        "x": 0.59,
+        "y": 0.815,
+        "w": 0.044,
+        "h": 0.048
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15",
+      "pin": {
+        "x": 0.562,
+        "y": 0.678
+      },
+      "core": true
     },
     {
       "id": "gp_liver_visceral_surface_l7",
       "text": "7. Cửa gan",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15"
+      "box": {
+        "x": 0.042,
+        "y": 0.688,
+        "w": 0.046,
+        "h": 0.048
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15",
+      "pin": {
+        "x": 0.405,
+        "y": 0.478
+      },
+      "core": true
     },
     {
       "id": "gp_liver_visceral_surface_l9",
       "text": "9. Cổ túi mật",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15"
+      "box": {
+        "x": 0.114,
+        "y": 0.108,
+        "w": 0.046,
+        "h": 0.054
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15",
+      "pin": {
+        "x": 0.438,
+        "y": 0.415
+      },
+      "core": true
     },
     {
       "id": "gp_liver_visceral_surface_l10",
       "text": "10. Thân túi mật",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15"
+      "box": {
+        "x": 0.27,
+        "y": 0.03,
+        "w": 0.056,
+        "h": 0.054
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15",
+      "pin": {
+        "x": 0.422,
+        "y": 0.32
+      },
+      "core": true
     },
     {
       "id": "gp_liver_visceral_surface_l11",
       "text": "11. Đáy túi mật",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15"
+      "box": {
+        "x": 0.405,
+        "y": 0.024,
+        "w": 0.052,
+        "h": 0.048
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 15",
+      "pin": {
+        "x": 0.412,
+        "y": 0.2
+      },
+      "core": true
     }
-  ]
+  ],
+  "atlasGroup": "glands_hepatobiliary"
 }

@@ -1,0 +1,330 @@
+{
+  "plateId": "netter_p66_arteries_large_intestine",
+  "title": "Các động mạch của ruột già",
+  "image": "sections/images/netter_p66_arteries_large_intestine.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA14749",
+    "FMA14750",
+    "FMA14810",
+    "FMA14811",
+    "FMA14826"
+  ],
+  "system": "arterial",
+  "category": "anatomy",
+  "atlasGroup": "vascular",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 66,
+  "labels": [
+    {
+      "id": "netter_p66_arteries_large_intestine_l1",
+      "text": "Động mạch kết tràng giữa",
+      "box": {
+        "x": 0.2626,
+        "y": 0.1094,
+        "w": 0.191,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l2",
+      "text": "Động mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.5693,
+        "y": 0.1094,
+        "w": 0.23,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l3",
+      "text": "Mạc treo kết tràng ngang",
+      "box": {
+        "x": 0.2893,
+        "y": 0.1276,
+        "w": 0.1176,
+        "h": 0.0281
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l4",
+      "text": "Động mạch bờ",
+      "box": {
+        "x": 0.4417,
+        "y": 0.1417,
+        "w": 0.1128,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66",
+      "synonyms": [
+        "Động mạch bờ Drummond"
+      ]
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l5",
+      "text": "Các động mạch thẳng",
+      "box": {
+        "x": 0.0674,
+        "y": 0.1572,
+        "w": 0.1652,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l6",
+      "text": "Các động mạch ruột non (hỗng và hồi tràng)",
+      "box": {
+        "x": 0.7417,
+        "y": 0.1572,
+        "w": 0.1824,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l7",
+      "text": "Các động mạch tá - tụy dưới (chung, trước, sau)",
+      "box": {
+        "x": 0.0474,
+        "y": 0.2056,
+        "w": 0.1414,
+        "h": 0.0531
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l8",
+      "text": "Động mạch mạc treo tràng dưới",
+      "box": {
+        "x": 0.8026,
+        "y": 0.2164,
+        "w": 0.1262,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l9",
+      "text": "Động mạch kết tràng trái",
+      "box": {
+        "x": 0.8042,
+        "y": 0.2497,
+        "w": 0.1104,
+        "h": 0.0315
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l10",
+      "text": "Nhánh lên (động mạch kết tràng trái)",
+      "box": {
+        "x": 0.816,
+        "y": 0.2918,
+        "w": 0.0843,
+        "h": 0.0154
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l11",
+      "text": "Nhánh xuống (động mạch kết tràng trái)",
+      "box": {
+        "x": 0.816,
+        "y": 0.314,
+        "w": 0.1042,
+        "h": 0.0188
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l12",
+      "text": "Động mạch kết tràng phải",
+      "box": {
+        "x": 0.0131,
+        "y": 0.314,
+        "w": 0.1052,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l13",
+      "text": "Động mạch hồi - kết tràng",
+      "box": {
+        "x": 0.0121,
+        "y": 0.3584,
+        "w": 0.1071,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l14",
+      "text": "Các động mạch xích - ma",
+      "box": {
+        "x": 0.814,
+        "y": 0.3819,
+        "w": 0.1205,
+        "h": 0.0269
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66",
+      "synonyms": [
+        "Các động mạch đại tràng xích ma"
+      ]
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l15",
+      "text": "Nhánh kết tràng",
+      "box": {
+        "x": 0.0493,
+        "y": 0.3934,
+        "w": 0.07,
+        "h": 0.0302
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l16",
+      "text": "Mạc treo kết tràng xích - ma",
+      "box": {
+        "x": 0.814,
+        "y": 0.4189,
+        "w": 0.0758,
+        "h": 0.0377
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l17",
+      "text": "Nhánh hồi tràng",
+      "box": {
+        "x": 0.0483,
+        "y": 0.4284,
+        "w": 0.071,
+        "h": 0.0295
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l18",
+      "text": "Động mạch manh tràng trước",
+      "box": {
+        "x": 0.0293,
+        "y": 0.5057,
+        "w": 0.0909,
+        "h": 0.039
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l19",
+      "text": "Động mạch manh tràng sau",
+      "box": {
+        "x": 0.0293,
+        "y": 0.5549,
+        "w": 0.0909,
+        "h": 0.0383
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l20",
+      "text": "Động mạch ruột thừa",
+      "box": {
+        "x": 0.0293,
+        "y": 0.6087,
+        "w": 0.09,
+        "h": 0.0282
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l21",
+      "text": "Động mạch chậu trong",
+      "box": {
+        "x": 0.0674,
+        "y": 0.6989,
+        "w": 0.1699,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l22",
+      "text": "Động mạch cùng giữa (từ động mạch chủ)",
+      "box": {
+        "x": 0.0731,
+        "y": 0.7514,
+        "w": 0.1634,
+        "h": 0.0295
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l23",
+      "text": "Động mạch trực tràng trên",
+      "box": {
+        "x": 0.7474,
+        "y": 0.7729,
+        "w": 0.109,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l24",
+      "text": "Động mạch trực tràng giữa",
+      "box": {
+        "x": 0.074,
+        "y": 0.8449,
+        "w": 0.1967,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    },
+    {
+      "id": "netter_p66_arteries_large_intestine_l25",
+      "text": "Động mạch trực tràng dưới",
+      "box": {
+        "x": 0.6674,
+        "y": 0.8611,
+        "w": 0.1119,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 66"
+    }
+  ]
+}

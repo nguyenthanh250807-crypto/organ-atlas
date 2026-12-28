@@ -275,7 +275,9 @@ export function getPlateMasterySummary(
   storage?: StorageLike | null,
 ): SectionPlateMasterySummary {
   const progress = getPlateProgress(plate.plateId, storage);
-  const testable = plate.labels.filter((label) => label.box !== null);
+  const testable = plate.labels.filter(
+    (label) => label.box !== null || (label.pin !== null && label.pin !== undefined),
+  );
 
   let attemptedLabels = 0;
   let masteredLabels = 0;

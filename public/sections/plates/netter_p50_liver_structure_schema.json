@@ -1,0 +1,263 @@
+{
+  "plateId": "netter_p50_liver_structure_schema",
+  "title": "Cấu trúc gan: sơ đồ",
+  "image": "sections/images/netter_p50_liver_structure_schema.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7197"
+  ],
+  "system": "alimentary",
+  "category": "histology",
+  "atlasGroup": "histology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 50",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 50,
+  "labels": [
+    {
+      "id": "netter_p50_liver_structure_schema_l1",
+      "text": "Mô liên kết",
+      "box": {
+        "x": 0.2321,
+        "y": 0.143,
+        "w": 0.09,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 50"
+    },
+    {
+      "id": "netter_p50_liver_structure_schema_l2",
+      "text": "Mạch bạch huyết",
+      "box": {
+        "x": 0.3769,
+        "y": 0.1424,
+        "w": 0.1309,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 50"
+    },
+    {
+      "id": "netter_p50_liver_structure_schema_l3",
+      "text": "Tấm giới hạn của khoảng cửa",
+      "box": {
+        "x": 0.1198,
+        "y": 0.1612,
+        "w": 0.1167,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 50"
+    },
+    {
+      "id": "netter_p50_liver_structure_schema_l4",
+      "text": "Tĩnh mạch trung tâm",
+      "box": {
+        "x": 0.4436,
+        "y": 0.1693,
+        "w": 0.1547,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 50"
+    },
+    {
+      "id": "netter_p50_liver_structure_schema_l5",
+      "text": "Tĩnh mạch dưới tiểu thùy (đổ về tĩnh mạch gan)",
+      "box": {
+        "x": 0.5226,
+        "y": 0.1895,
+        "w": 0.3396,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 50"
+    },
+    {
+      "id": "netter_p50_liver_structure_schema_l6",
+      "text": "Khoang quanh cửa (Mall)",
+      "box": {
+        "x": 0.0179,
+        "y": 0.207,
+        "w": 0.1813,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 50",
+      "synonyms": [
+        "Khoang Mall"
+      ]
+    },
+    {
+      "id": "netter_p50_liver_structure_schema_l7",
+      "text": "Các khoang quanh xoang (Disse)",
+      "box": {
+        "x": 0.5731,
+        "y": 0.2177,
+        "w": 0.2347,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 50",
+      "synonyms": [
+        "Khoảng Disse"
+      ]
+    },
+    {
+      "id": "netter_p50_liver_structure_schema_l8",
+      "text": "Các mao mạch kiểu xoang",
+      "box": {
+        "x": 0.654,
+        "y": 0.2426,
+        "w": 0.1939,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 50",
+      "synonyms": [
+        "Mao mạch nan hoa"
+      ]
+    },
+    {
+      "id": "netter_p50_liver_structure_schema_l9",
+      "text": "Tiểu quản mật quanh cửa (ống Hering)",
+      "box": {
+        "x": 0.0207,
+        "y": 0.3732,
+        "w": 0.1091,
+        "h": 0.0423
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 50",
+      "synonyms": [
+        "Ống Hering"
+      ]
+    },
+    {
+      "id": "netter_p50_liver_structure_schema_l10",
+      "text": "Nhánh của tĩnh mạch cửa",
+      "box": {
+        "x": 0.0093,
+        "y": 0.4385,
+        "w": 0.1157,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 50",
+      "synonyms": [
+        "Nhánh của động mạch cửa"
+      ]
+    },
+    {
+      "id": "netter_p50_liver_structure_schema_l11",
+      "text": "Đường mật",
+      "box": {
+        "x": 0.0179,
+        "y": 0.4755,
+        "w": 0.0852,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 50"
+    },
+    {
+      "id": "netter_p50_liver_structure_schema_l12",
+      "text": "Nhánh của động mạch gan",
+      "box": {
+        "x": 0.0179,
+        "y": 0.7393,
+        "w": 0.1167,
+        "h": 0.0288
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 50"
+    },
+    {
+      "id": "netter_p50_liver_structure_schema_l13",
+      "text": "Tiểu động mạch cửa",
+      "box": {
+        "x": 0.014,
+        "y": 0.7716,
+        "w": 0.1524,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 50"
+    },
+    {
+      "id": "netter_p50_liver_structure_schema_l14",
+      "text": "Tiểu động mạch quanh cửa",
+      "box": {
+        "x": 0.016,
+        "y": 0.7958,
+        "w": 0.1995,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 50"
+    },
+    {
+      "id": "netter_p50_liver_structure_schema_l15",
+      "text": "Tiểu quản mật trong tiểu thùy",
+      "box": {
+        "x": 0.4369,
+        "y": 0.8052,
+        "w": 0.2147,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 50"
+    },
+    {
+      "id": "netter_p50_liver_structure_schema_l16",
+      "text": "Tiểu động mạch trong tiểu thùy",
+      "box": {
+        "x": 0.0331,
+        "y": 0.8241,
+        "w": 0.2271,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 50"
+    },
+    {
+      "id": "netter_p50_liver_structure_schema_l17",
+      "text": "Tiểu quản mật quanh cửa",
+      "box": {
+        "x": 0.415,
+        "y": 0.8321,
+        "w": 0.1862,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 50"
+    },
+    {
+      "id": "netter_p50_liver_structure_schema_l18",
+      "text": "Tĩnh mạch phân bố",
+      "box": {
+        "x": 0.1645,
+        "y": 0.851,
+        "w": 0.1481,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 50"
+    },
+    {
+      "id": "netter_p50_liver_structure_schema_l19",
+      "text": "Tiểu tĩnh mạch nhập",
+      "box": {
+        "x": 0.3702,
+        "y": 0.8597,
+        "w": 0.1558,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 50"
+    }
+  ]
+}

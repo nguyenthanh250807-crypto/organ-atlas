@@ -1,0 +1,346 @@
+{
+  "plateId": "netter_p05_roof_of_mouth",
+  "title": "Trần miệng (khẩu cái cứng & mềm)",
+  "image": "sections/images/netter_p05_roof_of_mouth.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA49184",
+    "FMA55021",
+    "FMA52746"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "oral_pharynx_peritoneum",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 5,
+  "labels": [
+    {
+      "id": "netter_p05_roof_of_mouth_l1",
+      "text": "Nhú răng cửa",
+      "box": {
+        "x": 0.1121,
+        "y": 0.1329,
+        "w": 0.1053,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5"
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l2",
+      "text": "Nếp khẩu cái ngang (gờ)",
+      "box": {
+        "x": 0.1093,
+        "y": 0.1652,
+        "w": 0.1081,
+        "h": 0.0316
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5",
+      "synonyms": [
+        "Các nếp khẩu ngang"
+      ]
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l3",
+      "text": "Lỗ khẩu cái lớn",
+      "box": {
+        "x": 0.7579,
+        "y": 0.2043,
+        "w": 0.1166,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5"
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l4",
+      "text": "Vách khẩu cái dọc (gờ)",
+      "box": {
+        "x": 0.1255,
+        "y": 0.2083,
+        "w": 0.0919,
+        "h": 0.0315
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5",
+      "synonyms": [
+        "Đường giữa khẩu cái"
+      ]
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l5",
+      "text": "Lỗ khẩu cái bé",
+      "box": {
+        "x": 0.7579,
+        "y": 0.2366,
+        "w": 0.1128,
+        "h": 0.0167
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5"
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l6",
+      "text": "Mỏm khẩu cái xương hàm trên",
+      "box": {
+        "x": 0.0988,
+        "y": 0.252,
+        "w": 0.1186,
+        "h": 0.0316
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5"
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l7",
+      "text": "Các tuyến khẩu cái",
+      "box": {
+        "x": 0.1379,
+        "y": 0.3012,
+        "w": 0.0795,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5"
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l8",
+      "text": "Gân cơ căng màn khẩu cái",
+      "box": {
+        "x": 0.7579,
+        "y": 0.3167,
+        "w": 0.1995,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5"
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l9",
+      "text": "Mảnh ngang xương khẩu cái",
+      "box": {
+        "x": 0.1036,
+        "y": 0.3469,
+        "w": 0.1148,
+        "h": 0.0303
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5"
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l10",
+      "text": "Móc chân bướm",
+      "box": {
+        "x": 0.7579,
+        "y": 0.3516,
+        "w": 0.1242,
+        "h": 0.0154
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5"
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l11",
+      "text": "Cân khẩu cái (của cơ căng màn khẩu cái)",
+      "box": {
+        "x": 0.1093,
+        "y": 0.392,
+        "w": 0.1091,
+        "h": 0.0423
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5",
+      "synonyms": [
+        "Cân khẩu cái mềm"
+      ]
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l12",
+      "text": "Cơ mút",
+      "box": {
+        "x": 0.7588,
+        "y": 0.4317,
+        "w": 0.0595,
+        "h": 0.0147
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5"
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l13",
+      "text": "Cơ lưỡi gà",
+      "box": {
+        "x": 0.1388,
+        "y": 0.4526,
+        "w": 0.0795,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5"
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l14",
+      "text": "Các tuyến sau răng cối",
+      "box": {
+        "x": 0.1255,
+        "y": 0.4896,
+        "w": 0.0928,
+        "h": 0.0309
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5"
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l15",
+      "text": "Cơ khít hầu trên",
+      "box": {
+        "x": 0.7588,
+        "y": 0.5051,
+        "w": 0.1224,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5"
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l16",
+      "text": "Cơ khẩu cái hầu",
+      "box": {
+        "x": 0.0969,
+        "y": 0.534,
+        "w": 0.1224,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5"
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l17",
+      "text": "Cơ khẩu cái - lưỡi",
+      "box": {
+        "x": 0.7588,
+        "y": 0.5367,
+        "w": 0.1338,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5",
+      "synonyms": [
+        "Cơ khẩu cái lưỡi"
+      ]
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l18",
+      "text": "Hạnh nhân khẩu cái",
+      "box": {
+        "x": 0.1312,
+        "y": 0.5697,
+        "w": 0.0881,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5"
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l19",
+      "text": "Vòi tai (Eustachi) sụn",
+      "box": {
+        "x": 0.7969,
+        "y": 0.6289,
+        "w": 0.1577,
+        "h": 0.0168
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5"
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l20",
+      "text": "Mạc hầu - nền",
+      "box": {
+        "x": 0.7979,
+        "y": 0.6599,
+        "w": 0.1119,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5"
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l21",
+      "text": "Cơ căng màn khẩu cái",
+      "box": {
+        "x": 0.2426,
+        "y": 0.6975,
+        "w": 0.1672,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5",
+      "synonyms": [
+        "Cơ căng màng khẩu cái"
+      ]
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l22",
+      "text": "Cơ nâng màng khẩu cái",
+      "box": {
+        "x": 0.7979,
+        "y": 0.6922,
+        "w": 0.1766,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5",
+      "synonyms": [
+        "Cơ nâng màn khẩu cái"
+      ]
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l23",
+      "text": "Các lỗ mũi sau",
+      "box": {
+        "x": 0.7979,
+        "y": 0.7245,
+        "w": 0.1138,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5"
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l24",
+      "text": "Cơ khẩu cái - hầu (nhìn sau)",
+      "box": {
+        "x": 0.7988,
+        "y": 0.8207,
+        "w": 0.1339,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5",
+      "synonyms": [
+        "Cơ khẩu cái hầu"
+      ]
+    },
+    {
+      "id": "netter_p05_roof_of_mouth_l25",
+      "text": "Cơ lưỡi gà (nhìn sau)",
+      "box": {
+        "x": 0.3312,
+        "y": 0.8691,
+        "w": 0.0795,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 5",
+      "synonyms": [
+        "Cơ lưỡi gà"
+      ]
+    }
+  ]
+}

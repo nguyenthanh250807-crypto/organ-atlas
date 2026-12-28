@@ -1,0 +1,20 @@
+{
+  "plateId": "netter_p55_cystic_hepatic_duct_variations",
+  "title": "Các dạng của ống túi mật và ống gan",
+  "image": "sections/images/netter_p55_cystic_hepatic_duct_variations.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA14539",
+    "FMA14665"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "glands_hepatobiliary",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 55",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 55,
+  "labels": []
+}

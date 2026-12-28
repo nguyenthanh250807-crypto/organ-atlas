@@ -16,5 +16,247 @@
   "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 1",
   "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
   "sourcePage": 1,
-  "labels": []
+  "labels": [
+    {
+      "id": "mh1_gi_wall_l1",
+      "text": "Mạc treo",
+      "box": {
+        "x": 0.498,
+        "y": 0.002,
+        "w": 0.04,
+        "h": 0.05
+      },
+      "pin": {
+        "x": 0.517,
+        "y": 0.088
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 1"
+    },
+    {
+      "id": "mh1_gi_wall_l2",
+      "text": "Tuyến dưới niêm mạc",
+      "box": {
+        "x": 0.358,
+        "y": 0.172,
+        "w": 0.042,
+        "h": 0.054
+      },
+      "pin": {
+        "x": 0.524,
+        "y": 0.395
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 1"
+    },
+    {
+      "id": "mh1_gi_wall_l3",
+      "text": "Tuyến Lieberkuhn",
+      "box": {
+        "x": 0.26,
+        "y": 0.236,
+        "w": 0.042,
+        "h": 0.054
+      },
+      "pin": {
+        "x": 0.453,
+        "y": 0.482
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 1"
+    },
+    {
+      "id": "mh1_gi_wall_l4",
+      "text": "Tầng vỏ ngoài",
+      "box": {
+        "x": 0.128,
+        "y": 0.356,
+        "w": 0.042,
+        "h": 0.054
+      },
+      "pin": {
+        "x": 0.242,
+        "y": 0.388
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 1"
+    },
+    {
+      "id": "mh1_gi_wall_l5",
+      "text": "Đường bài xuất của các tuyến tiêu hoá lớn",
+      "box": {
+        "x": 0.012,
+        "y": 0.482,
+        "w": 0.044,
+        "h": 0.056
+      },
+      "pin": {
+        "x": 0.105,
+        "y": 0.515
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 1"
+    },
+    {
+      "id": "mh1_gi_wall_l6",
+      "text": "Lớp cơ dọc",
+      "box": {
+        "x": 0.082,
+        "y": 0.916,
+        "w": 0.038,
+        "h": 0.058
+      },
+      "pin": {
+        "x": 0.115,
+        "y": 0.87
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 1"
+    },
+    {
+      "id": "mh1_gi_wall_l7",
+      "text": "Lớp cơ vòng",
+      "box": {
+        "x": 0.126,
+        "y": 0.916,
+        "w": 0.038,
+        "h": 0.058
+      },
+      "pin": {
+        "x": 0.151,
+        "y": 0.87
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 1"
+    },
+    {
+      "id": "mh1_gi_wall_l8",
+      "text": "Tầng dưới niêm mạc",
+      "box": {
+        "x": 0.172,
+        "y": 0.916,
+        "w": 0.038,
+        "h": 0.058
+      },
+      "pin": {
+        "x": 0.194,
+        "y": 0.895
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 1"
+    },
+    {
+      "id": "mh1_gi_wall_l9",
+      "text": "Tầng niêm mạc",
+      "box": {
+        "x": 0.25,
+        "y": 0.916,
+        "w": 0.038,
+        "h": 0.058
+      },
+      "pin": {
+        "x": 0.273,
+        "y": 0.895
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 1"
+    },
+    {
+      "id": "mh1_gi_wall_l10",
+      "text": "Nhung mao ruột",
+      "box": {
+        "x": 0.454,
+        "y": 0.92,
+        "w": 0.046,
+        "h": 0.058
+      },
+      "pin": {
+        "x": 0.492,
+        "y": 0.645
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 1"
+    },
+    {
+      "id": "mh1_gi_wall_l11",
+      "text": "Biểu mô lợp niêm mạc ruột",
+      "box": {
+        "x": 0.704,
+        "y": 0.92,
+        "w": 0.044,
+        "h": 0.058
+      },
+      "pin": {
+        "x": 0.735,
+        "y": 0.88
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 1"
+    },
+    {
+      "id": "mh1_gi_wall_l12",
+      "text": "Cơ niêm",
+      "box": {
+        "x": 0.756,
+        "y": 0.92,
+        "w": 0.044,
+        "h": 0.058
+      },
+      "pin": {
+        "x": 0.778,
+        "y": 0.88
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 1"
+    },
+    {
+      "id": "mh1_gi_wall_l13",
+      "text": "Đám rối thần kinh Auerbach",
+      "box": {
+        "x": 0.888,
+        "y": 0.386,
+        "w": 0.046,
+        "h": 0.054
+      },
+      "pin": {
+        "x": 0.785,
+        "y": 0.49
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 1"
+    },
+    {
+      "id": "mh1_gi_wall_l14",
+      "text": "Nang bạch huyết",
+      "box": {
+        "x": 0.82,
+        "y": 0.318,
+        "w": 0.046,
+        "h": 0.054
+      },
+      "pin": {
+        "x": 0.716,
+        "y": 0.645
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 1"
+    },
+    {
+      "id": "mh1_gi_wall_l15",
+      "text": "Đám rối thần kinh Meissner",
+      "box": {
+        "x": 0.936,
+        "y": 0.63,
+        "w": 0.048,
+        "h": 0.054
+      },
+      "pin": {
+        "x": 0.84,
+        "y": 0.728
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 1"
+    }
+  ],
+  "atlasGroup": "histology"
 }

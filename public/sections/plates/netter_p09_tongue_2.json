@@ -1,0 +1,366 @@
+{
+  "plateId": "netter_p09_tongue_2",
+  "title": "Lưỡi — nhú lưỡi và thần kinh",
+  "image": "sections/images/netter_p09_tongue_2.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA54640",
+    "FMA46689"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "oral_pharynx_peritoneum",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 9,
+  "labels": [
+    {
+      "id": "netter_p09_tongue_2_l1",
+      "text": "Cơ khẩu cái hầu",
+      "box": {
+        "x": 0.3064,
+        "y": 0.1181,
+        "w": 0.1234,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9"
+    },
+    {
+      "id": "netter_p09_tongue_2_l2",
+      "text": "Cơ khẩu cái lưỡi",
+      "box": {
+        "x": 0.2512,
+        "y": 0.135,
+        "w": 0.1233,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9"
+    },
+    {
+      "id": "netter_p09_tongue_2_l3",
+      "text": "Cơ dọc dưới của lưỡi",
+      "box": {
+        "x": 0.176,
+        "y": 0.1531,
+        "w": 0.1538,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9"
+    },
+    {
+      "id": "netter_p09_tongue_2_l4",
+      "text": "Mạc hầu - nền",
+      "box": {
+        "x": 0.6226,
+        "y": 0.2615,
+        "w": 0.1139,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9"
+    },
+    {
+      "id": "netter_p09_tongue_2_l5",
+      "text": "Cơ khít hầu trên",
+      "box": {
+        "x": 0.6226,
+        "y": 0.2803,
+        "w": 0.1233,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9"
+    },
+    {
+      "id": "netter_p09_tongue_2_l6",
+      "text": "Dây chằng trâm - móng",
+      "box": {
+        "x": 0.6236,
+        "y": 0.2992,
+        "w": 0.1785,
+        "h": 0.0188
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9"
+    },
+    {
+      "id": "netter_p09_tongue_2_l7",
+      "text": "Cơ trâm - lưỡi",
+      "box": {
+        "x": 0.6226,
+        "y": 0.318,
+        "w": 0.1062,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9",
+      "synonyms": [
+        "Cơ trâm lưỡi"
+      ]
+    },
+    {
+      "id": "netter_p09_tongue_2_l8",
+      "text": "Cơ hầu lưỡi (một phần cơ khít hầu trên)",
+      "box": {
+        "x": 0.6226,
+        "y": 0.3355,
+        "w": 0.2871,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9"
+    },
+    {
+      "id": "netter_p09_tongue_2_l9",
+      "text": "Cơ trâm - hầu",
+      "box": {
+        "x": 0.6226,
+        "y": 0.3537,
+        "w": 0.1071,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9",
+      "synonyms": [
+        "Cơ trâm hầu"
+      ]
+    },
+    {
+      "id": "netter_p09_tongue_2_l10",
+      "text": "Cơ trâm - móng",
+      "box": {
+        "x": 0.6226,
+        "y": 0.3739,
+        "w": 0.1204,
+        "h": 0.0174
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9"
+    },
+    {
+      "id": "netter_p09_tongue_2_l11",
+      "text": "Cơ khít hầu giữa",
+      "box": {
+        "x": 0.6226,
+        "y": 0.3907,
+        "w": 0.1252,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9"
+    },
+    {
+      "id": "netter_p09_tongue_2_l12",
+      "text": "Cơ móng - lưỡi",
+      "box": {
+        "x": 0.5912,
+        "y": 0.4284,
+        "w": 0.1128,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9",
+      "synonyms": [
+        "Cơ móng lưỡi"
+      ]
+    },
+    {
+      "id": "netter_p09_tongue_2_l13",
+      "text": "Cơ cằm lưỡi",
+      "box": {
+        "x": 0.1264,
+        "y": 0.4465,
+        "w": 0.0929,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9"
+    },
+    {
+      "id": "netter_p09_tongue_2_l14",
+      "text": "Cơ hàm - móng (cắt)",
+      "box": {
+        "x": 0.1055,
+        "y": 0.4647,
+        "w": 0.1538,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9",
+      "synonyms": [
+        "Cơ hàm móng"
+      ]
+    },
+    {
+      "id": "netter_p09_tongue_2_l15",
+      "text": "Cơ cằm - móng",
+      "box": {
+        "x": 0.1731,
+        "y": 0.4829,
+        "w": 0.1185,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9",
+      "synonyms": [
+        "Cơ cằm móng"
+      ]
+    },
+    {
+      "id": "netter_p09_tongue_2_l16",
+      "text": "Xương móng",
+      "box": {
+        "x": 0.4855,
+        "y": 0.4842,
+        "w": 0.0975,
+        "h": 0.0174
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9"
+    },
+    {
+      "id": "netter_p09_tongue_2_l17",
+      "text": "Thần kinh lưỡi",
+      "box": {
+        "x": 0.254,
+        "y": 0.5461,
+        "w": 0.1119,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9"
+    },
+    {
+      "id": "netter_p09_tongue_2_l18",
+      "text": "Hạch dưới hàm",
+      "box": {
+        "x": 0.1664,
+        "y": 0.5791,
+        "w": 0.1186,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9"
+    },
+    {
+      "id": "netter_p09_tongue_2_l19",
+      "text": "Động mạch lưỡi sâu và các tĩnh mạch đi kèm",
+      "box": {
+        "x": 0.0274,
+        "y": 0.6101,
+        "w": 0.1709,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9",
+      "synonyms": [
+        "Động mạch lưỡi sâu"
+      ]
+    },
+    {
+      "id": "netter_p09_tongue_2_l20",
+      "text": "Động mạch lưỡi",
+      "box": {
+        "x": 0.696,
+        "y": 0.6659,
+        "w": 0.1214,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9"
+    },
+    {
+      "id": "netter_p09_tongue_2_l21",
+      "text": "Động mạch cảnh ngoài",
+      "box": {
+        "x": 0.696,
+        "y": 0.6861,
+        "w": 0.1738,
+        "h": 0.0181
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9"
+    },
+    {
+      "id": "netter_p09_tongue_2_l22",
+      "text": "Động mạch hãm lưỡi",
+      "box": {
+        "x": 0.0179,
+        "y": 0.6996,
+        "w": 0.1566,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9"
+    },
+    {
+      "id": "netter_p09_tongue_2_l23",
+      "text": "Ống tuyến dưới hàm",
+      "box": {
+        "x": 0.0226,
+        "y": 0.742,
+        "w": 0.1529,
+        "h": 0.0215
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9"
+    },
+    {
+      "id": "netter_p09_tongue_2_l24",
+      "text": "Động mạch và tĩnh mạch dưới lưỡi",
+      "box": {
+        "x": 0.0864,
+        "y": 0.8099,
+        "w": 0.1472,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9"
+    },
+    {
+      "id": "netter_p09_tongue_2_l25",
+      "text": "Tĩnh mạch lưỡi",
+      "box": {
+        "x": 0.695,
+        "y": 0.8072,
+        "w": 0.1157,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9"
+    },
+    {
+      "id": "netter_p09_tongue_2_l26",
+      "text": "Động mạch lưng lưỡi",
+      "box": {
+        "x": 0.5131,
+        "y": 0.8449,
+        "w": 0.1567,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9"
+    },
+    {
+      "id": "netter_p09_tongue_2_l27",
+      "text": "Thần kinh hạ thiệt",
+      "box": {
+        "x": 0.2969,
+        "y": 0.8678,
+        "w": 0.1415,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 9",
+      "synonyms": [
+        "Dây thần kinh XII"
+      ]
+    }
+  ]
+}

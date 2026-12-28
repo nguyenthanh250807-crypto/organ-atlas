@@ -1,0 +1,19 @@
+{
+  "plateId": "netter_p74_lymphatics_pancreas",
+  "title": "Các mạch và hạch bạch huyết của tụy",
+  "image": "sections/images/netter_p74_lymphatics_pancreas.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7198"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "vascular",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 74",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 74,
+  "labels": []
+}

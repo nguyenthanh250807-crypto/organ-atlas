@@ -1,0 +1,19 @@
+{
+  "plateId": "netter_p01_facial_nerve_parotid",
+  "title": "Các nhánh thần kinh mặt và tuyến mang tai",
+  "image": "sections/images/netter_p01_facial_nerve_parotid.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA49184"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "glands_hepatobiliary",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 1",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 1,
+  "labels": []
+}

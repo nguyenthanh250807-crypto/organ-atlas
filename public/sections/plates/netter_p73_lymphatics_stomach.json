@@ -1,0 +1,191 @@
+{
+  "plateId": "netter_p73_lymphatics_stomach",
+  "title": "Các mạch và hạch bạch huyết của dạ dày",
+  "image": "sections/images/netter_p73_lymphatics_stomach.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7148"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "vascular",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 73",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 73,
+  "labels": [
+    {
+      "id": "netter_p73_lymphatics_stomach_l1",
+      "text": "Các hạch tạng",
+      "box": {
+        "x": 0.1207,
+        "y": 0.106,
+        "w": 0.1129,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 73"
+    },
+    {
+      "id": "netter_p73_lymphatics_stomach_l2",
+      "text": "Vòng tâm vị của các hạch",
+      "box": {
+        "x": 0.7531,
+        "y": 0.1148,
+        "w": 0.1947,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 73"
+    },
+    {
+      "id": "netter_p73_lymphatics_stomach_l3",
+      "text": "Các hạch vị trái",
+      "box": {
+        "x": 0.816,
+        "y": 0.1376,
+        "w": 0.1224,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 73"
+    },
+    {
+      "id": "netter_p73_lymphatics_stomach_l4",
+      "text": "Các hạch gan",
+      "box": {
+        "x": 0.055,
+        "y": 0.1599,
+        "w": 0.0767,
+        "h": 0.0301
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 73"
+    },
+    {
+      "id": "netter_p73_lymphatics_stomach_l5",
+      "text": "Các hạch tụy trên phải",
+      "box": {
+        "x": 0.055,
+        "y": 0.2285,
+        "w": 0.0777,
+        "h": 0.043
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 73"
+    },
+    {
+      "id": "netter_p73_lymphatics_stomach_l6",
+      "text": "Các hạch trên môn vị",
+      "box": {
+        "x": 0.056,
+        "y": 0.287,
+        "w": 0.0766,
+        "h": 0.0424
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 73"
+    },
+    {
+      "id": "netter_p73_lymphatics_stomach_l7",
+      "text": "Các hạch lách",
+      "box": {
+        "x": 0.9102,
+        "y": 0.32,
+        "w": 0.0757,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 73"
+    },
+    {
+      "id": "netter_p73_lymphatics_stomach_l8",
+      "text": "Các hạch dưới môn vị",
+      "box": {
+        "x": 0.0569,
+        "y": 0.3429,
+        "w": 0.0767,
+        "h": 0.0423
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 73"
+    },
+    {
+      "id": "netter_p73_lymphatics_stomach_l9",
+      "text": "Hạch vị - mạc nối trái",
+      "box": {
+        "x": 0.875,
+        "y": 0.3584,
+        "w": 0.1109,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 73"
+    },
+    {
+      "id": "netter_p73_lymphatics_stomach_l10",
+      "text": "Các hạch vị - mạc nối phải",
+      "box": {
+        "x": 0.0798,
+        "y": 0.5623,
+        "w": 0.2024,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 73"
+    },
+    {
+      "id": "netter_p73_lymphatics_stomach_l11",
+      "text": "Hạch tâm vị",
+      "box": {
+        "x": 0.8683,
+        "y": 0.5804,
+        "w": 0.0957,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 73"
+    },
+    {
+      "id": "netter_p73_lymphatics_stomach_l12",
+      "text": "Các hạch tụy trên trái",
+      "box": {
+        "x": 0.7979,
+        "y": 0.8274,
+        "w": 0.1633,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 73"
+    },
+    {
+      "id": "netter_p73_lymphatics_stomach_l13",
+      "text": "Các hạch tạng (dưới)",
+      "box": {
+        "x": 0.7817,
+        "y": 0.853,
+        "w": 0.1128,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 73",
+      "synonyms": [
+        "Các hạch tạng"
+      ]
+    },
+    {
+      "id": "netter_p73_lymphatics_stomach_l14",
+      "text": "Các hạch mạc treo tràng trên",
+      "box": {
+        "x": 0.776,
+        "y": 0.8779,
+        "w": 0.2166,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 73"
+    }
+  ]
+}

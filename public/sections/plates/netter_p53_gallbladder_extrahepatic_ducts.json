@@ -1,0 +1,425 @@
+{
+  "plateId": "netter_p53_gallbladder_extrahepatic_ducts",
+  "title": "Túi mật và ống dẫn mật ngoài gan",
+  "image": "sections/images/netter_p53_gallbladder_extrahepatic_ducts.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7202",
+    "FMA14539",
+    "FMA14665"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "glands_hepatobiliary",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 53,
+  "labels": [
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l1",
+      "text": "Các ống gan phải và trái",
+      "box": {
+        "x": 0.0893,
+        "y": 0.1141,
+        "w": 0.0966,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l2",
+      "text": "Các động mạch gan phải và trái",
+      "box": {
+        "x": 0.7474,
+        "y": 0.1114,
+        "w": 0.2357,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l3",
+      "text": "Động mạch gan riêng",
+      "box": {
+        "x": 0.7483,
+        "y": 0.1417,
+        "w": 0.1624,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l4",
+      "text": "Ống gan chung",
+      "box": {
+        "x": 0.1188,
+        "y": 0.1498,
+        "w": 0.0681,
+        "h": 0.0335
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l5",
+      "text": "Lá trước của mạc nối nhỏ (mép cắt)",
+      "box": {
+        "x": 0.7483,
+        "y": 0.172,
+        "w": 0.171,
+        "h": 0.0302
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l6",
+      "text": "Động mạch túi mật",
+      "box": {
+        "x": 0.096,
+        "y": 0.1922,
+        "w": 0.09,
+        "h": 0.0288
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l7",
+      "text": "Động mạch vị phải",
+      "box": {
+        "x": 0.7483,
+        "y": 0.2144,
+        "w": 0.1443,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l8",
+      "text": "Ống túi mật",
+      "box": {
+        "x": 0.095,
+        "y": 0.2278,
+        "w": 0.0919,
+        "h": 0.0208
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l9",
+      "text": "Động mạch gan chung",
+      "box": {
+        "x": 0.7493,
+        "y": 0.2453,
+        "w": 0.1681,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l10",
+      "text": "Tĩnh mạch cửa",
+      "box": {
+        "x": 0.1017,
+        "y": 0.2574,
+        "w": 0.0852,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l11",
+      "text": "Động mạch vị - tá tràng",
+      "box": {
+        "x": 0.7493,
+        "y": 0.2763,
+        "w": 0.1776,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l12",
+      "text": "Gan",
+      "box": {
+        "x": 0.1474,
+        "y": 0.2998,
+        "w": 0.0376,
+        "h": 0.0147
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l13",
+      "text": "Dạ dày",
+      "box": {
+        "x": 0.7493,
+        "y": 0.3052,
+        "w": 0.0604,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l14",
+      "text": "Ống mật chủ",
+      "box": {
+        "x": 0.1179,
+        "y": 0.3214,
+        "w": 0.069,
+        "h": 0.0308
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l15",
+      "text": "Túi mật",
+      "box": {
+        "x": 0.1245,
+        "y": 0.3638,
+        "w": 0.0624,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l16",
+      "text": "Các ống gan phải và trái (cắt mở)",
+      "box": {
+        "x": 0.836,
+        "y": 0.3806,
+        "w": 0.1052,
+        "h": 0.0464
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53",
+      "synonyms": [
+        "Các ống gan"
+      ]
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l17",
+      "text": "Phần trên (thứ nhất) của tá tràng",
+      "box": {
+        "x": 0.095,
+        "y": 0.39,
+        "w": 0.0919,
+        "h": 0.0443
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l18",
+      "text": "Ống túi mật (cắt mở)",
+      "box": {
+        "x": 0.714,
+        "y": 0.4331,
+        "w": 0.0929,
+        "h": 0.0208
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53",
+      "synonyms": [
+        "Ống túi mật"
+      ]
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l19",
+      "text": "Kết tràng ngang (đã cắt)",
+      "box": {
+        "x": 0.115,
+        "y": 0.4445,
+        "w": 0.0729,
+        "h": 0.0417
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l20",
+      "text": "Phần xoắn (ống túi mật)",
+      "box": {
+        "x": 0.6988,
+        "y": 0.4631,
+        "w": 0.0424,
+        "h": 0.0291
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53",
+      "synonyms": [
+        "Van xoắn Heister"
+      ]
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l21",
+      "text": "Phần trơn (ống túi mật)",
+      "box": {
+        "x": 0.7683,
+        "y": 0.4634,
+        "w": 0.0453,
+        "h": 0.0288
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l22",
+      "text": "Đầu tụy",
+      "box": {
+        "x": 0.1236,
+        "y": 0.493,
+        "w": 0.0643,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l23",
+      "text": "Cổ túi mật",
+      "box": {
+        "x": 0.675,
+        "y": 0.5219,
+        "w": 0.029,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53",
+      "synonyms": [
+        "Cổ"
+      ]
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l24",
+      "text": "Ống gan chung (cắt mở)",
+      "box": {
+        "x": 0.9179,
+        "y": 0.5239,
+        "w": 0.068,
+        "h": 0.0336
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53",
+      "synonyms": [
+        "Ống gan chung"
+      ]
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l25",
+      "text": "Phễu (túi Hartmann)",
+      "box": {
+        "x": 0.535,
+        "y": 0.5421,
+        "w": 0.1119,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53",
+      "synonyms": [
+        "Túi Hartmann"
+      ]
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l26",
+      "text": "Các lỗ tuyến",
+      "box": {
+        "x": 0.9179,
+        "y": 0.5717,
+        "w": 0.0652,
+        "h": 0.0302
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l27",
+      "text": "Đáy túi mật",
+      "box": {
+        "x": 0.515,
+        "y": 0.6915,
+        "w": 0.0376,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53",
+      "synonyms": [
+        "Đáy"
+      ]
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l28",
+      "text": "Phần xuống (thứ hai) của tá tràng",
+      "box": {
+        "x": 0.3883,
+        "y": 0.7743,
+        "w": 0.2434,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53"
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l29",
+      "text": "Bóng (Vater)",
+      "box": {
+        "x": 0.536,
+        "y": 0.8133,
+        "w": 0.0948,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53",
+      "synonyms": [
+        "Bóng gan tụy",
+        "Bóng Vater"
+      ]
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l30",
+      "text": "Ống tụy",
+      "box": {
+        "x": 0.9169,
+        "y": 0.8086,
+        "w": 0.0643,
+        "h": 0.0215
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53",
+      "synonyms": [
+        "Ống tụy chính"
+      ]
+    },
+    {
+      "id": "netter_p53_gallbladder_extrahepatic_ducts_l31",
+      "text": "Nhú tá lớn (Vater)",
+      "box": {
+        "x": 0.496,
+        "y": 0.8503,
+        "w": 0.1347,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 53",
+      "synonyms": [
+        "Nhú tá lớn"
+      ]
+    }
+  ]
+}

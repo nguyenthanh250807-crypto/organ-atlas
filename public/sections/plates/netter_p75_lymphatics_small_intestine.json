@@ -1,0 +1,19 @@
+{
+  "plateId": "netter_p75_lymphatics_small_intestine",
+  "title": "Các mạch và hạch bạch huyết của ruột non",
+  "image": "sections/images/netter_p75_lymphatics_small_intestine.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7200"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "vascular",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 75",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 75,
+  "labels": []
+}

@@ -1,0 +1,20 @@
+{
+  "plateId": "netter_p44_sigmoid_variations",
+  "title": "Kết tràng xích-ma: những dạng thay đổi về vị trí",
+  "image": "sections/images/netter_p44_sigmoid_variations.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA14547",
+    "FMA14544"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "gi_organs",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 44",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 44,
+  "labels": []
+}

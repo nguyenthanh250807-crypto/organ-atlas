@@ -13,5 +13,40 @@
   "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 9",
   "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
   "sourcePage": 9,
-  "labels": []
+  "labels": [
+    {
+      "id": "mh1_appendix_mucosa_l1",
+      "text": "Tuyến Lieberkuhn",
+      "box": null,
+      "pin": {
+        "x": 0.315,
+        "y": 0.398
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 9"
+    },
+    {
+      "id": "mh1_appendix_mucosa_l2",
+      "text": "Nang bạch huyết",
+      "box": null,
+      "pin": {
+        "x": 0.315,
+        "y": 0.668
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 9"
+    },
+    {
+      "id": "mh1_appendix_mucosa_l3",
+      "text": "Tầng cơ",
+      "box": null,
+      "pin": {
+        "x": 0.292,
+        "y": 0.842
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 9"
+    }
+  ],
+  "atlasGroup": "histology"
 }

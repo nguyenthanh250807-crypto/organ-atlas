@@ -1,0 +1,289 @@
+{
+  "plateId": "netter_p40_ileocecal_region_1",
+  "title": "Vùng hồi – manh tràng",
+  "image": "sections/images/netter_p40_ileocecal_region_1.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7208",
+    "FMA14541",
+    "FMA14542"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "gi_organs",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 40,
+  "labels": [
+    {
+      "id": "netter_p40_ileocecal_region_1_l1",
+      "text": "Động mạch hồi - kết tràng",
+      "box": {
+        "x": 0.6493,
+        "y": 0.1141,
+        "w": 0.1929,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l2",
+      "text": "Nhánh kết tràng",
+      "box": {
+        "x": 0.6493,
+        "y": 0.1289,
+        "w": 0.1223,
+        "h": 0.0187
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l3",
+      "text": "Nhánh hồi tràng",
+      "box": {
+        "x": 0.6493,
+        "y": 0.143,
+        "w": 0.1233,
+        "h": 0.0188
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l4",
+      "text": "Động mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.6493,
+        "y": 0.1625,
+        "w": 0.2271,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l5",
+      "text": "Động mạch manh tràng sau",
+      "box": {
+        "x": 0.6493,
+        "y": 0.1814,
+        "w": 0.2005,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l6",
+      "text": "Động mạch ruột thừa",
+      "box": {
+        "x": 0.6493,
+        "y": 0.2002,
+        "w": 0.1557,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l7",
+      "text": "Động mạch manh tràng trước",
+      "box": {
+        "x": 0.6493,
+        "y": 0.2184,
+        "w": 0.2129,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l8",
+      "text": "Nếp mạc manh tràng (nếp hồi - manh tràng trên)",
+      "box": {
+        "x": 0.6493,
+        "y": 0.2366,
+        "w": 0.2005,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l9",
+      "text": "Ngách (hố) hồi - manh tràng trên",
+      "box": {
+        "x": 0.6121,
+        "y": 0.2669,
+        "w": 0.2377,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l10",
+      "text": "Nếp hồi - manh tràng (nếp vô mạch của Treves)",
+      "box": {
+        "x": 0.595,
+        "y": 0.287,
+        "w": 0.1862,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l11",
+      "text": "Phần tận cùng của hồi tràng",
+      "box": {
+        "x": 0.595,
+        "y": 0.3173,
+        "w": 0.2042,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40",
+      "synonyms": [
+        "Đoạn cuối hồi tràng"
+      ]
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l12",
+      "text": "Ngách (hố) hồi - manh tràng dưới",
+      "box": {
+        "x": 0.595,
+        "y": 0.3368,
+        "w": 0.2396,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l13",
+      "text": "Mạc treo ruột thừa",
+      "box": {
+        "x": 0.595,
+        "y": 0.3577,
+        "w": 0.1357,
+        "h": 0.0167
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l14",
+      "text": "Ruột thừa",
+      "box": {
+        "x": 0.595,
+        "y": 0.3967,
+        "w": 0.0747,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l15",
+      "text": "Dải tự do",
+      "box": {
+        "x": 0.6579,
+        "y": 0.4337,
+        "w": 0.0728,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l16",
+      "text": "Các mạch máu chậu ngoài (sau phúc mạc)",
+      "box": {
+        "x": 0.2788,
+        "y": 0.4802,
+        "w": 0.1957,
+        "h": 0.0295
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l17",
+      "text": "Ngách (hố) sau manh tràng",
+      "box": {
+        "x": 0.214,
+        "y": 0.5091,
+        "w": 0.1976,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l18",
+      "text": "Manh tràng",
+      "box": {
+        "x": 0.1636,
+        "y": 0.5253,
+        "w": 0.0899,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l19",
+      "text": "Các nếp manh tràng",
+      "box": {
+        "x": 0.1198,
+        "y": 0.5428,
+        "w": 0.1528,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l20",
+      "text": "Rãnh cạnh kết tràng phải",
+      "box": {
+        "x": 0.0788,
+        "y": 0.5616,
+        "w": 0.1852,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l21",
+      "text": "Dải mạc treo",
+      "box": {
+        "x": 0.774,
+        "y": 0.5663,
+        "w": 0.0996,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    },
+    {
+      "id": "netter_p40_ileocecal_region_1_l22",
+      "text": "Dải mạc nối",
+      "box": {
+        "x": 0.3674,
+        "y": 0.5677,
+        "w": 0.0947,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 40"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "plateId": "netter_p95_pelvic_organs_female",
+  "title": "Tạng chậu hông và đáy chậu: nữ (liên quan trực tràng)",
+  "image": "sections/images/netter_p95_pelvic_organs_female.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA14544"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "gi_organs",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 95,
+  "labels": []
+}

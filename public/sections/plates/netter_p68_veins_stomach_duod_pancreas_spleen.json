@@ -1,0 +1,307 @@
+{
+  "plateId": "netter_p68_veins_stomach_duod_pancreas_spleen",
+  "title": "Các tĩnh mạch của dạ dày, tụy, tá tràng và lá lách",
+  "image": "sections/images/netter_p68_veins_stomach_duod_pancreas_spleen.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA14329",
+    "FMA14331",
+    "FMA7148"
+  ],
+  "system": "venous",
+  "category": "anatomy",
+  "atlasGroup": "vascular",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 68,
+  "labels": [
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l1",
+      "text": "Các tĩnh mạch gan",
+      "box": {
+        "x": 0.1455,
+        "y": 0.1121,
+        "w": 0.1443,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68"
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l2",
+      "text": "Tĩnh mạch chủ dưới",
+      "box": {
+        "x": 0.5474,
+        "y": 0.1127,
+        "w": 0.1538,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68"
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l3",
+      "text": "Tĩnh mạch vị trái và nhánh thực quản",
+      "box": {
+        "x": 0.6064,
+        "y": 0.1323,
+        "w": 0.2795,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68",
+      "synonyms": [
+        "Tĩnh mạch vị trái"
+      ]
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l4",
+      "text": "Tĩnh mạch cửa",
+      "box": {
+        "x": 0.0407,
+        "y": 0.1363,
+        "w": 0.1157,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68"
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l5",
+      "text": "Tĩnh mạch tá - tụy trên sau",
+      "box": {
+        "x": 0.0293,
+        "y": 0.1659,
+        "w": 0.0862,
+        "h": 0.039
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68"
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l6",
+      "text": "Các tĩnh mạch vị ngắn",
+      "box": {
+        "x": 0.8655,
+        "y": 0.1612,
+        "w": 0.0805,
+        "h": 0.0403
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68"
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l7",
+      "text": "Tĩnh mạch vị phải",
+      "box": {
+        "x": 0.0293,
+        "y": 0.2211,
+        "w": 0.0862,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68"
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l8",
+      "text": "Tĩnh mạch trước môn vị",
+      "box": {
+        "x": 0.0045,
+        "y": 0.2662,
+        "w": 0.111,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68",
+      "synonyms": [
+        "Tĩnh mạch trước hậu môn"
+      ]
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l9",
+      "text": "Tĩnh mạch tá - tụy trên trước",
+      "box": {
+        "x": 0.0302,
+        "y": 0.3086,
+        "w": 0.0863,
+        "h": 0.0389
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68"
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l10",
+      "text": "Tĩnh mạch vị - mạc nối phải",
+      "box": {
+        "x": 0.0302,
+        "y": 0.3638,
+        "w": 0.0862,
+        "h": 0.0409
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68"
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l11",
+      "text": "Tĩnh mạch vị - mạc nối trái",
+      "box": {
+        "x": 0.8493,
+        "y": 0.3994,
+        "w": 0.0862,
+        "h": 0.039
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68"
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l12",
+      "text": "Tĩnh mạch tá - tụy dưới sau",
+      "box": {
+        "x": 0.0302,
+        "y": 0.4183,
+        "w": 0.0872,
+        "h": 0.039
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68"
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l13",
+      "text": "Tĩnh mạch tá - tụy dưới trước",
+      "box": {
+        "x": 0.0312,
+        "y": 0.4755,
+        "w": 0.0862,
+        "h": 0.0389
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68"
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l14",
+      "text": "Tĩnh mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.0407,
+        "y": 0.5317,
+        "w": 0.1534,
+        "h": 0.0316
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68"
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l15",
+      "text": "Tĩnh mạch vị trái (mặt sau)",
+      "box": {
+        "x": 0.7417,
+        "y": 0.5542,
+        "w": 0.1319,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68",
+      "synonyms": [
+        "Tĩnh mạch vị trái"
+      ]
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l16",
+      "text": "Tĩnh mạch lách",
+      "box": {
+        "x": 0.8055,
+        "y": 0.5751,
+        "w": 0.1223,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68"
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l17",
+      "text": "Tĩnh mạch cửa (mặt sau)",
+      "box": {
+        "x": 0.1636,
+        "y": 0.6376,
+        "w": 0.1167,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68",
+      "synonyms": [
+        "Tĩnh mạch cửa"
+      ]
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l18",
+      "text": "Tĩnh mạch vị phải (mặt sau)",
+      "box": {
+        "x": 0.1398,
+        "y": 0.6686,
+        "w": 0.1395,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68",
+      "synonyms": [
+        "Tĩnh mạch vị phải"
+      ]
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l19",
+      "text": "Tĩnh mạch mạc treo tràng trên (mặt sau)",
+      "box": {
+        "x": 0.0531,
+        "y": 0.7359,
+        "w": 0.2271,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68",
+      "synonyms": [
+        "Tĩnh mạch mạc treo tràng trên"
+      ]
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l20",
+      "text": "Tĩnh mạch vị - mạc nối phải (mặt sau)",
+      "box": {
+        "x": 0.0674,
+        "y": 0.7675,
+        "w": 0.2129,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68",
+      "synonyms": [
+        "Tĩnh mạch vị mạc nối phải"
+      ]
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l21",
+      "text": "Tĩnh mạch tụy lớn",
+      "box": {
+        "x": 0.736,
+        "y": 0.8315,
+        "w": 0.1404,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68"
+    },
+    {
+      "id": "netter_p68_veins_stomach_duod_pancreas_spleen_l22",
+      "text": "Tĩnh mạch mạc treo tràng dưới",
+      "box": {
+        "x": 0.6921,
+        "y": 0.8523,
+        "w": 0.23,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 68"
+    }
+  ]
+}

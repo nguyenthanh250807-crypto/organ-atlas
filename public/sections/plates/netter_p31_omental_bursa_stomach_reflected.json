@@ -1,0 +1,385 @@
+{
+  "plateId": "netter_p31_omental_bursa_stomach_reflected",
+  "title": "Túi mạc nối: dạ dày được lật lên",
+  "image": "sections/images/netter_p31_omental_bursa_stomach_reflected.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA9584",
+    "FMA7148",
+    "FMA7198"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "oral_pharynx_peritoneum",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 31,
+  "labels": [
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l1",
+      "text": "Cung động mạch vị mạc nối (nằm trong mạc nối lớn)",
+      "box": {
+        "x": 0.434,
+        "y": 0.1181,
+        "w": 0.2062,
+        "h": 0.0303
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l2",
+      "text": "Tĩnh mạch chủ dưới (sau phúc mạc)",
+      "box": {
+        "x": 0.1226,
+        "y": 0.1242,
+        "w": 0.2605,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l3",
+      "text": "Động mạch gan chung (trong nếp phúc mạc)",
+      "box": {
+        "x": 0.1636,
+        "y": 0.1504,
+        "w": 0.1671,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l4",
+      "text": "Dạ dày (mặt sau dưới)",
+      "box": {
+        "x": 0.5017,
+        "y": 0.1625,
+        "w": 0.1624,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l5",
+      "text": "Thùy đuôi của gan",
+      "box": {
+        "x": 0.5598,
+        "y": 0.1814,
+        "w": 0.1386,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l6",
+      "text": "Bờ phải mạc nối bé (dây chằng gan - tá tràng)",
+      "box": {
+        "x": 0.0807,
+        "y": 0.1868,
+        "w": 0.2119,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l7",
+      "text": "Ngách trên của túi mạc nối",
+      "box": {
+        "x": 0.5921,
+        "y": 0.1996,
+        "w": 0.3148,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l8",
+      "text": "Lỗ mạc nối",
+      "box": {
+        "x": 0.0893,
+        "y": 0.2238,
+        "w": 0.1242,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31",
+      "synonyms": [
+        "Lỗ Winslow"
+      ]
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l9",
+      "text": "Động mạch vị trái (trong nếp vị tụy)",
+      "box": {
+        "x": 0.6274,
+        "y": 0.2204,
+        "w": 0.2595,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l10",
+      "text": "Động mạch hoành dưới trái (sau phúc mạc)",
+      "box": {
+        "x": 0.7102,
+        "y": 0.2453,
+        "w": 0.2025,
+        "h": 0.0296
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l11",
+      "text": "Túi mật",
+      "box": {
+        "x": 0.1207,
+        "y": 0.2601,
+        "w": 0.0633,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l12",
+      "text": "Dây chằng vị - hoành",
+      "box": {
+        "x": 0.7417,
+        "y": 0.2749,
+        "w": 0.1604,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l13",
+      "text": "Cơ hoành",
+      "box": {
+        "x": 0.0874,
+        "y": 0.2796,
+        "w": 0.0757,
+        "h": 0.0147
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l14",
+      "text": "Tuyến thượng thận trái và cực trên của thận (sau phúc mạc)",
+      "box": {
+        "x": 0.7398,
+        "y": 0.2958,
+        "w": 0.2509,
+        "h": 0.0295
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l15",
+      "text": "Gan",
+      "box": {
+        "x": 0.0655,
+        "y": 0.3045,
+        "w": 0.0386,
+        "h": 0.0147
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l16",
+      "text": "Dây chằng vị - lách",
+      "box": {
+        "x": 0.8969,
+        "y": 0.3254,
+        "w": 0.0862,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l17",
+      "text": "Lách",
+      "box": {
+        "x": 0.8909,
+        "y": 0.3954,
+        "w": 0.0494,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l18",
+      "text": "Góc kết tràng phải (góc gan)",
+      "box": {
+        "x": 0.0788,
+        "y": 0.7446,
+        "w": 0.0815,
+        "h": 0.0417
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l19",
+      "text": "Góc kết tràng trái (góc lách)",
+      "box": {
+        "x": 0.7702,
+        "y": 0.7574,
+        "w": 0.2062,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l20",
+      "text": "Dây chằng hoành - kết tràng",
+      "box": {
+        "x": 0.7283,
+        "y": 0.7756,
+        "w": 0.1976,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l21",
+      "text": "Thận (sau phúc mạc)",
+      "box": {
+        "x": 0.1121,
+        "y": 0.7884,
+        "w": 0.1538,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l22",
+      "text": "Dây chằng thận - lách",
+      "box": {
+        "x": 0.6836,
+        "y": 0.7931,
+        "w": 0.1662,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l23",
+      "text": "Phần xuống (thứ hai) tá tràng",
+      "box": {
+        "x": 0.0683,
+        "y": 0.8059,
+        "w": 0.2395,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l24",
+      "text": "Đuôi tụy (sau phúc mạc)",
+      "box": {
+        "x": 0.656,
+        "y": 0.8133,
+        "w": 0.1785,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l25",
+      "text": "Động mạch vị mạc nối phải",
+      "box": {
+        "x": 0.1169,
+        "y": 0.8267,
+        "w": 0.2253,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l26",
+      "text": "Mạc nối lớn",
+      "box": {
+        "x": 0.7512,
+        "y": 0.8402,
+        "w": 0.0938,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l27",
+      "text": "Động mạch tá tụy trên trước (sau phúc mạc)",
+      "box": {
+        "x": 0.1826,
+        "y": 0.857,
+        "w": 0.2052,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l28",
+      "text": "Mạc treo kết tràng ngang",
+      "box": {
+        "x": 0.5417,
+        "y": 0.8691,
+        "w": 0.1843,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l29",
+      "text": "Đầu tụy (sau phúc mạc)",
+      "box": {
+        "x": 0.2712,
+        "y": 0.8907,
+        "w": 0.1738,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    },
+    {
+      "id": "netter_p31_omental_bursa_stomach_reflected_l30",
+      "text": "Thân tụy (sau phúc mạc)",
+      "box": {
+        "x": 0.5093,
+        "y": 0.8907,
+        "w": 0.1814,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 31"
+    }
+  ]
+}

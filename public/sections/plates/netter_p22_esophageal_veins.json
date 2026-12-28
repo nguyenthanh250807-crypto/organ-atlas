@@ -1,0 +1,327 @@
+{
+  "plateId": "netter_p22_esophageal_veins",
+  "title": "Tĩnh mạch của thực quản",
+  "image": "sections/images/netter_p22_esophageal_veins.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7131",
+    "FMA14329"
+  ],
+  "system": "venous",
+  "category": "anatomy",
+  "atlasGroup": "vascular",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 22,
+  "labels": [
+    {
+      "id": "netter_p22_esophageal_veins_l1",
+      "text": "Tĩnh mạch giáp dưới",
+      "box": {
+        "x": 0.1607,
+        "y": 0.108,
+        "w": 0.1558,
+        "h": 0.0181
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l2",
+      "text": "Ống ngực",
+      "box": {
+        "x": 0.6026,
+        "y": 0.2446,
+        "w": 0.0786,
+        "h": 0.0215
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l3",
+      "text": "Tĩnh mạch chủ trên",
+      "box": {
+        "x": 0.0883,
+        "y": 0.3099,
+        "w": 0.1491,
+        "h": 0.0161
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l4",
+      "text": "Tĩnh mạch thực quản (đám rối)",
+      "box": {
+        "x": 0.5845,
+        "y": 0.3429,
+        "w": 0.1615,
+        "h": 0.0276
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22",
+      "synonyms": [
+        "Đám rối tĩnh mạch thực quản"
+      ]
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l5",
+      "text": "Thực quản",
+      "box": {
+        "x": 0.1531,
+        "y": 0.3752,
+        "w": 0.0843,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l6",
+      "text": "Tĩnh mạch bán đơn phụ",
+      "box": {
+        "x": 0.5845,
+        "y": 0.3765,
+        "w": 0.0995,
+        "h": 0.0296
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l7",
+      "text": "Tĩnh mạch bán đơn",
+      "box": {
+        "x": 0.5845,
+        "y": 0.4122,
+        "w": 0.0862,
+        "h": 0.0268
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l8",
+      "text": "Tĩnh mạch đơn",
+      "box": {
+        "x": 0.1207,
+        "y": 0.4411,
+        "w": 0.1167,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l9",
+      "text": "Chỗ nối giữa tĩnh mạch đơn và bán đơn",
+      "box": {
+        "x": 0.0407,
+        "y": 0.4708,
+        "w": 0.1967,
+        "h": 0.0295
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l10",
+      "text": "Đám rối tĩnh mạch dưới niêm mạc",
+      "box": {
+        "x": 0.6931,
+        "y": 0.4687,
+        "w": 0.2862,
+        "h": 0.0202
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l11",
+      "text": "Tĩnh mạch hoành dưới trái",
+      "box": {
+        "x": 0.5845,
+        "y": 0.4943,
+        "w": 0.1177,
+        "h": 0.0275
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l12",
+      "text": "Các tĩnh mạch vị ngắn",
+      "box": {
+        "x": 0.7931,
+        "y": 0.5246,
+        "w": 0.1709,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l13",
+      "text": "Cơ hoành",
+      "box": {
+        "x": 0.1169,
+        "y": 0.5394,
+        "w": 0.0767,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l14",
+      "text": "Gan",
+      "box": {
+        "x": 0.095,
+        "y": 0.5751,
+        "w": 0.0395,
+        "h": 0.0147
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l15",
+      "text": "Các tĩnh mạch gan",
+      "box": {
+        "x": 0.0483,
+        "y": 0.6161,
+        "w": 0.0776,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l16",
+      "text": "Tĩnh mạch chủ dưới",
+      "box": {
+        "x": 0.0407,
+        "y": 0.674,
+        "w": 0.0852,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l17",
+      "text": "Tĩnh mạch cửa",
+      "box": {
+        "x": 0.0417,
+        "y": 0.7325,
+        "w": 0.0852,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l18",
+      "text": "Tĩnh mạch lách",
+      "box": {
+        "x": 0.6312,
+        "y": 0.7319,
+        "w": 0.1024,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l19",
+      "text": "Tĩnh mạch vị trái (vành vị)",
+      "box": {
+        "x": 0.0721,
+        "y": 0.8274,
+        "w": 0.1977,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22",
+      "synonyms": [
+        "Tĩnh mạch vị trái"
+      ]
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l20",
+      "text": "Tĩnh mạch vị mạc nối trái",
+      "box": {
+        "x": 0.7521,
+        "y": 0.8368,
+        "w": 0.1938,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l21",
+      "text": "Tĩnh mạch vị phải",
+      "box": {
+        "x": 0.1579,
+        "y": 0.8523,
+        "w": 0.1386,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l22",
+      "text": "Các nhánh thực quản của tĩnh mạch vành",
+      "box": {
+        "x": 0.0369,
+        "y": 0.8772,
+        "w": 0.3081,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l23",
+      "text": "Tĩnh mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.4121,
+        "y": 0.8772,
+        "w": 0.2262,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l24",
+      "text": "Tĩnh mạch mạc treo tràng dưới",
+      "box": {
+        "x": 0.6855,
+        "y": 0.8772,
+        "w": 0.229,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    },
+    {
+      "id": "netter_p22_esophageal_veins_l25",
+      "text": "Tĩnh mạch vị mạc nối phải",
+      "box": {
+        "x": 0.3607,
+        "y": 0.9008,
+        "w": 0.2014,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 22"
+    }
+  ]
+}

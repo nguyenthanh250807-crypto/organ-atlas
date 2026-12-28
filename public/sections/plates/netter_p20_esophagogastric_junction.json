@@ -1,0 +1,302 @@
+{
+  "plateId": "netter_p20_esophagogastric_junction",
+  "title": "Chỗ nối thực quản – dạ dày",
+  "image": "sections/images/netter_p20_esophagogastric_junction.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7131",
+    "FMA7148",
+    "FMA13295"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "oral_pharynx_peritoneum",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 20,
+  "labels": [
+    {
+      "id": "netter_p20_esophagogastric_junction_l1",
+      "text": "Thực quản",
+      "box": {
+        "x": 0.6198,
+        "y": 0.1181,
+        "w": 0.0843,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20"
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l2",
+      "text": "Chỗ nối vẩy hình trụ",
+      "box": {
+        "x": 0.8912,
+        "y": 0.1498,
+        "w": 0.0947,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20"
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l3",
+      "text": "Niêm mạc thực quản",
+      "box": {
+        "x": 0.0864,
+        "y": 0.213,
+        "w": 0.0834,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20"
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l4",
+      "text": "Cơ thực quản dọc",
+      "box": {
+        "x": 0.3874,
+        "y": 0.2238,
+        "w": 0.1347,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20"
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l5",
+      "text": "Dưới niêm mạc",
+      "box": {
+        "x": 0.0512,
+        "y": 0.2507,
+        "w": 0.1185,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20",
+      "synonyms": [
+        "Tầng dưới niêm mạc"
+      ]
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l6",
+      "text": "Cơ thực quản vòng",
+      "box": {
+        "x": 0.3874,
+        "y": 0.2507,
+        "w": 0.1433,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20"
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l7",
+      "text": "Chỗ dày dần của lớp cơ",
+      "box": {
+        "x": 0.3874,
+        "y": 0.2756,
+        "w": 0.1795,
+        "h": 0.0195
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20"
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l8",
+      "text": "Dây chằng hoành thực quản (viền trên)",
+      "box": {
+        "x": 0.3874,
+        "y": 0.2998,
+        "w": 0.2109,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20"
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l9",
+      "text": "Mạc trên cơ hoành",
+      "box": {
+        "x": 0.4502,
+        "y": 0.3395,
+        "w": 0.1434,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20"
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l10",
+      "text": "Cơ hoành",
+      "box": {
+        "x": 0.0493,
+        "y": 0.3617,
+        "w": 0.0767,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20"
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l11",
+      "text": "Mạc dưới cơ hoành (ngang)",
+      "box": {
+        "x": 0.5264,
+        "y": 0.3934,
+        "w": 0.131,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20"
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l12",
+      "text": "Dây chằng hoành thực quản (viền xuống)",
+      "box": {
+        "x": 0.715,
+        "y": 0.4277,
+        "w": 0.2119,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20"
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l13",
+      "text": "Vòng mỡ dưới cơ hoành",
+      "box": {
+        "x": 0.0607,
+        "y": 0.4438,
+        "w": 0.1082,
+        "h": 0.039
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20"
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l14",
+      "text": "Phúc mạc",
+      "box": {
+        "x": 0.715,
+        "y": 0.4674,
+        "w": 0.0805,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20"
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l15",
+      "text": "Đường Zigzag (đường Z)",
+      "box": {
+        "x": 0.0321,
+        "y": 0.4883,
+        "w": 0.1376,
+        "h": 0.053
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20",
+      "synonyms": [
+        "Đường Z",
+        "Đường zíc-zắc"
+      ]
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l16",
+      "text": "Khuyết tâm vị",
+      "box": {
+        "x": 0.716,
+        "y": 0.4943,
+        "w": 0.1061,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20"
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l17",
+      "text": "Tâm vị dạ dày",
+      "box": {
+        "x": 0.0579,
+        "y": 0.5569,
+        "w": 0.1118,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20",
+      "synonyms": [
+        "Tâm vị"
+      ]
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l18",
+      "text": "Các nếp dạ dày (các gờ)",
+      "box": {
+        "x": 0.0798,
+        "y": 0.5905,
+        "w": 0.07,
+        "h": 0.0417
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20"
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l19",
+      "text": "Đáy vị",
+      "box": {
+        "x": 0.8445,
+        "y": 0.643,
+        "w": 0.0557,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20"
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l20",
+      "text": "Vòng cổ Helvetius",
+      "box": {
+        "x": 0.3474,
+        "y": 0.6881,
+        "w": 0.1385,
+        "h": 0.0194
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20"
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l21",
+      "text": "Lớp cơ chéo trong cùng của dạ dày",
+      "box": {
+        "x": 0.2293,
+        "y": 0.7965,
+        "w": 0.2576,
+        "h": 0.0282
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20",
+      "synonyms": [
+        "Lớp cơ chéo"
+      ]
+    },
+    {
+      "id": "netter_p20_esophagogastric_junction_l22",
+      "text": "Lớp cơ dọc ngoài của dạ dày (cắt)",
+      "box": {
+        "x": 0.1874,
+        "y": 0.8557,
+        "w": 0.2481,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 20",
+      "synonyms": [
+        "Lớp cơ dọc"
+      ]
+    }
+  ]
+}

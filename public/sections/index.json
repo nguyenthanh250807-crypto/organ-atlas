@@ -15,7 +15,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "gi_organs",
+      "sourceFile": "7.1. HỆ TIÊU HOÁ_1.pdf",
+      "labelCount": 5,
+      "boxedCount": 5,
+      "pinnedCount": 5
     },
     {
       "plateId": "th71_duodenum_pancreas",
@@ -29,7 +34,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "gi_organs",
+      "sourceFile": "7.1. HỆ TIÊU HOÁ_1.pdf",
+      "labelCount": 7,
+      "boxedCount": 7,
+      "pinnedCount": 7
     },
     {
       "plateId": "th71_liver_surface",
@@ -44,7 +54,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "glands_hepatobiliary",
+      "sourceFile": "7.1. HỆ TIÊU HOÁ_1.pdf",
+      "labelCount": 10,
+      "boxedCount": 10,
+      "pinnedCount": 10
     },
     {
       "plateId": "th71_omenta",
@@ -58,7 +73,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "7.1. HỆ TIÊU HOÁ_1.pdf",
+      "labelCount": 5,
+      "boxedCount": 5,
+      "pinnedCount": 5
     },
     {
       "plateId": "th71_omental_bursa",
@@ -73,7 +93,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "7.1. HỆ TIÊU HOÁ_1.pdf",
+      "labelCount": 5,
+      "boxedCount": 5,
+      "pinnedCount": 5
     },
     {
       "plateId": "th71_peritoneal_cavity",
@@ -89,7 +114,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "7.1. HỆ TIÊU HOÁ_1.pdf",
+      "labelCount": 7,
+      "boxedCount": 7,
+      "pinnedCount": 7
     },
     {
       "plateId": "tn72_renal_fascia",
@@ -102,7 +132,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "other_systems",
+      "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "tn72_male_urethra",
@@ -115,7 +150,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "other_systems",
+      "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "gp_oral_palate",
@@ -129,7 +169,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+      "labelCount": 8,
+      "boxedCount": 8,
+      "pinnedCount": 8
     },
     {
       "plateId": "gp_tongue_muscles_a",
@@ -141,7 +186,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+      "labelCount": 3,
+      "boxedCount": 3,
+      "pinnedCount": 3
     },
     {
       "plateId": "gp_tongue_muscles_b",
@@ -153,7 +203,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+      "labelCount": 6,
+      "boxedCount": 6,
+      "pinnedCount": 6
     },
     {
       "plateId": "gp_submandibular_gland",
@@ -169,7 +224,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "glands_hepatobiliary",
+      "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+      "labelCount": 7,
+      "boxedCount": 7,
+      "pinnedCount": 7
     },
     {
       "plateId": "gp_lingual_nerve_vessels",
@@ -183,7 +243,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "vascular",
+      "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+      "labelCount": 5,
+      "boxedCount": 5,
+      "pinnedCount": 5
     },
     {
       "plateId": "gp_upper_abdomen_omenta",
@@ -200,7 +265,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+      "labelCount": 9,
+      "boxedCount": 9,
+      "pinnedCount": 9
     },
     {
       "plateId": "gp_stomach_parts",
@@ -212,7 +282,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "gi_organs",
+      "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+      "labelCount": 9,
+      "boxedCount": 9,
+      "pinnedCount": 9
     },
     {
       "plateId": "gp_retroperitoneum_duodenum_pancreas",
@@ -231,7 +306,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "gi_organs",
+      "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+      "labelCount": 20,
+      "boxedCount": 20,
+      "pinnedCount": 20
     },
     {
       "plateId": "gp_liver_visceral_surface",
@@ -248,7 +328,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "glands_hepatobiliary",
+      "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+      "labelCount": 10,
+      "boxedCount": 10,
+      "pinnedCount": 10
     },
     {
       "plateId": "gp_pancreas_ducts_colon",
@@ -264,7 +349,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "glands_hepatobiliary",
+      "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+      "labelCount": 9,
+      "boxedCount": 9,
+      "pinnedCount": 9
     },
     {
       "plateId": "gp_abdomen_9_regions",
@@ -282,7 +372,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "gp_celiac_sma_ima_arteries",
@@ -301,7 +396,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "vascular",
+      "sourceFile": "Gp he tieu hoa chua hoan thien_1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_h1_primitive_gut",
@@ -318,7 +418,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_h2_stomach_rotation",
@@ -330,7 +435,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_h3_duodenum",
@@ -345,7 +455,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_h4_gallbladder_pancreas",
@@ -360,7 +475,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_h5_stomach_liver_pancreas",
@@ -377,7 +497,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_h6_midgut_dev",
@@ -394,7 +519,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_h7_midgut_rotation",
@@ -410,7 +540,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_h8_midgut_return",
@@ -428,7 +563,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_h9_hindgut",
@@ -442,7 +582,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "mh1_gi_wall",
@@ -457,7 +602,12 @@
       "category": "histology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "histology",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "labelCount": 15,
+      "boxedCount": 15,
+      "pinnedCount": 15
     },
     {
       "plateId": "mh1_stomach_mucosa",
@@ -469,7 +619,12 @@
       "category": "histology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "histology",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "labelCount": 5,
+      "boxedCount": 0,
+      "pinnedCount": 5
     },
     {
       "plateId": "mh1_villus",
@@ -482,7 +637,12 @@
       "category": "histology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "histology",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "labelCount": 4,
+      "boxedCount": 0,
+      "pinnedCount": 4
     },
     {
       "plateId": "mh1_duodenum_mucosa",
@@ -494,7 +654,12 @@
       "category": "histology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "histology",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "labelCount": 8,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "mh1_colon_mucosa",
@@ -508,7 +673,12 @@
       "category": "histology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "histology",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "labelCount": 11,
+      "boxedCount": 11,
+      "pinnedCount": 11
     },
     {
       "plateId": "mh1_appendix_mucosa",
@@ -520,7 +690,12 @@
       "category": "histology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "histology",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
+      "labelCount": 3,
+      "boxedCount": 0,
+      "pinnedCount": 3
     },
     {
       "plateId": "mh2_liver_sinusoid",
@@ -534,7 +709,12 @@
       "category": "histology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "histology",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+      "labelCount": 4,
+      "boxedCount": 4,
+      "pinnedCount": 4
     },
     {
       "plateId": "mh2_liver_portal_triad",
@@ -547,7 +727,12 @@
       "category": "histology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "histology",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+      "labelCount": 3,
+      "boxedCount": 3,
+      "pinnedCount": 3
     },
     {
       "plateId": "mh2_pancreas_acinus",
@@ -559,7 +744,12 @@
       "category": "histology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "histology",
+      "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
+      "labelCount": 2,
+      "boxedCount": 0,
+      "pinnedCount": 2
     },
     {
       "plateId": "cdha_liver_couinaud_diagram",
@@ -579,7 +769,12 @@
       "category": "radiology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "radiology",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "cdha_liver_couinaud_us",
@@ -595,7 +790,12 @@
       "category": "radiology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "radiology",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "cdha_liver_couinaud_ct",
@@ -611,7 +811,12 @@
       "category": "radiology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "radiology",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "cdha_liver_hepatic_veins_us",
@@ -625,7 +830,12 @@
       "category": "radiology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "radiology",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "cdha_portal_vein_us",
@@ -640,7 +850,12 @@
       "category": "radiology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "radiology",
+      "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq2_diaphragm_crura",
@@ -652,7 +867,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "gi_organs",
+      "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq2_lung_tree_bronchi",
@@ -667,7 +887,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "other_systems",
+      "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq2_heart_anterior",
@@ -680,7 +905,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "other_systems",
+      "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq2_heart_chambers",
@@ -694,7 +924,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "other_systems",
+      "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq2_heart_right_atrium",
@@ -707,7 +942,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "other_systems",
+      "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq2_heart_conduction",
@@ -721,7 +961,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "other_systems",
+      "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq2_stomach_arteries",
@@ -735,7 +980,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "vascular",
+      "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq2_pancreas_embryo",
@@ -749,7 +999,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq2_duodenum_pancreas_arteries",
@@ -765,7 +1020,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "vascular",
+      "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq2_liver_segments",
@@ -787,7 +1047,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "glands_hepatobiliary",
+      "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq2_biliary_extrahepatic",
@@ -802,7 +1067,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "glands_hepatobiliary",
+      "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq2_mesentery_root",
@@ -819,7 +1089,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq2_rectum_anal_canal",
@@ -831,7 +1106,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "gi_organs",
+      "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq2_kidney_internal",
@@ -846,7 +1126,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "other_systems",
+      "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq2_kidney_vessels_hyrtl",
@@ -861,7 +1146,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "vascular",
+      "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq2_bladder_interior",
@@ -876,7 +1166,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "other_systems",
+      "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "tvm2_rectus_sheath",
@@ -891,7 +1186,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "Giải phẫu người tập 2-Trịnh Văn Minh.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "tvm2_embryo_splanchnic",
@@ -905,7 +1205,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "Giải phẫu người tập 2-Trịnh Văn Minh.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "tvm2_embryo_omental_bursa",
@@ -921,7 +1226,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "Giải phẫu người tập 2-Trịnh Văn Minh.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "tvm2_embryo_pancreas_buds",
@@ -937,7 +1247,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "Giải phẫu người tập 2-Trịnh Văn Minh.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "tvm2_abdomen_fascia_section",
@@ -954,7 +1269,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "Giải phẫu người tập 2-Trịnh Văn Minh.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "tvm2_spleen_visceral",
@@ -966,7 +1286,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "glands_hepatobiliary",
+      "sourceFile": "Giải phẫu người tập 2-Trịnh Văn Minh.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq1_pharynx_muscles",
@@ -978,7 +1303,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "409748836-Bai-Giảng-Giải-Phẫu-Học-Tập-1-Nguyễn-Quang-Quyền.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq1_larynx_cartilages_muscles",
@@ -990,7 +1320,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "other_systems",
+      "sourceFile": "409748836-Bai-Giảng-Giải-Phẫu-Học-Tập-1-Nguyễn-Quang-Quyền.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq1_trachea_relations",
@@ -1004,7 +1339,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "other_systems",
+      "sourceFile": "409748836-Bai-Giảng-Giải-Phẫu-Học-Tập-1-Nguyễn-Quang-Quyền.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq1_thyroid_arteries",
@@ -1017,7 +1357,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "vascular",
+      "sourceFile": "409748836-Bai-Giảng-Giải-Phẫu-Học-Tập-1-Nguyễn-Quang-Quyền.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "nqq1_nasal_wall_sinuses",
@@ -1029,7 +1374,12 @@
       "category": "anatomy",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "other_systems",
+      "sourceFile": "409748836-Bai-Giảng-Giải-Phẫu-Học-Tập-1-Nguyễn-Quang-Quyền.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_tm_h1_embryo_1_4mm",
@@ -1041,7 +1391,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_tm_h2_endocardial_tube",
@@ -1053,7 +1408,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_tm_tube_folding_ab_cd",
@@ -1067,7 +1427,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_tm_h3_cardiac_loop",
@@ -1082,7 +1447,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+      "labelCount": 15,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_tm_av_canal",
@@ -1095,7 +1465,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_tm_septum_primum",
@@ -1108,7 +1483,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_tm_septum_secundum",
@@ -1121,7 +1501,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_tm_ventricular_septum",
@@ -1136,7 +1521,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_tm_aortic_arches",
@@ -1152,7 +1542,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_tm_venous_3pairs",
@@ -1165,7 +1560,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_tm_venous_system",
@@ -1178,7 +1578,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_tm_h7_asd",
@@ -1191,7 +1596,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+      "labelCount": 3,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_tm_h8_avsd",
@@ -1204,7 +1614,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+      "labelCount": 11,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_tm_h9_tricuspid_vsd",
@@ -1218,7 +1633,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_tm_h10_fallot_truncus",
@@ -1233,7 +1653,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+      "labelCount": 5,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_tm_h11_tga_pulm",
@@ -1248,7 +1673,12 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+      "labelCount": 5,
+      "boxedCount": 0,
+      "pinnedCount": 0
     },
     {
       "plateId": "pt_tm_h12_aortic_valve",
@@ -1261,7 +1691,1925 @@
       "category": "embryology",
       "localOnly": false,
       "license": "user-provided",
-      "hasDeepDiveGlb": false
+      "hasDeepDiveGlb": false,
+      "atlasGroup": "embryology",
+      "sourceFile": "1.Phôi thai học hệ tim mạch mới.pdf",
+      "labelCount": 4,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p01_facial_nerve_parotid",
+      "title": "Các nhánh thần kinh mặt và tuyến mang tai",
+      "fmaIds": [
+        "FMA49184"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "glands_hepatobiliary",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p04_oral_exam",
+      "title": "Thăm khám ổ miệng",
+      "fmaIds": [
+        "FMA49184",
+        "FMA54640",
+        "FMA55021"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p05_roof_of_mouth",
+      "title": "Trần miệng (khẩu cái cứng & mềm)",
+      "fmaIds": [
+        "FMA49184",
+        "FMA55021",
+        "FMA52746"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 25,
+      "boxedCount": 25,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p06_floor_of_mouth",
+      "title": "Sàn miệng",
+      "fmaIds": [
+        "FMA49184",
+        "FMA54640",
+        "FMA55093"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 21,
+      "boxedCount": 21,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p07_teeth",
+      "title": "Răng (cấu tạo và cung răng)",
+      "fmaIds": [
+        "FMA12516",
+        "FMA49184"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 18,
+      "boxedCount": 18,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p08_tongue_1",
+      "title": "Lưỡi — hình thể và cơ",
+      "fmaIds": [
+        "FMA54640",
+        "FMA46689"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 24,
+      "boxedCount": 24,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p09_tongue_2",
+      "title": "Lưỡi — nhú lưỡi và thần kinh",
+      "fmaIds": [
+        "FMA54640",
+        "FMA46689"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 27,
+      "boxedCount": 27,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p10_tongue_salivary_sections",
+      "title": "Lưỡi và tuyến nước bọt: các thiết đồ",
+      "fmaIds": [
+        "FMA54640",
+        "FMA55093",
+        "FMA59791"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "glands_hepatobiliary",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p11_salivary_glands",
+      "title": "Các tuyến nước bọt",
+      "fmaIds": [
+        "FMA55093",
+        "FMA59791",
+        "FMA49184"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "glands_hepatobiliary",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 29,
+      "boxedCount": 29,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p12_oral_pharynx_innervation",
+      "title": "Chi phối thần kinh hướng vào miệng và hầu",
+      "fmaIds": [
+        "FMA49184",
+        "FMA54877"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p13_pharynx_sagittal",
+      "title": "Hầu — thiết đồ đứng dọc",
+      "fmaIds": [
+        "FMA54877",
+        "FMA49184"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 26,
+      "boxedCount": 26,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p14_pharynx_interior_fauces",
+      "title": "Họng và eo họng",
+      "fmaIds": [
+        "FMA54877",
+        "FMA59992",
+        "FMA55021"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 26,
+      "boxedCount": 26,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p15_pharynx_muscles_sagittal",
+      "title": "Các cơ của hầu: thiết đồ đứng dọc",
+      "fmaIds": [
+        "FMA54877"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 21,
+      "boxedCount": 21,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p16_pharynx_opened_post",
+      "title": "Hầu: mở ra nhìn từ sau",
+      "fmaIds": [
+        "FMA54877"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 24,
+      "boxedCount": 24,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p17_pharynx_muscles_post",
+      "title": "Các cơ của hầu: mở một phần nhìn từ sau",
+      "fmaIds": [
+        "FMA54877"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 19,
+      "boxedCount": 19,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p18_esophagus_in_situ",
+      "title": "Thực quản ở tại chỗ",
+      "fmaIds": [
+        "FMA7131"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 22,
+      "boxedCount": 22,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p19_esophagus_constrictions",
+      "title": "Định khu và các chỗ hẹp của thực quản",
+      "fmaIds": [
+        "FMA7131",
+        "FMA13295"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 18,
+      "boxedCount": 18,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p20_esophagogastric_junction",
+      "title": "Chỗ nối thực quản – dạ dày",
+      "fmaIds": [
+        "FMA7131",
+        "FMA7148",
+        "FMA13295"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 22,
+      "boxedCount": 22,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p21_esophageal_arteries",
+      "title": "Động mạch của thực quản",
+      "fmaIds": [
+        "FMA7131",
+        "FMA14812"
+      ],
+      "system": "arterial",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 24,
+      "boxedCount": 24,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p22_esophageal_veins",
+      "title": "Tĩnh mạch của thực quản",
+      "fmaIds": [
+        "FMA7131",
+        "FMA14329"
+      ],
+      "system": "venous",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 25,
+      "boxedCount": 25,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p24_post_abdomen_arteries",
+      "title": "Các động mạch của thành bụng sau",
+      "fmaIds": [
+        "FMA14812",
+        "FMA14749",
+        "FMA14750"
+      ],
+      "system": "arterial",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p25_post_abdomen_veins",
+      "title": "Các tĩnh mạch của thành bụng sau",
+      "fmaIds": [
+        "FMA10951",
+        "FMA14332",
+        "FMA15391"
+      ],
+      "system": "venous",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p27_abdomen_regions",
+      "title": "Các vùng và các mặt phẳng của bụng",
+      "fmaIds": [
+        "FMA9584"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p28_greater_omentum",
+      "title": "Các mạc nối lớn và tạng bụng",
+      "fmaIds": [
+        "FMA9584",
+        "FMA7148",
+        "FMA14546"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p29_mesentery_relations_1",
+      "title": "Các liên quan mạc treo ruột",
+      "fmaIds": [
+        "FMA9584",
+        "FMA14647",
+        "FMA7200"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p30_mesentery_relations_2",
+      "title": "Các liên quan mạc treo ruột (tiếp theo)",
+      "fmaIds": [
+        "FMA9584",
+        "FMA14647"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p31_omental_bursa_stomach_reflected",
+      "title": "Túi mạc nối: dạ dày được lật lên",
+      "fmaIds": [
+        "FMA9584",
+        "FMA7148",
+        "FMA7198"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 30,
+      "boxedCount": 30,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p32_omental_bursa_cross_section",
+      "title": "Túi mạc nối: thiết đồ ngang",
+      "fmaIds": [
+        "FMA9584",
+        "FMA7148",
+        "FMA7197",
+        "FMA7196"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 23,
+      "boxedCount": 23,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p33_peritoneum_post_wall",
+      "title": "Phúc mạc của thành bụng sau",
+      "fmaIds": [
+        "FMA9584",
+        "FMA14647"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 33,
+      "boxedCount": 33,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p34_stomach_in_situ",
+      "title": "Dạ dày ở tại chỗ",
+      "fmaIds": [
+        "FMA7148",
+        "FMA7197",
+        "FMA7202"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "gi_organs",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 27,
+      "boxedCount": 27,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p35_stomach_mucosa",
+      "title": "Niêm mạc dạ dày",
+      "fmaIds": [
+        "FMA7148"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "gi_organs",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 20,
+      "boxedCount": 20,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p36_stomach_musculature",
+      "title": "Cơ dạ dày",
+      "fmaIds": [
+        "FMA7148"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "gi_organs",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 11,
+      "boxedCount": 11,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p37_duodenum_in_situ",
+      "title": "Tá tràng ở tại chỗ",
+      "fmaIds": [
+        "FMA7206",
+        "FMA7198"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "gi_organs",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 29,
+      "boxedCount": 29,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p38_duodenum_mucosa_muscle",
+      "title": "Niêm mạc và cơ tá tràng",
+      "fmaIds": [
+        "FMA7206"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "gi_organs",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 26,
+      "boxedCount": 26,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p39_small_intestine_mucosa_muscle",
+      "title": "Niêm mạc và cơ ruột non",
+      "fmaIds": [
+        "FMA7200",
+        "FMA7207",
+        "FMA7208"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "gi_organs",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 22,
+      "boxedCount": 22,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p40_ileocecal_region_1",
+      "title": "Vùng hồi – manh tràng",
+      "fmaIds": [
+        "FMA7208",
+        "FMA14541",
+        "FMA14542"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "gi_organs",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 22,
+      "boxedCount": 22,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p41_ileocecal_region_2",
+      "title": "Vùng hồi – manh tràng (tiếp theo)",
+      "fmaIds": [
+        "FMA7208",
+        "FMA14541",
+        "FMA14542"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "gi_organs",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 11,
+      "boxedCount": 11,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p42_appendix",
+      "title": "Ruột thừa (vị trí và cấu tạo)",
+      "fmaIds": [
+        "FMA14542",
+        "FMA14541"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "gi_organs",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 8,
+      "boxedCount": 8,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p43_large_intestine_mucosa_muscle",
+      "title": "Niêm mạc và cơ ruột già",
+      "fmaIds": [
+        "FMA14545",
+        "FMA14546",
+        "FMA14547"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "gi_organs",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 23,
+      "boxedCount": 23,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p44_sigmoid_variations",
+      "title": "Kết tràng xích-ma: những dạng thay đổi về vị trí",
+      "fmaIds": [
+        "FMA14547",
+        "FMA14544"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "gi_organs",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p45_liver_topography",
+      "title": "Định khu gan",
+      "fmaIds": [
+        "FMA7197"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "glands_hepatobiliary",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p46_liver_surfaces_bed",
+      "title": "Các mặt và giường của gan",
+      "fmaIds": [
+        "FMA7197",
+        "FMA13362",
+        "FMA13363",
+        "FMA13365"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "glands_hepatobiliary",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 36,
+      "boxedCount": 36,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p47_liver_in_situ_variations",
+      "title": "Gan ở tại chỗ và những dạng hình thái",
+      "fmaIds": [
+        "FMA7197",
+        "FMA7202"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "glands_hepatobiliary",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p48_liver_segments_biliary",
+      "title": "Các phân thùy và hạ phân thùy gan — sự phân bố mạch và đường mật",
+      "fmaIds": [
+        "FMA7197",
+        "FMA15739",
+        "FMA13365",
+        "FMA14665"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "glands_hepatobiliary",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 20,
+      "boxedCount": 20,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p49_liver_intrahepatic_vessels",
+      "title": "Hệ thống mạch và mật trong gan",
+      "fmaIds": [
+        "FMA7197",
+        "FMA14329",
+        "FMA14338",
+        "FMA14339",
+        "FMA14340"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "glands_hepatobiliary",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 17,
+      "boxedCount": 17,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p50_liver_structure_schema",
+      "title": "Cấu trúc gan: sơ đồ",
+      "fmaIds": [
+        "FMA7197"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 19,
+      "boxedCount": 19,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p51_liver_biliary_schema",
+      "title": "Hệ thống đường mật trong gan: sơ đồ",
+      "fmaIds": [
+        "FMA7197",
+        "FMA14665"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 11,
+      "boxedCount": 11,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p52_cross_section_t10",
+      "title": "Thiết đồ ngang bụng ở T10",
+      "fmaIds": [
+        "FMA7197",
+        "FMA7148",
+        "FMA7196"
+      ],
+      "system": "alimentary",
+      "category": "radiology",
+      "atlasGroup": "radiology",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p53_gallbladder_extrahepatic_ducts",
+      "title": "Túi mật và ống dẫn mật ngoài gan",
+      "fmaIds": [
+        "FMA7202",
+        "FMA14539",
+        "FMA14665"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "glands_hepatobiliary",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 31,
+      "boxedCount": 31,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p54_choledochoduodenal_junction",
+      "title": "Chỗ nối ống mật chủ – tá tràng",
+      "fmaIds": [
+        "FMA14665",
+        "FMA7206",
+        "FMA10419"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "glands_hepatobiliary",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 18,
+      "boxedCount": 18,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p55_cystic_hepatic_duct_variations",
+      "title": "Các dạng của ống túi mật và ống gan",
+      "fmaIds": [
+        "FMA14539",
+        "FMA14665"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "glands_hepatobiliary",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p56_cross_section_t12",
+      "title": "Thiết đồ ngang bụng ở T12",
+      "fmaIds": [
+        "FMA7197",
+        "FMA7148",
+        "FMA7196",
+        "FMA7198"
+      ],
+      "system": "alimentary",
+      "category": "radiology",
+      "atlasGroup": "radiology",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p57_pancreas_in_situ",
+      "title": "Tụy ở tại chỗ",
+      "fmaIds": [
+        "FMA7198",
+        "FMA10419",
+        "FMA7206"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "glands_hepatobiliary",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 30,
+      "boxedCount": 30,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p58_spleen",
+      "title": "Lách",
+      "fmaIds": [
+        "FMA7196"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "glands_hepatobiliary",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 24,
+      "boxedCount": 24,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p59_arteries_stomach_liver_spleen",
+      "title": "Các động mạch của dạ dày, gan và lá lách",
+      "fmaIds": [
+        "FMA14812",
+        "FMA14771",
+        "FMA14772",
+        "FMA14773"
+      ],
+      "system": "arterial",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 24,
+      "boxedCount": 24,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p60_arteries_liver_pancreas_spleen",
+      "title": "Các động mạch của gan, tụy, tá tràng và lá lách",
+      "fmaIds": [
+        "FMA14812",
+        "FMA14772",
+        "FMA14773"
+      ],
+      "system": "arterial",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 35,
+      "boxedCount": 35,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p61_celiac_trunk_variations",
+      "title": "Những dạng thay đổi của thân động mạch tạng",
+      "fmaIds": [
+        "FMA14812"
+      ],
+      "system": "arterial",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p63_arteries_duodenum_pancreas",
+      "title": "Các động mạch của tá tràng và đầu tụy",
+      "fmaIds": [
+        "FMA7206",
+        "FMA7198",
+        "FMA14749"
+      ],
+      "system": "arterial",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 19,
+      "boxedCount": 19,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p64_hepatic_artery_variations",
+      "title": "Các dạng động mạch và tuần hoàn phụ cung cấp cho gan và túi mật",
+      "fmaIds": [
+        "FMA14778",
+        "FMA14779",
+        "FMA7202"
+      ],
+      "system": "arterial",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p65_arteries_small_intestine",
+      "title": "Các động mạch của ruột non",
+      "fmaIds": [
+        "FMA14749",
+        "FMA7200"
+      ],
+      "system": "arterial",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 23,
+      "boxedCount": 23,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p66_arteries_large_intestine",
+      "title": "Các động mạch của ruột già",
+      "fmaIds": [
+        "FMA14749",
+        "FMA14750",
+        "FMA14810",
+        "FMA14811",
+        "FMA14826"
+      ],
+      "system": "arterial",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 25,
+      "boxedCount": 25,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p67_colic_artery_variations",
+      "title": "Các dạng động mạch của kết tràng",
+      "fmaIds": [
+        "FMA14810",
+        "FMA14811",
+        "FMA14826",
+        "FMA14830"
+      ],
+      "system": "arterial",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p68_veins_stomach_duod_pancreas_spleen",
+      "title": "Các tĩnh mạch của dạ dày, tụy, tá tràng và lá lách",
+      "fmaIds": [
+        "FMA14329",
+        "FMA14331",
+        "FMA7148"
+      ],
+      "system": "venous",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 22,
+      "boxedCount": 22,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p69_veins_small_intestine",
+      "title": "Các tĩnh mạch của ruột non",
+      "fmaIds": [
+        "FMA14332",
+        "FMA7200"
+      ],
+      "system": "venous",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 15,
+      "boxedCount": 15,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p70_veins_large_intestine",
+      "title": "Các tĩnh mạch ruột già",
+      "fmaIds": [
+        "FMA14332",
+        "FMA15391"
+      ],
+      "system": "venous",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 26,
+      "boxedCount": 26,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p71_portal_vein_anastomoses",
+      "title": "Các nhánh tĩnh mạch cửa gan: các vòng nối cửa – chủ",
+      "fmaIds": [
+        "FMA14329",
+        "FMA50735",
+        "FMA10951"
+      ],
+      "system": "venous",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 25,
+      "boxedCount": 25,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p72_portal_vein_variations",
+      "title": "Các dạng tĩnh mạch cửa gan",
+      "fmaIds": [
+        "FMA14329",
+        "FMA50735"
+      ],
+      "system": "venous",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p73_lymphatics_stomach",
+      "title": "Các mạch và hạch bạch huyết của dạ dày",
+      "fmaIds": [
+        "FMA7148"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 14,
+      "boxedCount": 14,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p74_lymphatics_pancreas",
+      "title": "Các mạch và hạch bạch huyết của tụy",
+      "fmaIds": [
+        "FMA7198"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p75_lymphatics_small_intestine",
+      "title": "Các mạch và hạch bạch huyết của ruột non",
+      "fmaIds": [
+        "FMA7200"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p76_lymphatics_large_intestine",
+      "title": "Các mạch và hạch bạch huyết của ruột già",
+      "fmaIds": [
+        "FMA14545",
+        "FMA14546",
+        "FMA14547"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "vascular",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p77_abdomen_autonomic_nerves",
+      "title": "Các thần kinh và hạch tự chủ của bụng",
+      "fmaIds": [
+        "FMA14812",
+        "FMA14749"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "other_systems",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p78_nerves_stomach_duodenum_1",
+      "title": "Các thần kinh của dạ dày và tá tràng",
+      "fmaIds": [
+        "FMA7148",
+        "FMA7206"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "other_systems",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p79_nerves_stomach_duodenum_2",
+      "title": "Các thần kinh của dạ dày và tá tràng (tiếp theo)",
+      "fmaIds": [
+        "FMA7148",
+        "FMA7206"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "other_systems",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p80_nerves_stomach_duodenum_schema",
+      "title": "Chi phối thần kinh của dạ dày và tá tràng: sơ đồ",
+      "fmaIds": [
+        "FMA7148",
+        "FMA7206"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "other_systems",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p81_nerves_small_intestine",
+      "title": "Các thần kinh của ruột non",
+      "fmaIds": [
+        "FMA7200"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "other_systems",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p82_nerves_large_intestine",
+      "title": "Các thần kinh của ruột già",
+      "fmaIds": [
+        "FMA14545",
+        "FMA14546",
+        "FMA14547"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "other_systems",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p86_nerves_liver_biliary",
+      "title": "Chi phối thần kinh gan và đường mật: sơ đồ",
+      "fmaIds": [
+        "FMA7197",
+        "FMA7202"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "other_systems",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p87_nerves_pancreas",
+      "title": "Chi phối thần kinh tuyến tụy: sơ đồ",
+      "fmaIds": [
+        "FMA7198"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "other_systems",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p92_abdomen_sagittal_section",
+      "title": "Thành bụng và tạng: thiết đồ đứng dọc giữa",
+      "fmaIds": [
+        "FMA7148",
+        "FMA7197",
+        "FMA9584",
+        "FMA14544"
+      ],
+      "system": "alimentary",
+      "category": "radiology",
+      "atlasGroup": "radiology",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p94_abdomen_ct_series",
+      "title": "Cắt lớp bụng: các hình ảnh cắt lớp điện toán theo mặt phẳng ngang",
+      "fmaIds": [
+        "FMA7197",
+        "FMA7148",
+        "FMA7196",
+        "FMA7198"
+      ],
+      "system": "alimentary",
+      "category": "radiology",
+      "atlasGroup": "radiology",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p95_pelvic_organs_female",
+      "title": "Tạng chậu hông và đáy chậu: nữ (liên quan trực tràng)",
+      "fmaIds": [
+        "FMA14544"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "gi_organs",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "netter_p96_pelvic_organs_male",
+      "title": "Tạng chậu hông và đáy chậu: nam (liên quan trực tràng)",
+      "fmaIds": [
+        "FMA14544"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "gi_organs",
+      "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 14,
+      "boxedCount": 14,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s03_gi_overview",
+      "title": "Sơ đồ tổng quan hệ tiêu hóa",
+      "fmaIds": [
+        "FMA7131",
+        "FMA7148",
+        "FMA7197",
+        "FMA7200"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s07_tooth_section",
+      "title": "Hình vẽ cắt dọc một răng hàm dưới",
+      "fmaIds": [
+        "FMA12516"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s08_tongue_overview",
+      "title": "Lưỡi — hình thể ngoài và các nhú",
+      "fmaIds": [
+        "FMA54640"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "oral_pharynx_peritoneum",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s09_tongue_papillae",
+      "title": "Vi thể các nhú lưỡi (dạng chỉ, dạng đài, nụ vị giác)",
+      "fmaIds": [
+        "FMA54640"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s10_tongue_mucosa_3d",
+      "title": "Sơ đồ cấu tạo mô học bề mặt lưỡi",
+      "fmaIds": [
+        "FMA54640"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s11_taste_bud",
+      "title": "Sơ đồ cấu tạo nụ vị giác",
+      "fmaIds": [
+        "FMA54640"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s12_gi_wall_general",
+      "title": "Sơ đồ cấu tạo chung 4 tầng ống tiêu hóa",
+      "fmaIds": [
+        "FMA7200"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s13_gi_wall_layers_3d",
+      "title": "Minh họa các tầng thành ống tiêu hóa",
+      "fmaIds": [
+        "FMA7200"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s21_esophagus_xs_schema",
+      "title": "Sơ đồ cấu tạo cắt ngang thực quản",
+      "fmaIds": [
+        "FMA7131"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s22_esophagus_micro",
+      "title": "Vi thể thành thực quản (biểu mô lát tầng, tuyến thực quản, cơ vân)",
+      "fmaIds": [
+        "FMA7131"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s23_esophagus_epithelium",
+      "title": "Vi thể biểu mô lát tầng không sừng hóa thực quản",
+      "fmaIds": [
+        "FMA7131"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s24_stomach_regions",
+      "title": "Các vùng giải phẫu của dạ dày",
+      "fmaIds": [
+        "FMA7148"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "gi_organs",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s26_gej_comparison",
+      "title": "So sánh vi thể thực quản – dạ dày – tá tràng",
+      "fmaIds": [
+        "FMA7131",
+        "FMA7148",
+        "FMA7206"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s27_stomach_mucus_epi",
+      "title": "Vi thể biểu mô trụ đơn chế tiết nhầy dạ dày",
+      "fmaIds": [
+        "FMA7148"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s29_fundic_gland_schema",
+      "title": "Tuyến đáy vị — sơ đồ và hình ảnh vi thể",
+      "fmaIds": [
+        "FMA7148"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s30_parietal_chief_1",
+      "title": "Vi thể tuyến đáy vị: tế bào thành và tế bào chính (1)",
+      "fmaIds": [
+        "FMA7148"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s31_parietal_chief_2",
+      "title": "Vi thể tuyến đáy vị: tế bào thành và tế bào chính (2)",
+      "fmaIds": [
+        "FMA7148"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s34_stomach_full_wall",
+      "title": "Vi thể toàn thể thành dạ dày",
+      "fmaIds": [
+        "FMA7148"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s35_pylorus_duodenum",
+      "title": "Chuyển tiếp môn vị – tá tràng và tuyến Brunner",
+      "fmaIds": [
+        "FMA7148",
+        "FMA7206"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s38_villi_folds_micro",
+      "title": "Vi thể nhung mao và van ruột non",
+      "fmaIds": [
+        "FMA7200"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s39_villus_crypt_schema",
+      "title": "Sơ đồ nhung mao và tuyến Lieberkuhn ruột non",
+      "fmaIds": [
+        "FMA7200"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s41_small_int_epithelium",
+      "title": "Vi thể biểu mô trụ đơn ruột non",
+      "fmaIds": [
+        "FMA7200"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s43_lieberkuhn_micro",
+      "title": "Vi thể tuyến Lieberkuhn ruột non",
+      "fmaIds": [
+        "FMA7200"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s44_paneth_cells",
+      "title": "Đáy tuyến Lieberkuhn và tế bào Paneth",
+      "fmaIds": [
+        "FMA7200"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s46_colon_micro_1",
+      "title": "Vi thể niêm mạc ruột già (1)",
+      "fmaIds": [
+        "FMA14545",
+        "FMA14546"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s47_colon_micro_2",
+      "title": "Vi thể niêm mạc ruột già (2)",
+      "fmaIds": [
+        "FMA14545",
+        "FMA14546"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s48_auerbach_plexus",
+      "title": "Đám rối thần kinh Auerbach",
+      "fmaIds": [
+        "FMA7200"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s50_appendix_schema",
+      "title": "Sơ đồ cấu tạo ruột thừa cắt ngang",
+      "fmaIds": [
+        "FMA14542"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
+    },
+    {
+      "plateId": "mh_ss_s51_appendix_micro",
+      "title": "Vi thể ruột thừa cắt ngang",
+      "fmaIds": [
+        "FMA14542"
+      ],
+      "system": "alimentary",
+      "category": "histology",
+      "atlasGroup": "histology",
+      "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+      "localOnly": false,
+      "license": "user-provided",
+      "labelCount": 0,
+      "boxedCount": 0,
+      "pinnedCount": 0
     }
   ]
 }

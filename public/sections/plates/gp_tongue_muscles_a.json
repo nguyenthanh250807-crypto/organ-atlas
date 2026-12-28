@@ -1,9 +1,9 @@
 {
   "plateId": "gp_tongue_muscles_a",
   "title": "Cơ lưỡi và sàn miệng (hình A)",
-  "image": "sections/images/gp_tongue_muscles_a.png",
-  "width": 590,
-  "height": 497,
+  "image": "sections/images/gp_tongue_muscles_b.png",
+  "width": 587,
+  "height": 417,
   "fmaIds": [
     "FMA54640"
   ],
@@ -17,20 +17,51 @@
     {
       "id": "gp_tongue_muscles_a_l1",
       "text": "1. Cơ cằm lưỡi",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 2"
+      "box": {
+        "x": 0.758,
+        "y": 0.715,
+        "w": 0.044,
+        "h": 0.05
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 2",
+      "pin": {
+        "x": 0.54,
+        "y": 0.695
+      },
+      "core": true
     },
     {
       "id": "gp_tongue_muscles_a_l2",
       "text": "2. Cơ hàm móng",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 2"
+      "box": {
+        "x": 0.62,
+        "y": 0.014,
+        "w": 0.044,
+        "h": 0.05
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 2",
+      "pin": {
+        "x": 0.642,
+        "y": 0.545
+      },
+      "core": true
     },
     {
       "id": "gp_tongue_muscles_a_l3",
       "text": "3. Cơ móng lưỡi",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 2"
+      "box": {
+        "x": 0.756,
+        "y": 0.832,
+        "w": 0.044,
+        "h": 0.05
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 2",
+      "pin": {
+        "x": 0.635,
+        "y": 0.785
+      },
+      "core": true
     }
-  ]
+  ],
+  "atlasGroup": "oral_pharynx_peritoneum"
 }

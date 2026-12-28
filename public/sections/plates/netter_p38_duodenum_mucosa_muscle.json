@@ -1,0 +1,360 @@
+{
+  "plateId": "netter_p38_duodenum_mucosa_muscle",
+  "title": "Niêm mạc và cơ tá tràng",
+  "image": "sections/images/netter_p38_duodenum_mucosa_muscle.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7206"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "gi_organs",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 38,
+  "labels": [
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l1",
+      "text": "Tĩnh mạch cửa",
+      "box": {
+        "x": 0.1693,
+        "y": 0.0953,
+        "w": 0.1138,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38"
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l2",
+      "text": "Động mạch gan riêng",
+      "box": {
+        "x": 0.4579,
+        "y": 0.0953,
+        "w": 0.1604,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38"
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l3",
+      "text": "Ống mật chủ",
+      "box": {
+        "x": 0.1836,
+        "y": 0.1208,
+        "w": 0.09,
+        "h": 0.0208
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38"
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l4",
+      "text": "Động mạch vị tá tràng",
+      "box": {
+        "x": 0.4588,
+        "y": 0.1175,
+        "w": 0.1662,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38"
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l5",
+      "text": "Động mạch vị phải",
+      "box": {
+        "x": 0.4579,
+        "y": 0.1397,
+        "w": 0.1433,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38"
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l6",
+      "text": "Bờ tự do bên phải của mạc nối nhỏ (dây chằng gan - tá tràng)",
+      "box": {
+        "x": 0.0274,
+        "y": 0.1518,
+        "w": 0.2557,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38"
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l7",
+      "text": "Động mạch gan chung",
+      "box": {
+        "x": 0.4588,
+        "y": 0.1619,
+        "w": 0.1672,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38"
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l8",
+      "text": "Lỗ môn vị",
+      "box": {
+        "x": 0.7417,
+        "y": 0.1673,
+        "w": 0.0776,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38"
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l9",
+      "text": "Góc trên (tá tràng)",
+      "box": {
+        "x": 0.1236,
+        "y": 0.1928,
+        "w": 0.07,
+        "h": 0.0147
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38",
+      "synonyms": [
+        "Góc tá tràng trên"
+      ]
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l10",
+      "text": "Ống mật chủ (đoạn đổ tá tràng)",
+      "box": {
+        "x": 0.7807,
+        "y": 0.1948,
+        "w": 0.0995,
+        "h": 0.0208
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38",
+      "synonyms": [
+        "Ống mật chủ"
+      ]
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l11",
+      "text": "Phần trên (thứ nhất) tá tràng (hành tá tràng)",
+      "box": {
+        "x": 0.016,
+        "y": 0.2211,
+        "w": 0.1481,
+        "h": 0.0524
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38",
+      "synonyms": [
+        "Hành tá tràng"
+      ]
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l12",
+      "text": "Ống tụy phụ (của Santorini)",
+      "box": {
+        "x": 0.7817,
+        "y": 0.2238,
+        "w": 0.1091,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38",
+      "synonyms": [
+        "Ống Santorini"
+      ]
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l13",
+      "text": "Ống tụy chính (của Wirsung)",
+      "box": {
+        "x": 0.7817,
+        "y": 0.2642,
+        "w": 0.1081,
+        "h": 0.0328
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38",
+      "synonyms": [
+        "Ống Wirsung"
+      ]
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l14",
+      "text": "Phần xuống (thứ hai) tá tràng",
+      "box": {
+        "x": 0.0521,
+        "y": 0.2843,
+        "w": 0.0852,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38",
+      "synonyms": [
+        "Tá tràng xuống"
+      ]
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l15",
+      "text": "Nhú tá bé",
+      "box": {
+        "x": 0.0083,
+        "y": 0.3261,
+        "w": 0.1348,
+        "h": 0.0288
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38"
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l16",
+      "text": "Góc tá - hỗng tràng",
+      "box": {
+        "x": 0.7426,
+        "y": 0.3348,
+        "w": 0.1462,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38"
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l17",
+      "text": "Các nếp vòng (Kerckring)",
+      "box": {
+        "x": 0.0369,
+        "y": 0.3651,
+        "w": 0.0977,
+        "h": 0.0282
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38",
+      "synonyms": [
+        "Van ngang",
+        "Nếp vòng Kerckring"
+      ]
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l18",
+      "text": "Hỗng tràng",
+      "box": {
+        "x": 0.7436,
+        "y": 0.3712,
+        "w": 0.088,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38"
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l19",
+      "text": "Nhú tá lớn (Vater)",
+      "box": {
+        "x": 0.0598,
+        "y": 0.4189,
+        "w": 0.0833,
+        "h": 0.0276
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38",
+      "synonyms": [
+        "Nhú tá lớn"
+      ]
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l20",
+      "text": "Phần lên (thứ tư) tá tràng",
+      "box": {
+        "x": 0.6293,
+        "y": 0.4667,
+        "w": 0.1242,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38"
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l21",
+      "text": "Đầu tụy",
+      "box": {
+        "x": 0.096,
+        "y": 0.4869,
+        "w": 0.0633,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38"
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l22",
+      "text": "Động và tĩnh mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.6293,
+        "y": 0.4977,
+        "w": 0.2481,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38"
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l23",
+      "text": "Phần ngang (thứ ba) tá tràng",
+      "box": {
+        "x": 0.0998,
+        "y": 0.5354,
+        "w": 0.1013,
+        "h": 0.0318
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38"
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l24",
+      "text": "Lớp cơ dọc ngoài",
+      "box": {
+        "x": 0.0417,
+        "y": 0.6181,
+        "w": 0.0795,
+        "h": 0.0498
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38"
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l25",
+      "text": "Lớp cơ vòng trong",
+      "box": {
+        "x": 0.0483,
+        "y": 0.6848,
+        "w": 0.0606,
+        "h": 0.0611
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38"
+    },
+    {
+      "id": "netter_p38_duodenum_mucosa_muscle_l26",
+      "text": "Niêm mạc dưới tá tràng (tuyến Brunner)",
+      "box": {
+        "x": 0.0207,
+        "y": 0.7951,
+        "w": 0.0986,
+        "h": 0.0497
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 38",
+      "synonyms": [
+        "Tuyến Brunner"
+      ]
+    }
+  ]
+}

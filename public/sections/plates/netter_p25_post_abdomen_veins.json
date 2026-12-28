@@ -1,0 +1,21 @@
+{
+  "plateId": "netter_p25_post_abdomen_veins",
+  "title": "Các tĩnh mạch của thành bụng sau",
+  "image": "sections/images/netter_p25_post_abdomen_veins.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA10951",
+    "FMA14332",
+    "FMA15391"
+  ],
+  "system": "venous",
+  "category": "anatomy",
+  "atlasGroup": "vascular",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 25,
+  "labels": []
+}

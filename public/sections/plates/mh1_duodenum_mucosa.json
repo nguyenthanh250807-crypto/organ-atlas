@@ -13,5 +13,71 @@
   "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 7",
   "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
   "sourcePage": 7,
-  "labels": []
+  "labels": [
+    {
+      "id": "mh1_duodenum_mucosa_l1",
+      "text": "Nhung mao",
+      "box": null,
+      "pin": null,
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 7"
+    },
+    {
+      "id": "mh1_duodenum_mucosa_l2",
+      "text": "Biểu mô",
+      "box": null,
+      "pin": null,
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 7"
+    },
+    {
+      "id": "mh1_duodenum_mucosa_l3",
+      "text": "Lớp đệm",
+      "box": null,
+      "pin": null,
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 7"
+    },
+    {
+      "id": "mh1_duodenum_mucosa_l4",
+      "text": "Tuyến Lieberkuhn",
+      "box": null,
+      "pin": null,
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 7"
+    },
+    {
+      "id": "mh1_duodenum_mucosa_l5",
+      "text": "Cơ niêm",
+      "box": null,
+      "pin": null,
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 7"
+    },
+    {
+      "id": "mh1_duodenum_mucosa_l6",
+      "text": "Tuyến Brunner",
+      "box": null,
+      "pin": null,
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 7"
+    },
+    {
+      "id": "mh1_duodenum_mucosa_l7",
+      "text": "Đám TB lympho",
+      "box": null,
+      "pin": null,
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 7"
+    },
+    {
+      "id": "mh1_duodenum_mucosa_l8",
+      "text": "Cơ Brucke",
+      "box": null,
+      "pin": null,
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 7"
+    }
+  ],
+  "atlasGroup": "histology"
 }

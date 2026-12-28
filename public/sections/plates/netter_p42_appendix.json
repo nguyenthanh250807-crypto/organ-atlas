@@ -1,0 +1,132 @@
+{
+  "plateId": "netter_p42_appendix",
+  "title": "Ruột thừa (vị trí và cấu tạo)",
+  "image": "sections/images/netter_p42_appendix.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA14542",
+    "FMA14541"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "gi_organs",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 42",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 42,
+  "labels": [
+    {
+      "id": "netter_p42_appendix_l1",
+      "text": "Điểm Mc Burney",
+      "box": {
+        "x": 0.0331,
+        "y": 0.2763,
+        "w": 0.0928,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 42",
+      "synonyms": [
+        "Điểm McBurney"
+      ]
+    },
+    {
+      "id": "netter_p42_appendix_l2",
+      "text": "Ruột thừa sau manh tràng bị cố định",
+      "box": {
+        "x": 0.7807,
+        "y": 0.4337,
+        "w": 0.1024,
+        "h": 0.0397
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 42"
+    },
+    {
+      "id": "netter_p42_appendix_l3",
+      "text": "Mạc treo ruột thừa",
+      "box": {
+        "x": 0.4645,
+        "y": 0.6908,
+        "w": 0.1358,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 42"
+    },
+    {
+      "id": "netter_p42_appendix_l4",
+      "text": "Thanh mạc (phúc mạc tạng)",
+      "box": {
+        "x": 0.4645,
+        "y": 0.7191,
+        "w": 0.2043,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 42"
+    },
+    {
+      "id": "netter_p42_appendix_l5",
+      "text": "Cơ vòng",
+      "box": {
+        "x": 0.4645,
+        "y": 0.7749,
+        "w": 0.0662,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 42",
+      "synonyms": [
+        "Lớp cơ vòng"
+      ]
+    },
+    {
+      "id": "netter_p42_appendix_l6",
+      "text": "Lớp dưới niêm mạc",
+      "box": {
+        "x": 0.4655,
+        "y": 0.8018,
+        "w": 0.1433,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 42",
+      "synonyms": [
+        "Tầng dưới niêm mạc"
+      ]
+    },
+    {
+      "id": "netter_p42_appendix_l7",
+      "text": "Các nang (nốt) bạch huyết chùm",
+      "box": {
+        "x": 0.4645,
+        "y": 0.8301,
+        "w": 0.13,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 42",
+      "synonyms": [
+        "Nang bạch huyết"
+      ]
+    },
+    {
+      "id": "netter_p42_appendix_l8",
+      "text": "Các hốc Lieberkuhn",
+      "box": {
+        "x": 0.4645,
+        "y": 0.8685,
+        "w": 0.1481,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 42",
+      "synonyms": [
+        "Tuyến Lieberkuhn"
+      ]
+    }
+  ]
+}

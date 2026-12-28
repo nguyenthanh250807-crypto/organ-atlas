@@ -1,0 +1,20 @@
+{
+  "plateId": "netter_p78_nerves_stomach_duodenum_1",
+  "title": "Các thần kinh của dạ dày và tá tràng",
+  "image": "sections/images/netter_p78_nerves_stomach_duodenum_1.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7148",
+    "FMA7206"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "other_systems",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 78,
+  "labels": []
+}

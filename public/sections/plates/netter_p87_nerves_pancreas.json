@@ -1,0 +1,19 @@
+{
+  "plateId": "netter_p87_nerves_pancreas",
+  "title": "Chi phối thần kinh tuyến tụy: sơ đồ",
+  "image": "sections/images/netter_p87_nerves_pancreas.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7198"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "other_systems",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 87",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 87,
+  "labels": []
+}

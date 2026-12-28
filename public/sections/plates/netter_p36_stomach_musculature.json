@@ -1,0 +1,164 @@
+{
+  "plateId": "netter_p36_stomach_musculature",
+  "title": "Cơ dạ dày",
+  "image": "sections/images/netter_p36_stomach_musculature.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7148"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "gi_organs",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 36",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 36,
+  "labels": [
+    {
+      "id": "netter_p36_stomach_musculature_l1",
+      "text": "Cơ dọc của thực quản",
+      "box": {
+        "x": 0.1893,
+        "y": 0.1639,
+        "w": 0.1604,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 36"
+    },
+    {
+      "id": "netter_p36_stomach_musculature_l2",
+      "text": "Lớp cơ dọc ngoài của dạ dày",
+      "box": {
+        "x": 0.0883,
+        "y": 0.2319,
+        "w": 0.2625,
+        "h": 0.0409
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 36",
+      "synonyms": [
+        "Lớp cơ dọc"
+      ]
+    },
+    {
+      "id": "netter_p36_stomach_musculature_l3",
+      "text": "Lớp cơ vòng giữa của dạ dày",
+      "box": {
+        "x": 0.1436,
+        "y": 0.3072,
+        "w": 0.2081,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 36",
+      "synonyms": [
+        "Lớp cơ vòng"
+      ]
+    },
+    {
+      "id": "netter_p36_stomach_musculature_l4",
+      "text": "Vòng cổ Helvetius",
+      "box": {
+        "x": 0.734,
+        "y": 0.4095,
+        "w": 0.1548,
+        "h": 0.0538
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 36"
+    },
+    {
+      "id": "netter_p36_stomach_musculature_l5",
+      "text": "Cơ dọc của tá tràng",
+      "box": {
+        "x": 0.0274,
+        "y": 0.5266,
+        "w": 0.091,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 36"
+    },
+    {
+      "id": "netter_p36_stomach_musculature_l6",
+      "text": "Lớp cơ dọc ngoài (đã cắt bỏ)",
+      "box": {
+        "x": 0.395,
+        "y": 0.5374,
+        "w": 0.1281,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 36",
+      "synonyms": [
+        "Lớp cơ dọc ngoài"
+      ]
+    },
+    {
+      "id": "netter_p36_stomach_musculature_l7",
+      "text": "Cơ thắt môn vị",
+      "box": {
+        "x": 0.0255,
+        "y": 0.6141,
+        "w": 0.0957,
+        "h": 0.074
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 36"
+    },
+    {
+      "id": "netter_p36_stomach_musculature_l8",
+      "text": "Lớp cơ vòng giữa",
+      "box": {
+        "x": 0.4455,
+        "y": 0.6181,
+        "w": 0.0776,
+        "h": 0.0283
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 36"
+    },
+    {
+      "id": "netter_p36_stomach_musculature_l9",
+      "text": "Lớp cơ chéo trong cùng",
+      "box": {
+        "x": 0.4293,
+        "y": 0.6666,
+        "w": 0.0938,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 36",
+      "synonyms": [
+        "Lớp cơ chéo"
+      ]
+    },
+    {
+      "id": "netter_p36_stomach_musculature_l10",
+      "text": "Cơ vòng của tá tràng",
+      "box": {
+        "x": 0.1074,
+        "y": 0.7709,
+        "w": 0.0919,
+        "h": 0.0288
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 36"
+    },
+    {
+      "id": "netter_p36_stomach_musculature_l11",
+      "text": "Cơ dọc của tá tràng (đã cắt bỏ)",
+      "box": {
+        "x": 0.1083,
+        "y": 0.8113,
+        "w": 0.092,
+        "h": 0.039
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 36"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "plateId": "th71_liver_surface",
-  "title": "Mặt tạng gan (Hình 3 — ghi chú PDF gốc)",
+  "title": "Mặt hoành (mặt trước) gan (Hình 3 — ghi chú PDF gốc)",
   "image": "sections/images/th71_liver_surface.png",
   "width": 537,
   "height": 371,
@@ -20,62 +20,167 @@
     {
       "id": "th71_liver_surface_l1",
       "text": "1. Cơ hoành",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7"
+      "box": {
+        "x": 0.1,
+        "y": 0.092,
+        "w": 0.042,
+        "h": 0.056
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7",
+      "pin": {
+        "x": 0.215,
+        "y": 0.12
+      },
+      "core": true
     },
     {
       "id": "th71_liver_surface_l2",
       "text": "2. Dây chằng tam giác phải",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7"
+      "box": {
+        "x": 0.042,
+        "y": 0.3,
+        "w": 0.042,
+        "h": 0.06
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7",
+      "pin": {
+        "x": 0.171,
+        "y": 0.242
+      },
+      "core": true
     },
     {
       "id": "th71_liver_surface_l3",
       "text": "3. Thùy phải",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7"
+      "box": {
+        "x": 0.022,
+        "y": 0.808,
+        "w": 0.046,
+        "h": 0.062
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7",
+      "pin": {
+        "x": 0.289,
+        "y": 0.495
+      },
+      "core": true
     },
     {
       "id": "th71_liver_surface_l4",
       "text": "4. Bờ dưới",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7"
+      "box": {
+        "x": 0.218,
+        "y": 0.916,
+        "w": 0.044,
+        "h": 0.062
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7",
+      "pin": {
+        "x": 0.242,
+        "y": 0.835
+      },
+      "core": true
     },
     {
       "id": "th71_liver_surface_l5",
       "text": "5. Túi mật",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7"
+      "box": {
+        "x": 0.326,
+        "y": 0.916,
+        "w": 0.044,
+        "h": 0.062
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7",
+      "pin": {
+        "x": 0.348,
+        "y": 0.805
+      },
+      "core": true
     },
     {
       "id": "th71_liver_surface_l6",
       "text": "6. Dây chằng tròn gan",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7"
+      "box": {
+        "x": 0.646,
+        "y": 0.868,
+        "w": 0.044,
+        "h": 0.062
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7",
+      "pin": {
+        "x": 0.578,
+        "y": 0.7
+      },
+      "core": true
     },
     {
       "id": "th71_liver_surface_l7",
       "text": "7. Thùy trái",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7"
+      "box": {
+        "x": 0.858,
+        "y": 0.8,
+        "w": 0.044,
+        "h": 0.062
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7",
+      "pin": {
+        "x": 0.72,
+        "y": 0.525
+      },
+      "core": true
     },
     {
       "id": "th71_liver_surface_l8",
       "text": "8. Dc liềm",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7"
+      "box": {
+        "x": 0.888,
+        "y": 0.388,
+        "w": 0.044,
+        "h": 0.062
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7",
+      "pin": {
+        "x": 0.606,
+        "y": 0.415
+      },
+      "synonyms": [
+        "Dây chằng liềm",
+        "DC liềm"
+      ],
+      "core": true
     },
     {
       "id": "th71_liver_surface_l9",
       "text": "9. Dây chằng tam giác trái",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7"
+      "box": {
+        "x": 0.918,
+        "y": 0.246,
+        "w": 0.046,
+        "h": 0.062
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7",
+      "pin": {
+        "x": 0.84,
+        "y": 0.278
+      },
+      "core": true
     },
     {
       "id": "th71_liver_surface_l10",
       "text": "10. Dây chằng vành",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7"
+      "box": {
+        "x": 0.576,
+        "y": 0.016,
+        "w": 0.056,
+        "h": 0.062
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 7",
+      "pin": {
+        "x": 0.44,
+        "y": 0.145
+      },
+      "core": true
     }
-  ]
+  ],
+  "atlasGroup": "glands_hepatobiliary"
 }

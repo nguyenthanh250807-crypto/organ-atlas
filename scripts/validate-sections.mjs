@@ -5,6 +5,33 @@ import { fileURLToPath } from 'node:url';
 const HTTP_URL_PATTERN = /^https?:\/\//i;
 const BOX_BOUND_TOLERANCE = 1.0001;
 const SAFE_PLATE_ID_PATTERN = /^[A-Za-z0-9._-]+$/;
+const VALID_ATLAS_GROUPS = new Set([
+  'gi_organs',
+  'glands_hepatobiliary',
+  'vascular',
+  'oral_pharynx_peritoneum',
+  'histology',
+  'embryology',
+  'radiology',
+  'other_systems',
+]);
+
+function isValidPoint(point) {
+  if (!point || typeof point !== 'object' || Array.isArray(point)) {
+    return false;
+  }
+  const { x, y } = point;
+  return (
+    typeof x === 'number' &&
+    typeof y === 'number' &&
+    Number.isFinite(x) &&
+    Number.isFinite(y) &&
+    x >= 0 &&
+    x <= 1 &&
+    y >= 0 &&
+    y <= 1
+  );
+}
 
 function isNonEmptyString(value) {
   return typeof value === 'string' && value.trim().length > 0;
@@ -307,13 +334,25 @@ function validateIndexGroup({
       }
 
       if (label.box === null) {
-        plateNullBoxCount += 1;
-        stats.draftLabels += 1;
+        if (label.pin === null || label.pin === undefined) {
+          plateNullBoxCount += 1;
+          stats.draftLabels += 1;
+        }
       } else if (!isValidBox(label.box)) {
         errors.push(
           `${labelCtx} (${label.id ?? j}): "box" không hợp lệ (cần null hoặc {x,y,w,h} trong [0,1], w>0, h>0, x+w<=1.0001, y+h<=1.0001).`,
         );
       }
+
+      if (label.pin !== null && label.pin !== undefined && !isValidPoint(label.pin)) {
+        errors.push(
+          `${labelCtx} (${label.id ?? j}): "pin" không hợp lệ (cần null hoặc {x,y} trong [0,1]).`,
+        );
+      }
+    }
+
+    if (plate.atlasGroup !== undefined && !VALID_ATLAS_GROUPS.has(plate.atlasGroup)) {
+      errors.push(`${plateCtx}: "atlasGroup" (${plate.atlasGroup}) không hợp lệ.`);
     }
 
     if (plateNullBoxCount > 0) {

@@ -18,33 +18,84 @@
   "labels": [
     {
       "id": "gp_lingual_nerve_vessels_l1",
-      "text": "1. thần kinh lưỡi",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 4"
+      "text": "1. Thần kinh lưỡi",
+      "box": {
+        "x": 0.512,
+        "y": 0.015,
+        "w": 0.044,
+        "h": 0.036
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 4",
+      "pin": {
+        "x": 0.63,
+        "y": 0.125
+      },
+      "core": true
     },
     {
       "id": "gp_lingual_nerve_vessels_l2",
-      "text": "2. thần kinh thừng nhĩ",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 4"
+      "text": "2. Thần kinh thừng nhĩ",
+      "box": {
+        "x": 0.65,
+        "y": 0.004,
+        "w": 0.044,
+        "h": 0.036
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 4",
+      "pin": {
+        "x": 0.685,
+        "y": 0.12
+      },
+      "core": true
     },
     {
       "id": "gp_lingual_nerve_vessels_l3",
-      "text": "3. hạch dưới hàm",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 4"
+      "text": "3. Hạch dưới hàm",
+      "box": {
+        "x": 0.835,
+        "y": 0.286,
+        "w": 0.046,
+        "h": 0.036
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 4",
+      "pin": {
+        "x": 0.525,
+        "y": 0.305
+      },
+      "core": true
     },
     {
       "id": "gp_lingual_nerve_vessels_l4",
-      "text": "4. thần kinh hạ thiệt",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 4"
+      "text": "4. Thần kinh hạ thiệt",
+      "box": {
+        "x": 0.916,
+        "y": 0.728,
+        "w": 0.048,
+        "h": 0.036
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 4",
+      "pin": {
+        "x": 0.822,
+        "y": 0.745
+      },
+      "core": true
     },
     {
       "id": "gp_lingual_nerve_vessels_l5",
       "text": "5. ĐM lưỡi",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 4"
+      "box": {
+        "x": 0.896,
+        "y": 0.808,
+        "w": 0.048,
+        "h": 0.036
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 4",
+      "pin": {
+        "x": 0.682,
+        "y": 0.825
+      },
+      "core": true
     }
-  ]
+  ],
+  "atlasGroup": "vascular"
 }

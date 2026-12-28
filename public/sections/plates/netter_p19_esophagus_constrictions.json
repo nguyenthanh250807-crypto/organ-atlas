@@ -1,0 +1,250 @@
+{
+  "plateId": "netter_p19_esophagus_constrictions",
+  "title": "Định khu và các chỗ hẹp của thực quản",
+  "image": "sections/images/netter_p19_esophagus_constrictions.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7131",
+    "FMA13295"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "oral_pharynx_peritoneum",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 19",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 19,
+  "labels": [
+    {
+      "id": "netter_p19_esophagus_constrictions_l1",
+      "text": "Răng cửa",
+      "box": {
+        "x": 0.356,
+        "y": 0.1168,
+        "w": 0.0748,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 19"
+    },
+    {
+      "id": "netter_p19_esophagus_constrictions_l2",
+      "text": "Hầu miệng",
+      "box": {
+        "x": 0.356,
+        "y": 0.2258,
+        "w": 0.089,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 19"
+    },
+    {
+      "id": "netter_p19_esophagus_constrictions_l3",
+      "text": "Cơ khít hầu dưới",
+      "box": {
+        "x": 0.6369,
+        "y": 0.2218,
+        "w": 0.1262,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 19"
+    },
+    {
+      "id": "netter_p19_esophagus_constrictions_l4",
+      "text": "Sụn nắp thanh môn",
+      "box": {
+        "x": 0.356,
+        "y": 0.2594,
+        "w": 0.149,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 19"
+    },
+    {
+      "id": "netter_p19_esophagus_constrictions_l5",
+      "text": "Sụn giáp",
+      "box": {
+        "x": 0.356,
+        "y": 0.3274,
+        "w": 0.0709,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 19"
+    },
+    {
+      "id": "netter_p19_esophagus_constrictions_l6",
+      "text": "Cơ nhẫn - hầu (một phần của cơ khít hầu dưới)",
+      "box": {
+        "x": 0.5655,
+        "y": 0.316,
+        "w": 0.129,
+        "h": 0.041
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 19",
+      "synonyms": [
+        "Cơ nhẫn hầu"
+      ]
+    },
+    {
+      "id": "netter_p19_esophagus_constrictions_l7",
+      "text": "Chỗ hẹp nhẫn - hầu",
+      "box": {
+        "x": 0.1093,
+        "y": 0.3301,
+        "w": 0.0872,
+        "h": 0.0282
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 19",
+      "synonyms": [
+        "Chỗ hẹp trên thực quản",
+        "Chỗ hẹp nhẫn hầu"
+      ]
+    },
+    {
+      "id": "netter_p19_esophagus_constrictions_l8",
+      "text": "Sụn nhẫn",
+      "box": {
+        "x": 0.356,
+        "y": 0.357,
+        "w": 0.0766,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 19"
+    },
+    {
+      "id": "netter_p19_esophagus_constrictions_l9",
+      "text": "Thực quản",
+      "box": {
+        "x": 0.5502,
+        "y": 0.3987,
+        "w": 0.0852,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 19"
+    },
+    {
+      "id": "netter_p19_esophagus_constrictions_l10",
+      "text": "Chỗ hẹp động mạch chủ",
+      "box": {
+        "x": 0.076,
+        "y": 0.4479,
+        "w": 0.1205,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 19"
+    },
+    {
+      "id": "netter_p19_esophagus_constrictions_l11",
+      "text": "Khí quản",
+      "box": {
+        "x": 0.3569,
+        "y": 0.4708,
+        "w": 0.0728,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 19"
+    },
+    {
+      "id": "netter_p19_esophagus_constrictions_l12",
+      "text": "Động mạch chủ",
+      "box": {
+        "x": 0.3569,
+        "y": 0.5105,
+        "w": 0.1234,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 19"
+    },
+    {
+      "id": "netter_p19_esophagus_constrictions_l13",
+      "text": "Phế quản chính trái",
+      "box": {
+        "x": 0.3569,
+        "y": 0.5475,
+        "w": 0.15,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 19"
+    },
+    {
+      "id": "netter_p19_esophagus_constrictions_l14",
+      "text": "Cơ hoành",
+      "box": {
+        "x": 0.3569,
+        "y": 0.7197,
+        "w": 0.0777,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 19"
+    },
+    {
+      "id": "netter_p19_esophagus_constrictions_l15",
+      "text": "Cơ thắt thực quản dưới",
+      "box": {
+        "x": 0.0636,
+        "y": 0.7298,
+        "w": 0.1719,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 19"
+    },
+    {
+      "id": "netter_p19_esophagus_constrictions_l16",
+      "text": "Phần bụng của thực quản",
+      "box": {
+        "x": 0.0902,
+        "y": 0.7722,
+        "w": 0.1158,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 19",
+      "synonyms": [
+        "Thực quản đoạn bụng"
+      ]
+    },
+    {
+      "id": "netter_p19_esophagus_constrictions_l17",
+      "text": "Đáy vị",
+      "box": {
+        "x": 0.5093,
+        "y": 0.7823,
+        "w": 0.0557,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 19"
+    },
+    {
+      "id": "netter_p19_esophagus_constrictions_l18",
+      "text": "Phần tâm vị của dạ dày",
+      "box": {
+        "x": 0.0274,
+        "y": 0.8167,
+        "w": 0.1785,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 19",
+      "synonyms": [
+        "Tâm vị"
+      ]
+    }
+  ]
+}

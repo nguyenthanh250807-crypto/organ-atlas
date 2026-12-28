@@ -1,0 +1,20 @@
+{
+  "plateId": "netter_p77_abdomen_autonomic_nerves",
+  "title": "Các thần kinh và hạch tự chủ của bụng",
+  "image": "sections/images/netter_p77_abdomen_autonomic_nerves.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA14812",
+    "FMA14749"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "other_systems",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 77,
+  "labels": []
+}

@@ -1,0 +1,297 @@
+{
+  "plateId": "netter_p18_esophagus_in_situ",
+  "title": "Thực quản ở tại chỗ",
+  "image": "sections/images/netter_p18_esophagus_in_situ.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7131"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "oral_pharynx_peritoneum",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 18,
+  "labels": [
+    {
+      "id": "netter_p18_esophagus_in_situ_l1",
+      "text": "Thực quản cổ",
+      "box": {
+        "x": 0.6626,
+        "y": 0.1269,
+        "w": 0.1071,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18",
+      "synonyms": [
+        "Thực quản đoạn cổ"
+      ]
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l2",
+      "text": "Các thần kinh thanh quản quặt ngược",
+      "box": {
+        "x": 0.6817,
+        "y": 0.1471,
+        "w": 0.2786,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18"
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l3",
+      "text": "Ống ngực",
+      "box": {
+        "x": 0.7017,
+        "y": 0.1652,
+        "w": 0.0776,
+        "h": 0.0215
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18"
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l4",
+      "text": "Thần kinh lang thang (X)",
+      "box": {
+        "x": 0.0721,
+        "y": 0.2621,
+        "w": 0.1148,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18",
+      "synonyms": [
+        "Dây thần kinh X",
+        "Thần kinh phế vị"
+      ]
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l5",
+      "text": "Khí quản",
+      "box": {
+        "x": 0.0845,
+        "y": 0.3732,
+        "w": 0.0729,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18"
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l6",
+      "text": "Thần kinh thanh quản quặt ngược trái",
+      "box": {
+        "x": 0.8469,
+        "y": 0.3725,
+        "w": 0.1268,
+        "h": 0.043
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18"
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l7",
+      "text": "Cung động mạch chủ",
+      "box": {
+        "x": 0.0712,
+        "y": 0.4001,
+        "w": 0.0862,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18"
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l8",
+      "text": "Chỗ chia đôi của khí quản",
+      "box": {
+        "x": 0.875,
+        "y": 0.4196,
+        "w": 0.1062,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18"
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l9",
+      "text": "Tĩnh mạch đơn",
+      "box": {
+        "x": 0.0407,
+        "y": 0.4391,
+        "w": 0.1167,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18"
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l10",
+      "text": "Phế quản chính phải",
+      "box": {
+        "x": 0.0712,
+        "y": 0.4654,
+        "w": 0.0862,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18"
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l11",
+      "text": "Phế quản chính trái",
+      "box": {
+        "x": 0.8817,
+        "y": 0.4883,
+        "w": 0.0976,
+        "h": 0.0281
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18"
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l12",
+      "text": "Động mạch chủ ngực xuống",
+      "box": {
+        "x": 0.8407,
+        "y": 0.5246,
+        "w": 0.1224,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18"
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l13",
+      "text": "Thực quản ngực",
+      "box": {
+        "x": 0.035,
+        "y": 0.5461,
+        "w": 0.1233,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18",
+      "synonyms": [
+        "Thực quản đoạn ngực"
+      ]
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l14",
+      "text": "Đám rối thực quản",
+      "box": {
+        "x": 0.0779,
+        "y": 0.5717,
+        "w": 0.0804,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18"
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l15",
+      "text": "Cơ hoành",
+      "box": {
+        "x": 0.8407,
+        "y": 0.6276,
+        "w": 0.0777,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18"
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l16",
+      "text": "Thân lang thang trước",
+      "box": {
+        "x": 0.8579,
+        "y": 0.6753,
+        "w": 0.089,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18"
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l17",
+      "text": "Tĩnh mạch chủ dưới",
+      "box": {
+        "x": 0.0731,
+        "y": 0.7473,
+        "w": 0.0853,
+        "h": 0.0269
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18"
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l18",
+      "text": "Trụ phải và trái cơ hoành",
+      "box": {
+        "x": 0.0407,
+        "y": 0.7864,
+        "w": 0.1186,
+        "h": 0.0268
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18"
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l19",
+      "text": "Dạ dày",
+      "box": {
+        "x": 0.8598,
+        "y": 0.8449,
+        "w": 0.0614,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18"
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l20",
+      "text": "Thân tạng",
+      "box": {
+        "x": 0.2026,
+        "y": 0.8557,
+        "w": 0.0815,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18"
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l21",
+      "text": "Động mạch chủ bụng",
+      "box": {
+        "x": 0.1207,
+        "y": 0.8759,
+        "w": 0.1643,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18"
+    },
+    {
+      "id": "netter_p18_esophagus_in_situ_l22",
+      "text": "Thực quản bụng",
+      "box": {
+        "x": 0.8588,
+        "y": 0.8759,
+        "w": 0.1262,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 18",
+      "synonyms": [
+        "Thực quản đoạn bụng"
+      ]
+    }
+  ]
+}

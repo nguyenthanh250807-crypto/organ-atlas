@@ -1,0 +1,263 @@
+{
+  "plateId": "netter_p48_liver_segments_biliary",
+  "title": "Các phân thùy và hạ phân thùy gan — sự phân bố mạch và đường mật",
+  "image": "sections/images/netter_p48_liver_segments_biliary.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7197",
+    "FMA15739",
+    "FMA13365",
+    "FMA14665"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "glands_hepatobiliary",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 48,
+  "labels": [
+    {
+      "id": "netter_p48_liver_segments_biliary_l1",
+      "text": "Thùy phải (giải phẫu)",
+      "box": {
+        "x": 0.2617,
+        "y": 0.1047,
+        "w": 0.0785,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48"
+    },
+    {
+      "id": "netter_p48_liver_segments_biliary_l2",
+      "text": "Thùy trái (giải phẫu)",
+      "box": {
+        "x": 0.5083,
+        "y": 0.1047,
+        "w": 0.071,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48"
+    },
+    {
+      "id": "netter_p48_liver_segments_biliary_l3",
+      "text": "Phần của gan phải",
+      "box": {
+        "x": 0.1893,
+        "y": 0.1343,
+        "w": 0.1471,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48"
+    },
+    {
+      "id": "netter_p48_liver_segments_biliary_l4",
+      "text": "Phần của gan trái",
+      "box": {
+        "x": 0.4264,
+        "y": 0.1343,
+        "w": 0.1386,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48"
+    },
+    {
+      "id": "netter_p48_liver_segments_biliary_l5",
+      "text": "Phân thùy trước",
+      "box": {
+        "x": 0.1436,
+        "y": 0.1659,
+        "w": 0.2109,
+        "h": 0.0228
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48"
+    },
+    {
+      "id": "netter_p48_liver_segments_biliary_l6",
+      "text": "Phân thùy giữa",
+      "box": {
+        "x": 0.3731,
+        "y": 0.1659,
+        "w": 0.0785,
+        "h": 0.0303
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48"
+    },
+    {
+      "id": "netter_p48_liver_segments_biliary_l7",
+      "text": "Phân thùy bên",
+      "box": {
+        "x": 0.4836,
+        "y": 0.1706,
+        "w": 0.1091,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48"
+    },
+    {
+      "id": "netter_p48_liver_segments_biliary_l8",
+      "text": "Vùng bên trên (II)",
+      "box": {
+        "x": 0.4817,
+        "y": 0.2117,
+        "w": 0.1129,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48"
+    },
+    {
+      "id": "netter_p48_liver_segments_biliary_l9",
+      "text": "Vùng trước trên (VIII)",
+      "box": {
+        "x": 0.2131,
+        "y": 0.2372,
+        "w": 0.0852,
+        "h": 0.0269
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48"
+    },
+    {
+      "id": "netter_p48_liver_segments_biliary_l10",
+      "text": "Vùng giữa trên",
+      "box": {
+        "x": 0.3655,
+        "y": 0.2399,
+        "w": 0.0795,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48"
+    },
+    {
+      "id": "netter_p48_liver_segments_biliary_l11",
+      "text": "Vùng bên dưới (III)",
+      "box": {
+        "x": 0.4874,
+        "y": 0.2574,
+        "w": 0.0757,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48"
+    },
+    {
+      "id": "netter_p48_liver_segments_biliary_l12",
+      "text": "Hạ phân thùy giữa (IV)",
+      "box": {
+        "x": 0.3445,
+        "y": 0.2857,
+        "w": 0.1015,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48"
+    },
+    {
+      "id": "netter_p48_liver_segments_biliary_l13",
+      "text": "Vùng sau trên (VII)",
+      "box": {
+        "x": 0.0512,
+        "y": 0.2971,
+        "w": 0.071,
+        "h": 0.0268
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48"
+    },
+    {
+      "id": "netter_p48_liver_segments_biliary_l14",
+      "text": "Vùng trước dưới (V)",
+      "box": {
+        "x": 0.234,
+        "y": 0.3227,
+        "w": 0.0843,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48"
+    },
+    {
+      "id": "netter_p48_liver_segments_biliary_l15",
+      "text": "Vùng giữa dưới",
+      "box": {
+        "x": 0.3655,
+        "y": 0.3193,
+        "w": 0.0795,
+        "h": 0.0269
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48"
+    },
+    {
+      "id": "netter_p48_liver_segments_biliary_l16",
+      "text": "Vùng sau dưới (VI)",
+      "box": {
+        "x": 0.0502,
+        "y": 0.4149,
+        "w": 0.072,
+        "h": 0.0268
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48"
+    },
+    {
+      "id": "netter_p48_liver_segments_biliary_l17",
+      "text": "Hạ phân thùy trước (V)",
+      "box": {
+        "x": 0.655,
+        "y": 0.3792,
+        "w": 0.168,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48"
+    },
+    {
+      "id": "netter_p48_liver_segments_biliary_l18",
+      "text": "Thùy đuôi (I)",
+      "box": {
+        "x": 0.6998,
+        "y": 0.6356,
+        "w": 0.0786,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48"
+    },
+    {
+      "id": "netter_p48_liver_segments_biliary_l19",
+      "text": "Mỏm đuôi",
+      "box": {
+        "x": 0.5531,
+        "y": 0.6087,
+        "w": 0.0776,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48"
+    },
+    {
+      "id": "netter_p48_liver_segments_biliary_l20",
+      "text": "Tĩnh mạch chủ dưới",
+      "box": {
+        "x": 0.274,
+        "y": 0.8846,
+        "w": 0.0843,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 48"
+    }
+  ]
+}

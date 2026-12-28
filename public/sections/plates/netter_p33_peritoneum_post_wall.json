@@ -1,0 +1,442 @@
+{
+  "plateId": "netter_p33_peritoneum_post_wall",
+  "title": "Phúc mạc của thành bụng sau",
+  "image": "sections/images/netter_p33_peritoneum_post_wall.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA9584",
+    "FMA14647"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "oral_pharynx_peritoneum",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 33,
+  "labels": [
+    {
+      "id": "netter_p33_peritoneum_post_wall_l1",
+      "text": "Tĩnh mạch chủ dưới",
+      "box": {
+        "x": 0.2655,
+        "y": 0.1222,
+        "w": 0.1491,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l2",
+      "text": "Động mạch chủ bụng và động mạch thân tạng",
+      "box": {
+        "x": 0.5017,
+        "y": 0.1215,
+        "w": 0.3348,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l3",
+      "text": "Ống mật chủ và động mạch gan riêng",
+      "box": {
+        "x": 0.1836,
+        "y": 0.1343,
+        "w": 0.1576,
+        "h": 0.0322
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l4",
+      "text": "Dây chằng liềm gan",
+      "box": {
+        "x": 0.5493,
+        "y": 0.1417,
+        "w": 0.15,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33",
+      "synonyms": [
+        "Dây chằng liềm"
+      ]
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l5",
+      "text": "Các tĩnh mạch gan",
+      "box": {
+        "x": 0.4112,
+        "y": 0.1511,
+        "w": 0.0776,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l6",
+      "text": "Dây chằng vành gan",
+      "box": {
+        "x": 0.1674,
+        "y": 0.1659,
+        "w": 0.1538,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33",
+      "synonyms": [
+        "Dây chằng vành"
+      ]
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l7",
+      "text": "Ngách trên của túi mạc nối",
+      "box": {
+        "x": 0.6045,
+        "y": 0.1612,
+        "w": 0.1996,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l8",
+      "text": "Chỗ bám của mạc nối nhỏ và động mạch vị trái",
+      "box": {
+        "x": 0.6255,
+        "y": 0.1827,
+        "w": 0.1634,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l9",
+      "text": "Tuyến thượng thận phải",
+      "box": {
+        "x": 0.1169,
+        "y": 0.1848,
+        "w": 0.1738,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l10",
+      "text": "Lỗ mạc nối phía sau bờ tự do của mạc nối nhỏ",
+      "box": {
+        "x": 0.0798,
+        "y": 0.2009,
+        "w": 0.1872,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33",
+      "synonyms": [
+        "Lỗ mạc nối",
+        "Lỗ Winslow"
+      ]
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l11",
+      "text": "Dây chằng tam giác trái của gan",
+      "box": {
+        "x": 0.8569,
+        "y": 0.2002,
+        "w": 0.0967,
+        "h": 0.0417
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33",
+      "synonyms": [
+        "Dây chằng tam giác trái"
+      ]
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l12",
+      "text": "Thực quản",
+      "box": {
+        "x": 0.6607,
+        "y": 0.215,
+        "w": 0.0834,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l13",
+      "text": "Dây chằng tam giác phải của gan",
+      "box": {
+        "x": 0.0769,
+        "y": 0.2386,
+        "w": 0.0996,
+        "h": 0.0423
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33",
+      "synonyms": [
+        "Dây chằng tam giác phải"
+      ]
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l14",
+      "text": "Dây chằng vị - hoành và các mạch máu hoành dưới",
+      "box": {
+        "x": 0.8579,
+        "y": 0.244,
+        "w": 0.1119,
+        "h": 0.0504
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l15",
+      "text": "Dây chằng vị - lách và các mạch máu vị ngắn",
+      "box": {
+        "x": 0.8579,
+        "y": 0.3005,
+        "w": 0.1119,
+        "h": 0.0524
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l16",
+      "text": "Dây chằng thận - lách và các mạch máu lách",
+      "box": {
+        "x": 0.8579,
+        "y": 0.3537,
+        "w": 0.1061,
+        "h": 0.0504
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l17",
+      "text": "Tá tràng",
+      "box": {
+        "x": 0.1093,
+        "y": 0.3833,
+        "w": 0.0671,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l18",
+      "text": "Thận phải",
+      "box": {
+        "x": 0.095,
+        "y": 0.4021,
+        "w": 0.0805,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l19",
+      "text": "Dây chằng hoành - kết tràng",
+      "box": {
+        "x": 0.8588,
+        "y": 0.4095,
+        "w": 0.1281,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l20",
+      "text": "Phúc mạc thành",
+      "box": {
+        "x": 0.0988,
+        "y": 0.4216,
+        "w": 0.0776,
+        "h": 0.0269
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l21",
+      "text": "Tụy và động mạch lách (sau phúc mạc)",
+      "box": {
+        "x": 0.8579,
+        "y": 0.4432,
+        "w": 0.1147,
+        "h": 0.0409
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l22",
+      "text": "Rễ mạc treo ruột non",
+      "box": {
+        "x": 0.0845,
+        "y": 0.4883,
+        "w": 0.0929,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l23",
+      "text": "Chỗ bám của mạc treo kết tràng ngang",
+      "box": {
+        "x": 0.8579,
+        "y": 0.4869,
+        "w": 0.1023,
+        "h": 0.041
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l24",
+      "text": "Vị trí của kết tràng lên",
+      "box": {
+        "x": 0.0798,
+        "y": 0.5246,
+        "w": 0.0966,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l25",
+      "text": "Các mạch máu mạc treo tràng trên",
+      "box": {
+        "x": 0.8588,
+        "y": 0.5313,
+        "w": 0.1043,
+        "h": 0.041
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l26",
+      "text": "Vị trí của kết tràng xuống",
+      "box": {
+        "x": 0.8588,
+        "y": 0.5757,
+        "w": 0.0729,
+        "h": 0.041
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l27",
+      "text": "Chỗ bám của mạc treo kết tràng xích-ma và các mạch máu xích-ma",
+      "box": {
+        "x": 0.8588,
+        "y": 0.6188,
+        "w": 0.1062,
+        "h": 0.0618
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l28",
+      "text": "Các mạch máu trực tràng trên",
+      "box": {
+        "x": 0.8588,
+        "y": 0.6868,
+        "w": 0.1148,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l29",
+      "text": "Trực tràng",
+      "box": {
+        "x": 0.4731,
+        "y": 0.7298,
+        "w": 0.0842,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l30",
+      "text": "Nếp rốn ngoài (chứa các mạch máu thượng vị dưới)",
+      "box": {
+        "x": 0.8588,
+        "y": 0.7514,
+        "w": 0.1138,
+        "h": 0.0531
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33",
+      "synonyms": [
+        "Nếp rốn ngoài"
+      ]
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l31",
+      "text": "Nếp rốn giữa (chứa ống niệu rốn)",
+      "box": {
+        "x": 0.0788,
+        "y": 0.7689,
+        "w": 0.0986,
+        "h": 0.0403
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33",
+      "synonyms": [
+        "Nếp rốn giữa"
+      ]
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l32",
+      "text": "Bàng quang",
+      "box": {
+        "x": 0.4836,
+        "y": 0.7756,
+        "w": 0.0909,
+        "h": 0.0174
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33"
+    },
+    {
+      "id": "netter_p33_peritoneum_post_wall_l33",
+      "text": "Nếp rốn trong (chứa động mạch rốn đã bịt)",
+      "box": {
+        "x": 0.8598,
+        "y": 0.8045,
+        "w": 0.1071,
+        "h": 0.0518
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 33",
+      "synonyms": [
+        "Nếp rốn trong"
+      ]
+    }
+  ]
+}

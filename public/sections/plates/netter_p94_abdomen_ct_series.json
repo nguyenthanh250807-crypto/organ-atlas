@@ -1,0 +1,22 @@
+{
+  "plateId": "netter_p94_abdomen_ct_series",
+  "title": "Cắt lớp bụng: các hình ảnh cắt lớp điện toán theo mặt phẳng ngang",
+  "image": "sections/images/netter_p94_abdomen_ct_series.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7197",
+    "FMA7148",
+    "FMA7196",
+    "FMA7198"
+  ],
+  "system": "alimentary",
+  "category": "radiology",
+  "atlasGroup": "radiology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 94",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 94,
+  "labels": []
+}

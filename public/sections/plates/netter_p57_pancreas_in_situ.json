@@ -1,0 +1,399 @@
+{
+  "plateId": "netter_p57_pancreas_in_situ",
+  "title": "Tụy ở tại chỗ",
+  "image": "sections/images/netter_p57_pancreas_in_situ.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7198",
+    "FMA10419",
+    "FMA7206"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "glands_hepatobiliary",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 57,
+  "labels": [
+    {
+      "id": "netter_p57_pancreas_in_situ_l1",
+      "text": "Tĩnh mạch chủ dưới",
+      "box": {
+        "x": 0.235,
+        "y": 0.1215,
+        "w": 0.15,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l2",
+      "text": "Động mạch chủ",
+      "box": {
+        "x": 0.5074,
+        "y": 0.1208,
+        "w": 0.1205,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l3",
+      "text": "Động mạch thân tạng",
+      "box": {
+        "x": 0.6664,
+        "y": 0.1181,
+        "w": 0.1614,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l4",
+      "text": "Dạ dày (đã cắt)",
+      "box": {
+        "x": 0.858,
+        "y": 0.1276,
+        "w": 0.0528,
+        "h": 0.0324
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l5",
+      "text": "Tĩnh mạch cửa",
+      "box": {
+        "x": 0.2502,
+        "y": 0.143,
+        "w": 0.1138,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l6",
+      "text": "Động mạch gan riêng",
+      "box": {
+        "x": 0.095,
+        "y": 0.1639,
+        "w": 0.2538,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l7",
+      "text": "Lách",
+      "box": {
+        "x": 0.9083,
+        "y": 0.1612,
+        "w": 0.0414,
+        "h": 0.0147
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l8",
+      "text": "Ống mật chủ",
+      "box": {
+        "x": 0.2398,
+        "y": 0.1821,
+        "w": 0.0986,
+        "h": 0.0208
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l9",
+      "text": "Bờ tự do phải của mạc nối nhỏ",
+      "box": {
+        "x": 0.1102,
+        "y": 0.2056,
+        "w": 0.2244,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l10",
+      "text": "Tuyến thượng thận",
+      "box": {
+        "x": 0.1207,
+        "y": 0.2278,
+        "w": 0.1395,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l11",
+      "text": "Tá tràng",
+      "box": {
+        "x": 0.1264,
+        "y": 0.2487,
+        "w": 0.0681,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l12",
+      "text": "Thận phải (sau phúc mạc)",
+      "box": {
+        "x": 0.0779,
+        "y": 0.2662,
+        "w": 0.1138,
+        "h": 0.0288
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l13",
+      "text": "Chỗ bám của mạc treo kết tràng ngang",
+      "box": {
+        "x": 0.0693,
+        "y": 0.2998,
+        "w": 0.091,
+        "h": 0.0531
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l14",
+      "text": "Góc kết tràng trái (góc lách)",
+      "box": {
+        "x": 0.914,
+        "y": 0.316,
+        "w": 0.0777,
+        "h": 0.0416
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l15",
+      "text": "Góc kết tràng phải (góc gan)",
+      "box": {
+        "x": 0.0683,
+        "y": 0.3961,
+        "w": 0.0805,
+        "h": 0.0417
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l16",
+      "text": "Kết tràng ngang (đã cắt)",
+      "box": {
+        "x": 0.8664,
+        "y": 0.4802,
+        "w": 0.1206,
+        "h": 0.0317
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l17",
+      "text": "Thận trái (sau phúc mạc)",
+      "box": {
+        "x": 0.7874,
+        "y": 0.5071,
+        "w": 0.1833,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l18",
+      "text": "Tĩnh mạch mạc treo tràng dưới (sau phúc mạc)",
+      "box": {
+        "x": 0.7369,
+        "y": 0.5596,
+        "w": 0.2253,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l19",
+      "text": "Động - tĩnh mạch kết tràng giữa",
+      "box": {
+        "x": 0.0817,
+        "y": 0.5966,
+        "w": 0.2319,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l20",
+      "text": "Hỗng tràng (đã cắt)",
+      "box": {
+        "x": 0.6807,
+        "y": 0.5966,
+        "w": 0.1462,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l21",
+      "text": "Động - tĩnh mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.1055,
+        "y": 0.6188,
+        "w": 0.27,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l22",
+      "text": "Góc tá hỗng tràng",
+      "box": {
+        "x": 0.6121,
+        "y": 0.6175,
+        "w": 0.1367,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l23",
+      "text": "Mỏm móc (lưỡi) của tụy",
+      "box": {
+        "x": 0.2388,
+        "y": 0.6383,
+        "w": 0.1748,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57",
+      "synonyms": [
+        "Mỏm móc"
+      ]
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l24",
+      "text": "Rễ mạc treo ruột non",
+      "box": {
+        "x": 0.554,
+        "y": 0.6376,
+        "w": 0.1548,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l25",
+      "text": "Các nang (tụy ngoại tiết)",
+      "box": {
+        "x": 0.3988,
+        "y": 0.7716,
+        "w": 0.0757,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57",
+      "synonyms": [
+        "Các nang",
+        "Nang tụy"
+      ]
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l26",
+      "text": "Các đảo (Langerhans)",
+      "box": {
+        "x": 0.3988,
+        "y": 0.7978,
+        "w": 0.0976,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57",
+      "synonyms": [
+        "Tiểu đảo Langerhans",
+        "Đảo Langerhans"
+      ]
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l27",
+      "text": "Ống tụy chính (Wirsung)",
+      "box": {
+        "x": 0.755,
+        "y": 0.8173,
+        "w": 0.108,
+        "h": 0.0322
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57",
+      "synonyms": [
+        "Ống Wirsung"
+      ]
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l28",
+      "text": "Ống gian tiểu thùy",
+      "box": {
+        "x": 0.3988,
+        "y": 0.8315,
+        "w": 0.1376,
+        "h": 0.0208
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l29",
+      "text": "Vách gian tiểu thùy",
+      "box": {
+        "x": 0.314,
+        "y": 0.8597,
+        "w": 0.23,
+        "h": 0.0248
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57"
+    },
+    {
+      "id": "netter_p57_pancreas_in_situ_l30",
+      "text": "Ống tụy phụ (Santorini)",
+      "box": {
+        "x": 0.6855,
+        "y": 0.8725,
+        "w": 0.1709,
+        "h": 0.0208
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 57",
+      "synonyms": [
+        "Ống Santorini"
+      ]
+    }
+  ]
+}

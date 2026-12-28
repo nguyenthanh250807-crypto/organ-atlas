@@ -1,0 +1,243 @@
+{
+  "plateId": "netter_p49_liver_intrahepatic_vessels",
+  "title": "Hệ thống mạch và mật trong gan",
+  "image": "sections/images/netter_p49_liver_intrahepatic_vessels.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7197",
+    "FMA14329",
+    "FMA14338",
+    "FMA14339",
+    "FMA14340"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "glands_hepatobiliary",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 49",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 49,
+  "labels": [
+    {
+      "id": "netter_p49_liver_intrahepatic_vessels_l1",
+      "text": "Tĩnh mạch gan",
+      "box": {
+        "x": 0.4807,
+        "y": 0.1188,
+        "w": 0.1148,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 49"
+    },
+    {
+      "id": "netter_p49_liver_intrahepatic_vessels_l2",
+      "text": "Tĩnh mạch dưới tiểu thùy",
+      "box": {
+        "x": 0.2912,
+        "y": 0.1336,
+        "w": 0.1862,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 49"
+    },
+    {
+      "id": "netter_p49_liver_intrahepatic_vessels_l3",
+      "text": "Tĩnh mạch trung tâm",
+      "box": {
+        "x": 0.1836,
+        "y": 0.1565,
+        "w": 0.1567,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 49"
+    },
+    {
+      "id": "netter_p49_liver_intrahepatic_vessels_l4",
+      "text": "Mao mạch kiểu xoang",
+      "box": {
+        "x": 0.1264,
+        "y": 0.2103,
+        "w": 0.0844,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 49",
+      "synonyms": [
+        "Mao mạch nan hoa"
+      ]
+    },
+    {
+      "id": "netter_p49_liver_intrahepatic_vessels_l5",
+      "text": "Bộ ba cửa",
+      "box": {
+        "x": 0.9093,
+        "y": 0.2399,
+        "w": 0.0785,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 49"
+    },
+    {
+      "id": "netter_p49_liver_intrahepatic_vessels_l6",
+      "text": "Bộ ba cửa (bên trái)",
+      "box": {
+        "x": 0.0702,
+        "y": 0.4035,
+        "w": 0.0776,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 49",
+      "synonyms": [
+        "Bộ ba cửa"
+      ]
+    },
+    {
+      "id": "netter_p49_liver_intrahepatic_vessels_l7",
+      "text": "Động mạch gan riêng",
+      "box": {
+        "x": 0.5874,
+        "y": 0.5555,
+        "w": 0.1614,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 49"
+    },
+    {
+      "id": "netter_p49_liver_intrahepatic_vessels_l8",
+      "text": "Tĩnh mạch cửa",
+      "box": {
+        "x": 0.5864,
+        "y": 0.5757,
+        "w": 0.1148,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 49"
+    },
+    {
+      "id": "netter_p49_liver_intrahepatic_vessels_l9",
+      "text": "Bao xơ (bao Glisson)",
+      "box": {
+        "x": 0.2093,
+        "y": 0.5831,
+        "w": 0.2434,
+        "h": 0.041
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 49",
+      "synonyms": [
+        "Bao Glisson"
+      ]
+    },
+    {
+      "id": "netter_p49_liver_intrahepatic_vessels_l10",
+      "text": "Ống gan chung",
+      "box": {
+        "x": 0.5874,
+        "y": 0.5912,
+        "w": 0.1147,
+        "h": 0.0215
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 49"
+    },
+    {
+      "id": "netter_p49_liver_intrahepatic_vessels_l11",
+      "text": "Nhánh động mạch gan",
+      "box": {
+        "x": 0.5617,
+        "y": 0.6592,
+        "w": 0.171,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 49"
+    },
+    {
+      "id": "netter_p49_liver_intrahepatic_vessels_l12",
+      "text": "Nhánh tĩnh mạch cửa",
+      "box": {
+        "x": 0.5626,
+        "y": 0.6928,
+        "w": 0.1624,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 49"
+    },
+    {
+      "id": "netter_p49_liver_intrahepatic_vessels_l13",
+      "text": "Bộ ba cửa (mô học)",
+      "box": {
+        "x": 0.7502,
+        "y": 0.6928,
+        "w": 0.0776,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 49",
+      "synonyms": [
+        "Bộ ba cửa"
+      ]
+    },
+    {
+      "id": "netter_p49_liver_intrahepatic_vessels_l14",
+      "text": "Các tiểu quản mật",
+      "box": {
+        "x": 0.5617,
+        "y": 0.7251,
+        "w": 0.1385,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 49"
+    },
+    {
+      "id": "netter_p49_liver_intrahepatic_vessels_l15",
+      "text": "Mao mạch kiểu xoang (mô học)",
+      "box": {
+        "x": 0.5626,
+        "y": 0.7588,
+        "w": 0.1644,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 49",
+      "synonyms": [
+        "Mao mạch nan hoa"
+      ]
+    },
+    {
+      "id": "netter_p49_liver_intrahepatic_vessels_l16",
+      "text": "Các tế bào gan",
+      "box": {
+        "x": 0.5617,
+        "y": 0.7931,
+        "w": 0.1147,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 49"
+    },
+    {
+      "id": "netter_p49_liver_intrahepatic_vessels_l17",
+      "text": "Các tĩnh mạch trung tâm (đổ về tĩnh mạch gan qua TM dưới tiểu thùy)",
+      "box": {
+        "x": 0.5626,
+        "y": 0.8267,
+        "w": 0.2157,
+        "h": 0.041
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 49"
+    }
+  ]
+}

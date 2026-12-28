@@ -1,0 +1,327 @@
+{
+  "plateId": "netter_p16_pharynx_opened_post",
+  "title": "Hầu: mở ra nhìn từ sau",
+  "image": "sections/images/netter_p16_pharynx_opened_post.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA54877"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "oral_pharynx_peritoneum",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 16,
+  "labels": [
+    {
+      "id": "netter_p16_pharynx_opened_post_l1",
+      "text": "Lỗ mũi sau",
+      "box": {
+        "x": 0.3236,
+        "y": 0.1215,
+        "w": 0.0843,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16"
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l2",
+      "text": "Hạnh nhân hầu",
+      "box": {
+        "x": 0.656,
+        "y": 0.145,
+        "w": 0.1195,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16"
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l3",
+      "text": "Vách mũi",
+      "box": {
+        "x": 0.7845,
+        "y": 0.2884,
+        "w": 0.0767,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16"
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l4",
+      "text": "Gờ vòi",
+      "box": {
+        "x": 0.7845,
+        "y": 0.3066,
+        "w": 0.0557,
+        "h": 0.0147
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16"
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l5",
+      "text": "Lỗ hầu vòi tai (Eustachi)",
+      "box": {
+        "x": 0.7845,
+        "y": 0.3234,
+        "w": 0.1767,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16"
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l6",
+      "text": "Hầu mũi",
+      "box": {
+        "x": 0.1055,
+        "y": 0.3463,
+        "w": 0.0681,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16",
+      "synonyms": [
+        "Tỵ hầu"
+      ]
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l7",
+      "text": "Ngách hầu",
+      "box": {
+        "x": 0.7855,
+        "y": 0.3415,
+        "w": 0.0853,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16"
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l8",
+      "text": "Tuyến mang tai",
+      "box": {
+        "x": 0.7807,
+        "y": 0.3604,
+        "w": 0.1176,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16"
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l9",
+      "text": "Nếp vòi - hầu",
+      "box": {
+        "x": 0.7702,
+        "y": 0.3961,
+        "w": 0.1063,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16",
+      "synonyms": [
+        "Nếp vòi hầu"
+      ]
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l10",
+      "text": "Khẩu cái mềm",
+      "box": {
+        "x": 0.7626,
+        "y": 0.4142,
+        "w": 0.11,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16"
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l11",
+      "text": "Tuyến dưới hàm",
+      "box": {
+        "x": 0.7369,
+        "y": 0.4506,
+        "w": 0.1233,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16"
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l12",
+      "text": "Lưỡi gà",
+      "box": {
+        "x": 0.7207,
+        "y": 0.4701,
+        "w": 0.0585,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16"
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l13",
+      "text": "Hạnh nhân khẩu cái",
+      "box": {
+        "x": 0.7017,
+        "y": 0.4869,
+        "w": 0.1528,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16"
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l14",
+      "text": "Hầu miệng",
+      "box": {
+        "x": 0.0883,
+        "y": 0.5091,
+        "w": 0.0862,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16",
+      "synonyms": [
+        "Khẩu hầu"
+      ]
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l15",
+      "text": "Cung khẩu cái - hầu",
+      "box": {
+        "x": 0.6798,
+        "y": 0.5226,
+        "w": 0.151,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16",
+      "synonyms": [
+        "Cung khẩu cái hầu"
+      ]
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l16",
+      "text": "Nắp thanh môn",
+      "box": {
+        "x": 0.675,
+        "y": 0.5596,
+        "w": 0.1185,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16"
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l17",
+      "text": "Đường vào thanh quản",
+      "box": {
+        "x": 0.6683,
+        "y": 0.5784,
+        "w": 0.1681,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16"
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l18",
+      "text": "Nếp phễu - nắp thanh môn",
+      "box": {
+        "x": 0.6607,
+        "y": 0.6141,
+        "w": 0.2005,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16"
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l19",
+      "text": "Hầu thanh quản (hạ hầu)",
+      "box": {
+        "x": 0.054,
+        "y": 0.6282,
+        "w": 0.1206,
+        "h": 0.0303
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16",
+      "synonyms": [
+        "Thanh hầu"
+      ]
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l20",
+      "text": "Ngách hình lê",
+      "box": {
+        "x": 0.6531,
+        "y": 0.6329,
+        "w": 0.11,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16",
+      "synonyms": [
+        "Ngách lê",
+        "Hố hình lê"
+      ]
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l21",
+      "text": "Nếp thần kinh thanh quản trên",
+      "box": {
+        "x": 0.6417,
+        "y": 0.6679,
+        "w": 0.2271,
+        "h": 0.0188
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16"
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l22",
+      "text": "Lồi sụn nhẫn",
+      "box": {
+        "x": 0.6236,
+        "y": 0.7224,
+        "w": 0.0986,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16"
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l23",
+      "text": "Thực quản",
+      "box": {
+        "x": 0.0921,
+        "y": 0.7749,
+        "w": 0.0824,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16"
+    },
+    {
+      "id": "netter_p16_pharynx_opened_post_l24",
+      "text": "Khí quản",
+      "box": {
+        "x": 0.575,
+        "y": 0.855,
+        "w": 0.0719,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 16"
+    }
+  ]
+}

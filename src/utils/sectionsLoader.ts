@@ -171,7 +171,9 @@ export function loadSectionIndex(
   const indexUrl = resolveAssetUrl('sections/index.json', baseUrl);
 
   const loadPromise = (async (): Promise<SectionIndex> => {
-    const response = await fetcher(indexUrl);
+    const response = options.fetcher
+      ? await fetcher(indexUrl)
+      : await fetcher(indexUrl, { cache: 'no-cache' });
     if (!response.ok) {
       throw new Error(
         `Failed to load section index from ${indexUrl} (HTTP ${response.status})`,
@@ -470,4 +472,44 @@ export function isValidNormalizedBox(value: unknown): value is NormalizedBox {
     x + w <= BOX_BOUND_TOLERANCE &&
     y + h <= BOX_BOUND_TOLERANCE
   );
+}
+
+/**
+ * Clamp and round a normalized point coordinate `[0, 1]` to 4 decimals.
+ */
+export function clampNormalizedPoint(point: NormalizedPoint): NormalizedPoint {
+  const xUnits = Math.round(clampUnit(point.x) * BOX_SCALE);
+  const yUnits = Math.round(clampUnit(point.y) * BOX_SCALE);
+  return {
+    x: xUnits / BOX_SCALE,
+    y: yUnits / BOX_SCALE,
+  };
+}
+
+/**
+ * Runtime type guard for validating a `NormalizedPoint` object (`0 <= x, y <= 1`).
+ */
+export function isValidNormalizedPoint(value: unknown): value is NormalizedPoint {
+  if (!value || typeof value !== 'object') {
+    return false;
+  }
+  const candidate = value as Record<string, unknown>;
+  const { x, y } = candidate;
+  if (typeof x !== 'number' || typeof y !== 'number') {
+    return false;
+  }
+  if (!Number.isFinite(x) || !Number.isFinite(y)) {
+    return false;
+  }
+  return x >= 0 && x <= 1 && y >= 0 && y <= 1;
+}
+
+/**
+ * A label is testable in Name It / Occlusion mode once it has either a valid mask box or a valid pin dot.
+ */
+export function isLabelTestable(label: {
+  box: NormalizedBox | null;
+  pin?: NormalizedPoint | null;
+}): boolean {
+  return isValidNormalizedBox(label.box) || isValidNormalizedPoint(label.pin);
 }

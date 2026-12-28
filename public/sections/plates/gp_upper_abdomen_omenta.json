@@ -22,56 +22,147 @@
     {
       "id": "gp_upper_abdomen_omenta_l1",
       "text": "1. Thùy gan trái",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11"
+      "box": {
+        "x": 0.484,
+        "y": 0.004,
+        "w": 0.04,
+        "h": 0.036
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11",
+      "pin": {
+        "x": 0.495,
+        "y": 0.145
+      },
+      "core": true
     },
     {
       "id": "gp_upper_abdomen_omenta_l2",
       "text": "2. Mạc nối nhỏ",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11"
+      "box": {
+        "x": 0.706,
+        "y": 0.03,
+        "w": 0.044,
+        "h": 0.036
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11",
+      "pin": {
+        "x": 0.478,
+        "y": 0.282
+      },
+      "core": true
     },
     {
       "id": "gp_upper_abdomen_omenta_l3",
       "text": "3. Bờ cong nhỏ",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11"
+      "box": {
+        "x": 0.816,
+        "y": 0.064,
+        "w": 0.044,
+        "h": 0.038
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11",
+      "pin": {
+        "x": 0.542,
+        "y": 0.278
+      },
+      "core": true
     },
     {
       "id": "gp_upper_abdomen_omenta_l4",
       "text": "4. Thân vị",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11"
+      "box": {
+        "x": 0.916,
+        "y": 0.18,
+        "w": 0.042,
+        "h": 0.036
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11",
+      "pin": {
+        "x": 0.702,
+        "y": 0.295
+      },
+      "core": true
     },
     {
       "id": "gp_upper_abdomen_omenta_l5",
       "text": "5. Đại tràng xuống",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11"
+      "box": {
+        "x": 0.922,
+        "y": 0.602,
+        "w": 0.042,
+        "h": 0.036
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11",
+      "pin": {
+        "x": 0.768,
+        "y": 0.585
+      },
+      "core": true
     },
     {
       "id": "gp_upper_abdomen_omenta_l6",
       "text": "6. Đại tràng lên",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11"
+      "box": {
+        "x": 0.016,
+        "y": 0.502,
+        "w": 0.042,
+        "h": 0.036
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11",
+      "pin": {
+        "x": 0.242,
+        "y": 0.518
+      },
+      "core": true
     },
     {
       "id": "gp_upper_abdomen_omenta_l7",
       "text": "7. Hành tá tràng",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11"
+      "box": {
+        "x": 0.016,
+        "y": 0.376,
+        "w": 0.042,
+        "h": 0.036
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11",
+      "pin": {
+        "x": 0.365,
+        "y": 0.355
+      },
+      "core": true
     },
     {
       "id": "gp_upper_abdomen_omenta_l8",
       "text": "8. Dây chằng gan tá tràng",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11"
+      "box": {
+        "x": 0.016,
+        "y": 0.288,
+        "w": 0.042,
+        "h": 0.036
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11",
+      "pin": {
+        "x": 0.342,
+        "y": 0.305
+      },
+      "core": true
     },
     {
       "id": "gp_upper_abdomen_omenta_l9",
       "text": "9. Túi mật",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11"
+      "box": {
+        "x": 0.016,
+        "y": 0.172,
+        "w": 0.042,
+        "h": 0.036
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 11",
+      "pin": {
+        "x": 0.278,
+        "y": 0.205
+      },
+      "core": true
     }
-  ]
+  ],
+  "atlasGroup": "oral_pharynx_peritoneum"
 }

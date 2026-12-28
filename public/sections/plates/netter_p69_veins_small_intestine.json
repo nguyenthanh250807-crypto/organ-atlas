@@ -1,0 +1,201 @@
+{
+  "plateId": "netter_p69_veins_small_intestine",
+  "title": "Các tĩnh mạch của ruột non",
+  "image": "sections/images/netter_p69_veins_small_intestine.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA14332",
+    "FMA7200"
+  ],
+  "system": "venous",
+  "category": "anatomy",
+  "atlasGroup": "vascular",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 69",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 69,
+  "labels": [
+    {
+      "id": "netter_p69_veins_small_intestine_l1",
+      "text": "Tĩnh mạch cửa",
+      "box": {
+        "x": 0.715,
+        "y": 0.1874,
+        "w": 0.1158,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 69"
+    },
+    {
+      "id": "netter_p69_veins_small_intestine_l2",
+      "text": "Tĩnh mạch vị trái",
+      "box": {
+        "x": 0.715,
+        "y": 0.2245,
+        "w": 0.1309,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 69"
+    },
+    {
+      "id": "netter_p69_veins_small_intestine_l3",
+      "text": "Tĩnh mạch lách",
+      "box": {
+        "x": 0.716,
+        "y": 0.2615,
+        "w": 0.1214,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 69"
+    },
+    {
+      "id": "netter_p69_veins_small_intestine_l4",
+      "text": "Tĩnh mạch vị phải",
+      "box": {
+        "x": 0.074,
+        "y": 0.2769,
+        "w": 0.0577,
+        "h": 0.0417
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 69"
+    },
+    {
+      "id": "netter_p69_veins_small_intestine_l5",
+      "text": "Tĩnh mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.716,
+        "y": 0.2971,
+        "w": 0.2252,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 69"
+    },
+    {
+      "id": "netter_p69_veins_small_intestine_l6",
+      "text": "Tĩnh mạch kết tràng giữa",
+      "box": {
+        "x": 0.0617,
+        "y": 0.3281,
+        "w": 0.0709,
+        "h": 0.0531
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 69"
+    },
+    {
+      "id": "netter_p69_veins_small_intestine_l7",
+      "text": "Các tĩnh mạch ruột non (hỗng tràng và hồi tràng)",
+      "box": {
+        "x": 0.716,
+        "y": 0.3308,
+        "w": 0.1842,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 69"
+    },
+    {
+      "id": "netter_p69_veins_small_intestine_l8",
+      "text": "Các quai nối",
+      "box": {
+        "x": 0.716,
+        "y": 0.3651,
+        "w": 0.0986,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 69"
+    },
+    {
+      "id": "netter_p69_veins_small_intestine_l9",
+      "text": "Tĩnh mạch kết tràng phải",
+      "box": {
+        "x": 0.0617,
+        "y": 0.3994,
+        "w": 0.0709,
+        "h": 0.0531
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 69"
+    },
+    {
+      "id": "netter_p69_veins_small_intestine_l10",
+      "text": "Các tĩnh mạch thẳng",
+      "box": {
+        "x": 0.736,
+        "y": 0.4035,
+        "w": 0.1575,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 69"
+    },
+    {
+      "id": "netter_p69_veins_small_intestine_l11",
+      "text": "Tĩnh mạch hồi - kết tràng",
+      "box": {
+        "x": 0.0655,
+        "y": 0.4613,
+        "w": 0.0671,
+        "h": 0.0531
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 69"
+    },
+    {
+      "id": "netter_p69_veins_small_intestine_l12",
+      "text": "Kết tràng ngang (nâng lên)",
+      "box": {
+        "x": 0.7655,
+        "y": 0.4741,
+        "w": 0.1205,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 69"
+    },
+    {
+      "id": "netter_p69_veins_small_intestine_l13",
+      "text": "Mạc treo kết tràng ngang",
+      "box": {
+        "x": 0.7998,
+        "y": 0.5172,
+        "w": 0.1185,
+        "h": 0.0282
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 69"
+    },
+    {
+      "id": "netter_p69_veins_small_intestine_l14",
+      "text": "Động, tĩnh mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.3112,
+        "y": 0.7271,
+        "w": 0.2672,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 69"
+    },
+    {
+      "id": "netter_p69_veins_small_intestine_l15",
+      "text": "Các mạch máu hỗng và hồi tràng",
+      "box": {
+        "x": 0.3331,
+        "y": 0.7662,
+        "w": 0.2462,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 69"
+    }
+  ]
+}

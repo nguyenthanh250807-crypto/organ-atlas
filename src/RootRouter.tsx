@@ -6,11 +6,15 @@ import type { LessonTab } from './components/hub/LessonReader';
 import type { AtlasUrlState } from './types/anatomy';
 import { parseAtlasUrlState } from './utils/atlasUrlState';
 
-// Lazy-load the 3D Atlas so opening #/hub/<moduleId> never waits for Three.js
+// Lazy-load the 3D Atlas and Atlas 2D so neither waits for unrelated bundles
 const AtlasApp = lazy(() => import('./App'));
+const Atlas2DApp = lazy(() => import('./components/atlas2d/Atlas2DApp'));
+const Mixed2DNameItSession = lazy(() => import('./components/atlas2d/Mixed2DNameItSession'));
 
 type ParsedRoute =
   | { view: 'atlas'; urlState: AtlasUrlState }
+  | { view: 'atlas2d'; plateId: string | null }
+  | { view: 'atlas2d-quiz'; group: string; count: string }
   | { view: 'hub'; hubRoute: HubRoute }
   | { view: 'embryology'; systemId: EmbryologySystemId };
 
@@ -68,6 +72,20 @@ function parseHash(rawHash: string): ParsedRoute {
     const systemId: EmbryologySystemId = rawSys === 'tim-mach' ? 'tim-mach' : 'tieu-hoa';
     return { view: 'embryology', systemId };
   }
+  if (path === '/atlas-2d/quiz' || path === '/atlas-2d/quiz/') {
+    return {
+      view: 'atlas2d-quiz',
+      group: params.get('group') || 'all',
+      count: params.get('count') || '30',
+    };
+  }
+  const atlas2dMatch = path.match(/^\/atlas-2d(?:\/([^/]+))?\/?$/);
+  if (atlas2dMatch) {
+    return {
+      view: 'atlas2d',
+      plateId: atlas2dMatch[1] ? decodeURIComponent(atlas2dMatch[1]) : null,
+    };
+  }
 
   return {
     view: 'atlas',
@@ -93,6 +111,41 @@ export default function RootRouter() {
   }
   if (parsed.view === 'embryology') {
     return <EmbryologyTimeline systemId={parsed.systemId} />;
+  }
+  if (parsed.view === 'atlas2d-quiz') {
+    const parsedCount =
+      parsed.count === 'all'
+        ? 'all'
+        : Number.isFinite(Number(parsed.count)) && Number(parsed.count) > 0
+          ? Number(parsed.count)
+          : 30;
+    return (
+      <Suspense
+        fallback={
+          <div className="flex h-screen items-center justify-center bg-[#0b0f17] text-sm text-slate-300">
+            Đang mở Bổ sung 2D · Name It...
+          </div>
+        }
+      >
+        <Mixed2DNameItSession
+          initialGroup={parsed.group as import('./types/sections').SectionAtlasGroup | 'all'}
+          initialCount={parsedCount}
+        />
+      </Suspense>
+    );
+  }
+  if (parsed.view === 'atlas2d') {
+    return (
+      <Suspense
+        fallback={
+          <div className="flex h-screen items-center justify-center bg-[#0b0f17] text-sm text-slate-300">
+            Đang mở thư viện Atlas 2D...
+          </div>
+        }
+      >
+        <Atlas2DApp plateId={parsed.plateId} />
+      </Suspense>
+    );
   }
 
   return (

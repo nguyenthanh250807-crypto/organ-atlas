@@ -18,20 +18,51 @@
     {
       "id": "mh2_liver_portal_triad_l1",
       "text": "1. Tĩnh mạch cửa",
-      "box": null,
-      "source": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf · tr. 2"
+      "box": {
+        "x": 0.022,
+        "y": 0.196,
+        "w": 0.048,
+        "h": 0.072
+      },
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf · tr. 2",
+      "pin": {
+        "x": 0.425,
+        "y": 0.24
+      },
+      "core": true
     },
     {
       "id": "mh2_liver_portal_triad_l2",
       "text": "2. Động mạch gan",
-      "box": null,
-      "source": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf · tr. 2"
+      "box": {
+        "x": 0.022,
+        "y": 0.402,
+        "w": 0.048,
+        "h": 0.072
+      },
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf · tr. 2",
+      "pin": {
+        "x": 0.312,
+        "y": 0.405
+      },
+      "core": true
     },
     {
       "id": "mh2_liver_portal_triad_l3",
-      "text": "3. ống mật",
-      "box": null,
-      "source": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf · tr. 2"
+      "text": "3. Ống mật",
+      "box": {
+        "x": 0.022,
+        "y": 0.678,
+        "w": 0.048,
+        "h": 0.072
+      },
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf · tr. 2",
+      "pin": {
+        "x": 0.655,
+        "y": 0.725
+      },
+      "core": true
     }
-  ]
+  ],
+  "atlasGroup": "histology"
 }

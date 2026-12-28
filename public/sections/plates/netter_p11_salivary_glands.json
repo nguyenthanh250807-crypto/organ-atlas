@@ -1,0 +1,383 @@
+{
+  "plateId": "netter_p11_salivary_glands",
+  "title": "Các tuyến nước bọt",
+  "image": "sections/images/netter_p11_salivary_glands.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA55093",
+    "FMA59791",
+    "FMA49184"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "glands_hepatobiliary",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 11,
+  "labels": [
+    {
+      "id": "netter_p11_salivary_glands_l1",
+      "text": "Động mạch và tĩnh mạch thái dương nông và thần kinh tai - thái dương",
+      "box": {
+        "x": 0.076,
+        "y": 0.1161,
+        "w": 0.188,
+        "h": 0.043
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l2",
+      "text": "Các nhánh thần kinh mặt",
+      "box": {
+        "x": 0.0569,
+        "y": 0.1619,
+        "w": 0.1881,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l3",
+      "text": "Động mạch mặt ngang",
+      "box": {
+        "x": 0.0645,
+        "y": 0.1868,
+        "w": 0.1691,
+        "h": 0.0181
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l4",
+      "text": "Tuyến mang tai phụ",
+      "box": {
+        "x": 0.075,
+        "y": 0.2097,
+        "w": 0.1481,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l5",
+      "text": "Ống tuyến mang tai",
+      "box": {
+        "x": 0.0674,
+        "y": 0.2325,
+        "w": 0.1452,
+        "h": 0.0215
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11",
+      "synonyms": [
+        "Ống Stensen",
+        "Ống Stenon"
+      ]
+    },
+    {
+      "id": "netter_p11_salivary_glands_l6",
+      "text": "Cơ mút (cắt)",
+      "box": {
+        "x": 0.1045,
+        "y": 0.2574,
+        "w": 0.0948,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l7",
+      "text": "Cơ cắn",
+      "box": {
+        "x": 0.1407,
+        "y": 0.281,
+        "w": 0.0586,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l8",
+      "text": "Thần kinh lưỡi",
+      "box": {
+        "x": 0.1017,
+        "y": 0.3052,
+        "w": 0.1174,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l9",
+      "text": "Hạch dưới hàm",
+      "box": {
+        "x": 0.095,
+        "y": 0.3301,
+        "w": 0.1176,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l10",
+      "text": "Lưỡi",
+      "box": {
+        "x": 0.175,
+        "y": 0.3543,
+        "w": 0.0376,
+        "h": 0.0147
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l11",
+      "text": "Hãm lưỡi",
+      "box": {
+        "x": 0.1388,
+        "y": 0.3772,
+        "w": 0.0729,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l12",
+      "text": "Tuyến mang tai",
+      "box": {
+        "x": 0.8083,
+        "y": 0.3866,
+        "w": 0.1177,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l13",
+      "text": "Nếp dưới lưỡi và các lỗ tiết của ống dưới lưỡi",
+      "box": {
+        "x": 0.0131,
+        "y": 0.3994,
+        "w": 0.1996,
+        "h": 0.0316
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l14",
+      "text": "Tĩnh mạch sau hàm (các nhánh trước và sau)",
+      "box": {
+        "x": 0.795,
+        "y": 0.4102,
+        "w": 0.1481,
+        "h": 0.041
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l15",
+      "text": "Cục dưới lưỡi và lỗ tiết của ống dưới hàm",
+      "box": {
+        "x": 0.0445,
+        "y": 0.4358,
+        "w": 0.1681,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l16",
+      "text": "Cơ nhị thân (bụng sau)",
+      "box": {
+        "x": 0.7817,
+        "y": 0.4566,
+        "w": 0.0909,
+        "h": 0.0302
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l17",
+      "text": "Tuyến dưới lưỡi",
+      "box": {
+        "x": 0.095,
+        "y": 0.4708,
+        "w": 0.1177,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11",
+      "synonyms": [
+        "Tuyến nước bọt dưới lưỡi"
+      ]
+    },
+    {
+      "id": "netter_p11_salivary_glands_l18",
+      "text": "Ống tuyến dưới hàm",
+      "box": {
+        "x": 0.0607,
+        "y": 0.493,
+        "w": 0.1519,
+        "h": 0.0215
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11",
+      "synonyms": [
+        "Ống Wharton"
+      ]
+    },
+    {
+      "id": "netter_p11_salivary_glands_l19",
+      "text": "Cơ trâm - móng",
+      "box": {
+        "x": 0.7655,
+        "y": 0.493,
+        "w": 0.1195,
+        "h": 0.018
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l20",
+      "text": "Động mạch và tĩnh mạch dưới lưỡi",
+      "box": {
+        "x": 0.0312,
+        "y": 0.5185,
+        "w": 0.2519,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l21",
+      "text": "Tĩnh mạch cảnh ngoài",
+      "box": {
+        "x": 0.7426,
+        "y": 0.5152,
+        "w": 0.1672,
+        "h": 0.018
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l22",
+      "text": "Cơ hàm - móng (cắt)",
+      "box": {
+        "x": 0.174,
+        "y": 0.5414,
+        "w": 0.1538,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l23",
+      "text": "Cơ ức - đòn - chũm",
+      "box": {
+        "x": 0.7121,
+        "y": 0.5387,
+        "w": 0.1452,
+        "h": 0.0154
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l24",
+      "text": "Cơ nhị thân (bụng trước)",
+      "box": {
+        "x": 0.1912,
+        "y": 0.565,
+        "w": 0.1795,
+        "h": 0.0181
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l25",
+      "text": "Tuyến dưới hàm",
+      "box": {
+        "x": 0.2883,
+        "y": 0.5878,
+        "w": 0.1234,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11",
+      "synonyms": [
+        "Tuyến nước bọt dưới hàm"
+      ]
+    },
+    {
+      "id": "netter_p11_salivary_glands_l26",
+      "text": "Tĩnh mạch cảnh trong",
+      "box": {
+        "x": 0.6474,
+        "y": 0.5926,
+        "w": 0.1652,
+        "h": 0.0181
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l27",
+      "text": "Động mạch và tĩnh mạch mặt",
+      "box": {
+        "x": 0.236,
+        "y": 0.6121,
+        "w": 0.2195,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l28",
+      "text": "Xương móng",
+      "box": {
+        "x": 0.4912,
+        "y": 0.6127,
+        "w": 0.0957,
+        "h": 0.0181
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    },
+    {
+      "id": "netter_p11_salivary_glands_l29",
+      "text": "Động mạch cảnh ngoài",
+      "box": {
+        "x": 0.6255,
+        "y": 0.6121,
+        "w": 0.1719,
+        "h": 0.0187
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 11"
+    }
+  ]
+}

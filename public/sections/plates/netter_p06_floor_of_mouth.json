@@ -1,0 +1,296 @@
+{
+  "plateId": "netter_p06_floor_of_mouth",
+  "title": "Sàn miệng",
+  "image": "sections/images/netter_p06_floor_of_mouth.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA49184",
+    "FMA54640",
+    "FMA55093"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "oral_pharynx_peritoneum",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 6,
+  "labels": [
+    {
+      "id": "netter_p06_floor_of_mouth_l1",
+      "text": "Cơ móng - lưỡi",
+      "box": {
+        "x": 0.2664,
+        "y": 0.1996,
+        "w": 0.111,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6",
+      "synonyms": [
+        "Cơ móng lưỡi"
+      ]
+    },
+    {
+      "id": "netter_p06_floor_of_mouth_l2",
+      "text": "Cơ hàm - móng",
+      "box": {
+        "x": 0.2607,
+        "y": 0.2191,
+        "w": 0.1176,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6",
+      "synonyms": [
+        "Cơ hàm móng"
+      ]
+    },
+    {
+      "id": "netter_p06_floor_of_mouth_l3",
+      "text": "Vòng xơ gân trung gian cơ nhị thân",
+      "box": {
+        "x": 0.1245,
+        "y": 0.2386,
+        "w": 0.2519,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6"
+    },
+    {
+      "id": "netter_p06_floor_of_mouth_l4",
+      "text": "Cơ nhị thân (bụng trước)",
+      "box": {
+        "x": 0.1988,
+        "y": 0.2581,
+        "w": 0.1785,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6"
+    },
+    {
+      "id": "netter_p06_floor_of_mouth_l5",
+      "text": "Vách giữa cơ hàm - móng",
+      "box": {
+        "x": 0.1883,
+        "y": 0.2776,
+        "w": 0.1891,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6"
+    },
+    {
+      "id": "netter_p06_floor_of_mouth_l6",
+      "text": "Mỏm chũm",
+      "box": {
+        "x": 0.8474,
+        "y": 0.2783,
+        "w": 0.0881,
+        "h": 0.0147
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6"
+    },
+    {
+      "id": "netter_p06_floor_of_mouth_l7",
+      "text": "Mỏm trâm",
+      "box": {
+        "x": 0.8102,
+        "y": 0.3032,
+        "w": 0.0814,
+        "h": 0.0154
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6"
+    },
+    {
+      "id": "netter_p06_floor_of_mouth_l8",
+      "text": "Cơ nhị thân (bụng sau)",
+      "box": {
+        "x": 0.774,
+        "y": 0.3281,
+        "w": 0.1662,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6"
+    },
+    {
+      "id": "netter_p06_floor_of_mouth_l9",
+      "text": "Cơ trâm - móng",
+      "box": {
+        "x": 0.7302,
+        "y": 0.3537,
+        "w": 0.1186,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6"
+    },
+    {
+      "id": "netter_p06_floor_of_mouth_l10",
+      "text": "Xương móng",
+      "box": {
+        "x": 0.8226,
+        "y": 0.3853,
+        "w": 0.0957,
+        "h": 0.0174
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6"
+    },
+    {
+      "id": "netter_p06_floor_of_mouth_l11",
+      "text": "Cơ giáp - móng",
+      "box": {
+        "x": 0.7302,
+        "y": 0.4156,
+        "w": 0.1167,
+        "h": 0.0174
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6"
+    },
+    {
+      "id": "netter_p06_floor_of_mouth_l12",
+      "text": "Cơ vai - móng",
+      "box": {
+        "x": 0.7302,
+        "y": 0.4317,
+        "w": 0.1072,
+        "h": 0.0175
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6"
+    },
+    {
+      "id": "netter_p06_floor_of_mouth_l13",
+      "text": "Cơ ức - móng",
+      "box": {
+        "x": 0.7302,
+        "y": 0.4485,
+        "w": 0.1033,
+        "h": 0.0174
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6"
+    },
+    {
+      "id": "netter_p06_floor_of_mouth_l14",
+      "text": "Thần kinh lưỡi",
+      "box": {
+        "x": 0.4864,
+        "y": 0.6269,
+        "w": 0.11,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6"
+    },
+    {
+      "id": "netter_p06_floor_of_mouth_l15",
+      "text": "Tuyến dưới lưỡi",
+      "box": {
+        "x": 0.6198,
+        "y": 0.6269,
+        "w": 0.1166,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6",
+      "synonyms": [
+        "Tuyến nước bọt dưới lưỡi"
+      ]
+    },
+    {
+      "id": "netter_p06_floor_of_mouth_l16",
+      "text": "Động mạch và thần kinh huyệt răng dưới",
+      "box": {
+        "x": 0.075,
+        "y": 0.678,
+        "w": 0.2948,
+        "h": 0.0188
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6"
+    },
+    {
+      "id": "netter_p06_floor_of_mouth_l17",
+      "text": "Động mạch và thần kinh cơ hàm - móng",
+      "box": {
+        "x": 0.0788,
+        "y": 0.7083,
+        "w": 0.2919,
+        "h": 0.0194
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6"
+    },
+    {
+      "id": "netter_p06_floor_of_mouth_l18",
+      "text": "Tuyến dưới hàm và ống tiết",
+      "box": {
+        "x": 0.1702,
+        "y": 0.7386,
+        "w": 0.2005,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6",
+      "synonyms": [
+        "Tuyến dưới hàm",
+        "Ống tuyến dưới hàm"
+      ]
+    },
+    {
+      "id": "netter_p06_floor_of_mouth_l19",
+      "text": "Cơ cằm - móng",
+      "box": {
+        "x": 0.254,
+        "y": 0.7992,
+        "w": 0.1167,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6",
+      "synonyms": [
+        "Cơ cằm móng"
+      ]
+    },
+    {
+      "id": "netter_p06_floor_of_mouth_l20",
+      "text": "Gai cằm trên (nơi bám nguyên ủy cơ cằm - lưỡi)",
+      "box": {
+        "x": 0.7321,
+        "y": 0.8193,
+        "w": 0.1757,
+        "h": 0.0316
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6",
+      "synonyms": [
+        "Cơ cằm lưỡi"
+      ]
+    },
+    {
+      "id": "netter_p06_floor_of_mouth_l21",
+      "text": "Cơ móng - lưỡi (cắt)",
+      "box": {
+        "x": 0.7321,
+        "y": 0.8543,
+        "w": 0.1463,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 6",
+      "synonyms": [
+        "Cơ móng lưỡi"
+      ]
+    }
+  ]
+}

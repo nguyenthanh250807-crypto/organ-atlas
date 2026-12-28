@@ -1,0 +1,458 @@
+{
+  "plateId": "netter_p46_liver_surfaces_bed",
+  "title": "Các mặt và giường của gan",
+  "image": "sections/images/netter_p46_liver_surfaces_bed.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7197",
+    "FMA13362",
+    "FMA13363",
+    "FMA13365"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "glands_hepatobiliary",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 46,
+  "labels": [
+    {
+      "id": "netter_p46_liver_surfaces_bed_l1",
+      "text": "Cơ hoành (được kéo lên)",
+      "box": {
+        "x": 0.0836,
+        "y": 0.0661,
+        "w": 0.1122,
+        "h": 0.0318
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l2",
+      "text": "Dây chằng tam giác trái",
+      "box": {
+        "x": 0.6998,
+        "y": 0.0858,
+        "w": 0.1766,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l3",
+      "text": "Dây chằng tam giác phải",
+      "box": {
+        "x": 0.016,
+        "y": 0.1087,
+        "w": 0.0852,
+        "h": 0.041
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l4",
+      "text": "Mẩu xơ",
+      "box": {
+        "x": 0.6988,
+        "y": 0.1188,
+        "w": 0.0624,
+        "h": 0.0161
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l5",
+      "text": "Thùy trái gan",
+      "box": {
+        "x": 0.6988,
+        "y": 0.1518,
+        "w": 0.1014,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l6",
+      "text": "Thùy gan phải",
+      "box": {
+        "x": 0.0274,
+        "y": 0.1666,
+        "w": 0.0858,
+        "h": 0.0324
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l7",
+      "text": "Dây chằng liềm",
+      "box": {
+        "x": 0.6474,
+        "y": 0.1834,
+        "w": 0.1214,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l8",
+      "text": "Dây chằng tròn gan (tĩnh mạch rốn đã bịt)",
+      "box": {
+        "x": 0.5883,
+        "y": 0.2487,
+        "w": 0.1615,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l9",
+      "text": "Các ấn sườn",
+      "box": {
+        "x": 0.0426,
+        "y": 0.2695,
+        "w": 0.0576,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l10",
+      "text": "Túi mật (đáy)",
+      "box": {
+        "x": 0.0388,
+        "y": 0.3355,
+        "w": 0.0624,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46",
+      "synonyms": [
+        "Đáy túi mật"
+      ]
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l11",
+      "text": "Cửa gan",
+      "box": {
+        "x": 0.554,
+        "y": 0.3913,
+        "w": 0.0653,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l12",
+      "text": "Khe cho dây chằng tròn",
+      "box": {
+        "x": 0.6445,
+        "y": 0.3967,
+        "w": 0.1748,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l13",
+      "text": "Ấn kết tràng",
+      "box": {
+        "x": 0.1007,
+        "y": 0.4055,
+        "w": 0.0967,
+        "h": 0.0208
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l14",
+      "text": "Tĩnh mạch cửa",
+      "box": {
+        "x": 0.6712,
+        "y": 0.4115,
+        "w": 0.1152,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l15",
+      "text": "Dây chằng tròn",
+      "box": {
+        "x": 0.0798,
+        "y": 0.429,
+        "w": 0.1167,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l16",
+      "text": "Động mạch gan riêng",
+      "box": {
+        "x": 0.695,
+        "y": 0.4324,
+        "w": 0.1604,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l17",
+      "text": "Mỏm đuôi",
+      "box": {
+        "x": 0.7169,
+        "y": 0.4479,
+        "w": 0.0805,
+        "h": 0.0147
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l18",
+      "text": "Túi mật",
+      "box": {
+        "x": 0.134,
+        "y": 0.4627,
+        "w": 0.0624,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l19",
+      "text": "Mỏm nhú",
+      "box": {
+        "x": 0.7312,
+        "y": 0.4634,
+        "w": 0.0767,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l20",
+      "text": "Thùy vuông",
+      "box": {
+        "x": 0.1064,
+        "y": 0.4795,
+        "w": 0.091,
+        "h": 0.015
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l21",
+      "text": "Thùy đuôi",
+      "box": {
+        "x": 0.7502,
+        "y": 0.4761,
+        "w": 0.0795,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l22",
+      "text": "Ấn tá tràng",
+      "box": {
+        "x": 0.1093,
+        "y": 0.4929,
+        "w": 0.088,
+        "h": 0.015
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l23",
+      "text": "Khe cho dây chằng tĩnh mạch",
+      "box": {
+        "x": 0.756,
+        "y": 0.491,
+        "w": 0.128,
+        "h": 0.025
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l24",
+      "text": "Ấn thận",
+      "box": {
+        "x": 0.1312,
+        "y": 0.5078,
+        "w": 0.0653,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l25",
+      "text": "Ấn thực quản",
+      "box": {
+        "x": 0.756,
+        "y": 0.5178,
+        "w": 0.1042,
+        "h": 0.015
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l26",
+      "text": "Ống túi mật",
+      "box": {
+        "x": 0.1055,
+        "y": 0.5239,
+        "w": 0.091,
+        "h": 0.013
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l27",
+      "text": "Ống gan chung",
+      "box": {
+        "x": 0.0826,
+        "y": 0.5401,
+        "w": 0.1148,
+        "h": 0.014
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l28",
+      "text": "Ấn dạ dày",
+      "box": {
+        "x": 0.7569,
+        "y": 0.5428,
+        "w": 0.0833,
+        "h": 0.0207
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l29",
+      "text": "Ống mật chủ",
+      "box": {
+        "x": 0.0969,
+        "y": 0.5575,
+        "w": 0.095,
+        "h": 0.015
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l30",
+      "text": "Dây chằng vành",
+      "box": {
+        "x": 0.0731,
+        "y": 0.602,
+        "w": 0.1233,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l31",
+      "text": "Ấn thượng thận",
+      "box": {
+        "x": 0.0798,
+        "y": 0.6161,
+        "w": 0.1166,
+        "h": 0.0208
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l32",
+      "text": "Vùng trần",
+      "box": {
+        "x": 0.1188,
+        "y": 0.6336,
+        "w": 0.0777,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l33",
+      "text": "Tĩnh mạch chủ dưới",
+      "box": {
+        "x": 0.0474,
+        "y": 0.6498,
+        "w": 0.1491,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l34",
+      "text": "Các tĩnh mạch gan",
+      "box": {
+        "x": 0.055,
+        "y": 0.6679,
+        "w": 0.1414,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l35",
+      "text": "Ngách trên của túi mạc nối",
+      "box": {
+        "x": 0.4188,
+        "y": 0.8537,
+        "w": 0.1167,
+        "h": 0.0282
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    },
+    {
+      "id": "netter_p46_liver_surfaces_bed_l36",
+      "text": "Rãnh tĩnh mạch chủ dưới",
+      "box": {
+        "x": 0.0664,
+        "y": 0.8974,
+        "w": 0.1852,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 46"
+    }
+  ]
+}

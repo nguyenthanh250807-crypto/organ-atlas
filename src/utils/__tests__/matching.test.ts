@@ -59,4 +59,17 @@ describe('matching utilities', () => {
     expect(isCorrectAnswer('thận phải', rightKidney)).toBe(true);
     expect(isCorrectAnswer('than phai', rightKidney)).toBe(true);
   });
+
+  it('normalizes ASCII hyphens, en-dashes, and em-dashes as spaces', () => {
+    expect(normalizeAnswer('Cơ khẩu cái - hầu')).toBe('co khau cai hau');
+    expect(normalizeAnswer('Đại tràng xích-ma')).toBe('dai trang xich ma');
+    expect(normalizeAnswer('Động mạch vị – mạc nối phải')).toBe('dong mach vi mac noi phai');
+    const palato = {
+      nameVi: 'Cơ khẩu cái - hầu',
+      nameEn: 'palatopharyngeus',
+      nameLatin: null,
+      aliases: [],
+    };
+    expect(isCorrectAnswer('co khau cai hau', palato)).toBe(true);
+  });
 });

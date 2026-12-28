@@ -15,5 +15,71 @@
   "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf, tr. 1",
   "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf",
   "sourcePage": 1,
-  "labels": []
+  "labels": [
+    {
+      "id": "mh2_liver_sinusoid_l1",
+      "text": "Tế bào Kupffer",
+      "box": {
+        "x": 0.292,
+        "y": 0.044,
+        "w": 0.042,
+        "h": 0.046
+      },
+      "pin": {
+        "x": 0.212,
+        "y": 0.068
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf, tr. 1"
+    },
+    {
+      "id": "mh2_liver_sinusoid_l2",
+      "text": "Hồng cầu",
+      "box": {
+        "x": 0.282,
+        "y": 0.092,
+        "w": 0.048,
+        "h": 0.046
+      },
+      "pin": {
+        "x": 0.425,
+        "y": 0.112
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf, tr. 1"
+    },
+    {
+      "id": "mh2_liver_sinusoid_l3",
+      "text": "Khoảng Disse",
+      "box": {
+        "x": 0.768,
+        "y": 0.224,
+        "w": 0.046,
+        "h": 0.046
+      },
+      "pin": {
+        "x": 0.525,
+        "y": 0.248
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf, tr. 1"
+    },
+    {
+      "id": "mh2_liver_sinusoid_l4",
+      "text": "Vi quản mật",
+      "box": {
+        "x": 0.808,
+        "y": 0.398,
+        "w": 0.048,
+        "h": 0.046
+      },
+      "pin": {
+        "x": 0.742,
+        "y": 0.418
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_TUYẾN_TIÊU_HÓA6.1.pdf, tr. 1"
+    }
+  ],
+  "atlasGroup": "histology"
 }

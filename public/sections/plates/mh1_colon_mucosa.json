@@ -15,5 +15,183 @@
   "attribution": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 8",
   "sourceFile": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf",
   "sourcePage": 8,
-  "labels": []
+  "labels": [
+    {
+      "id": "mh1_colon_mucosa_l1",
+      "text": "Tầng niêm mạc",
+      "box": {
+        "x": 0.916,
+        "y": 0.236,
+        "w": 0.056,
+        "h": 0.052
+      },
+      "pin": {
+        "x": 0.892,
+        "y": 0.27
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 8"
+    },
+    {
+      "id": "mh1_colon_mucosa_l2",
+      "text": "Tầng dưới niêm mạc",
+      "box": {
+        "x": 0.922,
+        "y": 0.542,
+        "w": 0.058,
+        "h": 0.052
+      },
+      "pin": {
+        "x": 0.845,
+        "y": 0.575
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 8"
+    },
+    {
+      "id": "mh1_colon_mucosa_l3",
+      "text": "Tầng cơ",
+      "box": {
+        "x": 0.918,
+        "y": 0.772,
+        "w": 0.058,
+        "h": 0.052
+      },
+      "pin": {
+        "x": 0.892,
+        "y": 0.8
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 8"
+    },
+    {
+      "id": "mh1_colon_mucosa_l4",
+      "text": "Tầng vỏ ngoài",
+      "box": {
+        "x": 0.918,
+        "y": 0.93,
+        "w": 0.058,
+        "h": 0.052
+      },
+      "pin": {
+        "x": 0.845,
+        "y": 0.955
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 8"
+    },
+    {
+      "id": "mh1_colon_mucosa_l5",
+      "text": "Tuyến Lieberkuhn",
+      "box": {
+        "x": 0.614,
+        "y": 0.172,
+        "w": 0.054,
+        "h": 0.048
+      },
+      "pin": {
+        "x": 0.44,
+        "y": 0.205
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 8"
+    },
+    {
+      "id": "mh1_colon_mucosa_l6",
+      "text": "Lớp biểu mô",
+      "box": {
+        "x": 0.834,
+        "y": 0.29,
+        "w": 0.054,
+        "h": 0.046
+      },
+      "pin": {
+        "x": 0.8,
+        "y": 0.315
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 8"
+    },
+    {
+      "id": "mh1_colon_mucosa_l7",
+      "text": "Lớp đệm",
+      "box": {
+        "x": 0.828,
+        "y": 0.394,
+        "w": 0.054,
+        "h": 0.046
+      },
+      "pin": {
+        "x": 0.79,
+        "y": 0.415
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 8"
+    },
+    {
+      "id": "mh1_colon_mucosa_l8",
+      "text": "Lớp cơ niêm",
+      "box": {
+        "x": 0.834,
+        "y": 0.486,
+        "w": 0.054,
+        "h": 0.046
+      },
+      "pin": {
+        "x": 0.8,
+        "y": 0.505
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 8"
+    },
+    {
+      "id": "mh1_colon_mucosa_l9",
+      "text": "Nang bạch huyết",
+      "box": {
+        "x": 0.86,
+        "y": 0.594,
+        "w": 0.054,
+        "h": 0.048
+      },
+      "pin": {
+        "x": 0.625,
+        "y": 0.535
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 8"
+    },
+    {
+      "id": "mh1_colon_mucosa_l10",
+      "text": "Lớp cơ vòng",
+      "box": {
+        "x": 0.824,
+        "y": 0.7,
+        "w": 0.062,
+        "h": 0.046
+      },
+      "pin": {
+        "x": 0.8,
+        "y": 0.725
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 8"
+    },
+    {
+      "id": "mh1_colon_mucosa_l11",
+      "text": "Lớp cơ dọc",
+      "box": {
+        "x": 0.83,
+        "y": 0.844,
+        "w": 0.062,
+        "h": 0.046
+      },
+      "pin": {
+        "x": 0.8,
+        "y": 0.865
+      },
+      "core": true,
+      "source": "CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf, tr. 8"
+    }
+  ],
+  "atlasGroup": "histology"
 }

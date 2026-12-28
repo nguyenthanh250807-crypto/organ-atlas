@@ -1,0 +1,21 @@
+{
+  "plateId": "netter_p64_hepatic_artery_variations",
+  "title": "Các dạng động mạch và tuần hoàn phụ cung cấp cho gan và túi mật",
+  "image": "sections/images/netter_p64_hepatic_artery_variations.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA14778",
+    "FMA14779",
+    "FMA7202"
+  ],
+  "system": "arterial",
+  "category": "anatomy",
+  "atlasGroup": "vascular",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 64,
+  "labels": []
+}

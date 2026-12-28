@@ -1,0 +1,285 @@
+{
+  "plateId": "netter_p07_teeth",
+  "title": "Răng (cấu tạo và cung răng)",
+  "image": "sections/images/netter_p07_teeth.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA12516",
+    "FMA49184"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "oral_pharynx_peritoneum",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 7",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 7,
+  "labels": [
+    {
+      "id": "netter_p07_teeth_l1",
+      "text": "Men răng",
+      "box": {
+        "x": 0.6798,
+        "y": 0.1424,
+        "w": 0.0395,
+        "h": 0.0147
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 7",
+      "synonyms": [
+        "Men"
+      ]
+    },
+    {
+      "id": "netter_p07_teeth_l2",
+      "text": "Ngà và các tiểu quản ngà",
+      "box": {
+        "x": 0.6798,
+        "y": 0.1652,
+        "w": 0.19,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 7",
+      "synonyms": [
+        "Ngà răng"
+      ]
+    },
+    {
+      "id": "netter_p07_teeth_l3",
+      "text": "Thân (vành) răng",
+      "box": {
+        "x": 0.0198,
+        "y": 0.2029,
+        "w": 0.0928,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 7",
+      "synonyms": [
+        "Thân răng"
+      ]
+    },
+    {
+      "id": "netter_p07_teeth_l4",
+      "text": "Lớp nguyên bào tạo ngà",
+      "box": {
+        "x": 0.6798,
+        "y": 0.2171,
+        "w": 0.1776,
+        "h": 0.018
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 7"
+    },
+    {
+      "id": "netter_p07_teeth_l5",
+      "text": "Tủy chứa mạch và thần kinh",
+      "box": {
+        "x": 0.6788,
+        "y": 0.2662,
+        "w": 0.2119,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 7",
+      "synonyms": [
+        "Tủy răng"
+      ]
+    },
+    {
+      "id": "netter_p07_teeth_l6",
+      "text": "Cổ răng",
+      "box": {
+        "x": 0.0855,
+        "y": 0.2944,
+        "w": 0.0281,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 7",
+      "synonyms": [
+        "Cổ"
+      ]
+    },
+    {
+      "id": "netter_p07_teeth_l7",
+      "text": "Thượng mô (lát tầng) của lợi (nướu)",
+      "box": {
+        "x": 0.6798,
+        "y": 0.2911,
+        "w": 0.2557,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 7",
+      "synonyms": [
+        "Niêm mạc lợi"
+      ]
+    },
+    {
+      "id": "netter_p07_teeth_l8",
+      "text": "Tấm riêng của lợi (nướu)",
+      "box": {
+        "x": 0.6798,
+        "y": 0.3402,
+        "w": 0.2166,
+        "h": 0.0437
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 7",
+      "synonyms": [
+        "Lợi"
+      ]
+    },
+    {
+      "id": "netter_p07_teeth_l9",
+      "text": "Màng xương huyệt răng",
+      "box": {
+        "x": 0.6807,
+        "y": 0.386,
+        "w": 0.1748,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 7",
+      "synonyms": [
+        "Huyệt răng"
+      ]
+    },
+    {
+      "id": "netter_p07_teeth_l10",
+      "text": "Chân (rễ) răng",
+      "box": {
+        "x": 0.0398,
+        "y": 0.4196,
+        "w": 0.0738,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 7",
+      "synonyms": [
+        "Chân răng"
+      ]
+    },
+    {
+      "id": "netter_p07_teeth_l11",
+      "text": "Chất xương (cement)",
+      "box": {
+        "x": 0.6807,
+        "y": 0.4284,
+        "w": 0.1538,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 7",
+      "synonyms": [
+        "Xương răng"
+      ]
+    },
+    {
+      "id": "netter_p07_teeth_l12",
+      "text": "Ống chân răng (trung tâm) chứa mạch và thần kinh",
+      "box": {
+        "x": 0.6798,
+        "y": 0.4459,
+        "w": 0.1947,
+        "h": 0.0322
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 7",
+      "synonyms": [
+        "Ống chân răng"
+      ]
+    },
+    {
+      "id": "netter_p07_teeth_l13",
+      "text": "Xương (huyệt răng)",
+      "box": {
+        "x": 0.6807,
+        "y": 0.4822,
+        "w": 0.0529,
+        "h": 0.0168
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 7"
+    },
+    {
+      "id": "netter_p07_teeth_l14",
+      "text": "Các lỗ đỉnh",
+      "box": {
+        "x": 0.6807,
+        "y": 0.499,
+        "w": 0.091,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 7",
+      "synonyms": [
+        "Lỗ đỉnh chân răng"
+      ]
+    },
+    {
+      "id": "netter_p07_teeth_l15",
+      "text": "Các răng cửa",
+      "box": {
+        "x": 0.2179,
+        "y": 0.8698,
+        "w": 0.1023,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 7",
+      "synonyms": [
+        "Răng cửa"
+      ]
+    },
+    {
+      "id": "netter_p07_teeth_l16",
+      "text": "Các răng nanh",
+      "box": {
+        "x": 0.3379,
+        "y": 0.8698,
+        "w": 0.1118,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 7",
+      "synonyms": [
+        "Răng nanh"
+      ]
+    },
+    {
+      "id": "netter_p07_teeth_l17",
+      "text": "Các răng tiền cối",
+      "box": {
+        "x": 0.4588,
+        "y": 0.8685,
+        "w": 0.129,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 7",
+      "synonyms": [
+        "Răng tiền cối"
+      ]
+    },
+    {
+      "id": "netter_p07_teeth_l18",
+      "text": "Các răng cối",
+      "box": {
+        "x": 0.6874,
+        "y": 0.8685,
+        "w": 0.0986,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 7",
+      "synonyms": [
+        "Răng cối"
+      ]
+    }
+  ]
+}

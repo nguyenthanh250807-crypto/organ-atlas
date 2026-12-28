@@ -11,6 +11,7 @@ import {
   Eye,
   EyeOff,
   HelpCircle,
+  Image as ImageIcon,
   Layers,
   Maximize2,
   Menu,
@@ -2286,6 +2287,24 @@ export default function App({
             <Layers className="h-3 w-3" />
             3D Chuyên đề
           </button>
+          <a
+            href="#/atlas-2d"
+            className="inline-flex items-center gap-1 rounded-full border border-emerald-400/50 bg-emerald-500/15 px-2.5 py-1 text-[11px] font-bold text-emerald-200 transition hover:border-emerald-300 hover:bg-emerald-500/25"
+            title="Mở thư viện ảnh 2D & Test Name It (tách biệt với 3D)"
+          >
+            <ImageIcon className="h-3 w-3" />
+            <span className="hidden sm:inline">Atlas 2D</span>
+            <span className="sm:hidden">2D</span>
+          </a>
+          <a
+            href="#/atlas-2d/quiz"
+            className="inline-flex items-center gap-1 rounded-full border border-amber-400/55 bg-amber-500/15 px-2.5 py-1 text-[11px] font-bold text-amber-200 transition hover:border-amber-300 hover:bg-amber-500/25"
+            title="Bổ sung 2D: chạy ngay lượt câu hỏi Name It liên tục trên ảnh 2D giống 3D"
+          >
+            <Sparkles className="h-3 w-3" />
+            <span className="hidden sm:inline">Bổ sung 2D</span>
+            <span className="sm:hidden">Quiz 2D</span>
+          </a>
           <a
             href="#/hub/tieu-hoa"
             className="inline-flex items-center gap-1 rounded-full border border-sky-400/50 bg-sky-500/15 px-2.5 py-1 text-[11px] font-bold text-[#7DD1FF] transition hover:border-[#7DD1FF] hover:bg-sky-500/25"

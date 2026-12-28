@@ -1,0 +1,22 @@
+{
+  "plateId": "netter_p92_abdomen_sagittal_section",
+  "title": "Thành bụng và tạng: thiết đồ đứng dọc giữa",
+  "image": "sections/images/netter_p92_abdomen_sagittal_section.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7148",
+    "FMA7197",
+    "FMA9584",
+    "FMA14544"
+  ],
+  "system": "alimentary",
+  "category": "radiology",
+  "atlasGroup": "radiology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 92",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 92,
+  "labels": []
+}

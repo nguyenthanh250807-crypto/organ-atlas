@@ -1,0 +1,19 @@
+{
+  "plateId": "netter_p61_celiac_trunk_variations",
+  "title": "Những dạng thay đổi của thân động mạch tạng",
+  "image": "sections/images/netter_p61_celiac_trunk_variations.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA14812"
+  ],
+  "system": "arterial",
+  "category": "anatomy",
+  "atlasGroup": "vascular",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 61",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 61,
+  "labels": []
+}

@@ -1,0 +1,19 @@
+{
+  "plateId": "mh_ss_s41_small_int_epithelium",
+  "title": "Vi thể biểu mô trụ đơn ruột non",
+  "image": "sections/images/mh_ss_s41_small_int_epithelium.jpg",
+  "width": 1120,
+  "height": 840,
+  "fmaIds": [
+    "FMA7200"
+  ],
+  "system": "alimentary",
+  "category": "histology",
+  "atlasGroup": "histology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 41",
+  "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+  "sourcePage": 41,
+  "labels": []
+}

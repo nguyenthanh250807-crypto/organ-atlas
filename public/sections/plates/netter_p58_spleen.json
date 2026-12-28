@@ -1,0 +1,332 @@
+{
+  "plateId": "netter_p58_spleen",
+  "title": "Lách",
+  "image": "sections/images/netter_p58_spleen.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7196"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "glands_hepatobiliary",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 58,
+  "labels": [
+    {
+      "id": "netter_p58_spleen_l1",
+      "text": "Dây chằng vị - lách",
+      "box": {
+        "x": 0.395,
+        "y": 0.1201,
+        "w": 0.1462,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58"
+    },
+    {
+      "id": "netter_p58_spleen_l2",
+      "text": "Cực sau (lách)",
+      "box": {
+        "x": 0.0274,
+        "y": 0.1316,
+        "w": 0.0624,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58",
+      "synonyms": [
+        "Cực sau"
+      ]
+    },
+    {
+      "id": "netter_p58_spleen_l3",
+      "text": "Các mạch máu vị ngắn",
+      "box": {
+        "x": 0.0293,
+        "y": 0.1558,
+        "w": 0.0605,
+        "h": 0.0511
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58"
+    },
+    {
+      "id": "netter_p58_spleen_l4",
+      "text": "Bờ trên (lách)",
+      "box": {
+        "x": 0.4512,
+        "y": 0.1477,
+        "w": 0.0586,
+        "h": 0.0141
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58",
+      "synonyms": [
+        "Bờ trên"
+      ]
+    },
+    {
+      "id": "netter_p58_spleen_l5",
+      "text": "Mặt dạ dày",
+      "box": {
+        "x": 0.475,
+        "y": 0.1747,
+        "w": 0.089,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58"
+    },
+    {
+      "id": "netter_p58_spleen_l6",
+      "text": "Mặt thận",
+      "box": {
+        "x": 0.0198,
+        "y": 0.2164,
+        "w": 0.0719,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58"
+    },
+    {
+      "id": "netter_p58_spleen_l7",
+      "text": "Rốn lách",
+      "box": {
+        "x": 0.475,
+        "y": 0.213,
+        "w": 0.0348,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58",
+      "synonyms": [
+        "Rốn"
+      ]
+    },
+    {
+      "id": "netter_p58_spleen_l8",
+      "text": "Bờ dưới (lách)",
+      "box": {
+        "x": 0.0293,
+        "y": 0.2399,
+        "w": 0.0605,
+        "h": 0.0148
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58",
+      "synonyms": [
+        "Bờ dưới"
+      ]
+    },
+    {
+      "id": "netter_p58_spleen_l9",
+      "text": "Dây chằng thận - lách",
+      "box": {
+        "x": 0.036,
+        "y": 0.2628,
+        "w": 0.0852,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58"
+    },
+    {
+      "id": "netter_p58_spleen_l10",
+      "text": "Động mạch lách",
+      "box": {
+        "x": 0.0321,
+        "y": 0.3005,
+        "w": 0.0881,
+        "h": 0.0261
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58"
+    },
+    {
+      "id": "netter_p58_spleen_l11",
+      "text": "Các mạch máu vị - mạc nối trái",
+      "box": {
+        "x": 0.0312,
+        "y": 0.3382,
+        "w": 0.1195,
+        "h": 0.0282
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58"
+    },
+    {
+      "id": "netter_p58_spleen_l12",
+      "text": "Tĩnh mạch lách",
+      "box": {
+        "x": 0.0331,
+        "y": 0.3739,
+        "w": 0.1186,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58"
+    },
+    {
+      "id": "netter_p58_spleen_l13",
+      "text": "Mặt kết tràng",
+      "box": {
+        "x": 0.0502,
+        "y": 0.4008,
+        "w": 0.1015,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58"
+    },
+    {
+      "id": "netter_p58_spleen_l14",
+      "text": "Cực trước (lách)",
+      "box": {
+        "x": 0.076,
+        "y": 0.4284,
+        "w": 0.0757,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58",
+      "synonyms": [
+        "Cực trước"
+      ]
+    },
+    {
+      "id": "netter_p58_spleen_l15",
+      "text": "Mặt hoành",
+      "box": {
+        "x": 0.514,
+        "y": 0.4432,
+        "w": 0.0939,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58"
+    },
+    {
+      "id": "netter_p58_spleen_l16",
+      "text": "Mặt tạng",
+      "box": {
+        "x": 0.2026,
+        "y": 0.456,
+        "w": 0.0805,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58"
+    },
+    {
+      "id": "netter_p58_spleen_l17",
+      "text": "Cơ hoành",
+      "box": {
+        "x": 0.7121,
+        "y": 0.5017,
+        "w": 0.0758,
+        "h": 0.0155
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58"
+    },
+    {
+      "id": "netter_p58_spleen_l18",
+      "text": "Bao thanh mạc (phúc mạc tạng)",
+      "box": {
+        "x": 0.0398,
+        "y": 0.5434,
+        "w": 0.0814,
+        "h": 0.0403
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58"
+    },
+    {
+      "id": "netter_p58_spleen_l19",
+      "text": "Bao xơ (lách)",
+      "box": {
+        "x": 0.0664,
+        "y": 0.5946,
+        "w": 0.0558,
+        "h": 0.0147
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58",
+      "synonyms": [
+        "Bao xơ"
+      ]
+    },
+    {
+      "id": "netter_p58_spleen_l20",
+      "text": "Tụy (lách)",
+      "box": {
+        "x": 0.0864,
+        "y": 0.6276,
+        "w": 0.0348,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58",
+      "synonyms": [
+        "Tụy"
+      ]
+    },
+    {
+      "id": "netter_p58_spleen_l21",
+      "text": "Tuyến thượng thận trái",
+      "box": {
+        "x": 0.3921,
+        "y": 0.7669,
+        "w": 0.1386,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58",
+      "synonyms": [
+        "Tuyến thượng thận"
+      ]
+    },
+    {
+      "id": "netter_p58_spleen_l22",
+      "text": "Thận trái",
+      "box": {
+        "x": 0.4598,
+        "y": 0.7884,
+        "w": 0.071,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58"
+    },
+    {
+      "id": "netter_p58_spleen_l23",
+      "text": "Kết tràng ngang",
+      "box": {
+        "x": 0.735,
+        "y": 0.8315,
+        "w": 0.1186,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58"
+    },
+    {
+      "id": "netter_p58_spleen_l24",
+      "text": "Đuôi tụy",
+      "box": {
+        "x": 0.6912,
+        "y": 0.851,
+        "w": 0.0681,
+        "h": 0.0167
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 58"
+    }
+  ]
+}

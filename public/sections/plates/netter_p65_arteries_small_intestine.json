@@ -1,0 +1,311 @@
+{
+  "plateId": "netter_p65_arteries_small_intestine",
+  "title": "Các động mạch của ruột non",
+  "image": "sections/images/netter_p65_arteries_small_intestine.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA14749",
+    "FMA7200"
+  ],
+  "system": "arterial",
+  "category": "anatomy",
+  "atlasGroup": "vascular",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 65,
+  "labels": [
+    {
+      "id": "netter_p65_arteries_small_intestine_l1",
+      "text": "Động mạch gan chung",
+      "box": {
+        "x": 0.316,
+        "y": 0.1222,
+        "w": 0.168,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65"
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l2",
+      "text": "Động mạch thân tạng",
+      "box": {
+        "x": 0.755,
+        "y": 0.1464,
+        "w": 0.1624,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65"
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l3",
+      "text": "Động mạch trên tá tràng",
+      "box": {
+        "x": 0.175,
+        "y": 0.1518,
+        "w": 0.1824,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65"
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l4",
+      "text": "Động, tĩnh mạch lách",
+      "box": {
+        "x": 0.7912,
+        "y": 0.1639,
+        "w": 0.1624,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65",
+      "synonyms": [
+        "Động mạch lách",
+        "Tĩnh mạch lách"
+      ]
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l5",
+      "text": "Động mạch vị - tá tràng",
+      "box": {
+        "x": 0.1807,
+        "y": 0.18,
+        "w": 0.1767,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65"
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l6",
+      "text": "Động mạch tụy lưng (trên)",
+      "box": {
+        "x": 0.8407,
+        "y": 0.2009,
+        "w": 0.1071,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65"
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l7",
+      "text": "Động mạch tá - tụy trên sau",
+      "box": {
+        "x": 0.1531,
+        "y": 0.209,
+        "w": 0.2034,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65"
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l8",
+      "text": "Động mạch tụy dưới (ngang)",
+      "box": {
+        "x": 0.8417,
+        "y": 0.2305,
+        "w": 0.1214,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65"
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l9",
+      "text": "Động mạch vị - mạc nối phải",
+      "box": {
+        "x": 0.1417,
+        "y": 0.2366,
+        "w": 0.2148,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65"
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l10",
+      "text": "Động mạch tá - tụy trên trước",
+      "box": {
+        "x": 0.1407,
+        "y": 0.2669,
+        "w": 0.2166,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65"
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l11",
+      "text": "Động, tĩnh mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.8417,
+        "y": 0.2608,
+        "w": 0.1424,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65",
+      "synonyms": [
+        "Động mạch mạc treo tràng trên",
+        "Tĩnh mạch mạc treo tràng trên"
+      ]
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l12",
+      "text": "Các động mạch tá - tụy dưới (chung, sau, trước)",
+      "box": {
+        "x": 0.1579,
+        "y": 0.2965,
+        "w": 0.1414,
+        "h": 0.047
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65",
+      "synonyms": [
+        "Động mạch tá tụy dưới"
+      ]
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l13",
+      "text": "Động mạch kết tràng giữa (đã cắt)",
+      "box": {
+        "x": 0.8826,
+        "y": 0.2965,
+        "w": 0.1043,
+        "h": 0.0389
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65"
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l14",
+      "text": "Nhánh nối (động mạch tá - tụy dưới với động mạch hỗng tràng đầu tiên)",
+      "box": {
+        "x": 0.0569,
+        "y": 0.3691,
+        "w": 0.1138,
+        "h": 0.0747
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65"
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l15",
+      "text": "Động mạch kết tràng phải",
+      "box": {
+        "x": 0.0645,
+        "y": 0.4627,
+        "w": 0.1052,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65"
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l16",
+      "text": "Động mạch hồi - kết tràng",
+      "box": {
+        "x": 0.0636,
+        "y": 0.5078,
+        "w": 0.1071,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65"
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l17",
+      "text": "Động mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.0798,
+        "y": 0.5535,
+        "w": 0.0909,
+        "h": 0.041
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65"
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l18",
+      "text": "Động mạch manh tràng trước",
+      "box": {
+        "x": 0.0798,
+        "y": 0.6074,
+        "w": 0.0909,
+        "h": 0.0383
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65"
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l19",
+      "text": "Động mạch manh tràng sau",
+      "box": {
+        "x": 0.0788,
+        "y": 0.6582,
+        "w": 0.0929,
+        "h": 0.0475
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65"
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l20",
+      "text": "Động mạch ruột thừa",
+      "box": {
+        "x": 0.0798,
+        "y": 0.7117,
+        "w": 0.0899,
+        "h": 0.0282
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65"
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l21",
+      "text": "Các động mạch ruột non (hỗng tràng và hồi tràng)",
+      "box": {
+        "x": 0.2131,
+        "y": 0.8113,
+        "w": 0.1824,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65",
+      "synonyms": [
+        "Các động mạch hỗng tràng và hồi tràng"
+      ]
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l22",
+      "text": "Các quai nối",
+      "box": {
+        "x": 0.355,
+        "y": 0.8476,
+        "w": 0.0976,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65"
+    },
+    {
+      "id": "netter_p65_arteries_small_intestine_l23",
+      "text": "Các động mạch thẳng",
+      "box": {
+        "x": 0.355,
+        "y": 0.8691,
+        "w": 0.1652,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 65"
+    }
+  ]
+}

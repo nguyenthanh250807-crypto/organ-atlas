@@ -1,0 +1,168 @@
+{
+  "plateId": "netter_p51_liver_biliary_schema",
+  "title": "Hệ thống đường mật trong gan: sơ đồ",
+  "image": "sections/images/netter_p51_liver_biliary_schema.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7197",
+    "FMA14665"
+  ],
+  "system": "alimentary",
+  "category": "histology",
+  "atlasGroup": "histology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 51",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 51,
+  "labels": [
+    {
+      "id": "netter_p51_liver_biliary_schema_l1",
+      "text": "Nhánh của tĩnh mạch cửa",
+      "box": {
+        "x": 0.1226,
+        "y": 0.1107,
+        "w": 0.191,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 51"
+    },
+    {
+      "id": "netter_p51_liver_biliary_schema_l2",
+      "text": "Các vi quản mật",
+      "box": {
+        "x": 0.576,
+        "y": 0.1087,
+        "w": 0.1252,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 51",
+      "synonyms": [
+        "Vi quản mật"
+      ]
+    },
+    {
+      "id": "netter_p51_liver_biliary_schema_l3",
+      "text": "Mao mạch kiểu xoang",
+      "box": {
+        "x": 0.8131,
+        "y": 0.108,
+        "w": 0.1634,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 51",
+      "synonyms": [
+        "Mao mạch nan hoa"
+      ]
+    },
+    {
+      "id": "netter_p51_liver_biliary_schema_l4",
+      "text": "Các đường dẫn mật",
+      "box": {
+        "x": 0.1845,
+        "y": 0.1282,
+        "w": 0.1472,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 51"
+    },
+    {
+      "id": "netter_p51_liver_biliary_schema_l5",
+      "text": "Các tiểu quản mật quanh cửa",
+      "box": {
+        "x": 0.254,
+        "y": 0.1484,
+        "w": 0.2148,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 51"
+    },
+    {
+      "id": "netter_p51_liver_biliary_schema_l6",
+      "text": "Tấm giới hạn của khoảng cửa",
+      "box": {
+        "x": 0.3645,
+        "y": 0.1706,
+        "w": 0.1186,
+        "h": 0.0316
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 51"
+    },
+    {
+      "id": "netter_p51_liver_biliary_schema_l7",
+      "text": "Các tiểu quản mật trong tiểu thùy",
+      "box": {
+        "x": 0.2388,
+        "y": 0.6477,
+        "w": 0.2443,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 51"
+    },
+    {
+      "id": "netter_p51_liver_biliary_schema_l8",
+      "text": "Các đường dẫn mật (mô học)",
+      "box": {
+        "x": 0.3807,
+        "y": 0.7325,
+        "w": 0.1471,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 51",
+      "synonyms": [
+        "Các đường dẫn mật"
+      ]
+    },
+    {
+      "id": "netter_p51_liver_biliary_schema_l9",
+      "text": "Các tiểu quản mật (mô học)",
+      "box": {
+        "x": 0.3902,
+        "y": 0.7695,
+        "w": 0.1376,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 51",
+      "synonyms": [
+        "Các tiểu quản mật"
+      ]
+    },
+    {
+      "id": "netter_p51_liver_biliary_schema_l10",
+      "text": "Các vi quản mật (mô học)",
+      "box": {
+        "x": 0.4026,
+        "y": 0.8079,
+        "w": 0.1252,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 51",
+      "synonyms": [
+        "Vi quản mật"
+      ]
+    },
+    {
+      "id": "netter_p51_liver_biliary_schema_l11",
+      "text": "Nhánh của động mạch gan",
+      "box": {
+        "x": 0.3283,
+        "y": 0.8442,
+        "w": 0.1996,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 51"
+    }
+  ]
+}

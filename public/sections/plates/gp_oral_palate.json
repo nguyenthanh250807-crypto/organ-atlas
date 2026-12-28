@@ -19,50 +19,135 @@
     {
       "id": "gp_oral_palate_l1",
       "text": "1. Khẩu cái mềm",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1"
+      "box": {
+        "x": 0.546,
+        "y": 0.008,
+        "w": 0.042,
+        "h": 0.04
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1",
+      "pin": {
+        "x": 0.548,
+        "y": 0.295
+      },
+      "core": true
     },
     {
       "id": "gp_oral_palate_l2",
       "text": "2. Cơ khẩu cái-hầu",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1"
+      "box": {
+        "x": 0.778,
+        "y": 0.068,
+        "w": 0.044,
+        "h": 0.04
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1",
+      "pin": {
+        "x": 0.548,
+        "y": 0.408
+      },
+      "core": true
     },
     {
       "id": "gp_oral_palate_l3",
       "text": "3. Lưỡi gà",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1"
+      "box": {
+        "x": 0.835,
+        "y": 0.228,
+        "w": 0.044,
+        "h": 0.04
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1",
+      "pin": {
+        "x": 0.492,
+        "y": 0.505
+      },
+      "core": true
     },
     {
       "id": "gp_oral_palate_l4",
       "text": "4. Cung khẩu cái hầu",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1"
+      "box": {
+        "x": 0.9,
+        "y": 0.362,
+        "w": 0.048,
+        "h": 0.044
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1",
+      "pin": {
+        "x": 0.65,
+        "y": 0.468
+      },
+      "core": true
     },
     {
       "id": "gp_oral_palate_l5",
       "text": "5. Cung khẩu cái lưỡi",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1"
+      "box": {
+        "x": 0.902,
+        "y": 0.462,
+        "w": 0.044,
+        "h": 0.04
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1",
+      "pin": {
+        "x": 0.68,
+        "y": 0.515
+      },
+      "core": true
     },
     {
       "id": "gp_oral_palate_l6",
-      "text": "6. Hạnh nhâu khẩu cái",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1"
+      "text": "6. Hạnh nhân khẩu cái",
+      "box": {
+        "x": 0.892,
+        "y": 0.635,
+        "w": 0.044,
+        "h": 0.04
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1",
+      "pin": {
+        "x": 0.678,
+        "y": 0.55
+      },
+      "core": true,
+      "synonyms": [
+        "Hạnh nhân khẩu cái",
+        "Amidan"
+      ]
     },
     {
       "id": "gp_oral_palate_l7",
       "text": "7. Lưng lưỡi",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1"
+      "box": {
+        "x": 0.858,
+        "y": 0.848,
+        "w": 0.044,
+        "h": 0.04
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1",
+      "pin": {
+        "x": 0.555,
+        "y": 0.632
+      },
+      "core": true
     },
     {
       "id": "gp_oral_palate_l8",
       "text": "8. Khẩu hầu",
-      "box": null,
-      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1"
+      "box": {
+        "x": 0.042,
+        "y": 0.378,
+        "w": 0.044,
+        "h": 0.04
+      },
+      "source": "Gp he tieu hoa chua hoan thien_1.pdf · tr. 1",
+      "pin": {
+        "x": 0.415,
+        "y": 0.525
+      },
+      "core": true
     }
-  ]
+  ],
+  "atlasGroup": "oral_pharynx_peritoneum"
 }

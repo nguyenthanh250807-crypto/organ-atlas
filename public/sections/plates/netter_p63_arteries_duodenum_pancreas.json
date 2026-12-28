@@ -1,0 +1,250 @@
+{
+  "plateId": "netter_p63_arteries_duodenum_pancreas",
+  "title": "Các động mạch của tá tràng và đầu tụy",
+  "image": "sections/images/netter_p63_arteries_duodenum_pancreas.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7206",
+    "FMA7198",
+    "FMA14749"
+  ],
+  "system": "arterial",
+  "category": "anatomy",
+  "atlasGroup": "vascular",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 63",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 63,
+  "labels": [
+    {
+      "id": "netter_p63_arteries_duodenum_pancreas_l1",
+      "text": "Ống mật chủ",
+      "box": {
+        "x": 0.2836,
+        "y": 0.1605,
+        "w": 0.0995,
+        "h": 0.0208
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 63"
+    },
+    {
+      "id": "netter_p63_arteries_duodenum_pancreas_l2",
+      "text": "Động mạch vị - tá tràng",
+      "box": {
+        "x": 0.2074,
+        "y": 0.2002,
+        "w": 0.1767,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 63"
+    },
+    {
+      "id": "netter_p63_arteries_duodenum_pancreas_l3",
+      "text": "Động mạch tá - tụy trên sau",
+      "box": {
+        "x": 0.1798,
+        "y": 0.2372,
+        "w": 0.2042,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 63"
+    },
+    {
+      "id": "netter_p63_arteries_duodenum_pancreas_l4",
+      "text": "Động mạch tá - tụy trên trước",
+      "box": {
+        "x": 0.1664,
+        "y": 0.2743,
+        "w": 0.2186,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 63"
+    },
+    {
+      "id": "netter_p63_arteries_duodenum_pancreas_l5",
+      "text": "Động mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.154,
+        "y": 0.3241,
+        "w": 0.2291,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 63"
+    },
+    {
+      "id": "netter_p63_arteries_duodenum_pancreas_l6",
+      "text": "Động mạch tá - tụy dưới (chung)",
+      "box": {
+        "x": 0.1474,
+        "y": 0.3597,
+        "w": 0.2357,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 63"
+    },
+    {
+      "id": "netter_p63_arteries_duodenum_pancreas_l7",
+      "text": "Động mạch tá - tụy dưới sau",
+      "box": {
+        "x": 0.176,
+        "y": 0.3961,
+        "w": 0.208,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 63"
+    },
+    {
+      "id": "netter_p63_arteries_duodenum_pancreas_l8",
+      "text": "Động mạch tá - tụy dưới trước",
+      "box": {
+        "x": 0.1636,
+        "y": 0.4344,
+        "w": 0.2214,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 63"
+    },
+    {
+      "id": "netter_p63_arteries_duodenum_pancreas_l9",
+      "text": "Tĩnh mạch chủ dưới",
+      "box": {
+        "x": 0.2331,
+        "y": 0.4842,
+        "w": 0.15,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 63"
+    },
+    {
+      "id": "netter_p63_arteries_duodenum_pancreas_l10",
+      "text": "Động mạch thân tạng",
+      "box": {
+        "x": 0.2312,
+        "y": 0.5407,
+        "w": 0.1633,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 63"
+    },
+    {
+      "id": "netter_p63_arteries_duodenum_pancreas_l11",
+      "text": "Động mạch gan riêng",
+      "box": {
+        "x": 0.6121,
+        "y": 0.534,
+        "w": 0.1624,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 63"
+    },
+    {
+      "id": "netter_p63_arteries_duodenum_pancreas_l12",
+      "text": "Động mạch lách",
+      "box": {
+        "x": 0.2112,
+        "y": 0.5656,
+        "w": 0.1252,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 63"
+    },
+    {
+      "id": "netter_p63_arteries_duodenum_pancreas_l13",
+      "text": "Động mạch gan chung",
+      "box": {
+        "x": 0.6274,
+        "y": 0.5555,
+        "w": 0.1691,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 63"
+    },
+    {
+      "id": "netter_p63_arteries_duodenum_pancreas_l14",
+      "text": "Động mạch trên tá tràng",
+      "box": {
+        "x": 0.6531,
+        "y": 0.5764,
+        "w": 0.1833,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 63"
+    },
+    {
+      "id": "netter_p63_arteries_duodenum_pancreas_l15",
+      "text": "Động mạch vị - mạc nối phải (đã cắt)",
+      "box": {
+        "x": 0.7702,
+        "y": 0.6922,
+        "w": 0.1824,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 63"
+    },
+    {
+      "id": "netter_p63_arteries_duodenum_pancreas_l16",
+      "text": "Động mạch tụy lớn",
+      "box": {
+        "x": 0.0874,
+        "y": 0.7298,
+        "w": 0.1424,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 63"
+    },
+    {
+      "id": "netter_p63_arteries_duodenum_pancreas_l17",
+      "text": "Động mạch tụy dưới (ngang)",
+      "box": {
+        "x": 0.0826,
+        "y": 0.7541,
+        "w": 0.1205,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 63"
+    },
+    {
+      "id": "netter_p63_arteries_duodenum_pancreas_l18",
+      "text": "Nhánh nối",
+      "box": {
+        "x": 0.7712,
+        "y": 0.7743,
+        "w": 0.0833,
+        "h": 0.0154
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 63"
+    },
+    {
+      "id": "netter_p63_arteries_duodenum_pancreas_l19",
+      "text": "Động mạch tụy lưng (trên)",
+      "box": {
+        "x": 0.0979,
+        "y": 0.7918,
+        "w": 0.1062,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 63"
+    }
+  ]
+}

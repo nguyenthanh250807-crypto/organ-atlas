@@ -6,6 +6,16 @@ export type SectionCategory =
   | 'clinical'
   | (string & {});
 
+export type SectionAtlasGroup =
+  | 'gi_organs'
+  | 'glands_hepatobiliary'
+  | 'vascular'
+  | 'oral_pharynx_peritoneum'
+  | 'histology'
+  | 'embryology'
+  | 'radiology'
+  | 'other_systems';
+
 export type SectionStudyMode = 'study' | 'occlusion' | 'editor';
 
 export interface NormalizedPoint {
@@ -30,6 +40,14 @@ export interface SectionLabel {
   id: string;
   text: string;
   box: NormalizedBox | null;
+  /** Optional pin dot coordinate (normalized [0, 1]) on the anatomical structure */
+  pin?: NormalizedPoint | null;
+  /** Optional Core/All split for focused study */
+  core?: boolean;
+  /** Optional short location hint shown when Hints are ON */
+  hint?: string;
+  /** Optional sub-group label on the plate (e.g., "Miệng", "Khoảng cửa") */
+  sourceGroup?: string;
   source?: string;
   note?: string;
   fmaId?: string | null;
@@ -42,6 +60,11 @@ export interface SectionPlateSummary {
   fmaIds: string[];
   system?: string;
   category: SectionCategory;
+  atlasGroup?: SectionAtlasGroup;
+  sourceFile?: string;
+  labelCount?: number;
+  boxedCount?: number;
+  pinnedCount?: number;
   localOnly: boolean;
   license?: string;
   hasDeepDiveGlb?: boolean;
@@ -61,6 +84,7 @@ export interface SectionPlate {
   fmaIds: string[];
   system?: string;
   category: SectionCategory;
+  atlasGroup?: SectionAtlasGroup;
   localOnly: boolean;
   license?: string;
   attribution?: string;

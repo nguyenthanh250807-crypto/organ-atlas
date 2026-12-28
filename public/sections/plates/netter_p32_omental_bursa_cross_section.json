@@ -1,0 +1,305 @@
+{
+  "plateId": "netter_p32_omental_bursa_cross_section",
+  "title": "Túi mạc nối: thiết đồ ngang",
+  "image": "sections/images/netter_p32_omental_bursa_cross_section.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA9584",
+    "FMA7148",
+    "FMA7197",
+    "FMA7196"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "oral_pharynx_peritoneum",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 32,
+  "labels": [
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l1",
+      "text": "Thân đốt sống L1",
+      "box": {
+        "x": 0.415,
+        "y": 0.1343,
+        "w": 0.1253,
+        "h": 0.0188
+      },
+      "core": false,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l2",
+      "text": "Tĩnh mạch chủ dưới",
+      "box": {
+        "x": 0.2912,
+        "y": 0.1558,
+        "w": 0.1481,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l3",
+      "text": "Động mạch chủ bụng",
+      "box": {
+        "x": 0.5312,
+        "y": 0.1551,
+        "w": 0.1576,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l4",
+      "text": "Cơ hoành",
+      "box": {
+        "x": 0.3007,
+        "y": 0.1767,
+        "w": 0.0748,
+        "h": 0.0153
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l5",
+      "text": "Tĩnh mạch lách",
+      "box": {
+        "x": 0.6283,
+        "y": 0.176,
+        "w": 0.1186,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l6",
+      "text": "Thận phải",
+      "box": {
+        "x": 0.215,
+        "y": 0.1942,
+        "w": 0.0796,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l7",
+      "text": "Thận trái",
+      "box": {
+        "x": 0.6798,
+        "y": 0.1935,
+        "w": 0.0719,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l8",
+      "text": "Lách",
+      "box": {
+        "x": 0.8398,
+        "y": 0.1935,
+        "w": 0.0414,
+        "h": 0.0147
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l9",
+      "text": "Phúc mạc thành",
+      "box": {
+        "x": 0.0245,
+        "y": 0.6114,
+        "w": 0.0833,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l10",
+      "text": "Kết tràng ngang",
+      "box": {
+        "x": 0.0293,
+        "y": 0.6592,
+        "w": 0.1177,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l11",
+      "text": "Dây chằng vị lách",
+      "box": {
+        "x": 0.7569,
+        "y": 0.6699,
+        "w": 0.1348,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l12",
+      "text": "Mạc treo kết tràng ngang",
+      "box": {
+        "x": 0.0655,
+        "y": 0.6888,
+        "w": 0.1157,
+        "h": 0.0282
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l13",
+      "text": "Mạc nối lớn",
+      "box": {
+        "x": 0.7112,
+        "y": 0.7043,
+        "w": 0.0928,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l14",
+      "text": "Tá tràng",
+      "box": {
+        "x": 0.1331,
+        "y": 0.7271,
+        "w": 0.0671,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l15",
+      "text": "Phúc mạc tạng",
+      "box": {
+        "x": 0.6617,
+        "y": 0.7386,
+        "w": 0.1118,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l16",
+      "text": "Lỗ mạc nối (của Winslow)",
+      "box": {
+        "x": 0.1283,
+        "y": 0.752,
+        "w": 0.1072,
+        "h": 0.0282
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32",
+      "synonyms": [
+        "Lỗ Winslow"
+      ]
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l17",
+      "text": "Dạ dày",
+      "box": {
+        "x": 0.6217,
+        "y": 0.7702,
+        "w": 0.0595,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l18",
+      "text": "Ống mật chủ",
+      "box": {
+        "x": 0.1721,
+        "y": 0.7904,
+        "w": 0.0977,
+        "h": 0.0208
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l19",
+      "text": "Tụy",
+      "box": {
+        "x": 0.5864,
+        "y": 0.7931,
+        "w": 0.0357,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l20",
+      "text": "Tĩnh mạch cửa",
+      "box": {
+        "x": 0.176,
+        "y": 0.818,
+        "w": 0.1129,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l21",
+      "text": "Túi mạc nối (túi phúc mạc bé)",
+      "box": {
+        "x": 0.534,
+        "y": 0.8207,
+        "w": 0.2186,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32",
+      "synonyms": [
+        "Hậu cung mạc nối"
+      ]
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l22",
+      "text": "Động mạch gan riêng",
+      "box": {
+        "x": 0.1493,
+        "y": 0.8422,
+        "w": 0.1595,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    },
+    {
+      "id": "netter_p32_omental_bursa_cross_section_l23",
+      "text": "Mạc nối nhỏ",
+      "box": {
+        "x": 0.4207,
+        "y": 0.8469,
+        "w": 0.0967,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 32"
+    }
+  ]
+}

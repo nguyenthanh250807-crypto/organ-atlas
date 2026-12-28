@@ -1,0 +1,338 @@
+{
+  "plateId": "netter_p39_small_intestine_mucosa_muscle",
+  "title": "Niêm mạc và cơ ruột non",
+  "image": "sections/images/netter_p39_small_intestine_mucosa_muscle.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA7200",
+    "FMA7207",
+    "FMA7208"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "gi_organs",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 39,
+  "labels": [
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l1",
+      "text": "Hỗng tràng",
+      "box": {
+        "x": 0.1607,
+        "y": 0.1175,
+        "w": 0.0986,
+        "h": 0.0208
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39"
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l2",
+      "text": "Mạc treo (hỗng tràng)",
+      "box": {
+        "x": 0.1321,
+        "y": 0.1545,
+        "w": 0.071,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39",
+      "synonyms": [
+        "Mạc treo"
+      ]
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l3",
+      "text": "Quai từ động mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.115,
+        "y": 0.176,
+        "w": 0.0881,
+        "h": 0.0733
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39"
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l4",
+      "text": "Các động mạch thẳng (hỗng tràng)",
+      "box": {
+        "x": 0.1112,
+        "y": 0.2554,
+        "w": 0.0919,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39",
+      "synonyms": [
+        "Các động mạch thẳng"
+      ]
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l5",
+      "text": "Thanh mạc (phúc mạc tạng)",
+      "box": {
+        "x": 0.114,
+        "y": 0.2857,
+        "w": 0.0891,
+        "h": 0.0416
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39"
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l6",
+      "text": "Lớp cơ dọc (hỗng tràng)",
+      "box": {
+        "x": 0.1179,
+        "y": 0.3321,
+        "w": 0.0843,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39",
+      "synonyms": [
+        "Lớp cơ dọc"
+      ]
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l7",
+      "text": "Lớp cơ vòng (hỗng tràng)",
+      "box": {
+        "x": 0.1093,
+        "y": 0.3537,
+        "w": 0.0938,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39",
+      "synonyms": [
+        "Lớp cơ vòng"
+      ]
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l8",
+      "text": "Lớp dưới niêm mạc (hỗng tràng)",
+      "box": {
+        "x": 0.1226,
+        "y": 0.3745,
+        "w": 0.0796,
+        "h": 0.0283
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39",
+      "synonyms": [
+        "Tầng dưới niêm mạc"
+      ]
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l9",
+      "text": "Niêm mạc (hỗng tràng)",
+      "box": {
+        "x": 0.1198,
+        "y": 0.4075,
+        "w": 0.0824,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39",
+      "synonyms": [
+        "Tầng niêm mạc"
+      ]
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l10",
+      "text": "Các nếp vòng (Kerckring)",
+      "box": {
+        "x": 0.096,
+        "y": 0.4277,
+        "w": 0.0976,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39",
+      "synonyms": [
+        "Van ngang",
+        "Nếp vòng Kerckring"
+      ]
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l11",
+      "text": "Nang (nốt) bạch huyết đơn độc",
+      "box": {
+        "x": 0.116,
+        "y": 0.4613,
+        "w": 0.0871,
+        "h": 0.0403
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39",
+      "synonyms": [
+        "Nang bạch huyết"
+      ]
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l12",
+      "text": "Hồi tràng",
+      "box": {
+        "x": 0.155,
+        "y": 0.5165,
+        "w": 0.0843,
+        "h": 0.0208
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39"
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l13",
+      "text": "Mạc treo (hồi tràng)",
+      "box": {
+        "x": 0.1312,
+        "y": 0.5468,
+        "w": 0.0709,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39",
+      "synonyms": [
+        "Mạc treo"
+      ]
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l14",
+      "text": "Các cung động mạch từ các nhánh động mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.0998,
+        "y": 0.5717,
+        "w": 0.1024,
+        "h": 0.0753
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39"
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l15",
+      "text": "Các động mạch thẳng (hồi tràng)",
+      "box": {
+        "x": 0.1093,
+        "y": 0.6572,
+        "w": 0.0928,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39",
+      "synonyms": [
+        "Các động mạch thẳng"
+      ]
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l16",
+      "text": "Thanh mạc (hồi tràng)",
+      "box": {
+        "x": 0.0788,
+        "y": 0.6935,
+        "w": 0.1224,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39",
+      "synonyms": [
+        "Thanh mạc"
+      ]
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l17",
+      "text": "Lớp cơ dọc (hồi tràng)",
+      "box": {
+        "x": 0.116,
+        "y": 0.7312,
+        "w": 0.0852,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39",
+      "synonyms": [
+        "Lớp cơ dọc"
+      ]
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l18",
+      "text": "Lớp cơ vòng (hồi tràng)",
+      "box": {
+        "x": 0.1083,
+        "y": 0.7574,
+        "w": 0.0939,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39",
+      "synonyms": [
+        "Lớp cơ vòng"
+      ]
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l19",
+      "text": "Dưới niêm mạc (hồi tràng)",
+      "box": {
+        "x": 0.0845,
+        "y": 0.7823,
+        "w": 0.1167,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39",
+      "synonyms": [
+        "Tầng dưới niêm mạc"
+      ]
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l20",
+      "text": "Niêm mạc (hồi tràng)",
+      "box": {
+        "x": 0.1188,
+        "y": 0.8072,
+        "w": 0.0824,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39",
+      "synonyms": [
+        "Tầng niêm mạc"
+      ]
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l21",
+      "text": "Các nếp vòng (hồi tràng)",
+      "box": {
+        "x": 0.136,
+        "y": 0.8328,
+        "w": 0.1071,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39",
+      "synonyms": [
+        "Các nếp vòng"
+      ]
+    },
+    {
+      "id": "netter_p39_small_intestine_mucosa_muscle_l22",
+      "text": "Các nang bạch huyết chùm (mảng Peyer)",
+      "box": {
+        "x": 0.1274,
+        "y": 0.8839,
+        "w": 0.2976,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 39",
+      "synonyms": [
+        "Mảng Peyer"
+      ]
+    }
+  ]
+}

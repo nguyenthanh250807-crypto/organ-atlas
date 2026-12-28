@@ -1,0 +1,21 @@
+{
+  "plateId": "netter_p24_post_abdomen_arteries",
+  "title": "Các động mạch của thành bụng sau",
+  "image": "sections/images/netter_p24_post_abdomen_arteries.jpg",
+  "width": 1050,
+  "height": 1486,
+  "fmaIds": [
+    "FMA14812",
+    "FMA14749",
+    "FMA14750"
+  ],
+  "system": "arterial",
+  "category": "anatomy",
+  "atlasGroup": "vascular",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24",
+  "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
+  "sourcePage": 24,
+  "labels": []
+}

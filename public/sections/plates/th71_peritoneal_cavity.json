@@ -21,44 +21,115 @@
     {
       "id": "th71_peritoneal_cavity_l1",
       "text": "1. Mạc nối lớn",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12"
+      "box": {
+        "x": 0.888,
+        "y": 0.118,
+        "w": 0.044,
+        "h": 0.054
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12",
+      "pin": {
+        "x": 0.512,
+        "y": 0.145
+      },
+      "core": true
     },
     {
       "id": "th71_peritoneal_cavity_l2",
       "text": "2. Kết tràng ngang",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12"
+      "box": {
+        "x": 0.888,
+        "y": 0.276,
+        "w": 0.046,
+        "h": 0.054
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12",
+      "pin": {
+        "x": 0.595,
+        "y": 0.305
+      },
+      "core": true
     },
     {
       "id": "th71_peritoneal_cavity_l3",
       "text": "3. Mạc treo kết tràng ngang",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12"
+      "box": {
+        "x": 0.888,
+        "y": 0.38,
+        "w": 0.046,
+        "h": 0.054
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12",
+      "pin": {
+        "x": 0.585,
+        "y": 0.408
+      },
+      "core": true
     },
     {
       "id": "th71_peritoneal_cavity_l4",
       "text": "4. Góc tá hỗng tràng",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12"
+      "box": {
+        "x": 0.888,
+        "y": 0.466,
+        "w": 0.046,
+        "h": 0.054
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12",
+      "pin": {
+        "x": 0.55,
+        "y": 0.495
+      },
+      "core": true
     },
     {
       "id": "th71_peritoneal_cavity_l5",
       "text": "5. Mạc treo ruột",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12"
+      "box": {
+        "x": 0.888,
+        "y": 0.618,
+        "w": 0.046,
+        "h": 0.054
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12",
+      "pin": {
+        "x": 0.59,
+        "y": 0.648
+      },
+      "core": true
     },
     {
       "id": "th71_peritoneal_cavity_l6",
       "text": "6. Kết tràng xích ma",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12"
+      "box": {
+        "x": 0.888,
+        "y": 0.714,
+        "w": 0.046,
+        "h": 0.054
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12",
+      "pin": {
+        "x": 0.545,
+        "y": 0.742
+      },
+      "core": true
     },
     {
       "id": "th71_peritoneal_cavity_l7",
       "text": "7. Đoạn cuối hồi tràng",
-      "box": null,
-      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12"
+      "box": {
+        "x": 0.068,
+        "y": 0.662,
+        "w": 0.046,
+        "h": 0.054
+      },
+      "source": "7.1. HỆ TIÊU HOÁ_1.pdf · tr. 12",
+      "pin": {
+        "x": 0.422,
+        "y": 0.692
+      },
+      "core": true
     }
-  ]
+  ],
+  "atlasGroup": "oral_pharynx_peritoneum"
 }

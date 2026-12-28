@@ -1,0 +1,19 @@
+{
+  "plateId": "mh_ss_s11_taste_bud",
+  "title": "Sơ đồ cấu tạo nụ vị giác",
+  "image": "sections/images/mh_ss_s11_taste_bud.jpg",
+  "width": 1120,
+  "height": 840,
+  "fmaIds": [
+    "FMA54640"
+  ],
+  "system": "alimentary",
+  "category": "histology",
+  "atlasGroup": "histology",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 11",
+  "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
+  "sourcePage": 11,
+  "labels": []
+}
