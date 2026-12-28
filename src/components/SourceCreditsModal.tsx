@@ -14,7 +14,7 @@ const CITATIONS = [
     meta: 'Mitsuhashi N. et al. (2009), Nucleic Acids Research · DOI: 10.1093/nar/gkn613',
     citation:
       'Mitsuhashi N, Fujieda K, Tamura T, Kawamoto S, Takagi T, Okubo K. BodyParts3D: 3D structure database for anatomical concepts. Nucleic Acids Research. 2009;37(Database issue):D782-D785. doi:10.1093/nar/gkn613. License: CC BY 4.0.',
-    note: 'Nguồn lưới hình học 3D cho 12 hệ cơ quan trong ứng dụng (không thêm lớp da). Đã đóng gói sang GLB chia shard & nén meshopt.',
+    note: 'Nguồn lưới hình học 3D cho 12 hệ cơ quan và lớp vỏ cơ thể mờ tham chiếu (body_silhouette.glb từ FJ2810.obj, ~628 KB Meshopt, Fresnel rim click-through). Đã đóng gói sang GLB chia shard & nén meshopt.',
   },
   {
     id: 'ta2',

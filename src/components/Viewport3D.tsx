@@ -32,6 +32,7 @@ interface Viewport3DProps {
   bonesLevel: LayerLevel;
   diaphragmLevel: LayerLevel;
   abdominalWallLevel: LayerLevel;
+  bodySilhouetteLevel?: LayerLevel;
   showPleura?: boolean;
   showTeeth?: boolean;
   deepSpotlight?: boolean;
@@ -238,6 +239,7 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
     bonesLevel,
     diaphragmLevel,
     abdominalWallLevel,
+    bodySilhouetteLevel = 1,
     showPleura = true,
     showTeeth = false,
     deepSpotlight = true,
@@ -274,6 +276,7 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
   const contextBonesGroupRef = useRef<THREE.Group | null>(null);
   const contextDiaphragmGroupRef = useRef<THREE.Group | null>(null);
   const abdominalWallGroupRef = useRef<THREE.Group | null>(null);
+  const bodySilhouetteGroupRef = useRef<THREE.Group | null>(null);
   const supplementalGroupRef = useRef<THREE.Group | null>(null);
   const supplementalMetaRef = useRef<
     Map<
@@ -803,6 +806,7 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
         contextBonesGroupRef,
         contextDiaphragmGroupRef,
         abdominalWallGroupRef,
+        bodySilhouetteGroupRef,
         supplementalGroupRef,
         teethContextGroupRef,
       ]) {
@@ -1072,6 +1076,81 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
     };
   }, [abdominalWallLevel, visibleSet]);
 
+  // 2b-bis) Lazy-load BodyParts3D outer body silhouette (FJ2810.obj, Fresnel rim glow, click-through)
+  useEffect(() => {
+    const root = anatomyRootRef.current;
+    if (!root) return;
+    if (bodySilhouetteLevel === 0 || bodySilhouetteGroupRef.current) return;
+
+    let cancelled = false;
+    setContextLoadingLabel('Đang nạp vỏ cơ thể mờ 3D...');
+    loadGlbGeometries('body_silhouette.glb')
+      .then((geos) => {
+        if (cancelled || bodySilhouetteGroupRef.current) return;
+        const grp = new THREE.Group();
+        grp.name = 'body_silhouette.glb';
+        for (const geo of geos) {
+          if (!geo.attributes.normal) {
+            geo.computeVertexNormals();
+          }
+          const mat = new THREE.ShaderMaterial({
+            uniforms: {
+              uColor: { value: new THREE.Color(0xdbe7f5) },
+              uRimPower: { value: 2.6 },
+              uRimIntensity: { value: 0.46 },
+              uBaseAlpha: { value: 0.03 },
+            },
+            vertexShader: /* glsl */ `
+              varying vec3 vViewNormal;
+              varying vec3 vViewDir;
+              void main() {
+                vec4 mvPosition = modelViewMatrix * vec4(position, 1.0);
+                vViewNormal = normalize(normalMatrix * normal);
+                vViewDir = normalize(-mvPosition.xyz);
+                gl_Position = projectionMatrix * mvPosition;
+              }
+            `,
+            fragmentShader: /* glsl */ `
+              uniform vec3 uColor;
+              uniform float uRimPower;
+              uniform float uRimIntensity;
+              uniform float uBaseAlpha;
+              varying vec3 vViewNormal;
+              varying vec3 vViewDir;
+              void main() {
+                float ndotv = clamp(abs(dot(normalize(vViewNormal), normalize(vViewDir))), 0.0, 1.0);
+                float fresnel = pow(1.0 - ndotv, uRimPower);
+                float alpha = clamp(uBaseAlpha + fresnel * uRimIntensity, 0.0, 0.72);
+                vec3 color = uColor * (0.72 + 0.45 * fresnel);
+                gl_FragColor = vec4(color, alpha);
+              }
+            `,
+            transparent: true,
+            depthWrite: false,
+            side: THREE.FrontSide,
+          });
+          const mesh = new THREE.Mesh(geo, mat);
+          mesh.userData.isContextOnly = true;
+          mesh.renderOrder = -2;
+          mesh.raycast = () => {};
+          grp.add(mesh);
+        }
+        root.add(grp);
+        bodySilhouetteGroupRef.current = grp;
+        setContextVersion((v) => v + 1);
+      })
+      .catch((err: unknown) => {
+        if (!cancelled) setLoadError(`Không nạp được body_silhouette.glb: ${String(err)}`);
+      })
+      .finally(() => {
+        if (!cancelled) setContextLoadingLabel(null);
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [bodySilhouetteLevel]);
+
   // 2c) Lazy-load Z-Anatomy supplemental organs (Pleura, Thyroid, Parathyroids, Parotid, Tonsils; 39 KB)
   useEffect(() => {
     const root = anatomyRootRef.current;
@@ -1285,6 +1364,23 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
             mat.depthWrite = false;
             mat.transparent = true;
             mat.needsUpdate = true;
+          }
+        });
+      }
+    }
+
+    if (bodySilhouetteGroupRef.current) {
+      const showSilhouette = bodySilhouetteLevel > 0 && !isolatedItemId;
+      bodySilhouetteGroupRef.current.visible = showSilhouette;
+      if (showSilhouette) {
+        const rimIntensity =
+          bodySilhouetteLevel === 2 ? (isQuizActive ? 0.36 : 0.66) : isQuizActive ? 0.24 : 0.44;
+        const baseAlpha =
+          bodySilhouetteLevel === 2 ? (isQuizActive ? 0.03 : 0.06) : isQuizActive ? 0.015 : 0.03;
+        bodySilhouetteGroupRef.current.traverse((child) => {
+          if (child instanceof THREE.Mesh && child.material instanceof THREE.ShaderMaterial) {
+            child.material.uniforms.uRimIntensity.value = rimIntensity;
+            child.material.uniforms.uBaseAlpha.value = baseAlpha;
           }
         });
       }
@@ -1528,6 +1624,7 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
     bonesLevel,
     diaphragmLevel,
     abdominalWallLevel,
+    bodySilhouetteLevel,
     showPleura,
     showTeeth,
     deepSpotlight,
@@ -1688,7 +1785,7 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
         )}
 
       {/* Empty scene notice when user clicked "Ẩn hết" */}
-      {visibleSystemIds.length === 0 && bonesLevel === 0 && diaphragmLevel === 0 && (
+      {visibleSystemIds.length === 0 && bonesLevel === 0 && diaphragmLevel === 0 && bodySilhouetteLevel === 0 && (
         <div className="pointer-events-none absolute inset-0 flex items-center justify-center p-6 text-center">
           <div className="rounded-xl border border-slate-700/80 bg-slate-950/85 px-4 py-3 text-xs text-slate-300">
             0 mảnh đang hiện — hãy bật một hệ ở tab <strong>Các lớp</strong> hoặc chọn cơ quan ở tab{' '}

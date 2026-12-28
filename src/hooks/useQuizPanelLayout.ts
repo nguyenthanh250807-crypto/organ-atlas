@@ -19,6 +19,7 @@ export interface QuizPanelPrefs {
   bonesLevel: LayerLevel;
   diaphragmLevel: LayerLevel;
   abdominalWallLevel: LayerLevel;
+  bodySilhouetteLevel: LayerLevel;
 }
 
 export const SIDE_WIDTH_MIN = 300;
@@ -43,6 +44,7 @@ export const DEFAULT_QUIZ_PANEL_PREFS: QuizPanelPrefs = {
   bonesLevel: 1,
   diaphragmLevel: 1,
   abdominalWallLevel: 0,
+  bodySilhouetteLevel: 1,
 };
 
 export function clampSideWidth(w: number): number {
@@ -126,6 +128,7 @@ export function loadQuizPanelPrefs(): QuizPanelPrefs {
       bonesLevel: isValidLayerLevel(parsed.bonesLevel) ? parsed.bonesLevel : 1,
       diaphragmLevel: isValidLayerLevel(parsed.diaphragmLevel) ? parsed.diaphragmLevel : 1,
       abdominalWallLevel: isValidLayerLevel(parsed.abdominalWallLevel) ? parsed.abdominalWallLevel : 0,
+      bodySilhouetteLevel: isValidLayerLevel(parsed.bodySilhouetteLevel) ? parsed.bodySilhouetteLevel : 1,
     };
   } catch {
     return { ...DEFAULT_QUIZ_PANEL_PREFS, floatRect: { ...DEFAULT_FLOAT_RECT } };
@@ -185,6 +188,10 @@ export function useQuizPanelLayout() {
     setPrefs((p) => ({ ...p, abdominalWallLevel }));
   }, []);
 
+  const setBodySilhouetteLevel = useCallback((bodySilhouetteLevel: LayerLevel) => {
+    setPrefs((p) => ({ ...p, bodySilhouetteLevel }));
+  }, []);
+
   const resetPanelLayout = useCallback(() => {
     setPrefs((p) => ({
       ...p,
@@ -206,6 +213,7 @@ export function useQuizPanelLayout() {
     setBonesLevel,
     setDiaphragmLevel,
     setAbdominalWallLevel,
+    setBodySilhouetteLevel,
     resetPanelLayout,
   };
 }

@@ -1829,6 +1829,12 @@ export default function App({
               onClick={() => setPeelInside((v) => !v)}
             />
             <LayerLevelRow
+              label="Vỏ cơ thể mờ (Silhouette)"
+              level={panelLayout.bodySilhouetteLevel}
+              icon={<Layers className="h-3.5 w-3.5" />}
+              onChange={panelLayout.setBodySilhouetteLevel}
+            />
+            <LayerLevelRow
               label="Khung xương (Bones)"
               level={panelLayout.bonesLevel}
               icon={<Bone className="h-3.5 w-3.5" />}
@@ -2346,6 +2352,7 @@ export default function App({
               bonesLevel={panelLayout.bonesLevel}
               diaphragmLevel={panelLayout.diaphragmLevel}
               abdominalWallLevel={panelLayout.abdominalWallLevel}
+              bodySilhouetteLevel={panelLayout.bodySilhouetteLevel}
               showPleura={showPleura}
               showTeeth={showTeeth}
               deepSpotlight={deepSpotlight}
@@ -2659,6 +2666,22 @@ export default function App({
       {/* Bottom Lab Footer Bar (RASA parity) */}
       <footer className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-t border-slate-800 bg-[#0f1623] px-3 py-1.5 text-[11px]">
         <div className="flex flex-wrap items-center gap-2.5">
+          <button
+            type="button"
+            onClick={() =>
+              panelLayout.setBodySilhouetteLevel(panelLayout.bodySilhouetteLevel > 0 ? 0 : 1)
+            }
+            title="Bật/tắt lớp vỏ cơ thể mờ (Fresnel rim kiểu MSD Manuals, không chặn thao tác click)"
+            className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 font-semibold transition ${
+              panelLayout.bodySilhouetteLevel > 0
+                ? 'border-slate-300/70 bg-slate-200/15 text-slate-100'
+                : 'border-slate-700 bg-slate-900/70 text-slate-200 hover:border-slate-400/70'
+            }`}
+          >
+            <Layers className="h-3 w-3" />
+            Vỏ cơ thể
+          </button>
+
           <button
             type="button"
             onClick={toggleDeepSpotlight}
