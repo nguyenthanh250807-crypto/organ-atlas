@@ -17,5 +17,318 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 24,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p24_post_abdomen_arteries_l1",
+      "text": "Động mạch thân tạng (gan chung, vị trái, lách)",
+      "box": {
+        "x": 0.0921,
+        "y": 0.1188,
+        "w": 0.2567,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l2",
+      "text": "Các động mạch hoành dưới",
+      "box": {
+        "x": 0.3931,
+        "y": 0.1188,
+        "w": 0.1205,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l3",
+      "text": "Nhánh quặt ngược cho thực quản",
+      "box": {
+        "x": 0.5683,
+        "y": 0.1188,
+        "w": 0.1406,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l4",
+      "text": "Các động mạch thượng thận trên",
+      "box": {
+        "x": 0.736,
+        "y": 0.1188,
+        "w": 0.2414,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l5",
+      "text": "Động mạch thượng thận giữa",
+      "box": {
+        "x": 0.7902,
+        "y": 0.1376,
+        "w": 0.1929,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l6",
+      "text": "Động mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.8293,
+        "y": 0.1592,
+        "w": 0.1271,
+        "h": 0.0308
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l7",
+      "text": "Động mạch thượng thận dưới",
+      "box": {
+        "x": 0.835,
+        "y": 0.1928,
+        "w": 0.1281,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l8",
+      "text": "Động mạch thận trái",
+      "box": {
+        "x": 0.8445,
+        "y": 0.2245,
+        "w": 0.1538,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l9",
+      "text": "Động mạch thận phải",
+      "box": {
+        "x": 0.0931,
+        "y": 0.2534,
+        "w": 0.09,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l10",
+      "text": "Động mạch tinh hoàn (buồng trứng)",
+      "box": {
+        "x": 0.8436,
+        "y": 0.246,
+        "w": 0.1414,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l11",
+      "text": "Động mạch chủ bụng",
+      "box": {
+        "x": 0.8436,
+        "y": 0.279,
+        "w": 0.0919,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l12",
+      "text": "Động mạch mạc treo tràng dưới",
+      "box": {
+        "x": 0.8436,
+        "y": 0.3113,
+        "w": 0.1271,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l13",
+      "text": "Động mạch kết tràng trái",
+      "box": {
+        "x": 0.8445,
+        "y": 0.3442,
+        "w": 0.0986,
+        "h": 0.0303
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l14",
+      "text": "Các động mạch xích - ma",
+      "box": {
+        "x": 0.8436,
+        "y": 0.3786,
+        "w": 0.1205,
+        "h": 0.0281
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l15",
+      "text": "Các động mạch chậu chung",
+      "box": {
+        "x": 0.0636,
+        "y": 0.4082,
+        "w": 0.1214,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l16",
+      "text": "Động mạch trực tràng trên",
+      "box": {
+        "x": 0.8436,
+        "y": 0.4115,
+        "w": 0.11,
+        "h": 0.0303
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l17",
+      "text": "Động mạch chậu thắt lưng",
+      "box": {
+        "x": 0.075,
+        "y": 0.4398,
+        "w": 0.1091,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l18",
+      "text": "Động mạch cùng giữa",
+      "box": {
+        "x": 0.8445,
+        "y": 0.4445,
+        "w": 0.091,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l19",
+      "text": "Động mạch chậu trong",
+      "box": {
+        "x": 0.8445,
+        "y": 0.4788,
+        "w": 0.0909,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l20",
+      "text": "Động mạch chậu ngoài",
+      "box": {
+        "x": 0.094,
+        "y": 0.5259,
+        "w": 0.0901,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l21",
+      "text": "Động mạch trực tràng giữa",
+      "box": {
+        "x": 0.8445,
+        "y": 0.6827,
+        "w": 0.111,
+        "h": 0.0303
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l22",
+      "text": "Động mạch thẹn trong",
+      "box": {
+        "x": 0.8445,
+        "y": 0.7204,
+        "w": 0.0919,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l23",
+      "text": "Động mạch thượng vị dưới",
+      "box": {
+        "x": 0.076,
+        "y": 0.7245,
+        "w": 0.109,
+        "h": 0.0308
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l24",
+      "text": "Mạc ngang (đã cắt)",
+      "box": {
+        "x": 0.4407,
+        "y": 0.8059,
+        "w": 0.0881,
+        "h": 0.0167
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l25",
+      "text": "Động mạch đùi",
+      "box": {
+        "x": 0.2236,
+        "y": 0.8247,
+        "w": 0.1166,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    },
+    {
+      "id": "netter_p24_post_abdomen_arteries_l26",
+      "text": "Dây chằng rốn trong (động mạch rốn đã bịt)",
+      "box": {
+        "x": 0.6712,
+        "y": 0.8786,
+        "w": 0.1709,
+        "h": 0.0315
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 24"
+    }
+  ]
 }

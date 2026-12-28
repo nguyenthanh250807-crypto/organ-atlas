@@ -17,5 +17,222 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 4",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 4,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p04_oral_exam_l1",
+      "text": "Rãnh nhân trung",
+      "box": {
+        "x": 0.4683,
+        "y": 0.1228,
+        "w": 0.1243,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 4"
+    },
+    {
+      "id": "netter_p04_oral_exam_l2",
+      "text": "Khẩu cái mềm",
+      "box": {
+        "x": 0.4683,
+        "y": 0.1625,
+        "w": 0.109,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 4"
+    },
+    {
+      "id": "netter_p04_oral_exam_l3",
+      "text": "Khung khẩu cái - hầu",
+      "box": {
+        "x": 0.4683,
+        "y": 0.2029,
+        "w": 0.1557,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 4"
+    },
+    {
+      "id": "netter_p04_oral_exam_l4",
+      "text": "Lưỡi gà",
+      "box": {
+        "x": 0.4674,
+        "y": 0.2453,
+        "w": 0.0585,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 4"
+    },
+    {
+      "id": "netter_p04_oral_exam_l5",
+      "text": "Cung khẩu cái - lưỡi",
+      "box": {
+        "x": 0.4674,
+        "y": 0.2843,
+        "w": 0.1481,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 4"
+    },
+    {
+      "id": "netter_p04_oral_exam_l6",
+      "text": "Hạnh nhân khẩu cái",
+      "box": {
+        "x": 0.4683,
+        "y": 0.3254,
+        "w": 0.15,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 4"
+    },
+    {
+      "id": "netter_p04_oral_exam_l7",
+      "text": "Thành sau của hầu",
+      "box": {
+        "x": 0.4674,
+        "y": 0.3664,
+        "w": 0.1395,
+        "h": 0.0155
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 4"
+    },
+    {
+      "id": "netter_p04_oral_exam_l8",
+      "text": "Hãm môi trên",
+      "box": {
+        "x": 0.4102,
+        "y": 0.4546,
+        "w": 0.1053,
+        "h": 0.0141
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 4"
+    },
+    {
+      "id": "netter_p04_oral_exam_l9",
+      "text": "Tuyến lưỡi trước",
+      "box": {
+        "x": 0.395,
+        "y": 0.4842,
+        "w": 0.1214,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 4"
+    },
+    {
+      "id": "netter_p04_oral_exam_l10",
+      "text": "Động mạch và tĩnh mạch lưỡi sâu và thần kinh lưỡi",
+      "box": {
+        "x": 0.3302,
+        "y": 0.5132,
+        "w": 0.1853,
+        "h": 0.0268
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 4"
+    },
+    {
+      "id": "netter_p04_oral_exam_l11",
+      "text": "Nếp tua",
+      "box": {
+        "x": 0.4531,
+        "y": 0.5549,
+        "w": 0.0624,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 4"
+    },
+    {
+      "id": "netter_p04_oral_exam_l12",
+      "text": "Ống tuyến dưới hàm",
+      "box": {
+        "x": 0.3655,
+        "y": 0.5798,
+        "w": 0.15,
+        "h": 0.0208
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 4"
+    },
+    {
+      "id": "netter_p04_oral_exam_l13",
+      "text": "Tuyến dưới lưỡi",
+      "box": {
+        "x": 0.3988,
+        "y": 0.6067,
+        "w": 0.1167,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 4"
+    },
+    {
+      "id": "netter_p04_oral_exam_l14",
+      "text": "Hãm lưỡi",
+      "box": {
+        "x": 0.4426,
+        "y": 0.6343,
+        "w": 0.072,
+        "h": 0.0148
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 4"
+    },
+    {
+      "id": "netter_p04_oral_exam_l15",
+      "text": "Nếp dưới lưỡi với những lỗ tiết của ống dưới lưỡi",
+      "box": {
+        "x": 0.3388,
+        "y": 0.6558,
+        "w": 0.1777,
+        "h": 0.0303
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 4"
+    },
+    {
+      "id": "netter_p04_oral_exam_l16",
+      "text": "Cục lưỡi với lỗ tiết của ống tuyến dưới hàm",
+      "box": {
+        "x": 0.3502,
+        "y": 0.6928,
+        "w": 0.1653,
+        "h": 0.0303
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 4"
+    },
+    {
+      "id": "netter_p04_oral_exam_l17",
+      "text": "Hãm môi dưới",
+      "box": {
+        "x": 0.4074,
+        "y": 0.7332,
+        "w": 0.1072,
+        "h": 0.0148
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 4"
+    },
+    {
+      "id": "netter_p04_oral_exam_l18",
+      "text": "Nhú tuyến mang tai với lỗ tiết của ống tuyến mang tai",
+      "box": {
+        "x": 0.314,
+        "y": 0.7729,
+        "w": 0.2158,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 4"
+    }
+  ]
 }

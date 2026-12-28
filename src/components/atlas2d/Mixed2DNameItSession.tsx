@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft,
   Check,
+  CheckSquare,
   Crosshair,
   ExternalLink,
   Eye,
@@ -9,10 +10,15 @@ import {
   Flame,
   Keyboard,
   Lightbulb,
+  ListChecks,
+  ListFilter,
   Loader2,
+  Play,
   RotateCcw,
+  Search,
   Shuffle,
   SkipForward,
+  Square,
   Trophy,
   XCircle,
   ZoomIn,
@@ -37,6 +43,7 @@ import {
 import { recordSectionLabelAttempt } from '../../utils/sectionStorage';
 import { evaluateSlotProgress } from '../../utils/letterSlots';
 import { normalizeAnswer } from '../../utils/matching';
+import { loadNameItSetupPref, saveNameItSetupPref } from '../../utils/nameItSetupPref';
 
 export interface Mixed2DNameItSessionProps {
   initialGroup?: SectionAtlasGroup | 'all';
@@ -63,6 +70,7 @@ interface McqOption {
 }
 
 const SESSION_SIZES: ReadonlyArray<{ value: number | 'all'; label: string }> = [
+  { value: 10, label: '10 câu' },
   { value: 15, label: '15 câu' },
   { value: 30, label: '30 câu' },
   { value: 50, label: '50 câu' },
@@ -136,6 +144,20 @@ export default function Mixed2DNameItSession({
   const [loadingPool, setLoadingPool] = useState<boolean>(false);
 
   const [selectedGroup, setSelectedGroup] = useState<SectionAtlasGroup | 'all'>(initialGroup);
+  const [setupGroups, setSetupGroups] = useState<SectionAtlasGroup[]>(() =>
+    initialGroup === 'all' ? [] : [initialGroup],
+  );
+  const [setupPlateIds, setSetupPlateIds] = useState<string[]>([]);
+  const [plateSearch, setPlateSearch] = useState<string>('');
+  const [previewSearch, setPreviewSearch] = useState<string>('');
+  const [shuffleOnStart, setShuffleOnStart] = useState<boolean>(true);
+  const [setupEnabled, setSetupEnabled] = useState<boolean>(() => loadNameItSetupPref());
+  const [setupOpen, setSetupOpen] = useState<boolean>(() => loadNameItSetupPref());
+  const [previewPool, setPreviewPool] = useState<QueueEntry[]>([]);
+  const [previewOrderIds, setPreviewOrderIds] = useState<string[]>([]);
+  const [previewCheckedIds, setPreviewCheckedIds] = useState<Set<string>>(() => new Set());
+  const [loadingPreviewPool, setLoadingPreviewPool] = useState<boolean>(false);
+
   const [sessionSize, setSessionSize] = useState<number | 'all'>(initialCount);
   const [format, setFormat] = useState<QuizFormat>('nameit');
   const [autoFocusTarget, setAutoFocusTarget] = useState<boolean>(true);
@@ -290,25 +312,198 @@ export default function Mixed2DNameItSession({
     [readySummaries, loadedPlates],
   );
 
-  // Auto-start session once index is ready
+  const loadedPlatesRef = useRef<Record<string, SectionPlate>>({});
+  loadedPlatesRef.current = loadedPlates;
+
+  const toggleSetupEnabled = useCallback(() => {
+    setSetupEnabled((prev) => {
+      const next = !prev;
+      saveNameItSetupPref(next);
+      return next;
+    });
+  }, []);
+
+  // Build candidate summaries matching setupGroups + optional setupPlateIds
+  const setupCandidateSummaries = useMemo<SectionPlateSummary[]>(() => {
+    const byGroup =
+      setupGroups.length === 0
+        ? readySummaries
+        : readySummaries.filter((s) => setupGroups.includes(resolvePlateAtlasGroup(s)));
+    if (setupPlateIds.length === 0) return byGroup;
+    const picked = new Set(setupPlateIds);
+    return byGroup.filter((s) => picked.has(s.plateId));
+  }, [readySummaries, setupGroups, setupPlateIds]);
+
+  const filteredPlateChoices = useMemo<SectionPlateSummary[]>(() => {
+    const byGroup =
+      setupGroups.length === 0
+        ? readySummaries
+        : readySummaries.filter((s) => setupGroups.includes(resolvePlateAtlasGroup(s)));
+    const q = normalizeAnswer(plateSearch);
+    if (!q) return byGroup;
+    return byGroup.filter(
+      (s) =>
+        normalizeAnswer(s.title).includes(q) ||
+        normalizeAnswer(s.plateId).includes(q) ||
+        normalizeAnswer(s.sourceFile ?? '').includes(q),
+    );
+  }, [readySummaries, setupGroups, plateSearch]);
+
+  const buildEntryKey = (e: QueueEntry) => `${e.plateId}::${e.labelId}`;
+
+  // Build preview list whenever setupOpen and groups/plates change
+  const refreshPreviewPool = useCallback(
+    async (summaries: SectionPlateSummary[], desiredSize: number | 'all', randomize: boolean) => {
+      if (summaries.length === 0) {
+        setPreviewPool([]);
+        setPreviewOrderIds([]);
+        setPreviewCheckedIds(new Set());
+        return;
+      }
+      setLoadingPreviewPool(true);
+      try {
+        const cache = { ...loadedPlatesRef.current };
+        const missing = summaries.filter((s) => !cache[s.plateId]);
+        // Load in parallel chunks so UI stays responsive even for 127 plates
+        const chunkSize = 14;
+        for (let i = 0; i < missing.length; i += chunkSize) {
+          const slice = missing.slice(i, i + chunkSize);
+          const loaded = await Promise.all(
+            slice.map(async (s) => {
+              const p = await loadSectionPlate(s);
+              return { id: s.plateId, plate: p };
+            }),
+          );
+          for (const row of loaded) {
+            cache[row.id] = row.plate;
+          }
+        }
+        setLoadedPlates(cache);
+
+        const entries: QueueEntry[] = [];
+        for (const s of summaries) {
+          const plate = cache[s.plateId];
+          if (!plate) continue;
+          const testable = plate.labels.filter(isLabelTestable);
+          const siblingNames = testable.map((l) => stripNumberPrefix(l.text));
+          const grp = resolvePlateAtlasGroup(plate);
+          for (const lbl of testable) {
+            entries.push({
+              plateId: plate.plateId,
+              plateTitle: plate.title,
+              localOnly: Boolean(plate.localOnly),
+              atlasGroup: grp,
+              labelId: lbl.id,
+              label: lbl,
+              siblingLabels: siblingNames,
+            });
+          }
+        }
+
+        const ordered = randomize ? shuffle(entries) : entries;
+        setPreviewPool(entries);
+        const ids = ordered.map(buildEntryKey);
+        setPreviewOrderIds(ids);
+        const takeCount = desiredSize === 'all' ? ids.length : Math.min(desiredSize, ids.length);
+        setPreviewCheckedIds(new Set(ids.slice(0, takeCount)));
+      } finally {
+        setLoadingPreviewPool(false);
+      }
+    },
+    [],
+  );
+
+  // When setup screen opens or selected groups/plates change, refresh preview pool
+  useEffect(() => {
+    if (!setupOpen || readySummaries.length === 0) return;
+    void refreshPreviewPool(setupCandidateSummaries, sessionSize, true);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [setupOpen, readySummaries.length, setupGroups, setupPlateIds]);
+
+  const applySampleSizeToPreview = useCallback(
+    (size: number | 'all', reshuffle = false) => {
+      setSessionSize(size);
+      const baseIds = reshuffle
+        ? shuffle(previewPool.map(buildEntryKey))
+        : previewOrderIds.length > 0
+          ? previewOrderIds
+          : previewPool.map(buildEntryKey);
+      if (reshuffle) setPreviewOrderIds(baseIds);
+      const take = size === 'all' ? baseIds.length : Math.min(Math.max(1, size), baseIds.length);
+      setPreviewCheckedIds(new Set(baseIds.slice(0, take)));
+    },
+    [previewPool, previewOrderIds],
+  );
+
+  const orderedPreviewEntries = useMemo<QueueEntry[]>(() => {
+    if (previewPool.length === 0) return [];
+    const map = new Map<string, QueueEntry>();
+    for (const e of previewPool) map.set(buildEntryKey(e), e);
+    const list: QueueEntry[] = [];
+    for (const id of previewOrderIds) {
+      const e = map.get(id);
+      if (e) list.push(e);
+    }
+    return list;
+  }, [previewPool, previewOrderIds]);
+
+  const visiblePreviewEntries = useMemo<QueueEntry[]>(() => {
+    const q = normalizeAnswer(previewSearch);
+    if (!q) return orderedPreviewEntries;
+    return orderedPreviewEntries.filter(
+      (e) =>
+        normalizeAnswer(e.label.text).includes(q) ||
+        normalizeAnswer(e.plateTitle).includes(q),
+    );
+  }, [orderedPreviewEntries, previewSearch]);
+
+  const checkedPreviewEntries = useMemo<QueueEntry[]>(
+    () => orderedPreviewEntries.filter((e) => previewCheckedIds.has(buildEntryKey(e))),
+    [orderedPreviewEntries, previewCheckedIds],
+  );
+
+  const startFromPreviewSelection = useCallback(() => {
+    if (checkedPreviewEntries.length === 0) return;
+    if (advanceRef.current !== null) {
+      window.clearTimeout(advanceRef.current);
+      advanceRef.current = null;
+    }
+    setTypedInput('');
+    setNameItFeedback(null);
+    setMcqPickedId(null);
+    setResults({});
+    setMissedEntries([]);
+    setStreak(0);
+    setElapsedSec(0);
+    setCurrentIndex(0);
+    setFinished(false);
+    const nextQueue = shuffleOnStart ? shuffle(checkedPreviewEntries) : checkedPreviewEntries;
+    setSelectedGroup(setupGroups.length === 1 ? setupGroups[0] : 'all');
+    setQueue(nextQueue);
+    setSetupOpen(false);
+  }, [checkedPreviewEntries, shuffleOnStart, setupGroups]);
+
+  // Auto-start session once index is ready ONLY when pre-quiz setup toggle is OFF
   const didAutoStartRef = useRef(false);
   useEffect(() => {
     if (!didAutoStartRef.current && readySummaries.length > 0) {
       didAutoStartRef.current = true;
-      void startNewSession(selectedGroup, sessionSize);
+      if (!setupEnabled) {
+        void startNewSession(selectedGroup, sessionSize);
+      }
     }
-  }, [readySummaries, selectedGroup, sessionSize, startNewSession]);
+  }, [readySummaries, selectedGroup, sessionSize, startNewSession, setupEnabled]);
 
   // Elapsed timer
   useEffect(() => {
-    if (finished || queue.length === 0 || loadingPool) return;
+    if (setupOpen || finished || queue.length === 0 || loadingPool) return;
     timerRef.current = window.setInterval(() => {
       setElapsedSec((prev) => prev + 1);
     }, 1000);
     return () => {
       if (timerRef.current !== null) window.clearInterval(timerRef.current);
     };
-  }, [finished, queue.length, loadingPool]);
+  }, [setupOpen, finished, queue.length, loadingPool]);
 
   const currentEntry = queue[currentIndex] ?? null;
   const currentPlate = currentEntry ? loadedPlates[currentEntry.plateId] ?? null : null;
@@ -468,6 +663,7 @@ export default function Mixed2DNameItSession({
   // Global type-anywhere keyboard (exact 3D Name It muscle memory!)
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
+      if (setupOpen) return;
       const target = e.target as HTMLElement | null;
       const isOtherEditable =
         target &&
@@ -519,7 +715,7 @@ export default function Mixed2DNameItSession({
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [format, finished, currentEntry, nameItFeedback, mcqPickedId, mcqOptions, advanceNext, handleSkip, handlePickMcq]);
+  }, [setupOpen, format, finished, currentEntry, nameItFeedback, mcqPickedId, mcqOptions, advanceNext, handleSkip, handlePickMcq]);
 
   // Compute zoom origin centered straight on active box/pin
   const focusOrigin = useMemo<{ x: number; y: number } | null>(() => {
@@ -569,38 +765,68 @@ export default function Mixed2DNameItSession({
           </div>
         </div>
 
-        {/* Size + Shuffle */}
+        {/* Setup toggle + Size + Shuffle */}
         <div className="flex flex-wrap items-center gap-1.5">
-          {SESSION_SIZES.map((sz) => (
-            <button
-              key={String(sz.value)}
-              type="button"
-              onClick={() => {
-                setSessionSize(sz.value);
-                void startNewSession(selectedGroup, sz.value);
-              }}
-              className={`rounded-md border px-2 py-1 text-[11px] font-medium transition ${
-                sessionSize === sz.value
-                  ? 'border-[#7DD1FF] bg-[#7DD1FF]/15 text-[#7DD1FF]'
-                  : 'border-slate-700 bg-[#0b0f17] text-slate-400 hover:text-slate-200'
-              }`}
-            >
-              {sz.label}
-            </button>
-          ))}
           <button
             type="button"
-            onClick={() => void startNewSession(selectedGroup, sessionSize)}
-            className="inline-flex items-center gap-1 rounded-md border border-slate-700 bg-[#0b0f17] px-2 py-1 text-[11px] font-medium text-slate-200 hover:border-[#7DD1FF]"
-            title="Trộn lượt mới"
+            onClick={toggleSetupEnabled}
+            className={`inline-flex items-center gap-1 rounded-md border px-2 py-1 text-[11px] font-medium transition ${
+              setupEnabled
+                ? 'border-emerald-500/50 bg-emerald-500/15 text-emerald-200'
+                : 'border-slate-700 bg-[#0b0f17] text-slate-400 hover:text-slate-200'
+            }`}
+            title="Bật hoặc tắt màn hình chọn phần, số câu và xem trước danh sách trước khi làm Name It"
           >
-            <Shuffle className="h-3 w-3" />
-            Trộn lại
+            <ListFilter className="h-3 w-3" />
+            Chọn trước: {setupEnabled ? 'BẬT' : 'TẮT'}
           </button>
+
+          {!setupOpen && (
+            <button
+              type="button"
+              onClick={() => setSetupOpen(true)}
+              className="inline-flex items-center gap-1 rounded-md border border-[#7DD1FF]/50 bg-[#7DD1FF]/10 px-2 py-1 text-[11px] font-medium text-[#7DD1FF] hover:bg-[#7DD1FF]/20"
+            >
+              <ListChecks className="h-3 w-3" />
+              Chọn phần & list
+            </button>
+          )}
+
+          {!setupOpen &&
+            SESSION_SIZES.map((sz) => (
+              <button
+                key={String(sz.value)}
+                type="button"
+                onClick={() => {
+                  setSessionSize(sz.value);
+                  void startNewSession(selectedGroup, sz.value);
+                }}
+                className={`rounded-md border px-2 py-1 text-[11px] font-medium transition ${
+                  sessionSize === sz.value
+                    ? 'border-[#7DD1FF] bg-[#7DD1FF]/15 text-[#7DD1FF]'
+                    : 'border-slate-700 bg-[#0b0f17] text-slate-400 hover:text-slate-200'
+                }`}
+              >
+                {sz.label}
+              </button>
+            ))}
+
+          {!setupOpen && (
+            <button
+              type="button"
+              onClick={() => void startNewSession(selectedGroup, sessionSize)}
+              className="inline-flex items-center gap-1 rounded-md border border-slate-700 bg-[#0b0f17] px-2 py-1 text-[11px] font-medium text-slate-200 hover:border-[#7DD1FF]"
+              title="Trộn lượt mới"
+            >
+              <Shuffle className="h-3 w-3" />
+              Trộn lại
+            </button>
+          )}
         </div>
       </header>
 
-      {/* Group filter strip */}
+      {/* Group filter strip (shown during live quiz) */}
+      {!setupOpen && (
       <div className="flex items-center gap-1.5 overflow-x-auto border-b border-slate-800/80 bg-[#0d131f] px-3 py-1.5">
         <button
           type="button"
@@ -640,11 +866,343 @@ export default function Mixed2DNameItSession({
           );
         })}
       </div>
+      )}
 
-      {/* Main Split Stage + Panel */}
+      {/* Main Split Stage + Panel OR Pre-Quiz Setup Screen */}
       {indexError ? (
         <div className="flex flex-1 items-center justify-center p-6 text-sm text-rose-300">
           {indexError}
+        </div>
+      ) : setupOpen ? (
+        <div className="min-h-0 flex-1 overflow-y-auto p-3 sm:p-5">
+          <div className="mx-auto flex max-w-6xl flex-col gap-4 lg:flex-row">
+            {/* LEFT: Step 1 (Groups / Plates) + Step 2 (Count & Format) */}
+            <div className="flex w-full shrink-0 flex-col gap-4 lg:w-[430px]">
+              <div className="rounded-2xl border border-slate-800 bg-[#0f1623] p-4 shadow-lg">
+                <div className="flex items-start justify-between gap-2">
+                  <div>
+                    <h2 className="text-sm font-bold text-slate-100">
+                      1. Chọn phần muốn học
+                    </h2>
+                    <p className="mt-0.5 text-[11px] text-slate-400">
+                      Chọn 1 hoặc nhiều nhóm (để trống = tất cả {readySummaries.length} ảnh / {totalReadyLabels} chi tiết).
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setSetupGroups([]);
+                      setSetupPlateIds([]);
+                    }}
+                    className="shrink-0 rounded-md border border-slate-700 bg-[#0b0f17] px-2 py-1 text-[10px] font-medium text-slate-300 hover:border-[#7DD1FF]/50"
+                  >
+                    Tất cả
+                  </button>
+                </div>
+
+                <div className="mt-3 flex flex-wrap gap-1.5">
+                  {SECTION_ATLAS_GROUPS.map((g) => {
+                    const cnt = groupReadyCounts.get(g.id);
+                    if (!cnt || cnt.labels === 0) return null;
+                    const active = setupGroups.includes(g.id);
+                    return (
+                      <button
+                        key={g.id}
+                        type="button"
+                        onClick={() => {
+                          setSetupPlateIds([]);
+                          setSetupGroups((prev) =>
+                            prev.includes(g.id) ? prev.filter((x) => x !== g.id) : [...prev, g.id],
+                          );
+                        }}
+                        className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-medium transition ${
+                          active
+                            ? 'border-[#7DD1FF] bg-[#7DD1FF]/20 text-[#7DD1FF]'
+                            : 'border-slate-700 bg-[#0b0f17] text-slate-300 hover:border-slate-500'
+                        }`}
+                      >
+                        <span className="h-2 w-2 rounded-full" style={{ backgroundColor: g.accent }} />
+                        {g.shortLabel} ({cnt.labels})
+                      </button>
+                    );
+                  })}
+                </div>
+
+                {/* Optional specific plate filter */}
+                <div className="mt-4 space-y-2 border-t border-slate-800/80 pt-3">
+                  <div className="flex items-center justify-between text-[11px]">
+                    <span className="font-semibold text-slate-300">
+                      Lọc riêng tấm ảnh ({setupPlateIds.length > 0 ? `${setupPlateIds.length} đã chọn` : `tất cả ${filteredPlateChoices.length}`})
+                    </span>
+                    {setupPlateIds.length > 0 && (
+                      <button
+                        type="button"
+                        onClick={() => setSetupPlateIds([])}
+                        className="text-[#7DD1FF] hover:underline"
+                      >
+                        Bỏ lọc ảnh
+                      </button>
+                    )}
+                  </div>
+                  <div className="relative">
+                    <Search className="pointer-events-none absolute left-2.5 top-2 h-3.5 w-3.5 text-slate-500" />
+                    <input
+                      type="text"
+                      value={plateSearch}
+                      onChange={(e) => setPlateSearch(e.target.value)}
+                      placeholder="Tìm tên tấm ảnh (vd: dạ dày, Netter, mô học…)"
+                      className="w-full rounded-lg border border-slate-700 bg-[#0b0f17] py-1.5 pl-8 pr-2.5 text-xs text-slate-100 placeholder:text-slate-500 focus:border-[#7DD1FF] focus:outline-none"
+                    />
+                  </div>
+                  <div className="max-h-40 space-y-1 overflow-y-auto pr-1">
+                    {filteredPlateChoices.map((s) => {
+                      const picked = setupPlateIds.includes(s.plateId);
+                      const count = Math.max(s.boxedCount ?? 0, s.pinnedCount ?? 0);
+                      return (
+                        <button
+                          key={s.plateId}
+                          type="button"
+                          onClick={() =>
+                            setSetupPlateIds((prev) =>
+                              prev.includes(s.plateId)
+                                ? prev.filter((x) => x !== s.plateId)
+                                : [...prev, s.plateId],
+                            )
+                          }
+                          className={`flex w-full items-center gap-2 rounded-lg border px-2 py-1.5 text-left text-[11px] transition ${
+                            picked
+                              ? 'border-[#7DD1FF]/60 bg-[#7DD1FF]/15 text-[#7DD1FF]'
+                              : 'border-slate-800 bg-[#0b0f17] text-slate-300 hover:border-slate-700'
+                          }`}
+                        >
+                          {picked ? (
+                            <CheckSquare className="h-3.5 w-3.5 shrink-0" />
+                          ) : (
+                            <Square className="h-3.5 w-3.5 shrink-0 text-slate-500" />
+                          )}
+                          <span className="min-w-0 flex-1 truncate">{s.title}</span>
+                          <span className="shrink-0 font-mono text-[10px] text-slate-400">
+                            {count}
+                          </span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              </div>
+
+              <div className="space-y-3 rounded-2xl border border-slate-800 bg-[#0f1623] p-4 shadow-lg">
+                <h2 className="text-sm font-bold text-slate-100">
+                  2. Số chi tiết & chế độ kiểm tra
+                </h2>
+
+                <div className="flex flex-wrap gap-1.5">
+                  {SESSION_SIZES.map((sz) => (
+                    <button
+                      key={String(sz.value)}
+                      type="button"
+                      onClick={() => applySampleSizeToPreview(sz.value, false)}
+                      className={`rounded-lg border px-2.5 py-1 text-[11px] font-medium transition ${
+                        sessionSize === sz.value
+                          ? 'border-[#7DD1FF] bg-[#7DD1FF]/20 text-[#7DD1FF]'
+                          : 'border-slate-700 bg-[#0b0f17] text-slate-300 hover:border-slate-500'
+                      }`}
+                    >
+                      {sz.label}
+                    </button>
+                  ))}
+                </div>
+
+                <div className="flex items-center gap-3">
+                  <input
+                    type="range"
+                    min={1}
+                    max={Math.max(1, previewPool.length)}
+                    value={Math.min(
+                      Math.max(1, checkedPreviewEntries.length || 1),
+                      Math.max(1, previewPool.length),
+                    )}
+                    disabled={previewPool.length === 0}
+                    onChange={(e) => applySampleSizeToPreview(Number(e.target.value), false)}
+                    className="h-1.5 flex-1 cursor-pointer accent-[#7DD1FF]"
+                  />
+                  <input
+                    type="number"
+                    min={1}
+                    max={Math.max(1, previewPool.length)}
+                    value={checkedPreviewEntries.length}
+                    disabled={previewPool.length === 0}
+                    onChange={(e) => {
+                      const val = Number(e.target.value);
+                      if (Number.isFinite(val) && val >= 1) {
+                        applySampleSizeToPreview(val, false);
+                      }
+                    }}
+                    className="w-16 rounded-lg border border-slate-700 bg-[#0b0f17] px-2 py-1 text-center font-mono text-xs text-slate-100"
+                  />
+                  <button
+                    type="button"
+                    disabled={previewPool.length === 0}
+                    onClick={() =>
+                      applySampleSizeToPreview(
+                        sessionSize === 'all' ? 'all' : checkedPreviewEntries.length || 15,
+                        true,
+                      )
+                    }
+                    className="inline-flex items-center gap-1 rounded-lg border border-slate-700 bg-[#0b0f17] px-2.5 py-1.5 text-[11px] font-medium text-slate-200 hover:border-[#7DD1FF]"
+                  >
+                    <Shuffle className="h-3 w-3" />
+                    Đổi mẫu
+                  </button>
+                </div>
+
+                <div className="grid grid-cols-2 gap-1.5 rounded-xl border border-slate-800 bg-[#0b0f17] p-1">
+                  <button
+                    type="button"
+                    onClick={() => setFormat('nameit')}
+                    className={`rounded-lg py-1.5 text-xs font-semibold transition ${
+                      format === 'nameit' ? 'bg-[#7DD1FF] text-slate-950' : 'text-slate-400 hover:text-slate-100'
+                    }`}
+                  >
+                    Name It (Ô chữ)
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setFormat('mcq')}
+                    className={`rounded-lg py-1.5 text-xs font-semibold transition ${
+                      format === 'mcq' ? 'bg-[#7DD1FF] text-slate-950' : 'text-slate-400 hover:text-slate-100'
+                    }`}
+                  >
+                    MCQ 2 · Tên
+                  </button>
+                </div>
+
+                <label className="flex cursor-pointer items-center gap-2 text-xs text-slate-300">
+                  <input
+                    type="checkbox"
+                    checked={shuffleOnStart}
+                    onChange={(e) => setShuffleOnStart(e.target.checked)}
+                    className="h-3.5 w-3.5 rounded accent-[#7DD1FF]"
+                  />
+                  Trộn ngẫu nhiên thứ tự khi bắt đầu
+                </label>
+
+                <button
+                  type="button"
+                  disabled={checkedPreviewEntries.length === 0 || loadingPreviewPool}
+                  onClick={startFromPreviewSelection}
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#7DD1FF] px-4 py-2.5 text-sm font-bold text-slate-950 transition hover:bg-sky-300 disabled:opacity-40"
+                >
+                  <Play className="h-4 w-4" />
+                  Bắt đầu kiểm tra ({checkedPreviewEntries.length} chi tiết)
+                </button>
+              </div>
+            </div>
+
+            {/* RIGHT: Step 3 — Live Preview Checklist */}
+            <div className="flex min-h-[420px] flex-1 flex-col rounded-2xl border border-slate-800 bg-[#0f1623] p-4 shadow-lg">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <h2 className="text-sm font-bold text-slate-100">
+                    3. Danh sách chi tiết sẽ kiểm tra ({checkedPreviewEntries.length}/{previewPool.length})
+                  </h2>
+                  <p className="text-[11px] text-slate-400">
+                    Tick/bỏ tick trực tiếp từng chi tiết trước khi bấm Bắt đầu.
+                  </p>
+                </div>
+                <div className="flex items-center gap-1.5">
+                  <button
+                    type="button"
+                    disabled={previewPool.length === 0}
+                    onClick={() =>
+                      setPreviewCheckedIds(new Set(visiblePreviewEntries.map(buildEntryKey)))
+                    }
+                    className="rounded-md border border-slate-700 bg-[#0b0f17] px-2 py-1 text-[11px] text-slate-200 hover:border-[#7DD1FF]"
+                  >
+                    Chọn tất cả
+                  </button>
+                  <button
+                    type="button"
+                    disabled={previewPool.length === 0}
+                    onClick={() => setPreviewCheckedIds(new Set())}
+                    className="rounded-md border border-slate-700 bg-[#0b0f17] px-2 py-1 text-[11px] text-slate-300 hover:border-amber-400"
+                  >
+                    Bỏ chọn hết
+                  </button>
+                </div>
+              </div>
+
+              <div className="relative mt-3">
+                <Search className="pointer-events-none absolute left-2.5 top-2 h-3.5 w-3.5 text-slate-500" />
+                <input
+                  type="text"
+                  value={previewSearch}
+                  onChange={(e) => setPreviewSearch(e.target.value)}
+                  placeholder="Tìm chi tiết giải phẫu trong danh sách…"
+                  className="w-full rounded-lg border border-slate-700 bg-[#0b0f17] py-1.5 pl-8 pr-2.5 text-xs text-slate-100 placeholder:text-slate-500 focus:border-[#7DD1FF] focus:outline-none"
+                />
+              </div>
+
+              {loadingPreviewPool ? (
+                <div className="flex flex-1 flex-col items-center justify-center gap-2 py-12 text-slate-400">
+                  <Loader2 className="h-6 w-6 animate-spin text-[#7DD1FF]" />
+                  <p className="text-xs">Đang tải danh sách chi tiết từ {setupCandidateSummaries.length} ảnh…</p>
+                </div>
+              ) : visiblePreviewEntries.length === 0 ? (
+                <div className="flex flex-1 items-center justify-center py-12 text-xs text-slate-500">
+                  Không có chi tiết phù hợp.
+                </div>
+              ) : (
+                <div className="mt-3 max-h-[540px] flex-1 space-y-1 overflow-y-auto pr-1">
+                  {visiblePreviewEntries.map((entry) => {
+                    const key = buildEntryKey(entry);
+                    const checked = previewCheckedIds.has(key);
+                    const grp = SECTION_ATLAS_GROUPS.find((g) => g.id === entry.atlasGroup);
+                    return (
+                      <button
+                        key={key}
+                        type="button"
+                        onClick={() =>
+                          setPreviewCheckedIds((prev) => {
+                            const next = new Set(prev);
+                            if (next.has(key)) next.delete(key);
+                            else next.add(key);
+                            return next;
+                          })
+                        }
+                        className={`flex w-full items-center gap-2.5 rounded-lg border px-2.5 py-2 text-left text-xs transition ${
+                          checked
+                            ? 'border-[#7DD1FF]/45 bg-[#7DD1FF]/10 text-slate-100'
+                            : 'border-slate-800/80 bg-[#0b0f17] text-slate-400 hover:border-slate-700'
+                        }`}
+                      >
+                        {checked ? (
+                          <CheckSquare className="h-4 w-4 shrink-0 text-[#7DD1FF]" />
+                        ) : (
+                          <Square className="h-4 w-4 shrink-0 text-slate-600" />
+                        )}
+                        <span
+                          className="h-2 w-2 shrink-0 rounded-full"
+                          style={{ backgroundColor: grp?.accent ?? '#64748b' }}
+                        />
+                        <div className="min-w-0 flex-1">
+                          <div className="truncate font-medium">
+                            {stripNumberPrefix(entry.label.text)}
+                          </div>
+                          <div className="truncate text-[10px] text-slate-500">
+                            {entry.plateTitle}
+                          </div>
+                        </div>
+                        <span className="shrink-0 rounded bg-slate-800 px-1.5 py-0.5 text-[10px] text-slate-400">
+                          {entry.label.pin && !entry.label.box ? 'Ghim' : 'Ô che'}
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+          </div>
         </div>
       ) : loadingPool ? (
         <div className="flex flex-1 flex-col items-center justify-center gap-2 text-slate-400">

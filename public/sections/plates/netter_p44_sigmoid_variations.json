@@ -16,5 +16,54 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 44",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 44,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p44_sigmoid_variations_l1",
+      "text": "Dạng điển hình",
+      "box": {
+        "x": 0.216,
+        "y": 0.4896,
+        "w": 0.0785,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 44"
+    },
+    {
+      "id": "netter_p44_sigmoid_variations_l2",
+      "text": "Ngắn, thẳng, đi chếch vào chậu hông",
+      "box": {
+        "x": 0.5207,
+        "y": 0.4896,
+        "w": 0.271,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 44"
+    },
+    {
+      "id": "netter_p44_sigmoid_variations_l3",
+      "text": "Tạo quai về phía bên phải",
+      "box": {
+        "x": 0.1493,
+        "y": 0.8866,
+        "w": 0.1919,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 44"
+    },
+    {
+      "id": "netter_p44_sigmoid_variations_l4",
+      "text": "Chạy lên cao vào ổ bụng",
+      "box": {
+        "x": 0.5674,
+        "y": 0.8873,
+        "w": 0.1833,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 44"
+    }
+  ]
 }

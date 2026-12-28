@@ -16,5 +16,102 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 12",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 12,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p12_oral_pharynx_innervation_l1",
+      "text": "Thần kinh sinh ba (V) — hàm trên (huyệt răng trên)",
+      "box": {
+        "x": 0.4351,
+        "y": 0.1464,
+        "w": 0.2393,
+        "h": 0.041
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 12"
+    },
+    {
+      "id": "netter_p12_oral_pharynx_innervation_l2",
+      "text": "Thần kinh sinh ba (V) — khẩu cái lớn và bé",
+      "box": {
+        "x": 0.4551,
+        "y": 0.1888,
+        "w": 0.2012,
+        "h": 0.0363
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 12"
+    },
+    {
+      "id": "netter_p12_oral_pharynx_innervation_l3",
+      "text": "Thần kinh mặt (VII) — qua TK đá lớn & hạch chân bướm khẩu cái",
+      "box": {
+        "x": 0.4751,
+        "y": 0.2487,
+        "w": 0.3584,
+        "h": 0.0397
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 12"
+    },
+    {
+      "id": "netter_p12_oral_pharynx_innervation_l4",
+      "text": "Thần kinh thiệt hầu (IX) — qua đám rối hầu và nhánh lưỡi",
+      "box": {
+        "x": 0.4751,
+        "y": 0.3139,
+        "w": 0.2603,
+        "h": 0.0646
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 12"
+    },
+    {
+      "id": "netter_p12_oral_pharynx_innervation_l5",
+      "text": "Thần kinh lang thang (X) — nhánh trong TK thanh quản trên",
+      "box": {
+        "x": 0.0637,
+        "y": 0.5057,
+        "w": 0.187,
+        "h": 0.039
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 12"
+    },
+    {
+      "id": "netter_p12_oral_pharynx_innervation_l6",
+      "text": "Thần kinh lang thang (X) và IX — qua đám rối hầu",
+      "box": {
+        "x": 0.3351,
+        "y": 0.5946,
+        "w": 0.1346,
+        "h": 0.0585
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 12"
+    },
+    {
+      "id": "netter_p12_oral_pharynx_innervation_l7",
+      "text": "Thần kinh sinh ba (V3) — hàm dưới qua thần kinh lưỡi",
+      "box": {
+        "x": 0.3513,
+        "y": 0.744,
+        "w": 0.1174,
+        "h": 0.0639
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 12"
+    },
+    {
+      "id": "netter_p12_oral_pharynx_innervation_l8",
+      "text": "Thần kinh mặt (VII) — vị giác qua thừng nhĩ",
+      "box": {
+        "x": 0.3703,
+        "y": 0.8247,
+        "w": 0.3222,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 12"
+    }
+  ]
 }

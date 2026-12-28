@@ -15,5 +15,198 @@
   "attribution": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 8",
   "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
   "sourcePage": 8,
-  "labels": []
+  "labels": [
+    {
+      "id": "mh_ss_s08_tongue_overview_l1",
+      "text": "Nắp thanh môn",
+      "box": {
+        "x": 0.6075,
+        "y": 0.091,
+        "w": 0.1251,
+        "h": 0.031
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 8"
+    },
+    {
+      "id": "mh_ss_s08_tongue_overview_l2",
+      "text": "Nếp lưỡi - nắp thanh môn giữa",
+      "box": {
+        "x": 0.6138,
+        "y": 0.1244,
+        "w": 0.2313,
+        "h": 0.0298
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 8"
+    },
+    {
+      "id": "mh_ss_s08_tongue_overview_l3",
+      "text": "Nếp lưỡi - nắp thanh môn bên",
+      "box": {
+        "x": 0.6289,
+        "y": 0.1577,
+        "w": 0.2252,
+        "h": 0.031
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 8"
+    },
+    {
+      "id": "mh_ss_s08_tongue_overview_l4",
+      "text": "Thung lũng",
+      "box": {
+        "x": 0.6352,
+        "y": 0.1958,
+        "w": 0.0939,
+        "h": 0.0286
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 8"
+    },
+    {
+      "id": "mh_ss_s08_tongue_overview_l5",
+      "text": "Cung và cơ khẩu cái hầu",
+      "box": {
+        "x": 0.6477,
+        "y": 0.2256,
+        "w": 0.1993,
+        "h": 0.0321
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 8"
+    },
+    {
+      "id": "mh_ss_s08_tongue_overview_l6",
+      "text": "Hạnh nhân khẩu cái (cắt)",
+      "box": {
+        "x": 0.6566,
+        "y": 0.2589,
+        "w": 0.2001,
+        "h": 0.0322
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 8"
+    },
+    {
+      "id": "mh_ss_s08_tongue_overview_l7",
+      "text": "Hạnh nhân lưỡi (nang lưỡi)",
+      "box": {
+        "x": 0.6664,
+        "y": 0.297,
+        "w": 0.2118,
+        "h": 0.0298
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 8"
+    },
+    {
+      "id": "mh_ss_s08_tongue_overview_l8",
+      "text": "Cung và cơ khẩu cái lưỡi (cắt)",
+      "box": {
+        "x": 0.6593,
+        "y": 0.3291,
+        "w": 0.2385,
+        "h": 0.0334
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 8"
+    },
+    {
+      "id": "mh_ss_s08_tongue_overview_l9",
+      "text": "Lỗ tịt",
+      "box": {
+        "x": 0.6468,
+        "y": 0.366,
+        "w": 0.0475,
+        "h": 0.031
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 8"
+    },
+    {
+      "id": "mh_ss_s08_tongue_overview_l10",
+      "text": "Rãnh tận cùng",
+      "box": {
+        "x": 0.6343,
+        "y": 0.4006,
+        "w": 0.1207,
+        "h": 0.0286
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 8"
+    },
+    {
+      "id": "mh_ss_s08_tongue_overview_l11",
+      "text": "Nhú đài",
+      "box": {
+        "x": 0.62,
+        "y": 0.4363,
+        "w": 0.068,
+        "h": 0.0239
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 8"
+    },
+    {
+      "id": "mh_ss_s08_tongue_overview_l12",
+      "text": "Nhú lá",
+      "box": {
+        "x": 0.6129,
+        "y": 0.4958,
+        "w": 0.0582,
+        "h": 0.0239
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 8"
+    },
+    {
+      "id": "mh_ss_s08_tongue_overview_l13",
+      "text": "Nhú chỉ",
+      "box": {
+        "x": 0.6076,
+        "y": 0.5873,
+        "w": 0.0624,
+        "h": 0.0207
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 8"
+    },
+    {
+      "id": "mh_ss_s08_tongue_overview_l14",
+      "text": "Nhú nấm",
+      "box": {
+        "x": 0.6075,
+        "y": 0.6899,
+        "w": 0.0778,
+        "h": 0.0274
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 8"
+    },
+    {
+      "id": "mh_ss_s08_tongue_overview_l15",
+      "text": "Rãnh giữa",
+      "box": {
+        "x": 0.6075,
+        "y": 0.7244,
+        "w": 0.0876,
+        "h": 0.0286
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 8"
+    },
+    {
+      "id": "mh_ss_s08_tongue_overview_l16",
+      "text": "Đầu lưỡi",
+      "box": {
+        "x": 0.1048,
+        "y": 0.8649,
+        "w": 0.0395,
+        "h": 0.0274
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 8"
+    }
+  ]
 }

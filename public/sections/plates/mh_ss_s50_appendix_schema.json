@@ -15,5 +15,90 @@
   "attribution": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 50",
   "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
   "sourcePage": 50,
-  "labels": []
+  "labels": [
+    {
+      "id": "mh_ss_s50_appendix_schema_l1",
+      "text": "Tuyến Lieberkuhn",
+      "box": {
+        "x": 0.4905,
+        "y": 0.1553,
+        "w": 0.1574,
+        "h": 0.0322
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 50"
+    },
+    {
+      "id": "mh_ss_s50_appendix_schema_l2",
+      "text": "Lớp đệm",
+      "box": {
+        "x": 0.387,
+        "y": 0.1649,
+        "w": 0.0814,
+        "h": 0.0322
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 50"
+    },
+    {
+      "id": "mh_ss_s50_appendix_schema_l3",
+      "text": "Biểu mô",
+      "box": {
+        "x": 0.6718,
+        "y": 0.2196,
+        "w": 0.0779,
+        "h": 0.031
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 50"
+    },
+    {
+      "id": "mh_ss_s50_appendix_schema_l4",
+      "text": "Vỏ ngoài",
+      "box": {
+        "x": 0.2146,
+        "y": 0.6839,
+        "w": 0.0824,
+        "h": 0.0322
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 50"
+    },
+    {
+      "id": "mh_ss_s50_appendix_schema_l5",
+      "text": "Nang bạch huyết",
+      "box": {
+        "x": 0.1816,
+        "y": 0.797,
+        "w": 0.1404,
+        "h": 0.0346
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 50"
+    },
+    {
+      "id": "mh_ss_s50_appendix_schema_l6",
+      "text": "Tầng dưới niêm mạc",
+      "box": {
+        "x": 0.3844,
+        "y": 0.8791,
+        "w": 0.1701,
+        "h": 0.0334
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 50"
+    },
+    {
+      "id": "mh_ss_s50_appendix_schema_l7",
+      "text": "Tầng cơ",
+      "box": {
+        "x": 0.625,
+        "y": 0.818,
+        "w": 0.072,
+        "h": 0.028
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 50"
+    }
+  ]
 }

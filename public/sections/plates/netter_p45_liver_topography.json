@@ -15,5 +15,114 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 45",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 45,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p45_liver_topography_l1",
+      "text": "Mặt phẳng giữa bên",
+      "box": {
+        "x": 0.1931,
+        "y": 0.143,
+        "w": 0.0853,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 45"
+    },
+    {
+      "id": "netter_p45_liver_topography_l2",
+      "text": "Mặt phẳng ngang môn vị",
+      "box": {
+        "x": 0.4921,
+        "y": 0.1417,
+        "w": 0.1043,
+        "h": 0.0308
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 45"
+    },
+    {
+      "id": "netter_p45_liver_topography_l3",
+      "text": "Cơ hoành",
+      "box": {
+        "x": 0.1502,
+        "y": 0.1928,
+        "w": 0.0767,
+        "h": 0.0148
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 45"
+    },
+    {
+      "id": "netter_p45_liver_topography_l4",
+      "text": "Gan phủ bởi cơ hoành, màng phổi và phổi (gõ đục)",
+      "box": {
+        "x": 0.0807,
+        "y": 0.2615,
+        "w": 0.0843,
+        "h": 0.0759
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 45"
+    },
+    {
+      "id": "netter_p45_liver_topography_l5",
+      "text": "Gan phủ bởi cơ hoành và màng phổi (gõ chắc)",
+      "box": {
+        "x": 0.0874,
+        "y": 0.3564,
+        "w": 0.0776,
+        "h": 0.0766
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 45"
+    },
+    {
+      "id": "netter_p45_liver_topography_l6",
+      "text": "Gan phủ bởi cơ hoành (gõ chắc hay vang âm ruột)",
+      "box": {
+        "x": 0.0874,
+        "y": 0.4526,
+        "w": 0.0795,
+        "h": 0.0746
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 45"
+    },
+    {
+      "id": "netter_p45_liver_topography_l7",
+      "text": "Túi mật",
+      "box": {
+        "x": 0.156,
+        "y": 0.5468,
+        "w": 0.0633,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 45"
+    },
+    {
+      "id": "netter_p45_liver_topography_l8",
+      "text": "Gan",
+      "box": {
+        "x": 0.1855,
+        "y": 0.573,
+        "w": 0.0386,
+        "h": 0.0141
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 45"
+    },
+    {
+      "id": "netter_p45_liver_topography_l9",
+      "text": "Bờ dưới gan",
+      "box": {
+        "x": 0.7607,
+        "y": 0.7117,
+        "w": 0.0919,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 45"
+    }
+  ]
 }

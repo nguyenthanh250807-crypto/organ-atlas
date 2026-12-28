@@ -16,5 +16,306 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 47,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p47_liver_in_situ_variations_l1",
+      "text": "Dây chằng tròn gan (tĩnh mạch rốn đã bịt)",
+      "box": {
+        "x": 0.2979,
+        "y": 0.1188,
+        "w": 0.1624,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l2",
+      "text": "Thùy gan trái",
+      "box": {
+        "x": 0.6645,
+        "y": 0.1242,
+        "w": 0.1024,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l3",
+      "text": "Thùy vuông",
+      "box": {
+        "x": 0.3455,
+        "y": 0.1498,
+        "w": 0.0824,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l4",
+      "text": "Thùy đuôi nhìn thấy qua mạc nối nhỏ",
+      "box": {
+        "x": 0.7455,
+        "y": 0.1558,
+        "w": 0.2166,
+        "h": 0.0303
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l5",
+      "text": "Túi mật",
+      "box": {
+        "x": 0.3302,
+        "y": 0.1679,
+        "w": 0.0634,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l6",
+      "text": "Thùy phải gan",
+      "box": {
+        "x": 0.0912,
+        "y": 0.1922,
+        "w": 0.11,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l7",
+      "text": "Cửa sổ nhìn trên mạc nối nhỏ (dây chằng gan - tá tràng)",
+      "box": {
+        "x": 0.7626,
+        "y": 0.1935,
+        "w": 0.2195,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l8",
+      "text": "Lỗ mạc nối (Winslow)",
+      "box": {
+        "x": 0.0788,
+        "y": 0.2413,
+        "w": 0.0805,
+        "h": 0.0403
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l9",
+      "text": "Động mạch gan riêng",
+      "box": {
+        "x": 0.795,
+        "y": 0.2319,
+        "w": 0.1614,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l10",
+      "text": "Ống mật chủ",
+      "box": {
+        "x": 0.836,
+        "y": 0.2547,
+        "w": 0.1005,
+        "h": 0.0215
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l11",
+      "text": "Tĩnh mạch cửa",
+      "box": {
+        "x": 0.8569,
+        "y": 0.2837,
+        "w": 0.1148,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l12",
+      "text": "Thận (sau phúc mạc)",
+      "box": {
+        "x": 0.076,
+        "y": 0.3113,
+        "w": 0.0757,
+        "h": 0.0396
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l13",
+      "text": "Mạc nối nhỏ",
+      "box": {
+        "x": 0.8969,
+        "y": 0.3099,
+        "w": 0.0662,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l14",
+      "text": "Lách",
+      "box": {
+        "x": 0.8979,
+        "y": 0.3685,
+        "w": 0.0424,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l15",
+      "text": "Tá tràng",
+      "box": {
+        "x": 0.0836,
+        "y": 0.3765,
+        "w": 0.0671,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l16",
+      "text": "Dạ dày",
+      "box": {
+        "x": 0.8979,
+        "y": 0.3974,
+        "w": 0.0605,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l17",
+      "text": "Mạc nối lớn",
+      "box": {
+        "x": 0.0836,
+        "y": 0.4169,
+        "w": 0.0672,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l18",
+      "text": "Góc kết tràng trái (góc lách)",
+      "box": {
+        "x": 0.9102,
+        "y": 0.421,
+        "w": 0.0786,
+        "h": 0.0416
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l19",
+      "text": "Góc kết tràng phải (góc gan)",
+      "box": {
+        "x": 0.0693,
+        "y": 0.4708,
+        "w": 0.0824,
+        "h": 0.0416
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l20",
+      "text": "Teo hoàn toàn thùy trái",
+      "box": {
+        "x": 0.494,
+        "y": 0.6969,
+        "w": 0.1091,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l21",
+      "text": "Thùy trái rất nhỏ, các ấn sườn sâu",
+      "box": {
+        "x": 0.2388,
+        "y": 0.7076,
+        "w": 0.1319,
+        "h": 0.0276
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l22",
+      "text": "Gan nằm ngang dạng yên ngựa",
+      "box": {
+        "x": 0.7693,
+        "y": 0.7076,
+        "w": 0.1643,
+        "h": 0.0417
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l23",
+      "text": "Mỏm dạng lưỡi của thùy phải",
+      "box": {
+        "x": 0.1893,
+        "y": 0.8739,
+        "w": 0.129,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l24",
+      "text": "Ấn thận rất sâu và chỗ thắt dạng nịt vú",
+      "box": {
+        "x": 0.3626,
+        "y": 0.8705,
+        "w": 0.1653,
+        "h": 0.0329
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    },
+    {
+      "id": "netter_p47_liver_in_situ_variations_l25",
+      "text": "Các rãnh hoành",
+      "box": {
+        "x": 0.7788,
+        "y": 0.886,
+        "w": 0.1214,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 47"
+    }
+  ]
 }

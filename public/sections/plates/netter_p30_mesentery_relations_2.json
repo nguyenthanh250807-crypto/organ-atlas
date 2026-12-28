@@ -16,5 +16,294 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 30,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p30_mesentery_relations_2_l1",
+      "text": "Kết tràng ngang (được nâng lên)",
+      "box": {
+        "x": 0.7598,
+        "y": 0.143,
+        "w": 0.1214,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l2",
+      "text": "Mạc treo kết tràng ngang (được nâng lên)",
+      "box": {
+        "x": 0.7598,
+        "y": 0.1874,
+        "w": 0.1824,
+        "h": 0.0303
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l3",
+      "text": "Mạc nối lớn (được nâng lên)",
+      "box": {
+        "x": 0.0264,
+        "y": 0.2097,
+        "w": 0.1167,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l4",
+      "text": "Hỗng tràng (đã cắt)",
+      "box": {
+        "x": 0.7598,
+        "y": 0.2298,
+        "w": 0.1452,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l5",
+      "text": "Mạc treo ruột non (đã cắt)",
+      "box": {
+        "x": 0.7598,
+        "y": 0.2628,
+        "w": 0.1433,
+        "h": 0.0403
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l6",
+      "text": "Dải tự do",
+      "box": {
+        "x": 0.0693,
+        "y": 0.2776,
+        "w": 0.0729,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l7",
+      "text": "Các túi thừa mạc nối",
+      "box": {
+        "x": 0.0655,
+        "y": 0.3133,
+        "w": 0.0938,
+        "h": 0.0282
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l8",
+      "text": "Góc kết tràng trái (góc lách)",
+      "box": {
+        "x": 0.7598,
+        "y": 0.316,
+        "w": 0.1319,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l9",
+      "text": "Góc kết tràng phải (góc gan)",
+      "box": {
+        "x": 0.0245,
+        "y": 0.3537,
+        "w": 0.1386,
+        "h": 0.0301
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l10",
+      "text": "Kết tràng xuống",
+      "box": {
+        "x": 0.7598,
+        "y": 0.3604,
+        "w": 0.1195,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l11",
+      "text": "Rãnh cạnh kết tràng phải",
+      "box": {
+        "x": 0.0608,
+        "y": 0.4004,
+        "w": 0.1022,
+        "h": 0.0276
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l12",
+      "text": "Rãnh cạnh kết tràng trái",
+      "box": {
+        "x": 0.7703,
+        "y": 0.3964,
+        "w": 0.0956,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l13",
+      "text": "Kết tràng lên",
+      "box": {
+        "x": 0.0683,
+        "y": 0.4459,
+        "w": 0.0977,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l14",
+      "text": "Mạc treo kết tràng xích - ma",
+      "box": {
+        "x": 0.7798,
+        "y": 0.4425,
+        "w": 0.1375,
+        "h": 0.0269
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l15",
+      "text": "Hồi tràng (đã cắt)",
+      "box": {
+        "x": 0.016,
+        "y": 0.4849,
+        "w": 0.1319,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l16",
+      "text": "Kết tràng xích - ma",
+      "box": {
+        "x": 0.7931,
+        "y": 0.4916,
+        "w": 0.1424,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l17",
+      "text": "Manh tràng",
+      "box": {
+        "x": 0.0445,
+        "y": 0.5212,
+        "w": 0.089,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l18",
+      "text": "Trực tràng",
+      "box": {
+        "x": 0.7912,
+        "y": 0.5306,
+        "w": 0.0814,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l19",
+      "text": "Ngách (hố) sau manh tràng",
+      "box": {
+        "x": 0.016,
+        "y": 0.5542,
+        "w": 0.1156,
+        "h": 0.0303
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l20",
+      "text": "Ruột thừa",
+      "box": {
+        "x": 0.0483,
+        "y": 0.6053,
+        "w": 0.0738,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l21",
+      "text": "Ngách (hố) gian xích - ma",
+      "box": {
+        "x": 0.3826,
+        "y": 0.8119,
+        "w": 0.19,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l22",
+      "text": "Niệu quản",
+      "box": {
+        "x": 0.4912,
+        "y": 0.8463,
+        "w": 0.0804,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l23",
+      "text": "Phúc mạc thành",
+      "box": {
+        "x": 0.7036,
+        "y": 0.8786,
+        "w": 0.1224,
+        "h": 0.0167
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    },
+    {
+      "id": "netter_p30_mesentery_relations_2_l24",
+      "text": "Các mạch máu chậu chung và ngoài",
+      "box": {
+        "x": 0.3093,
+        "y": 0.8792,
+        "w": 0.2624,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 30"
+    }
+  ]
 }

@@ -15,5 +15,234 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 27",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 27,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p27_abdomen_regions_l1",
+      "text": "Mặt phẳng ngoài cơ thẳng phải (đường bán nguyệt)",
+      "box": {
+        "x": 0.474,
+        "y": 0.1686,
+        "w": 0.1367,
+        "h": 0.041
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 27"
+    },
+    {
+      "id": "netter_p27_abdomen_regions_l2",
+      "text": "Mặt phẳng ngoài cơ thẳng trái (đường bán nguyệt)",
+      "box": {
+        "x": 0.6226,
+        "y": 0.1693,
+        "w": 0.1367,
+        "h": 0.0403
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 27"
+    },
+    {
+      "id": "netter_p27_abdomen_regions_l3",
+      "text": "Phần tư trên phải",
+      "box": {
+        "x": 0.1312,
+        "y": 0.2278,
+        "w": 0.0738,
+        "h": 0.0343
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 27"
+    },
+    {
+      "id": "netter_p27_abdomen_regions_l4",
+      "text": "Phần tư trên trái",
+      "box": {
+        "x": 0.2312,
+        "y": 0.2278,
+        "w": 0.0615,
+        "h": 0.0269
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 27"
+    },
+    {
+      "id": "netter_p27_abdomen_regions_l5",
+      "text": "Mặt phẳng giữa bên phải",
+      "box": {
+        "x": 0.3979,
+        "y": 0.2372,
+        "w": 0.1148,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 27"
+    },
+    {
+      "id": "netter_p27_abdomen_regions_l6",
+      "text": "Mặt phẳng giữa bên trái",
+      "box": {
+        "x": 0.7274,
+        "y": 0.2372,
+        "w": 0.1081,
+        "h": 0.033
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 27"
+    },
+    {
+      "id": "netter_p27_abdomen_regions_l7",
+      "text": "Phần tư dưới phải",
+      "box": {
+        "x": 0.1293,
+        "y": 0.2843,
+        "w": 0.0585,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 27"
+    },
+    {
+      "id": "netter_p27_abdomen_regions_l8",
+      "text": "Phần tư dưới trái",
+      "box": {
+        "x": 0.2312,
+        "y": 0.2743,
+        "w": 0.0634,
+        "h": 0.0268
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 27"
+    },
+    {
+      "id": "netter_p27_abdomen_regions_l9",
+      "text": "Vùng thượng vị",
+      "box": {
+        "x": 0.1988,
+        "y": 0.464,
+        "w": 0.1091,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 27"
+    },
+    {
+      "id": "netter_p27_abdomen_regions_l10",
+      "text": "Vùng hạ sườn phải",
+      "box": {
+        "x": 0.176,
+        "y": 0.5199,
+        "w": 0.1328,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 27"
+    },
+    {
+      "id": "netter_p27_abdomen_regions_l11",
+      "text": "Vùng hạ sườn trái",
+      "box": {
+        "x": 0.8436,
+        "y": 0.5105,
+        "w": 0.0653,
+        "h": 0.0255
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 27"
+    },
+    {
+      "id": "netter_p27_abdomen_regions_l12",
+      "text": "Mặt phẳng qua môn vị",
+      "box": {
+        "x": 0.1502,
+        "y": 0.5414,
+        "w": 0.1586,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 27"
+    },
+    {
+      "id": "netter_p27_abdomen_regions_l13",
+      "text": "Mặt phẳng dưới sườn",
+      "box": {
+        "x": 0.1521,
+        "y": 0.5757,
+        "w": 0.1482,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 27"
+    },
+    {
+      "id": "netter_p27_abdomen_regions_l14",
+      "text": "Vùng rốn",
+      "box": {
+        "x": 0.2388,
+        "y": 0.6074,
+        "w": 0.0701,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 27"
+    },
+    {
+      "id": "netter_p27_abdomen_regions_l15",
+      "text": "Vùng thắt lưng (bên) trái",
+      "box": {
+        "x": 0.8236,
+        "y": 0.6114,
+        "w": 0.1071,
+        "h": 0.0268
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 27"
+    },
+    {
+      "id": "netter_p27_abdomen_regions_l16",
+      "text": "Vùng thắt lưng (bên) phải",
+      "box": {
+        "x": 0.1293,
+        "y": 0.6329,
+        "w": 0.1776,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 27"
+    },
+    {
+      "id": "netter_p27_abdomen_regions_l17",
+      "text": "Vùng bẹn phải",
+      "box": {
+        "x": 0.2026,
+        "y": 0.7224,
+        "w": 0.1072,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 27"
+    },
+    {
+      "id": "netter_p27_abdomen_regions_l18",
+      "text": "Vùng bẹn trái",
+      "box": {
+        "x": 0.8426,
+        "y": 0.7278,
+        "w": 0.0605,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 27"
+    },
+    {
+      "id": "netter_p27_abdomen_regions_l19",
+      "text": "Vùng hạ vị (mu)",
+      "box": {
+        "x": 0.195,
+        "y": 0.7594,
+        "w": 0.1147,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 27"
+    }
+  ]
 }

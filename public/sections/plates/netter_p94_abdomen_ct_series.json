@@ -18,5 +18,193 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 94",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 94,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p94_abdomen_ct_series_l1",
+      "text": "Thùy gan trái (lát cắt A)",
+      "box": null,
+      "pin": {
+        "x": 0.258,
+        "y": 0.256
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 94"
+    },
+    {
+      "id": "netter_p94_abdomen_ct_series_l2",
+      "text": "Thùy gan phải (lát cắt A)",
+      "box": null,
+      "pin": {
+        "x": 0.13,
+        "y": 0.34
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 94"
+    },
+    {
+      "id": "netter_p94_abdomen_ct_series_l3",
+      "text": "Dạ dày (lát cắt A)",
+      "box": null,
+      "pin": {
+        "x": 0.312,
+        "y": 0.31
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 94"
+    },
+    {
+      "id": "netter_p94_abdomen_ct_series_l4",
+      "text": "Lách (lát cắt A)",
+      "box": null,
+      "pin": {
+        "x": 0.37,
+        "y": 0.345
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 94"
+    },
+    {
+      "id": "netter_p94_abdomen_ct_series_l5",
+      "text": "Tĩnh mạch chủ dưới (lát cắt A)",
+      "box": null,
+      "pin": {
+        "x": 0.214,
+        "y": 0.336
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 94"
+    },
+    {
+      "id": "netter_p94_abdomen_ct_series_l6",
+      "text": "Động mạch chủ bụng (lát cắt A)",
+      "box": null,
+      "pin": {
+        "x": 0.246,
+        "y": 0.335
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 94"
+    },
+    {
+      "id": "netter_p94_abdomen_ct_series_l7",
+      "text": "Thân đốt sống (lát cắt A)",
+      "box": null,
+      "pin": {
+        "x": 0.246,
+        "y": 0.365
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 94"
+    },
+    {
+      "id": "netter_p94_abdomen_ct_series_l8",
+      "text": "Thận phải (lát cắt B)",
+      "box": null,
+      "pin": {
+        "x": 0.655,
+        "y": 0.355
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 94"
+    },
+    {
+      "id": "netter_p94_abdomen_ct_series_l9",
+      "text": "Thận trái (lát cắt B)",
+      "box": null,
+      "pin": {
+        "x": 0.742,
+        "y": 0.356
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 94"
+    },
+    {
+      "id": "netter_p94_abdomen_ct_series_l10",
+      "text": "Kết tràng ngang (lát cắt C)",
+      "box": null,
+      "pin": {
+        "x": 0.215,
+        "y": 0.502
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 94"
+    },
+    {
+      "id": "netter_p94_abdomen_ct_series_l11",
+      "text": "Kết tràng lên (lát cắt C)",
+      "box": null,
+      "pin": {
+        "x": 0.145,
+        "y": 0.545
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 94"
+    },
+    {
+      "id": "netter_p94_abdomen_ct_series_l12",
+      "text": "Kết tràng xuống (lát cắt C)",
+      "box": null,
+      "pin": {
+        "x": 0.356,
+        "y": 0.548
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 94"
+    },
+    {
+      "id": "netter_p94_abdomen_ct_series_l13",
+      "text": "Cơ thẳng bụng (lát cắt C)",
+      "box": null,
+      "pin": {
+        "x": 0.206,
+        "y": 0.494
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 94"
+    },
+    {
+      "id": "netter_p94_abdomen_ct_series_l14",
+      "text": "Hồi tràng (lát cắt D)",
+      "box": null,
+      "pin": {
+        "x": 0.585,
+        "y": 0.54
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 94"
+    },
+    {
+      "id": "netter_p94_abdomen_ct_series_l15",
+      "text": "Động mạch chậu chung phải (lát cắt D)",
+      "box": null,
+      "pin": {
+        "x": 0.668,
+        "y": 0.546
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 94"
+    },
+    {
+      "id": "netter_p94_abdomen_ct_series_l16",
+      "text": "Cơ thắt lưng (lát cắt D)",
+      "box": null,
+      "pin": {
+        "x": 0.615,
+        "y": 0.58
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 94"
+    },
+    {
+      "id": "netter_p94_abdomen_ct_series_l17",
+      "text": "Các cơ lưng sau (lát cắt D)",
+      "box": null,
+      "pin": {
+        "x": 0.625,
+        "y": 0.622
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 94"
+    }
+  ]
 }

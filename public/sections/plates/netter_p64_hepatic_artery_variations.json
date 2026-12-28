@@ -17,5 +17,318 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 64,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p64_hepatic_artery_variations_l1",
+      "text": "Các động mạch ngực trong",
+      "box": {
+        "x": 0.5579,
+        "y": 0.106,
+        "w": 0.1994,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l2",
+      "text": "Các động mạch gan phải, giữa (không hằng định) và trái",
+      "box": {
+        "x": 0.1169,
+        "y": 0.1289,
+        "w": 0.2243,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l3",
+      "text": "Các dây chằng tròn và liềm cùng động mạch",
+      "box": {
+        "x": 0.635,
+        "y": 0.1255,
+        "w": 0.1672,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l4",
+      "text": "Động mạch túi mật",
+      "box": {
+        "x": 0.0445,
+        "y": 0.1646,
+        "w": 0.09,
+        "h": 0.0282
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l5",
+      "text": "Các động mạch vị ngắn",
+      "box": {
+        "x": 0.7474,
+        "y": 0.1592,
+        "w": 0.1748,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l6",
+      "text": "Các động mạch gian sườn",
+      "box": {
+        "x": 0.8264,
+        "y": 0.1787,
+        "w": 0.1176,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l7",
+      "text": "Động mạch vị mạc nối trái",
+      "box": {
+        "x": 0.8283,
+        "y": 0.4647,
+        "w": 0.09,
+        "h": 0.0383
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l8",
+      "text": "Động mạch hoành dưới",
+      "box": {
+        "x": 0.1598,
+        "y": 0.4761,
+        "w": 0.089,
+        "h": 0.0262
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l9",
+      "text": "Động mạch vị - tá tràng",
+      "box": {
+        "x": 0.0474,
+        "y": 0.5138,
+        "w": 0.1766,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l10",
+      "text": "Động mạch vị trái",
+      "box": {
+        "x": 0.834,
+        "y": 0.5145,
+        "w": 0.092,
+        "h": 0.0275
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l11",
+      "text": "Động mạch gan chung",
+      "box": {
+        "x": 0.0569,
+        "y": 0.5354,
+        "w": 0.1671,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l12",
+      "text": "Thân tạng",
+      "box": {
+        "x": 0.834,
+        "y": 0.5455,
+        "w": 0.0805,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l13",
+      "text": "Động mạch tá tụy trên sau",
+      "box": {
+        "x": 0.116,
+        "y": 0.5589,
+        "w": 0.108,
+        "h": 0.0303
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l14",
+      "text": "Động mạch lách",
+      "box": {
+        "x": 0.835,
+        "y": 0.5643,
+        "w": 0.09,
+        "h": 0.0261
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l15",
+      "text": "Động mạch tá tụy trên trước",
+      "box": {
+        "x": 0.1036,
+        "y": 0.5946,
+        "w": 0.1205,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l16",
+      "text": "Động mạch tụy lưng",
+      "box": {
+        "x": 0.834,
+        "y": 0.5939,
+        "w": 0.091,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l17",
+      "text": "Động mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.834,
+        "y": 0.6269,
+        "w": 0.09,
+        "h": 0.0403
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l18",
+      "text": "Động mạch vị phải",
+      "box": {
+        "x": 0.0798,
+        "y": 0.6289,
+        "w": 0.1433,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l19",
+      "text": "Động mạch vị mạc nối phải",
+      "box": {
+        "x": 0.0483,
+        "y": 0.6518,
+        "w": 0.2043,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l20",
+      "text": "Động mạch tụy dưới",
+      "box": {
+        "x": 0.7998,
+        "y": 0.6706,
+        "w": 0.0909,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l21",
+      "text": "Động mạch tá tụy dưới",
+      "box": {
+        "x": 0.1026,
+        "y": 0.676,
+        "w": 0.169,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l22",
+      "text": "Các động mạch mạc nối",
+      "box": {
+        "x": 0.0988,
+        "y": 0.6989,
+        "w": 0.1805,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l23",
+      "text": "Cung động mạch mạc nối",
+      "box": {
+        "x": 0.0893,
+        "y": 0.7298,
+        "w": 0.19,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l24",
+      "text": "Động mạch bao (gan)",
+      "box": {
+        "x": 0.855,
+        "y": 0.7722,
+        "w": 0.091,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l25",
+      "text": "Động mạch gan phải hay gan chung",
+      "box": {
+        "x": 0.0398,
+        "y": 0.818,
+        "w": 0.2719,
+        "h": 0.0135
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    },
+    {
+      "id": "netter_p64_hepatic_artery_variations_l26",
+      "text": "Động mạch gan trái",
+      "box": {
+        "x": 0.0302,
+        "y": 0.8294,
+        "w": 0.1653,
+        "h": 0.0135
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 64"
+    }
+  ]
 }

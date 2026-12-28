@@ -15,5 +15,66 @@
   "attribution": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 24",
   "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
   "sourcePage": 24,
-  "labels": []
+  "labels": [
+    {
+      "id": "mh_ss_s24_stomach_regions_l1",
+      "text": "Đáy vị (Fundus)",
+      "box": {
+        "x": 0.5914,
+        "y": 0.353,
+        "w": 0.0877,
+        "h": 0.0286
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 24"
+    },
+    {
+      "id": "mh_ss_s24_stomach_regions_l2",
+      "text": "Tâm vị (Cardia)",
+      "box": {
+        "x": 0.3173,
+        "y": 0.372,
+        "w": 0.0761,
+        "h": 0.0286
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 24"
+    },
+    {
+      "id": "mh_ss_s24_stomach_regions_l3",
+      "text": "Thân vị (Body)",
+      "box": {
+        "x": 0.5477,
+        "y": 0.5494,
+        "w": 0.0957,
+        "h": 0.0667
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 24"
+    },
+    {
+      "id": "mh_ss_s24_stomach_regions_l4",
+      "text": "Môn vị (Pylorus)",
+      "box": {
+        "x": 0.2655,
+        "y": 0.6232,
+        "w": 0.0886,
+        "h": 0.0346
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 24"
+    },
+    {
+      "id": "mh_ss_s24_stomach_regions_l5",
+      "text": "Hang vị (Antrum)",
+      "box": {
+        "x": 0.3271,
+        "y": 0.941,
+        "w": 0.0868,
+        "h": 0.0286
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 24"
+    }
+  ]
 }

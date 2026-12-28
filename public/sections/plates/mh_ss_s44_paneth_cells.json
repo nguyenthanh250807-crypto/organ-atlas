@@ -15,5 +15,78 @@
   "attribution": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 44",
   "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
   "sourcePage": 44,
-  "labels": []
+  "labels": [
+    {
+      "id": "mh_ss_s44_paneth_cells_l1",
+      "text": "Tế bào đài",
+      "box": {
+        "x": 0.892,
+        "y": 0.218,
+        "w": 0.1,
+        "h": 0.038
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 44"
+    },
+    {
+      "id": "mh_ss_s44_paneth_cells_l2",
+      "text": "Tế bào Paneth",
+      "box": {
+        "x": 0.042,
+        "y": 0.958,
+        "w": 0.146,
+        "h": 0.038
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 44"
+    },
+    {
+      "id": "mh_ss_s44_paneth_cells_l3",
+      "text": "Nguyên bào sợi",
+      "box": {
+        "x": 0.188,
+        "y": 0.946,
+        "w": 0.152,
+        "h": 0.039
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 44"
+    },
+    {
+      "id": "mh_ss_s44_paneth_cells_l4",
+      "text": "Phân bào",
+      "box": {
+        "x": 0.342,
+        "y": 0.958,
+        "w": 0.098,
+        "h": 0.038
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 44"
+    },
+    {
+      "id": "mh_ss_s44_paneth_cells_l5",
+      "text": "Tĩnh mạch",
+      "box": {
+        "x": 0.53,
+        "y": 0.955,
+        "w": 0.105,
+        "h": 0.035
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 44"
+    },
+    {
+      "id": "mh_ss_s44_paneth_cells_l6",
+      "text": "Tế bào nội tiết ruột",
+      "box": {
+        "x": 0.675,
+        "y": 0.958,
+        "w": 0.195,
+        "h": 0.038
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 44"
+    }
+  ]
 }

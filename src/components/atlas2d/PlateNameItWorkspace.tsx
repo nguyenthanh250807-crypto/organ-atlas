@@ -18,11 +18,15 @@ import {
   HelpCircle,
   Keyboard,
   Lightbulb,
+  ListChecks,
+  ListFilter,
   Lock,
   MapPin,
   Maximize2,
+  Play,
   Plus,
   RotateCcw,
+  Shuffle,
   SkipForward,
   Square,
   Trash2,
@@ -47,6 +51,7 @@ import QuizPanelShell from '../QuizPanelShell';
 import { buildWordSlots, evaluateSlotProgress } from '../../utils/letterSlots';
 import { normalizeAnswer } from '../../utils/matching';
 import { loadMcqWriteExpPref, saveMcqWriteExpPref } from '../../utils/mcq';
+import { loadNameItSetupPref, saveNameItSetupPref } from '../../utils/nameItSetupPref';
 import {
   clampNormalizedBox,
   clampNormalizedPoint,
@@ -390,6 +395,13 @@ export function PlateNameItWorkspace({
   const [selectedSourceGroup, setSelectedSourceGroup] = useState<string>('ALL');
   const [hintsEnabled, setHintsEnabled] = useState<boolean>(true);
   const [writeExpEnabled, setWriteExpEnabled] = useState<boolean>(() => loadMcqWriteExpPref());
+  const [setupEnabled, setSetupEnabled] = useState<boolean>(() => loadNameItSetupPref());
+  const [nameItSetupOpen, setNameItSetupOpen] = useState<boolean>(
+    () => initialMode === 'nameit' && loadNameItSetupPref()
+  );
+  const [setupLimit, setSetupLimit] = useState<number | 'all'>('all');
+  const [setupOrderIds, setSetupOrderIds] = useState<string[]>([]);
+  const [setupCheckedIds, setSetupCheckedIds] = useState<Set<string>>(() => new Set());
 
   // Quiz session state
   const [sessionSeed, setSessionSeed] = useState<number>(1);
@@ -611,15 +623,85 @@ export function PlateNameItWorkspace({
     [queueIds, sessionOutcomes]
   );
 
+  // Sync setup preview order & default checked items whenever filteredPool changes
+  useEffect(() => {
+    const ids = filteredPool.map((item) => item.id);
+    setSetupOrderIds(ids);
+    const take = setupLimit === 'all' ? ids.length : Math.min(setupLimit, ids.length);
+    setSetupCheckedIds(new Set(ids.slice(0, take)));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [workingPlate.plateId, coreOnly, selectedSourceGroup, filteredPool.length]);
+
+  const orderedSetupLabels = useMemo(() => {
+    const list: SectionLabel[] = [];
+    for (const id of setupOrderIds) {
+      const lbl = labelMap.get(id);
+      if (lbl && filteredPool.some((f) => f.id === id)) {
+        list.push(lbl);
+      }
+    }
+    return list.length > 0 ? list : filteredPool;
+  }, [setupOrderIds, labelMap, filteredPool]);
+
+  const checkedSetupIds = useMemo(
+    () => orderedSetupLabels.map((l) => l.id).filter((id) => setupCheckedIds.has(id)),
+    [orderedSetupLabels, setupCheckedIds]
+  );
+
+  const toggleSetupEnabled = useCallback(() => {
+    setSetupEnabled((prev) => {
+      const next = !prev;
+      saveNameItSetupPref(next);
+      return next;
+    });
+  }, []);
+
+  const applySetupLimit = useCallback(
+    (limit: number | 'all', reshuffle = false) => {
+      setSetupLimit(limit);
+      const base = reshuffle
+        ? seededShuffle(
+            filteredPool.map((l) => l.id),
+            `${workingPlate.plateId}:pick:${Date.now()}`
+          )
+        : setupOrderIds.length > 0
+          ? setupOrderIds
+          : filteredPool.map((l) => l.id);
+      if (reshuffle) setSetupOrderIds(base);
+      const take = limit === 'all' ? base.length : Math.min(Math.max(1, limit), base.length);
+      setSetupCheckedIds(new Set(base.slice(0, take)));
+    },
+    [filteredPool, setupOrderIds, workingPlate.plateId]
+  );
+
+  const startNameItFromSetup = useCallback(() => {
+    if (checkedSetupIds.length === 0) return;
+    clearAdvanceTimer();
+    const shuffled = seededShuffle(checkedSetupIds, `${workingPlate.plateId}:custom:${Date.now()}`);
+    setQueueIds(shuffled);
+    setCurrentIndex(0);
+    setSessionOutcomes({});
+    setStreak(0);
+    setBestStreak(0);
+    setElapsedSeconds(0);
+    setSessionCompleted(false);
+    setTypedInput('');
+    setNameItFeedback(null);
+    setMcqSelectedOptionId(null);
+    setMcqAwaitingNext(false);
+    setNameItSetupOpen(false);
+  }, [checkedSetupIds, clearAdvanceTimer, workingPlate.plateId]);
+
   // Running quiz timer
   useEffect(() => {
     if (!isTestMode(mode) || sessionCompleted || queueIds.length === 0) return;
+    if (mode === 'nameit' && nameItSetupOpen) return;
     if (mode === 'mcq-fn' && !isMcqFnUnlocked) return;
     const intervalId = window.setInterval(() => {
       setElapsedSeconds((prev) => prev + 1);
     }, 1000);
     return () => window.clearInterval(intervalId);
-  }, [mode, sessionCompleted, queueIds.length, isMcqFnUnlocked]);
+  }, [mode, sessionCompleted, queueIds.length, isMcqFnUnlocked, nameItSetupOpen]);
 
   // Switch mode helper (enforces hideLabels default on test modes)
   const handleModeChange = useCallback(
@@ -628,11 +710,14 @@ export function PlateNameItWorkspace({
       setMode(nextMode);
       if (isTestMode(nextMode)) {
         setHideLabels(true);
+        if (nextMode === 'nameit' && setupEnabled) {
+          setNameItSetupOpen(true);
+        }
       } else {
         setHideLabels(false);
       }
     },
-    [clearAdvanceTimer]
+    [clearAdvanceTimer, setupEnabled]
   );
 
   // Move to next unanswered question or complete session
@@ -706,10 +791,10 @@ export function PlateNameItWorkspace({
 
   // Auto-focus hidden input in Name-It mode when question changes
   useEffect(() => {
-    if (mode === 'nameit' && currentQuestionLabel && !sessionCompleted && !zoomModalOpen) {
+    if (mode === 'nameit' && !nameItSetupOpen && currentQuestionLabel && !sessionCompleted && !zoomModalOpen) {
       hiddenInputRef.current?.focus();
     }
-  }, [mode, currentQuestionLabel, sessionCompleted, zoomModalOpen]);
+  }, [mode, nameItSetupOpen, currentQuestionLabel, sessionCompleted, zoomModalOpen]);
 
   const completeNameItCorrect = useCallback(
     (label: SectionLabel) => {
@@ -1402,7 +1487,13 @@ export function PlateNameItWorkspace({
 
   // Reusable Stage Canvas Renderer (used in main view AND Zoom Modal)
   const activeFocusOrigin = useMemo<{ x: number; y: number } | null>(() => {
-    if (!autoFocusTarget || !isTestMode(mode) || !currentQuestionLabel || sessionCompleted) {
+    if (
+      !autoFocusTarget ||
+      !isTestMode(mode) ||
+      (mode === 'nameit' && nameItSetupOpen) ||
+      !currentQuestionLabel ||
+      sessionCompleted
+    ) {
       return null;
     }
     if (currentQuestionLabel.pin) {
@@ -1415,7 +1506,7 @@ export function PlateNameItWorkspace({
       };
     }
     return null;
-  }, [autoFocusTarget, mode, currentQuestionLabel, sessionCompleted]);
+  }, [autoFocusTarget, mode, nameItSetupOpen, currentQuestionLabel, sessionCompleted]);
 
   const renderStageCanvas = (isModal: boolean) => {
     const imgClasses = isModal
@@ -1788,18 +1879,43 @@ export function PlateNameItWorkspace({
           </div>
 
           {mode === 'nameit' && (
-            <button
-              type="button"
-              onClick={() => setHintsEnabled((prev) => !prev)}
-              className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-medium transition ${
-                hintsEnabled
-                  ? 'border-sky-500/50 bg-sky-500/15 text-[#7DD1FF]'
-                  : 'border-slate-700 bg-slate-900 text-slate-400 hover:text-slate-200'
-              }`}
-            >
-              <Lightbulb className="h-3 w-3" />
-              Hints: {hintsEnabled ? 'BẬT' : 'TẮT'}
-            </button>
+            <>
+              <button
+                type="button"
+                onClick={toggleSetupEnabled}
+                className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-medium transition ${
+                  setupEnabled
+                    ? 'border-emerald-500/50 bg-emerald-500/15 text-emerald-200'
+                    : 'border-slate-700 bg-slate-900 text-slate-400 hover:text-slate-200'
+                }`}
+                title="Bật/tắt bước chọn số câu và xem trước danh sách trước khi làm Name It"
+              >
+                <ListFilter className="h-3 w-3" />
+                Chọn trước: {setupEnabled ? 'BẬT' : 'TẮT'}
+              </button>
+              {!nameItSetupOpen && (
+                <button
+                  type="button"
+                  onClick={() => setNameItSetupOpen(true)}
+                  className="inline-flex items-center gap-1 rounded-lg border border-[#7DD1FF]/50 bg-[#7DD1FF]/10 px-2 py-1 text-[11px] font-medium text-[#7DD1FF] hover:bg-[#7DD1FF]/20"
+                >
+                  <ListChecks className="h-3 w-3" />
+                  Chọn list
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={() => setHintsEnabled((prev) => !prev)}
+                className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-medium transition ${
+                  hintsEnabled
+                    ? 'border-sky-500/50 bg-sky-500/15 text-[#7DD1FF]'
+                    : 'border-slate-700 bg-slate-900 text-slate-400 hover:text-slate-200'
+                }`}
+              >
+                <Lightbulb className="h-3 w-3" />
+                Hints: {hintsEnabled ? 'BẬT' : 'TẮT'}
+              </button>
+            </>
           )}
         </div>
       </div>
@@ -2053,6 +2169,136 @@ export function PlateNameItWorkspace({
   // Tab 2: Name-It (Letter Slots)
   const renderNameItTab = () => {
     if (allTestableLabels.length === 0) return renderUntestableBanner();
+    if (nameItSetupOpen) {
+      return (
+        <div className="space-y-3">
+          {renderQuizMetaBar()}
+          <div className="space-y-3 rounded-xl border border-slate-800 bg-[#0b0f17] p-3">
+            <div>
+              <h3 className="text-xs font-bold text-slate-100">
+                Chọn số chi tiết & xem danh sách trước khi làm
+              </h3>
+              <p className="mt-0.5 text-[11px] text-slate-400">
+                Tick/bỏ tick từng nhãn muốn kiểm tra trên ảnh này. Tắt nút <strong className="text-slate-200">Chọn trước</strong> ở trên để vào thẳng lần sau.
+              </p>
+            </div>
+
+            <div className="flex flex-wrap gap-1.5">
+              {([5, 10, 15, 'all'] as const).map((sz) => (
+                <button
+                  key={String(sz)}
+                  type="button"
+                  onClick={() => applySetupLimit(sz, false)}
+                  className={`rounded-md border px-2 py-1 text-[11px] font-medium transition ${
+                    setupLimit === sz
+                      ? 'border-[#7DD1FF] bg-[#7DD1FF]/20 text-[#7DD1FF]'
+                      : 'border-slate-700 bg-[#0f1623] text-slate-300 hover:border-slate-500'
+                  }`}
+                >
+                  {sz === 'all' ? `Tất cả (${filteredPool.length})` : `${sz} nhãn`}
+                </button>
+              ))}
+              <button
+                type="button"
+                onClick={() =>
+                  applySetupLimit(
+                    setupLimit === 'all' ? 'all' : checkedSetupIds.length || 5,
+                    true
+                  )
+                }
+                className="inline-flex items-center gap-1 rounded-md border border-slate-700 bg-[#0f1623] px-2 py-1 text-[11px] text-slate-200 hover:border-[#7DD1FF]"
+              >
+                <Shuffle className="h-3 w-3" />
+                Đổi mẫu
+              </button>
+            </div>
+
+            <div className="flex items-center gap-2">
+              <input
+                type="range"
+                min={1}
+                max={Math.max(1, filteredPool.length)}
+                value={Math.min(Math.max(1, checkedSetupIds.length || 1), Math.max(1, filteredPool.length))}
+                onChange={(e) => applySetupLimit(Number(e.target.value), false)}
+                className="h-1.5 flex-1 cursor-pointer accent-[#7DD1FF]"
+              />
+              <span className="w-12 text-right font-mono text-[11px] text-[#7DD1FF]">
+                {checkedSetupIds.length}/{filteredPool.length}
+              </span>
+            </div>
+
+            <button
+              type="button"
+              disabled={checkedSetupIds.length === 0}
+              onClick={startNameItFromSetup}
+              className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#7DD1FF] px-3 py-2 text-xs font-bold text-slate-950 transition hover:bg-sky-300 disabled:opacity-40"
+            >
+              <Play className="h-3.5 w-3.5" />
+              Bắt đầu Name It ({checkedSetupIds.length} chi tiết)
+            </button>
+
+            <div className="flex items-center justify-between text-[11px]">
+              <span className="font-semibold text-slate-300">
+                Danh sách sẽ kiểm tra
+              </span>
+              <div className="flex gap-1.5">
+                <button
+                  type="button"
+                  onClick={() => setSetupCheckedIds(new Set(orderedSetupLabels.map((l) => l.id)))}
+                  className="text-[#7DD1FF] hover:underline"
+                >
+                  Chọn hết
+                </button>
+                <span className="text-slate-600">·</span>
+                <button
+                  type="button"
+                  onClick={() => setSetupCheckedIds(new Set())}
+                  className="text-slate-400 hover:text-amber-300 hover:underline"
+                >
+                  Bỏ hết
+                </button>
+              </div>
+            </div>
+
+            <div className="max-h-48 space-y-1 overflow-y-auto pr-1">
+              {orderedSetupLabels.map((lbl) => {
+                const checked = setupCheckedIds.has(lbl.id);
+                return (
+                  <button
+                    key={lbl.id}
+                    type="button"
+                    onClick={() =>
+                      setSetupCheckedIds((prev) => {
+                        const next = new Set(prev);
+                        if (next.has(lbl.id)) next.delete(lbl.id);
+                        else next.add(lbl.id);
+                        return next;
+                      })
+                    }
+                    className={`flex w-full items-center gap-2 rounded-lg border px-2 py-1.5 text-left text-[11px] transition ${
+                      checked
+                        ? 'border-[#7DD1FF]/45 bg-[#7DD1FF]/10 text-slate-100'
+                        : 'border-slate-800 bg-[#0f1623] text-slate-400 hover:border-slate-700'
+                    }`}
+                  >
+                    <span
+                      className={`flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded border ${
+                        checked
+                          ? 'border-[#7DD1FF] bg-[#7DD1FF] text-slate-950'
+                          : 'border-slate-600'
+                      }`}
+                    >
+                      {checked && <Check className="h-2.5 w-2.5" />}
+                    </span>
+                    <span className="min-w-0 flex-1 truncate">{lbl.text}</span>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      );
+    }
     if (sessionCompleted) return renderSessionCompleted();
     if (!currentQuestionLabel || !activeNameItTarget || !activeSlotProgress) {
       return (
@@ -2841,7 +3087,7 @@ export function PlateNameItWorkspace({
 
         <div
           onClick={() => {
-            if (mode === 'nameit' && !sessionCompleted && !zoomModalOpen) {
+            if (mode === 'nameit' && !nameItSetupOpen && !sessionCompleted && !zoomModalOpen) {
               hiddenInputRef.current?.focus();
             }
           }}

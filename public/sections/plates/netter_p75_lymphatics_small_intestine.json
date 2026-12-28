@@ -15,5 +15,102 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 75",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 75,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p75_lymphatics_small_intestine_l1",
+      "text": "Thân bạch huyết phải",
+      "box": {
+        "x": 0.055,
+        "y": 0.13,
+        "w": 0.183,
+        "h": 0.023
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 75"
+    },
+    {
+      "id": "netter_p75_lymphatics_small_intestine_l2",
+      "text": "Ống ngực",
+      "box": {
+        "x": 0.735,
+        "y": 0.128,
+        "w": 0.083,
+        "h": 0.024
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 75"
+    },
+    {
+      "id": "netter_p75_lymphatics_small_intestine_l3",
+      "text": "Các hạch tạng",
+      "box": {
+        "x": 0.822,
+        "y": 0.495,
+        "w": 0.123,
+        "h": 0.023
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 75"
+    },
+    {
+      "id": "netter_p75_lymphatics_small_intestine_l4",
+      "text": "Các hạch mạc treo tràng trên",
+      "box": {
+        "x": 0.822,
+        "y": 0.52,
+        "w": 0.133,
+        "h": 0.036
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 75"
+    },
+    {
+      "id": "netter_p75_lymphatics_small_intestine_l5",
+      "text": "Bể dưỡng chấp",
+      "box": {
+        "x": 0.06,
+        "y": 0.602,
+        "w": 0.115,
+        "h": 0.023
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 75"
+    },
+    {
+      "id": "netter_p75_lymphatics_small_intestine_l6",
+      "text": "Thân bạch huyết ruột non",
+      "box": {
+        "x": 0.055,
+        "y": 0.654,
+        "w": 0.14,
+        "h": 0.034
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 75"
+    },
+    {
+      "id": "netter_p75_lymphatics_small_intestine_l7",
+      "text": "Các hạch mạc treo ruột non",
+      "box": {
+        "x": 0.865,
+        "y": 0.654,
+        "w": 0.125,
+        "h": 0.034
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 75"
+    },
+    {
+      "id": "netter_p75_lymphatics_small_intestine_l8",
+      "text": "Các thân bạch huyết thắt lưng phải và trái",
+      "box": {
+        "x": 0.055,
+        "y": 0.72,
+        "w": 0.155,
+        "h": 0.046
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 75"
+    }
+  ]
 }

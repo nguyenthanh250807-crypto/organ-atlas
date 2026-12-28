@@ -16,5 +16,438 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 77,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l1",
+      "text": "Thân giao cảm phải",
+      "box": {
+        "x": 0.0645,
+        "y": 0.141,
+        "w": 0.15,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l2",
+      "text": "Các thân lang thang trước và sau",
+      "box": {
+        "x": 0.8169,
+        "y": 0.1424,
+        "w": 0.1081,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l3",
+      "text": "Ống ngực",
+      "box": {
+        "x": 0.1379,
+        "y": 0.1612,
+        "w": 0.0775,
+        "h": 0.0215
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l4",
+      "text": "Các thần kinh tạng ngực lớn và bé bên phải",
+      "box": {
+        "x": 0.1055,
+        "y": 0.1874,
+        "w": 0.11,
+        "h": 0.0545
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l5",
+      "text": "Động mạch vị trái và đám rối",
+      "box": {
+        "x": 0.8169,
+        "y": 0.1901,
+        "w": 0.1129,
+        "h": 0.0262
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l6",
+      "text": "Hạch tạng",
+      "box": {
+        "x": 0.8179,
+        "y": 0.2224,
+        "w": 0.0824,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l7",
+      "text": "Thần kinh tạng ngực lớn bên trái",
+      "box": {
+        "x": 0.8169,
+        "y": 0.2426,
+        "w": 0.13,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l8",
+      "text": "Thần kinh hoành",
+      "box": {
+        "x": 0.0855,
+        "y": 0.246,
+        "w": 0.129,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l9",
+      "text": "Các động mạch hoành dưới và đám rối",
+      "box": {
+        "x": 0.0674,
+        "y": 0.2716,
+        "w": 0.1471,
+        "h": 0.0268
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l10",
+      "text": "Thần kinh tạng ngực bé bên trái",
+      "box": {
+        "x": 0.8169,
+        "y": 0.2756,
+        "w": 0.1253,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l11",
+      "text": "Động mạch lách và đám rối",
+      "box": {
+        "x": 0.8179,
+        "y": 0.3092,
+        "w": 0.1262,
+        "h": 0.0269
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l12",
+      "text": "Động mạch gan chung và đám rối",
+      "box": {
+        "x": 0.8169,
+        "y": 0.3422,
+        "w": 0.1319,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l13",
+      "text": "Đám rối thượng thận phải",
+      "box": {
+        "x": 0.0864,
+        "y": 0.3644,
+        "w": 0.1271,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l14",
+      "text": "Hạch mạc treo tràng trên và đám rối",
+      "box": {
+        "x": 0.8169,
+        "y": 0.3752,
+        "w": 0.1557,
+        "h": 0.0269
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l15",
+      "text": "Hạch chủ - thận phải",
+      "box": {
+        "x": 0.1264,
+        "y": 0.4021,
+        "w": 0.0872,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l16",
+      "text": "Hạch chủ - thận trái",
+      "box": {
+        "x": 0.8179,
+        "y": 0.4075,
+        "w": 0.1414,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l17",
+      "text": "Thần kinh tạng ngực bé nhất bên phải",
+      "box": {
+        "x": 0.0607,
+        "y": 0.4358,
+        "w": 0.1538,
+        "h": 0.0308
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l18",
+      "text": "Thân giao cảm trái",
+      "box": {
+        "x": 0.8169,
+        "y": 0.4405,
+        "w": 0.1414,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l19",
+      "text": "Động mạch thận phải và đám rối",
+      "box": {
+        "x": 0.0874,
+        "y": 0.4728,
+        "w": 0.1262,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l20",
+      "text": "Đám rối gian mạc treo (chủ)",
+      "box": {
+        "x": 0.8179,
+        "y": 0.4728,
+        "w": 0.11,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l21",
+      "text": "Hạch mạc treo tràng dưới",
+      "box": {
+        "x": 0.8169,
+        "y": 0.5064,
+        "w": 0.1109,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l22",
+      "text": "Các nhánh thông trắng và xám",
+      "box": {
+        "x": 0.0836,
+        "y": 0.5306,
+        "w": 0.1309,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l23",
+      "text": "Động mạch kết tràng trái và đám rối",
+      "box": {
+        "x": 0.8169,
+        "y": 0.5387,
+        "w": 0.1595,
+        "h": 0.0276
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l24",
+      "text": "Bể dưỡng chấp",
+      "box": {
+        "x": 0.0998,
+        "y": 0.565,
+        "w": 0.1147,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l25",
+      "text": "Động mạch mạc treo tràng dưới và đám rối",
+      "box": {
+        "x": 0.8169,
+        "y": 0.5717,
+        "w": 0.1614,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l26",
+      "text": "Hạch giao cảm thắt lưng thứ 3",
+      "box": {
+        "x": 0.0988,
+        "y": 0.6134,
+        "w": 0.1148,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l27",
+      "text": "Động mạch chậu chung trái và đám rối",
+      "box": {
+        "x": 0.8169,
+        "y": 0.6047,
+        "w": 0.1604,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l28",
+      "text": "Động mạch trực tràng trên và đám rối",
+      "box": {
+        "x": 0.8169,
+        "y": 0.6376,
+        "w": 0.1585,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l29",
+      "text": "Các thần kinh tạng thắt lưng thứ 2 và 3",
+      "box": {
+        "x": 0.0674,
+        "y": 0.6477,
+        "w": 0.1471,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l30",
+      "text": "Đám rối hạ vị trên",
+      "box": {
+        "x": 0.8179,
+        "y": 0.6699,
+        "w": 0.1395,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l31",
+      "text": "Niệu quản phải và đám rối",
+      "box": {
+        "x": 0.0369,
+        "y": 0.6834,
+        "w": 0.1766,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l32",
+      "text": "Động mạch tinh hoàn (buồng trứng) phải và đám rối",
+      "box": {
+        "x": 0.0521,
+        "y": 0.7063,
+        "w": 0.1614,
+        "h": 0.0416
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l33",
+      "text": "Các động mạch chậu trong, ngoài và các đám rối",
+      "box": {
+        "x": 0.8169,
+        "y": 0.7029,
+        "w": 0.1309,
+        "h": 0.039
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l34",
+      "text": "Thần kinh tạng thắt lưng thứ 4",
+      "box": {
+        "x": 0.135,
+        "y": 0.752,
+        "w": 0.1167,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l35",
+      "text": "Các thần kinh hạ vị trái và phải đến đám rối hạ vị dưới",
+      "box": {
+        "x": 0.8169,
+        "y": 0.7494,
+        "w": 0.1576,
+        "h": 0.041
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    },
+    {
+      "id": "netter_p77_abdomen_autonomic_nerves_l36",
+      "text": "Hạch giao cảm cùng thứ nhất",
+      "box": {
+        "x": 0.136,
+        "y": 0.7857,
+        "w": 0.1157,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 77"
+    }
+  ]
 }

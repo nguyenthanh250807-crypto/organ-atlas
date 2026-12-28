@@ -15,5 +15,150 @@
   "attribution": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 39",
   "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
   "sourcePage": 39,
-  "labels": []
+  "labels": [
+    {
+      "id": "mh_ss_s39_villus_crypt_schema_l1",
+      "text": "Tuyến Lieberkuhn",
+      "box": {
+        "x": 0.3093,
+        "y": 0.4089,
+        "w": 0.1716,
+        "h": 0.0381
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 39"
+    },
+    {
+      "id": "mh_ss_s39_villus_crypt_schema_l2",
+      "text": "Cơ niêm",
+      "box": {
+        "x": 0.1318,
+        "y": 0.4075,
+        "w": 0.0821,
+        "h": 0.0362
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 39"
+    },
+    {
+      "id": "mh_ss_s39_villus_crypt_schema_l3",
+      "text": "Tế bào biểu mô",
+      "box": {
+        "x": 0.7512,
+        "y": 0.466,
+        "w": 0.0842,
+        "h": 0.0632
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 39"
+    },
+    {
+      "id": "mh_ss_s39_villus_crypt_schema_l4",
+      "text": "Mao mạch bạch huyết",
+      "box": {
+        "x": 0.4852,
+        "y": 0.6089,
+        "w": 0.1109,
+        "h": 0.0644
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 39"
+    },
+    {
+      "id": "mh_ss_s39_villus_crypt_schema_l5",
+      "text": "Tế bào bờ bàn chải",
+      "box": {
+        "x": 0.4111,
+        "y": 0.6708,
+        "w": 0.1885,
+        "h": 0.0405
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 39"
+    },
+    {
+      "id": "mh_ss_s39_villus_crypt_schema_l6",
+      "text": "Tế bào nội tiết ruột",
+      "box": {
+        "x": 0.4102,
+        "y": 0.7101,
+        "w": 0.1171,
+        "h": 0.0358
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 39"
+    },
+    {
+      "id": "mh_ss_s39_villus_crypt_schema_l7",
+      "text": "Mao mạch máu",
+      "box": {
+        "x": 0.7486,
+        "y": 0.7232,
+        "w": 0.1046,
+        "h": 0.0572
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 39"
+    },
+    {
+      "id": "mh_ss_s39_villus_crypt_schema_l8",
+      "text": "Sợi cơ trơn",
+      "box": {
+        "x": 0.4816,
+        "y": 0.7946,
+        "w": 0.1046,
+        "h": 0.0322
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 39"
+    },
+    {
+      "id": "mh_ss_s39_villus_crypt_schema_l9",
+      "text": "Tế bào đài",
+      "box": {
+        "x": 0.7504,
+        "y": 0.828,
+        "w": 0.0993,
+        "h": 0.0322
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 39"
+    },
+    {
+      "id": "mh_ss_s39_villus_crypt_schema_l10",
+      "text": "Lymphô bào",
+      "box": {
+        "x": 0.4084,
+        "y": 0.8363,
+        "w": 0.0779,
+        "h": 0.0334
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 39"
+    },
+    {
+      "id": "mh_ss_s39_villus_crypt_schema_l11",
+      "text": "Tế bào Paneth",
+      "box": {
+        "x": 0.125,
+        "y": 0.855,
+        "w": 0.065,
+        "h": 0.048
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 39"
+    },
+    {
+      "id": "mh_ss_s39_villus_crypt_schema_l12",
+      "text": "Nhung mao",
+      "box": {
+        "x": 0.24,
+        "y": 0.004,
+        "w": 0.115,
+        "h": 0.028
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 39"
+    }
+  ]
 }

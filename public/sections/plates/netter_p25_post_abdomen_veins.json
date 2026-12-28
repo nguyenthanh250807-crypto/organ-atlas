@@ -17,5 +17,474 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 25,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p25_post_abdomen_veins_l1",
+      "text": "Các tĩnh mạch hoành dưới",
+      "box": {
+        "x": 0.1445,
+        "y": 0.1208,
+        "w": 0.1948,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l2",
+      "text": "Cơ hoành",
+      "box": {
+        "x": 0.4979,
+        "y": 0.1222,
+        "w": 0.0757,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l3",
+      "text": "Các tĩnh mạch gan",
+      "box": {
+        "x": 0.6569,
+        "y": 0.1215,
+        "w": 0.1414,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l4",
+      "text": "Tĩnh mạch chủ dưới",
+      "box": {
+        "x": 0.1169,
+        "y": 0.1464,
+        "w": 0.1481,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l5",
+      "text": "Thực quản",
+      "box": {
+        "x": 0.7045,
+        "y": 0.1457,
+        "w": 0.0834,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l6",
+      "text": "Tĩnh mạch thượng thận phải",
+      "box": {
+        "x": 0.0255,
+        "y": 0.1726,
+        "w": 0.1709,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l7",
+      "text": "Các tĩnh mạch thượng thận trái",
+      "box": {
+        "x": 0.7369,
+        "y": 0.1706,
+        "w": 0.1996,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l8",
+      "text": "Tĩnh mạch thận trái",
+      "box": {
+        "x": 0.794,
+        "y": 0.2056,
+        "w": 0.1463,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l9",
+      "text": "Tĩnh mạch thận phải",
+      "box": {
+        "x": 0.0683,
+        "y": 0.2103,
+        "w": 0.0843,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l10",
+      "text": "Các tĩnh mạch buồng trứng (tinh hoàn)",
+      "box": {
+        "x": 0.8017,
+        "y": 0.2305,
+        "w": 0.1109,
+        "h": 0.039
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l11",
+      "text": "Cơ thắt lưng lớn",
+      "box": {
+        "x": 0.0331,
+        "y": 0.244,
+        "w": 0.1195,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l12",
+      "text": "Cơ vuông thắt lưng",
+      "box": {
+        "x": 0.0236,
+        "y": 0.2662,
+        "w": 0.1395,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l13",
+      "text": "Tĩnh mạch dưới sườn",
+      "box": {
+        "x": 0.0683,
+        "y": 0.2904,
+        "w": 0.0852,
+        "h": 0.0269
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l14",
+      "text": "Các tĩnh mạch thắt lưng trên",
+      "box": {
+        "x": 0.8179,
+        "y": 0.2796,
+        "w": 0.1109,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l15",
+      "text": "Các tĩnh mạch thắt lưng phải từ thứ 1 đến thứ 4",
+      "box": {
+        "x": 0.0302,
+        "y": 0.3254,
+        "w": 0.1243,
+        "h": 0.0383
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l16",
+      "text": "Tĩnh mạch chậu chung",
+      "box": {
+        "x": 0.8121,
+        "y": 0.316,
+        "w": 0.091,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l17",
+      "text": "Tĩnh mạch chậu - thắt lưng",
+      "box": {
+        "x": 0.036,
+        "y": 0.3705,
+        "w": 0.1186,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l18",
+      "text": "Tĩnh mạch chậu trong",
+      "box": {
+        "x": 0.8169,
+        "y": 0.3523,
+        "w": 0.0852,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l19",
+      "text": "Tĩnh mạch mông trên",
+      "box": {
+        "x": 0.8083,
+        "y": 0.388,
+        "w": 0.0843,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l20",
+      "text": "Tĩnh mạch mông dưới",
+      "box": {
+        "x": 0.8217,
+        "y": 0.4236,
+        "w": 0.0852,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l21",
+      "text": "Tĩnh mạch thẹn trong",
+      "box": {
+        "x": 0.8207,
+        "y": 0.46,
+        "w": 0.0843,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l22",
+      "text": "Tĩnh mạch chậu ngoài",
+      "box": {
+        "x": 0.8312,
+        "y": 0.4943,
+        "w": 0.0852,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l23",
+      "text": "Tĩnh mạch cùng giữa",
+      "box": {
+        "x": 0.0702,
+        "y": 0.5347,
+        "w": 0.0844,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l24",
+      "text": "Tĩnh mạch trực tràng giữa",
+      "box": {
+        "x": 0.8255,
+        "y": 0.532,
+        "w": 0.111,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l25",
+      "text": "Các tĩnh mạch cùng bên",
+      "box": {
+        "x": 0.0426,
+        "y": 0.5717,
+        "w": 0.1119,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l26",
+      "text": "Tĩnh mạch tử cung",
+      "box": {
+        "x": 0.8064,
+        "y": 0.569,
+        "w": 0.1405,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l27",
+      "text": "Tĩnh mạch bàng quang trên",
+      "box": {
+        "x": 0.814,
+        "y": 0.5919,
+        "w": 0.1234,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l28",
+      "text": "Tĩnh mạch mũ chậu sâu",
+      "box": {
+        "x": 0.8245,
+        "y": 0.6289,
+        "w": 0.0977,
+        "h": 0.0282
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l29",
+      "text": "Tĩnh mạch mũ chậu nông",
+      "box": {
+        "x": 0.0207,
+        "y": 0.6464,
+        "w": 0.1186,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l30",
+      "text": "Tĩnh mạch bịt",
+      "box": {
+        "x": 0.8293,
+        "y": 0.6646,
+        "w": 0.1081,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l31",
+      "text": "Dây chằng tròn tử cung",
+      "box": {
+        "x": 0.8331,
+        "y": 0.6881,
+        "w": 0.0938,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l32",
+      "text": "Tĩnh mạch thượng vị dưới",
+      "box": {
+        "x": 0.7931,
+        "y": 0.75,
+        "w": 0.109,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l33",
+      "text": "Tĩnh mạch thượng vị nông (đã cắt)",
+      "box": {
+        "x": 0.0283,
+        "y": 0.7796,
+        "w": 0.251,
+        "h": 0.0189
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l34",
+      "text": "Đám rối trực tràng quanh cơ",
+      "box": {
+        "x": 0.794,
+        "y": 0.785,
+        "w": 0.1395,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l35",
+      "text": "Tĩnh mạch đùi",
+      "box": {
+        "x": 0.2102,
+        "y": 0.8294,
+        "w": 0.111,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l36",
+      "text": "Đám rối tử cung - âm đạo",
+      "box": {
+        "x": 0.7769,
+        "y": 0.8214,
+        "w": 0.1234,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l37",
+      "text": "Tĩnh mạch hiển lớn",
+      "box": {
+        "x": 0.1931,
+        "y": 0.8537,
+        "w": 0.1471,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l38",
+      "text": "Đám rối bàng quang - niệu đạo",
+      "box": {
+        "x": 0.6874,
+        "y": 0.8584,
+        "w": 0.2166,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    },
+    {
+      "id": "netter_p25_post_abdomen_veins_l39",
+      "text": "Tĩnh mạch thẹn ngoài",
+      "box": {
+        "x": 0.196,
+        "y": 0.8819,
+        "w": 0.1623,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 25"
+    }
+  ]
 }

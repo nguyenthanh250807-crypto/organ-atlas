@@ -16,5 +16,234 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 78,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p78_nerves_stomach_duodenum_1_l1",
+      "text": "Các động mạch hoành dưới phải, trái và các đám rối",
+      "box": {
+        "x": 0.1979,
+        "y": 0.1336,
+        "w": 0.2014,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78"
+    },
+    {
+      "id": "netter_p78_nerves_stomach_duodenum_1_l2",
+      "text": "Nhánh gan của thân lang thang trước",
+      "box": {
+        "x": 0.4674,
+        "y": 0.1444,
+        "w": 0.2681,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78"
+    },
+    {
+      "id": "netter_p78_nerves_stomach_duodenum_1_l3",
+      "text": "Các lá trước và sau của mạc nối bé",
+      "box": {
+        "x": 0.2207,
+        "y": 0.1673,
+        "w": 0.1414,
+        "h": 0.0268
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78"
+    },
+    {
+      "id": "netter_p78_nerves_stomach_duodenum_1_l4",
+      "text": "Thân lang thang trước",
+      "box": {
+        "x": 0.5207,
+        "y": 0.1673,
+        "w": 0.1615,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78"
+    },
+    {
+      "id": "netter_p78_nerves_stomach_duodenum_1_l5",
+      "text": "Nhánh tạng của thân lang thang sau",
+      "box": {
+        "x": 0.5702,
+        "y": 0.1922,
+        "w": 0.2615,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78"
+    },
+    {
+      "id": "netter_p78_nerves_stomach_duodenum_1_l6",
+      "text": "Nhánh tạng của thân lang thang trước",
+      "box": {
+        "x": 0.6379,
+        "y": 0.215,
+        "w": 0.2728,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78"
+    },
+    {
+      "id": "netter_p78_nerves_stomach_duodenum_1_l7",
+      "text": "Thần kinh tạng ngực lớn phải",
+      "box": {
+        "x": 0.1112,
+        "y": 0.2211,
+        "w": 0.1148,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78"
+    },
+    {
+      "id": "netter_p78_nerves_stomach_duodenum_1_l8",
+      "text": "Động mạch vị trái và đám rối",
+      "box": {
+        "x": 0.7007,
+        "y": 0.2372,
+        "w": 0.2148,
+        "h": 0.0189
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78"
+    },
+    {
+      "id": "netter_p78_nerves_stomach_duodenum_1_l9",
+      "text": "Nhánh lang thang từ đám rối gan đến môn vị",
+      "box": {
+        "x": 0.0302,
+        "y": 0.4257,
+        "w": 0.0586,
+        "h": 0.0854
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78"
+    },
+    {
+      "id": "netter_p78_nerves_stomach_duodenum_1_l10",
+      "text": "Đám rối gan",
+      "box": {
+        "x": 0.0502,
+        "y": 0.5199,
+        "w": 0.0957,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78"
+    },
+    {
+      "id": "netter_p78_nerves_stomach_duodenum_1_l11",
+      "text": "Động mạch vị phải và đám rối",
+      "box": {
+        "x": 0.0264,
+        "y": 0.5428,
+        "w": 0.1186,
+        "h": 0.0288
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78"
+    },
+    {
+      "id": "netter_p78_nerves_stomach_duodenum_1_l12",
+      "text": "Nhánh vị trước chính của thân lang thang trước",
+      "box": {
+        "x": 0.7407,
+        "y": 0.6087,
+        "w": 0.1862,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78"
+    },
+    {
+      "id": "netter_p78_nerves_stomach_duodenum_1_l13",
+      "text": "Thần kinh tạng ngực lớn trái",
+      "box": {
+        "x": 0.715,
+        "y": 0.6444,
+        "w": 0.1157,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78"
+    },
+    {
+      "id": "netter_p78_nerves_stomach_duodenum_1_l14",
+      "text": "Thần kinh tạng ngực bé trái",
+      "box": {
+        "x": 0.6883,
+        "y": 0.6787,
+        "w": 0.1148,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78"
+    },
+    {
+      "id": "netter_p78_nerves_stomach_duodenum_1_l15",
+      "text": "Động mạch lách và đám rối",
+      "box": {
+        "x": 0.6521,
+        "y": 0.713,
+        "w": 0.2052,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78"
+    },
+    {
+      "id": "netter_p78_nerves_stomach_duodenum_1_l16",
+      "text": "Hạch tạng và đám rối",
+      "box": {
+        "x": 0.6169,
+        "y": 0.7339,
+        "w": 0.1614,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78"
+    },
+    {
+      "id": "netter_p78_nerves_stomach_duodenum_1_l17",
+      "text": "Đám rối trên các động mạch vị mạc nối",
+      "box": {
+        "x": 0.595,
+        "y": 0.7541,
+        "w": 0.1652,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78"
+    },
+    {
+      "id": "netter_p78_nerves_stomach_duodenum_1_l18",
+      "text": "Động mạch mạc treo tràng trên và đám rối",
+      "box": {
+        "x": 0.596,
+        "y": 0.787,
+        "w": 0.308,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78"
+    },
+    {
+      "id": "netter_p78_nerves_stomach_duodenum_1_l19",
+      "text": "Đám rối trên các động mạch tá - tụy trên trước và dưới trước",
+      "box": {
+        "x": 0.595,
+        "y": 0.8099,
+        "w": 0.2662,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 78"
+    }
+  ]
 }

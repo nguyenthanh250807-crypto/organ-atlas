@@ -16,5 +16,234 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 86,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p86_nerves_liver_biliary_l1",
+      "text": "Thân giao cảm",
+      "box": {
+        "x": 0.775,
+        "y": 0.1706,
+        "w": 0.1138,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86"
+    },
+    {
+      "id": "netter_p86_nerves_liver_biliary_l2",
+      "text": "Hạch gai",
+      "box": {
+        "x": 0.776,
+        "y": 0.2123,
+        "w": 0.0728,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86"
+    },
+    {
+      "id": "netter_p86_nerves_liver_biliary_l3",
+      "text": "Tủy gai ngực",
+      "box": {
+        "x": 0.776,
+        "y": 0.2426,
+        "w": 0.0994,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86"
+    },
+    {
+      "id": "netter_p86_nerves_liver_biliary_l4",
+      "text": "Thần kinh tạng ngực lớn phải",
+      "box": {
+        "x": 0.2331,
+        "y": 0.2722,
+        "w": 0.2176,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86"
+    },
+    {
+      "id": "netter_p86_nerves_liver_biliary_l5",
+      "text": "Thần kinh tạng ngực lớn trái",
+      "box": {
+        "x": 0.776,
+        "y": 0.281,
+        "w": 0.1652,
+        "h": 0.0288
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86"
+    },
+    {
+      "id": "netter_p86_nerves_liver_biliary_l6",
+      "text": "Thân lang thang sau",
+      "box": {
+        "x": 0.3007,
+        "y": 0.2931,
+        "w": 0.151,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86"
+    },
+    {
+      "id": "netter_p86_nerves_liver_biliary_l7",
+      "text": "Thần kinh hoành phải đến cơ hoành và phúc mạc tạng",
+      "box": {
+        "x": 0.2464,
+        "y": 0.3113,
+        "w": 0.2053,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86"
+    },
+    {
+      "id": "netter_p86_nerves_liver_biliary_l8",
+      "text": "Thân lang thang trước",
+      "box": {
+        "x": 0.776,
+        "y": 0.3227,
+        "w": 0.1633,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86"
+    },
+    {
+      "id": "netter_p86_nerves_liver_biliary_l9",
+      "text": "Nhánh gan của thân lang thang trước",
+      "box": {
+        "x": 0.7921,
+        "y": 0.4862,
+        "w": 0.1595,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86"
+    },
+    {
+      "id": "netter_p86_nerves_liver_biliary_l10",
+      "text": "Cơ hoành",
+      "box": {
+        "x": 0.7921,
+        "y": 0.5226,
+        "w": 0.0767,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86"
+    },
+    {
+      "id": "netter_p86_nerves_liver_biliary_l11",
+      "text": "Hạch hoành",
+      "box": {
+        "x": 0.7931,
+        "y": 0.5468,
+        "w": 0.0958,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86"
+    },
+    {
+      "id": "netter_p86_nerves_liver_biliary_l12",
+      "text": "Các hạch tạng",
+      "box": {
+        "x": 0.7921,
+        "y": 0.5717,
+        "w": 0.1119,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86"
+    },
+    {
+      "id": "netter_p86_nerves_liver_biliary_l13",
+      "text": "Động mạch gan chung",
+      "box": {
+        "x": 0.794,
+        "y": 0.5959,
+        "w": 0.1681,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86"
+    },
+    {
+      "id": "netter_p86_nerves_liver_biliary_l14",
+      "text": "Động mạch lách",
+      "box": {
+        "x": 0.794,
+        "y": 0.6208,
+        "w": 0.1253,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86"
+    },
+    {
+      "id": "netter_p86_nerves_liver_biliary_l15",
+      "text": "Đám rối gan trước",
+      "box": {
+        "x": 0.334,
+        "y": 0.6504,
+        "w": 0.132,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86"
+    },
+    {
+      "id": "netter_p86_nerves_liver_biliary_l16",
+      "text": "Đám rối gan sau",
+      "box": {
+        "x": 0.3464,
+        "y": 0.6679,
+        "w": 0.1205,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86"
+    },
+    {
+      "id": "netter_p86_nerves_liver_biliary_l17",
+      "text": "Động mạch chủ",
+      "box": {
+        "x": 0.6188,
+        "y": 0.715,
+        "w": 0.1215,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86"
+    },
+    {
+      "id": "netter_p86_nerves_liver_biliary_l18",
+      "text": "Động mạch vị - tá tràng và đám rối",
+      "box": {
+        "x": 0.5998,
+        "y": 0.7325,
+        "w": 0.0919,
+        "h": 0.0404
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86"
+    },
+    {
+      "id": "netter_p86_nerves_liver_biliary_l19",
+      "text": "Cơ thắt của bóng gan - tụy",
+      "box": {
+        "x": 0.4912,
+        "y": 0.7971,
+        "w": 0.111,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 86"
+    }
+  ]
 }

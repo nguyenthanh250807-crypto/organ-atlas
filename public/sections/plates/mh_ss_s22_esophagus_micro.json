@@ -15,5 +15,66 @@
   "attribution": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 22",
   "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
   "sourcePage": 22,
-  "labels": []
+  "labels": [
+    {
+      "id": "mh_ss_s22_esophagus_micro_l1",
+      "text": "Biểu mô lát tầng",
+      "box": {
+        "x": 0.375,
+        "y": 0.004,
+        "w": 0.23,
+        "h": 0.044
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 22"
+    },
+    {
+      "id": "mh_ss_s22_esophagus_micro_l2",
+      "text": "Lớp đệm",
+      "box": {
+        "x": 0.195,
+        "y": 0.31,
+        "w": 0.105,
+        "h": 0.045
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 22"
+    },
+    {
+      "id": "mh_ss_s22_esophagus_micro_l3",
+      "text": "Cơ trơn",
+      "box": {
+        "x": 0.205,
+        "y": 0.438,
+        "w": 0.1,
+        "h": 0.034
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 22"
+    },
+    {
+      "id": "mh_ss_s22_esophagus_micro_l4",
+      "text": "Tuyến thực quản",
+      "box": {
+        "x": 0.18,
+        "y": 0.665,
+        "w": 0.13,
+        "h": 0.067
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 22"
+    },
+    {
+      "id": "mh_ss_s22_esophagus_micro_l5",
+      "text": "Cơ vân",
+      "box": {
+        "x": 0.208,
+        "y": 0.93,
+        "w": 0.097,
+        "h": 0.038
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 22"
+    }
+  ]
 }

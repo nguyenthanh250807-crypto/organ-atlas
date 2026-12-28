@@ -15,5 +15,198 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 1",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 1,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p01_facial_nerve_parotid_l1",
+      "text": "Các nhánh thái dương",
+      "box": {
+        "x": 0.6921,
+        "y": 0.1161,
+        "w": 0.1653,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 1"
+    },
+    {
+      "id": "netter_p01_facial_nerve_parotid_l2",
+      "text": "Tuyến mang tai",
+      "box": {
+        "x": 0.0702,
+        "y": 0.1693,
+        "w": 0.0681,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 1"
+    },
+    {
+      "id": "netter_p01_facial_nerve_parotid_l3",
+      "text": "Các nhánh gò má",
+      "box": {
+        "x": 0.7217,
+        "y": 0.178,
+        "w": 0.1338,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 1"
+    },
+    {
+      "id": "netter_p01_facial_nerve_parotid_l4",
+      "text": "Thần kinh tai sau",
+      "box": {
+        "x": 0.0579,
+        "y": 0.2278,
+        "w": 0.0805,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 1"
+    },
+    {
+      "id": "netter_p01_facial_nerve_parotid_l5",
+      "text": "Ống tuyến mang tai",
+      "box": {
+        "x": 0.7474,
+        "y": 0.2379,
+        "w": 0.1452,
+        "h": 0.0215
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 1"
+    },
+    {
+      "id": "netter_p01_facial_nerve_parotid_l6",
+      "text": "Thân chính thần kinh mặt (thoát ra từ lỗ trâm - chũm)",
+      "box": {
+        "x": 0.0788,
+        "y": 0.2837,
+        "w": 0.1129,
+        "h": 0.0524
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 1"
+    },
+    {
+      "id": "netter_p01_facial_nerve_parotid_l7",
+      "text": "Các nhánh má",
+      "box": {
+        "x": 0.7217,
+        "y": 0.3025,
+        "w": 0.1128,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 1"
+    },
+    {
+      "id": "netter_p01_facial_nerve_parotid_l8",
+      "text": "Thần kinh cho bụng sau cơ nhị thân và cơ trâm - móng",
+      "box": {
+        "x": 0.0779,
+        "y": 0.3631,
+        "w": 0.1166,
+        "h": 0.0564
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 1"
+    },
+    {
+      "id": "netter_p01_facial_nerve_parotid_l9",
+      "text": "Nhánh bờ hàm dưới",
+      "box": {
+        "x": 0.7112,
+        "y": 0.3644,
+        "w": 0.15,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 1"
+    },
+    {
+      "id": "netter_p01_facial_nerve_parotid_l10",
+      "text": "Nhánh cổ",
+      "box": {
+        "x": 0.6921,
+        "y": 0.4257,
+        "w": 0.0786,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 1"
+    },
+    {
+      "id": "netter_p01_facial_nerve_parotid_l11",
+      "text": "Cơ chân bướm trong",
+      "box": {
+        "x": 0.6283,
+        "y": 0.4943,
+        "w": 0.1519,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 1"
+    },
+    {
+      "id": "netter_p01_facial_nerve_parotid_l12",
+      "text": "Cành xương hàm dưới",
+      "box": {
+        "x": 0.6274,
+        "y": 0.528,
+        "w": 0.1633,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 1"
+    },
+    {
+      "id": "netter_p01_facial_nerve_parotid_l13",
+      "text": "Cơ cắn",
+      "box": {
+        "x": 0.6283,
+        "y": 0.5603,
+        "w": 0.0577,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 1"
+    },
+    {
+      "id": "netter_p01_facial_nerve_parotid_l14",
+      "text": "Mỏm chũm",
+      "box": {
+        "x": 0.1293,
+        "y": 0.5778,
+        "w": 0.089,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 1"
+    },
+    {
+      "id": "netter_p01_facial_nerve_parotid_l15",
+      "text": "Nhánh thái dương mặt",
+      "box": {
+        "x": 0.0693,
+        "y": 0.6538,
+        "w": 0.1671,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 1"
+    },
+    {
+      "id": "netter_p01_facial_nerve_parotid_l16",
+      "text": "Nhánh cổ mặt",
+      "box": {
+        "x": 0.1255,
+        "y": 0.7918,
+        "w": 0.11,
+        "h": 0.0173
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 1"
+    }
+  ]
 }

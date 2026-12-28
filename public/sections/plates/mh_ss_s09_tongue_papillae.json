@@ -15,5 +15,126 @@
   "attribution": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 9",
   "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
   "sourcePage": 9,
-  "labels": []
+  "labels": [
+    {
+      "id": "mh_ss_s09_tongue_papillae_l1",
+      "text": "Nhú dạng chỉ",
+      "box": {
+        "x": 0.8182,
+        "y": 0.1494,
+        "w": 0.168,
+        "h": 0.0441
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 9"
+    },
+    {
+      "id": "mh_ss_s09_tongue_papillae_l2",
+      "text": "Nhú dạng nấm",
+      "box": {
+        "x": 0.0102,
+        "y": 0.2708,
+        "w": 0.185,
+        "h": 0.0429
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 9"
+    },
+    {
+      "id": "mh_ss_s09_tongue_papillae_l3",
+      "text": "Nhú dạng đài",
+      "box": {
+        "x": 0.0352,
+        "y": 0.4137,
+        "w": 0.168,
+        "h": 0.0441
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 9"
+    },
+    {
+      "id": "mh_ss_s09_tongue_papillae_l4",
+      "text": "Lớp đệm",
+      "box": {
+        "x": 0.0129,
+        "y": 0.547,
+        "w": 0.1109,
+        "h": 0.0441
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 9"
+    },
+    {
+      "id": "mh_ss_s09_tongue_papillae_l5",
+      "text": "Nụ vị giác",
+      "box": {
+        "x": 0.045,
+        "y": 0.6815,
+        "w": 0.1306,
+        "h": 0.0441
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 9"
+    },
+    {
+      "id": "mh_ss_s09_tongue_papillae_l6",
+      "text": "Tuyến nước",
+      "box": {
+        "x": 0.1745,
+        "y": 0.8649,
+        "w": 0.1465,
+        "h": 0.0489
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 9"
+    },
+    {
+      "id": "mh_ss_s09_tongue_papillae_l7",
+      "text": "Tuyến nhầy",
+      "box": {
+        "x": 0.3754,
+        "y": 0.872,
+        "w": 0.1483,
+        "h": 0.0489
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 9"
+    },
+    {
+      "id": "mh_ss_s09_tongue_papillae_l8",
+      "text": "Ống bài xuất",
+      "box": {
+        "x": 0.5512,
+        "y": 0.8744,
+        "w": 0.1637,
+        "h": 0.05
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 9"
+    },
+    {
+      "id": "mh_ss_s09_tongue_papillae_l9",
+      "text": "Nang lymphô",
+      "box": {
+        "x": 0.745,
+        "y": 0.8863,
+        "w": 0.102,
+        "h": 0.0774
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 9"
+    },
+    {
+      "id": "mh_ss_s09_tongue_papillae_l10",
+      "text": "Khe",
+      "box": {
+        "x": 0.9218,
+        "y": 0.8803,
+        "w": 0.0555,
+        "h": 0.0358
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 9"
+    }
+  ]
 }

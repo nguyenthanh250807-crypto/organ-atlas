@@ -17,5 +17,210 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 28",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 28,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p28_greater_omentum_l1",
+      "text": "Dây chằng liềm",
+      "box": {
+        "x": 0.4426,
+        "y": 0.1262,
+        "w": 0.1186,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 28"
+    },
+    {
+      "id": "netter_p28_greater_omentum_l2",
+      "text": "Thùy trái gan",
+      "box": {
+        "x": 0.4426,
+        "y": 0.1679,
+        "w": 0.0986,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 28"
+    },
+    {
+      "id": "netter_p28_greater_omentum_l3",
+      "text": "Thùy phải gan",
+      "box": {
+        "x": 0.4426,
+        "y": 0.209,
+        "w": 0.1072,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 28"
+    },
+    {
+      "id": "netter_p28_greater_omentum_l4",
+      "text": "Dạ dày",
+      "box": {
+        "x": 0.4445,
+        "y": 0.2494,
+        "w": 0.0586,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 28"
+    },
+    {
+      "id": "netter_p28_greater_omentum_l5",
+      "text": "Túi mật",
+      "box": {
+        "x": 0.4426,
+        "y": 0.2904,
+        "w": 0.0624,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 28"
+    },
+    {
+      "id": "netter_p28_greater_omentum_l6",
+      "text": "Mạc nối lớn che phủ kết tràng ngang và ruột non",
+      "box": {
+        "x": 0.4445,
+        "y": 0.3294,
+        "w": 0.1948,
+        "h": 0.041
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 28"
+    },
+    {
+      "id": "netter_p28_greater_omentum_l7",
+      "text": "Mạc nối lớn (lật lên)",
+      "box": {
+        "x": 0.196,
+        "y": 0.5031,
+        "w": 0.149,
+        "h": 0.0167
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 28"
+    },
+    {
+      "id": "netter_p28_greater_omentum_l8",
+      "text": "Kết tràng ngang (lật lên)",
+      "box": {
+        "x": 0.1721,
+        "y": 0.5407,
+        "w": 0.1729,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 28"
+    },
+    {
+      "id": "netter_p28_greater_omentum_l9",
+      "text": "Mạc treo kết tràng ngang",
+      "box": {
+        "x": 0.1655,
+        "y": 0.5771,
+        "w": 0.1805,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 28"
+    },
+    {
+      "id": "netter_p28_greater_omentum_l10",
+      "text": "Góc kết tràng trái (góc lách)",
+      "box": {
+        "x": 0.1445,
+        "y": 0.6148,
+        "w": 0.2015,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 28"
+    },
+    {
+      "id": "netter_p28_greater_omentum_l11",
+      "text": "Góc kết tràng phải (góc gan)",
+      "box": {
+        "x": 0.1426,
+        "y": 0.6518,
+        "w": 0.2033,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 28"
+    },
+    {
+      "id": "netter_p28_greater_omentum_l12",
+      "text": "Ruột non (hỗng tràng và hồi tràng)",
+      "box": {
+        "x": 0.1045,
+        "y": 0.6895,
+        "w": 0.2414,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 28"
+    },
+    {
+      "id": "netter_p28_greater_omentum_l13",
+      "text": "Kết tràng lên",
+      "box": {
+        "x": 0.2493,
+        "y": 0.7265,
+        "w": 0.0967,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 28"
+    },
+    {
+      "id": "netter_p28_greater_omentum_l14",
+      "text": "Manh tràng",
+      "box": {
+        "x": 0.2588,
+        "y": 0.7648,
+        "w": 0.0881,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 28"
+    },
+    {
+      "id": "netter_p28_greater_omentum_l15",
+      "text": "Kết tràng xuống bị phủ bởi ruột non",
+      "box": {
+        "x": 0.096,
+        "y": 0.8012,
+        "w": 0.2509,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 28"
+    },
+    {
+      "id": "netter_p28_greater_omentum_l16",
+      "text": "Kết tràng xích - ma",
+      "box": {
+        "x": 0.2083,
+        "y": 0.8375,
+        "w": 0.1396,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 28"
+    },
+    {
+      "id": "netter_p28_greater_omentum_l17",
+      "text": "Bàng quang",
+      "box": {
+        "x": 0.2588,
+        "y": 0.8765,
+        "w": 0.0891,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 28"
+    }
+  ]
 }

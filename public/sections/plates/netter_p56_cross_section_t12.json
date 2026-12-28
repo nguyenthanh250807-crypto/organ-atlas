@@ -18,5 +18,294 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 56,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p56_cross_section_t12_l1",
+      "text": "Ống môn vị",
+      "box": {
+        "x": 0.415,
+        "y": 0.2736,
+        "w": 0.0853,
+        "h": 0.0201
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l2",
+      "text": "Dạ dày",
+      "box": {
+        "x": 0.5502,
+        "y": 0.2763,
+        "w": 0.0576,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l3",
+      "text": "Môn vị",
+      "box": {
+        "x": 0.3731,
+        "y": 0.2985,
+        "w": 0.0548,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l4",
+      "text": "Hỗng tràng",
+      "box": {
+        "x": 0.6445,
+        "y": 0.2965,
+        "w": 0.0833,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l5",
+      "text": "Góc kết tràng phải (góc gan)",
+      "box": {
+        "x": 0.1817,
+        "y": 0.3254,
+        "w": 0.1957,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l6",
+      "text": "Kết tràng ngang (hướng lên đến góc kết tràng ngang)",
+      "box": {
+        "x": 0.7369,
+        "y": 0.3395,
+        "w": 0.1871,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l7",
+      "text": "Túi mật",
+      "box": {
+        "x": 0.2302,
+        "y": 0.3658,
+        "w": 0.0596,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l8",
+      "text": "Phần trên (thứ nhất) tá tràng",
+      "box": {
+        "x": 0.0407,
+        "y": 0.4001,
+        "w": 0.1405,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l9",
+      "text": "Chỗ chia của thân động mạch tạng",
+      "box": {
+        "x": 0.8179,
+        "y": 0.4028,
+        "w": 0.129,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l10",
+      "text": "Dây chằng gan - tá tràng",
+      "box": {
+        "x": 0.0588,
+        "y": 0.4539,
+        "w": 0.1157,
+        "h": 0.0283
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l11",
+      "text": "Kết tràng xuống",
+      "box": {
+        "x": 0.8179,
+        "y": 0.458,
+        "w": 0.1138,
+        "h": 0.041
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l12",
+      "text": "Gan",
+      "box": {
+        "x": 0.1369,
+        "y": 0.5091,
+        "w": 0.0367,
+        "h": 0.0141
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l13",
+      "text": "Lách",
+      "box": {
+        "x": 0.8188,
+        "y": 0.5246,
+        "w": 0.0395,
+        "h": 0.0141
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l14",
+      "text": "Ống mật chủ",
+      "box": {
+        "x": 0.1074,
+        "y": 0.5441,
+        "w": 0.0653,
+        "h": 0.0288
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l15",
+      "text": "Động và tĩnh mạch lách",
+      "box": {
+        "x": 0.8188,
+        "y": 0.5562,
+        "w": 0.1671,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l16",
+      "text": "Tuyến thượng thận trái",
+      "box": {
+        "x": 0.8112,
+        "y": 0.5865,
+        "w": 0.1577,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l17",
+      "text": "Cực trên thận trái",
+      "box": {
+        "x": 0.7998,
+        "y": 0.6195,
+        "w": 0.1242,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l18",
+      "text": "Tĩnh mạch cửa",
+      "box": {
+        "x": 0.1217,
+        "y": 0.6289,
+        "w": 0.0805,
+        "h": 0.0261
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l19",
+      "text": "Tĩnh mạch chủ dưới",
+      "box": {
+        "x": 0.114,
+        "y": 0.6646,
+        "w": 0.1415,
+        "h": 0.0154
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l20",
+      "text": "Trụ trái cơ hoành",
+      "box": {
+        "x": 0.6817,
+        "y": 0.6659,
+        "w": 0.1223,
+        "h": 0.0161
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l21",
+      "text": "Tuyến thượng thận phải",
+      "box": {
+        "x": 0.1502,
+        "y": 0.6854,
+        "w": 0.1653,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l22",
+      "text": "Động mạch chủ ngực",
+      "box": {
+        "x": 0.5664,
+        "y": 0.6928,
+        "w": 0.1501,
+        "h": 0.0175
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l23",
+      "text": "Trụ phải cơ hoành",
+      "box": {
+        "x": 0.3217,
+        "y": 0.7097,
+        "w": 0.129,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    },
+    {
+      "id": "netter_p56_cross_section_t12_l24",
+      "text": "Tụy",
+      "box": {
+        "x": 0.4874,
+        "y": 0.7097,
+        "w": 0.0338,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 56"
+    }
+  ]
 }

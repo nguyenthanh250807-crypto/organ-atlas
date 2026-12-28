@@ -15,5 +15,66 @@
   "attribution": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 48",
   "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
   "sourcePage": 48,
-  "labels": []
+  "labels": [
+    {
+      "id": "mh_ss_s48_auerbach_plexus_l1",
+      "text": "Hạch thần kinh Auerbach (số 1)",
+      "box": null,
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 48",
+      "pin": {
+        "x": 0.585,
+        "y": 0.39
+      },
+      "note": "Chú thích slide: 1. Hạch TK Auerbach"
+    },
+    {
+      "id": "mh_ss_s48_auerbach_plexus_l2",
+      "text": "Nơron hạch (số 2)",
+      "box": null,
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 48",
+      "pin": {
+        "x": 0.578,
+        "y": 0.575
+      },
+      "note": "Chú thích slide: 2. Nơron hạch"
+    },
+    {
+      "id": "mh_ss_s48_auerbach_plexus_l3",
+      "text": "Tế bào vệ tinh (số 3)",
+      "box": null,
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 48",
+      "pin": {
+        "x": 0.185,
+        "y": 0.715
+      },
+      "note": "Chú thích slide: 3. TB vệ tinh"
+    },
+    {
+      "id": "mh_ss_s48_auerbach_plexus_l4",
+      "text": "Lớp cơ hướng vòng (số 4)",
+      "box": null,
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 48",
+      "pin": {
+        "x": 0.585,
+        "y": 0.24
+      },
+      "note": "Chú thích slide: 4. Lớp cơ hướng vòng"
+    },
+    {
+      "id": "mh_ss_s48_auerbach_plexus_l5",
+      "text": "Lớp cơ hướng dọc của ống tiêu hóa (số 5)",
+      "box": null,
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 48",
+      "pin": {
+        "x": 0.585,
+        "y": 0.785
+      },
+      "note": "Chú thích slide: 5. Lớp cơ hướng dọc của ống tiêu hoá"
+    }
+  ]
 }

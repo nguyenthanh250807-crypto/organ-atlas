@@ -15,5 +15,174 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 74",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 74,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p74_lymphatics_pancreas_l1",
+      "text": "Các hạch vị trái",
+      "box": {
+        "x": 0.7931,
+        "y": 0.1343,
+        "w": 0.1214,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 74"
+    },
+    {
+      "id": "netter_p74_lymphatics_pancreas_l2",
+      "text": "Các hạch gan",
+      "box": {
+        "x": 0.0293,
+        "y": 0.2918,
+        "w": 0.1062,
+        "h": 0.018
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 74"
+    },
+    {
+      "id": "netter_p74_lymphatics_pancreas_l3",
+      "text": "Các hạch môn vị",
+      "box": {
+        "x": 0.0255,
+        "y": 0.3792,
+        "w": 0.0757,
+        "h": 0.0282
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 74"
+    },
+    {
+      "id": "netter_p74_lymphatics_pancreas_l4",
+      "text": "Các hạch lách",
+      "box": {
+        "x": 0.715,
+        "y": 0.3759,
+        "w": 0.1128,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 74"
+    },
+    {
+      "id": "netter_p74_lymphatics_pancreas_l5",
+      "text": "Các hạch tụy trên",
+      "box": {
+        "x": 0.6626,
+        "y": 0.4055,
+        "w": 0.1357,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 74"
+    },
+    {
+      "id": "netter_p74_lymphatics_pancreas_l6",
+      "text": "Các hạch tạng",
+      "box": {
+        "x": 0.6379,
+        "y": 0.4344,
+        "w": 0.1128,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 74"
+    },
+    {
+      "id": "netter_p74_lymphatics_pancreas_l7",
+      "text": "Các hạch mạc treo tràng trên",
+      "box": {
+        "x": 0.6455,
+        "y": 0.464,
+        "w": 0.2157,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 74"
+    },
+    {
+      "id": "netter_p74_lymphatics_pancreas_l8",
+      "text": "Hạch túi mật (Calot)",
+      "box": {
+        "x": 0.7721,
+        "y": 0.532,
+        "w": 0.1034,
+        "h": 0.0268
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 74"
+    },
+    {
+      "id": "netter_p74_lymphatics_pancreas_l9",
+      "text": "Các hạch tá tụy",
+      "box": {
+        "x": 0.0855,
+        "y": 0.5455,
+        "w": 0.1205,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 74"
+    },
+    {
+      "id": "netter_p74_lymphatics_pancreas_l10",
+      "text": "Tĩnh mạch cửa",
+      "box": {
+        "x": 0.3998,
+        "y": 0.5872,
+        "w": 0.1157,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 74"
+    },
+    {
+      "id": "netter_p74_lymphatics_pancreas_l11",
+      "text": "Các hạch gan dọc đường mật và động mạch gan riêng",
+      "box": {
+        "x": 0.7712,
+        "y": 0.6652,
+        "w": 0.1376,
+        "h": 0.0531
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 74"
+    },
+    {
+      "id": "netter_p74_lymphatics_pancreas_l12",
+      "text": "Tĩnh mạch lách",
+      "box": {
+        "x": 0.075,
+        "y": 0.709,
+        "w": 0.1205,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 74"
+    },
+    {
+      "id": "netter_p74_lymphatics_pancreas_l13",
+      "text": "Tĩnh mạch mạc treo tràng dưới",
+      "box": {
+        "x": 0.075,
+        "y": 0.7332,
+        "w": 0.1214,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 74"
+    },
+    {
+      "id": "netter_p74_lymphatics_pancreas_l14",
+      "text": "Động và tĩnh mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.0521,
+        "y": 0.7709,
+        "w": 0.1444,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 74"
+    }
+  ]
 }

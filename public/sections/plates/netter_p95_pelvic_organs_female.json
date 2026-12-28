@@ -15,5 +15,330 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 95,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p95_pelvic_organs_female_l1",
+      "text": "Ụ nhô",
+      "box": {
+        "x": 0.2369,
+        "y": 0.5024,
+        "w": 0.0519,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l2",
+      "text": "Niệu quản",
+      "box": {
+        "x": 0.2064,
+        "y": 0.5199,
+        "w": 0.0824,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l3",
+      "text": "Dây chằng tử cung - cùng",
+      "box": {
+        "x": 0.775,
+        "y": 0.5266,
+        "w": 0.1834,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l4",
+      "text": "Dây chằng treo buồng trứng",
+      "box": {
+        "x": 0.0826,
+        "y": 0.5367,
+        "w": 0.2072,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l5",
+      "text": "Túi cùng bàng quang - tử cung",
+      "box": {
+        "x": 0.7798,
+        "y": 0.5475,
+        "w": 0.2166,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l6",
+      "text": "Vòi tử cung (Fallope)",
+      "box": {
+        "x": 0.134,
+        "y": 0.5569,
+        "w": 0.1548,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l7",
+      "text": "Túi cùng trực tràng - tử cung (Douglas)",
+      "box": {
+        "x": 0.7902,
+        "y": 0.5663,
+        "w": 0.2015,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l8",
+      "text": "Buồng trứng",
+      "box": {
+        "x": 0.196,
+        "y": 0.5737,
+        "w": 0.0938,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l9",
+      "text": "Dây chằng buồng trứng",
+      "box": {
+        "x": 0.1131,
+        "y": 0.6087,
+        "w": 0.1767,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l10",
+      "text": "Thân tử cung",
+      "box": {
+        "x": 0.1864,
+        "y": 0.6269,
+        "w": 0.1033,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l11",
+      "text": "Vòm âm đạo sau",
+      "box": {
+        "x": 0.8121,
+        "y": 0.6161,
+        "w": 0.1291,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l12",
+      "text": "Vòm âm đạo trước",
+      "box": {
+        "x": 0.8169,
+        "y": 0.6356,
+        "w": 0.1405,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l13",
+      "text": "Dây chằng tròn",
+      "box": {
+        "x": 0.1702,
+        "y": 0.643,
+        "w": 0.1186,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l14",
+      "text": "Đáy tử cung",
+      "box": {
+        "x": 0.195,
+        "y": 0.6605,
+        "w": 0.0947,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l15",
+      "text": "Trực tràng",
+      "box": {
+        "x": 0.8255,
+        "y": 0.6551,
+        "w": 0.0824,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l16",
+      "text": "Âm đạo",
+      "box": {
+        "x": 0.8312,
+        "y": 0.6726,
+        "w": 0.0652,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l17",
+      "text": "Bàng quang",
+      "box": {
+        "x": 0.1969,
+        "y": 0.678,
+        "w": 0.0929,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l18",
+      "text": "Khớp mu",
+      "box": {
+        "x": 0.2169,
+        "y": 0.6942,
+        "w": 0.0719,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l19",
+      "text": "Màng đáy chậu",
+      "box": {
+        "x": 0.834,
+        "y": 0.6942,
+        "w": 0.1195,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l20",
+      "text": "Niệu đạo",
+      "box": {
+        "x": 0.216,
+        "y": 0.7117,
+        "w": 0.0737,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l21",
+      "text": "Cơ nâng hậu môn",
+      "box": {
+        "x": 0.8417,
+        "y": 0.713,
+        "w": 0.1347,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l22",
+      "text": "Hoành niệu dục",
+      "box": {
+        "x": 0.1664,
+        "y": 0.7298,
+        "w": 0.1233,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l23",
+      "text": "Ống hậu môn",
+      "box": {
+        "x": 0.8407,
+        "y": 0.7292,
+        "w": 0.1052,
+        "h": 0.0208
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l24",
+      "text": "Cơ ngang đáy chậu sâu",
+      "box": {
+        "x": 0.116,
+        "y": 0.7473,
+        "w": 0.1728,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l25",
+      "text": "Cơ thắt ngoài hậu môn",
+      "box": {
+        "x": 0.8417,
+        "y": 0.7507,
+        "w": 0.1033,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l26",
+      "text": "Cơ ngang đáy chậu nông",
+      "box": {
+        "x": 0.1045,
+        "y": 0.8119,
+        "w": 0.1853,
+        "h": 0.0182
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    },
+    {
+      "id": "netter_p95_pelvic_organs_female_l27",
+      "text": "Hậu môn",
+      "box": {
+        "x": 0.7969,
+        "y": 0.8227,
+        "w": 0.0662,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 95"
+    }
+  ]
 }

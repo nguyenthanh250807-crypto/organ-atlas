@@ -18,5 +18,138 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 67",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 67,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p67_colic_artery_variations_l1",
+      "text": "Động mạch kết tràng giữa",
+      "box": {
+        "x": 0.574,
+        "y": 0.1121,
+        "w": 0.1053,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 67"
+    },
+    {
+      "id": "netter_p67_colic_artery_variations_l2",
+      "text": "Động mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.4731,
+        "y": 0.143,
+        "w": 0.0928,
+        "h": 0.041
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 67"
+    },
+    {
+      "id": "netter_p67_colic_artery_variations_l3",
+      "text": "Động mạch kết tràng phải",
+      "box": {
+        "x": 0.5064,
+        "y": 0.2029,
+        "w": 0.1081,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 67"
+    },
+    {
+      "id": "netter_p67_colic_artery_variations_l4",
+      "text": "Động mạch hồi - kết tràng",
+      "box": {
+        "x": 0.5055,
+        "y": 0.2541,
+        "w": 0.11,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 67"
+    },
+    {
+      "id": "netter_p67_colic_artery_variations_l5",
+      "text": "Nguyên ủy chung của các ĐM kết tràng phải và giữa",
+      "box": {
+        "x": 0.1045,
+        "y": 0.3214,
+        "w": 0.1853,
+        "h": 0.0416
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 67"
+    },
+    {
+      "id": "netter_p67_colic_artery_variations_l6",
+      "text": "Nguyên ủy chung của các ĐM kết tràng phải và hồi - kết tràng",
+      "box": {
+        "x": 0.6064,
+        "y": 0.3187,
+        "w": 0.1644,
+        "h": 0.053
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 67"
+    },
+    {
+      "id": "netter_p67_colic_artery_variations_l7",
+      "text": "Không có động mạch kết tràng giữa",
+      "box": {
+        "x": 0.075,
+        "y": 0.3873,
+        "w": 0.1043,
+        "h": 0.0416
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 67"
+    },
+    {
+      "id": "netter_p67_colic_artery_variations_l8",
+      "text": "Không có động mạch kết tràng phải",
+      "box": {
+        "x": 0.5379,
+        "y": 0.4196,
+        "w": 0.1071,
+        "h": 0.0416
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 67"
+    },
+    {
+      "id": "netter_p67_colic_artery_variations_l9",
+      "text": "Cung Riolan",
+      "box": {
+        "x": 0.6693,
+        "y": 0.6403,
+        "w": 0.0948,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 67"
+    },
+    {
+      "id": "netter_p67_colic_artery_variations_l10",
+      "text": "Động mạch mạc treo tràng dưới",
+      "box": {
+        "x": 0.694,
+        "y": 0.711,
+        "w": 0.1291,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 67"
+    },
+    {
+      "id": "netter_p67_colic_artery_variations_l11",
+      "text": "Động mạch kết tràng trái",
+      "box": {
+        "x": 0.695,
+        "y": 0.752,
+        "w": 0.1195,
+        "h": 0.0174
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 67"
+    }
+  ]
 }

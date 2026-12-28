@@ -15,5 +15,18 @@
   "attribution": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 27",
   "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
   "sourcePage": 27,
-  "labels": []
+  "labels": [
+    {
+      "id": "mh_ss_s27_stomach_mucus_epi_l1",
+      "text": "Biểu mô trụ đơn chế tiết nhầy",
+      "box": {
+        "x": 0.6379,
+        "y": 0.5893,
+        "w": 0.335,
+        "h": 0.1066
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 27"
+    }
+  ]
 }

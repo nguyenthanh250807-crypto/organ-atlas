@@ -17,5 +17,294 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 29,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p29_mesentery_relations_1_l1",
+      "text": "Kết tràng ngang (lật lên)",
+      "box": {
+        "x": 0.8426,
+        "y": 0.1753,
+        "w": 0.1224,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l2",
+      "text": "Mạc treo kết tràng ngang",
+      "box": {
+        "x": 0.8064,
+        "y": 0.2177,
+        "w": 0.1881,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l3",
+      "text": "Nếp tá tràng trên",
+      "box": {
+        "x": 0.7826,
+        "y": 0.25,
+        "w": 0.1319,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l4",
+      "text": "Ngách tá tràng trên",
+      "box": {
+        "x": 0.7379,
+        "y": 0.2796,
+        "w": 0.148,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l5",
+      "text": "Góc kết tràng trái (góc lách)",
+      "box": {
+        "x": 0.7369,
+        "y": 0.3099,
+        "w": 0.211,
+        "h": 0.0195
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l6",
+      "text": "Ngách (hố) cạnh tá tràng",
+      "box": {
+        "x": 0.7379,
+        "y": 0.3409,
+        "w": 0.189,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l7",
+      "text": "Ngách (hố) tá tràng dưới",
+      "box": {
+        "x": 0.7379,
+        "y": 0.3732,
+        "w": 0.1833,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l8",
+      "text": "Nếp tá tràng dưới",
+      "box": {
+        "x": 0.7379,
+        "y": 0.4041,
+        "w": 0.1347,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l9",
+      "text": "Ngách (hố) mạc treo tràng",
+      "box": {
+        "x": 0.7379,
+        "y": 0.4344,
+        "w": 0.1975,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l10",
+      "text": "Động mạch mạc treo tràng trên trong rễ mạc treo",
+      "box": {
+        "x": 0.7369,
+        "y": 0.466,
+        "w": 0.2024,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l11",
+      "text": "Động - tĩnh mạch mạc treo tràng dưới",
+      "box": {
+        "x": 0.7388,
+        "y": 0.5084,
+        "w": 0.1472,
+        "h": 0.0303
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l12",
+      "text": "Động mạch chủ bụng",
+      "box": {
+        "x": 0.5769,
+        "y": 0.5387,
+        "w": 0.1643,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l13",
+      "text": "Thực quản",
+      "box": {
+        "x": 0.7998,
+        "y": 0.5926,
+        "w": 0.0852,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l14",
+      "text": "Trụ phải cơ hoành (bên phải lỗ thực quản)",
+      "box": {
+        "x": 0.7998,
+        "y": 0.6121,
+        "w": 0.189,
+        "h": 0.0416
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l15",
+      "text": "Trụ phải cơ hoành (bên trái lỗ thực quản)",
+      "box": {
+        "x": 0.8007,
+        "y": 0.6545,
+        "w": 0.1805,
+        "h": 0.0416
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l16",
+      "text": "Trụ trái cơ hoành",
+      "box": {
+        "x": 0.8007,
+        "y": 0.6969,
+        "w": 0.132,
+        "h": 0.0167
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l17",
+      "text": "Động mạch thân tạng",
+      "box": {
+        "x": 0.8017,
+        "y": 0.7157,
+        "w": 0.1652,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l18",
+      "text": "Cơ treo tá tràng (dây chằng Treitz)",
+      "box": {
+        "x": 0.8007,
+        "y": 0.7346,
+        "w": 0.1386,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l19",
+      "text": "Động mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.8007,
+        "y": 0.7662,
+        "w": 0.129,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l20",
+      "text": "Góc tá - hỗng tràng",
+      "box": {
+        "x": 0.8017,
+        "y": 0.7965,
+        "w": 0.1385,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l21",
+      "text": "Phần lên (thứ tư) của tá tràng",
+      "box": {
+        "x": 0.8007,
+        "y": 0.814,
+        "w": 0.1281,
+        "h": 0.0308
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l22",
+      "text": "Hỗng tràng",
+      "box": {
+        "x": 0.8017,
+        "y": 0.8449,
+        "w": 0.09,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l23",
+      "text": "Phần ngang (thứ ba) của tá tràng",
+      "box": {
+        "x": 0.8007,
+        "y": 0.8638,
+        "w": 0.1529,
+        "h": 0.0308
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    },
+    {
+      "id": "netter_p29_mesentery_relations_1_l24",
+      "text": "Phần xuống (thứ hai) của tá tràng",
+      "box": {
+        "x": 0.8017,
+        "y": 0.8954,
+        "w": 0.1566,
+        "h": 0.0308
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 29"
+    }
+  ]
 }

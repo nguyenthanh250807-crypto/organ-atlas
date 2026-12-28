@@ -16,5 +16,114 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 55",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 55,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p55_cystic_hepatic_duct_variations_l1",
+      "text": "Hợp nhất cao với ống gan chung",
+      "box": {
+        "x": 0.815,
+        "y": 0.1525,
+        "w": 0.1109,
+        "h": 0.0409
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 55"
+    },
+    {
+      "id": "netter_p55_cystic_hepatic_duct_variations_l2",
+      "text": "Ống túi mật không hiện diện hay rất ngắn",
+      "box": {
+        "x": 0.2626,
+        "y": 0.4485,
+        "w": 0.1233,
+        "h": 0.0437
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 55"
+    },
+    {
+      "id": "netter_p55_cystic_hepatic_duct_variations_l3",
+      "text": "Xoắn trước đổ vào ống gan chung ở bên trái",
+      "box": {
+        "x": 0.5045,
+        "y": 0.4485,
+        "w": 0.1348,
+        "h": 0.0384
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 55"
+    },
+    {
+      "id": "netter_p55_cystic_hepatic_duct_variations_l4",
+      "text": "Xoắn sau đổ vào ống gan chung ở bên trái",
+      "box": {
+        "x": 0.7702,
+        "y": 0.4506,
+        "w": 0.1234,
+        "h": 0.0389
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 55"
+    },
+    {
+      "id": "netter_p55_cystic_hepatic_duct_variations_l5",
+      "text": "Ống gan phụ đổ vào ống gan chung",
+      "box": {
+        "x": 0.2464,
+        "y": 0.5407,
+        "w": 0.1119,
+        "h": 0.0282
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 55"
+    },
+    {
+      "id": "netter_p55_cystic_hepatic_duct_variations_l6",
+      "text": "Ống gan phụ đổ vào ống mật chủ",
+      "box": {
+        "x": 0.8512,
+        "y": 0.5407,
+        "w": 0.0947,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 55"
+    },
+    {
+      "id": "netter_p55_cystic_hepatic_duct_variations_l7",
+      "text": "Ống gan phụ đổ vào ống túi mật",
+      "box": {
+        "x": 0.5779,
+        "y": 0.5535,
+        "w": 0.089,
+        "h": 0.0282
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 55"
+    },
+    {
+      "id": "netter_p55_cystic_hepatic_duct_variations_l8",
+      "text": "Ống gan phụ đổ vào túi mật",
+      "box": {
+        "x": 0.2121,
+        "y": 0.8106,
+        "w": 0.0596,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 55"
+    },
+    {
+      "id": "netter_p55_cystic_hepatic_duct_variations_l9",
+      "text": "Hai ống gan phụ",
+      "box": {
+        "x": 0.7626,
+        "y": 0.8415,
+        "w": 0.0643,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 55"
+    }
+  ]
 }

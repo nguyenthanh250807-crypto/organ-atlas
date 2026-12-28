@@ -15,5 +15,210 @@
   "attribution": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 10",
   "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
   "sourcePage": 10,
-  "labels": []
+  "labels": [
+    {
+      "id": "mh_ss_s10_tongue_mucosa_3d_l1",
+      "text": "Hạnh nhân lưỡi",
+      "box": {
+        "x": 0.8486,
+        "y": 0.1339,
+        "w": 0.1162,
+        "h": 0.025
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 10"
+    },
+    {
+      "id": "mh_ss_s10_tongue_mucosa_3d_l2",
+      "text": "Nhú chỉ",
+      "box": {
+        "x": 0.1371,
+        "y": 0.2849,
+        "w": 0.0588,
+        "h": 0.0207
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 10"
+    },
+    {
+      "id": "mh_ss_s10_tongue_mucosa_3d_l3",
+      "text": "Nhú nấm",
+      "box": {
+        "x": 0.1414,
+        "y": 0.3268,
+        "w": 0.0726,
+        "h": 0.025
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 10"
+    },
+    {
+      "id": "mh_ss_s10_tongue_mucosa_3d_l4",
+      "text": "Đỉnh sừng hóa của nhú",
+      "box": {
+        "x": 0.1012,
+        "y": 0.3696,
+        "w": 0.1118,
+        "h": 0.0525
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 10"
+    },
+    {
+      "id": "mh_ss_s10_tongue_mucosa_3d_l5",
+      "text": "Cơ nội tại",
+      "box": {
+        "x": 0.1423,
+        "y": 0.4946,
+        "w": 0.077,
+        "h": 0.0262
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 10"
+    },
+    {
+      "id": "mh_ss_s10_tongue_mucosa_3d_l6",
+      "text": "Ống tuyến",
+      "box": {
+        "x": 0.8325,
+        "y": 0.5625,
+        "w": 0.0814,
+        "h": 0.0322
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 10"
+    },
+    {
+      "id": "mh_ss_s10_tongue_mucosa_3d_l7",
+      "text": "Hốc tuyến",
+      "box": {
+        "x": 0.803,
+        "y": 0.5946,
+        "w": 0.0788,
+        "h": 0.0298
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 10"
+    },
+    {
+      "id": "mh_ss_s10_tongue_mucosa_3d_l8",
+      "text": "Thượng mô vảy lát tầng",
+      "box": {
+        "x": 0.2879,
+        "y": 0.6339,
+        "w": 0.1207,
+        "h": 0.0584
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 10"
+    },
+    {
+      "id": "mh_ss_s10_tongue_mucosa_3d_l9",
+      "text": "Nang bạch huyết",
+      "box": {
+        "x": 0.77,
+        "y": 0.628,
+        "w": 0.1279,
+        "h": 0.0262
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 10"
+    },
+    {
+      "id": "mh_ss_s10_tongue_mucosa_3d_l10",
+      "text": "Tuyến nhầy",
+      "box": {
+        "x": 0.7432,
+        "y": 0.6541,
+        "w": 0.0903,
+        "h": 0.0322
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 10"
+    },
+    {
+      "id": "mh_ss_s10_tongue_mucosa_3d_l11",
+      "text": "Tế bào đế",
+      "box": {
+        "x": 0.2923,
+        "y": 0.6934,
+        "w": 0.0824,
+        "h": 0.0274
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 10"
+    },
+    {
+      "id": "mh_ss_s10_tongue_mucosa_3d_l12",
+      "text": "Nhú đài",
+      "box": {
+        "x": 0.7173,
+        "y": 0.6875,
+        "w": 0.0636,
+        "h": 0.0239
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 10"
+    },
+    {
+      "id": "mh_ss_s10_tongue_mucosa_3d_l13",
+      "text": "Tế bào vị giác",
+      "box": {
+        "x": 0.2923,
+        "y": 0.722,
+        "w": 0.1101,
+        "h": 0.0274
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 10"
+    },
+    {
+      "id": "mh_ss_s10_tongue_mucosa_3d_l14",
+      "text": "Các nụ vị giác",
+      "box": {
+        "x": 0.6843,
+        "y": 0.7137,
+        "w": 0.1109,
+        "h": 0.0286
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 10"
+    },
+    {
+      "id": "mh_ss_s10_tongue_mucosa_3d_l15",
+      "text": "Rãnh",
+      "box": {
+        "x": 0.6611,
+        "y": 0.7434,
+        "w": 0.0457,
+        "h": 0.0215
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 10"
+    },
+    {
+      "id": "mh_ss_s10_tongue_mucosa_3d_l16",
+      "text": "Các tuyến lưỡi (tuyến thanh dịch Ebner)",
+      "box": {
+        "x": 0.6245,
+        "y": 0.7708,
+        "w": 0.2858,
+        "h": 0.031
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 10"
+    },
+    {
+      "id": "mh_ss_s10_tongue_mucosa_3d_l17",
+      "text": "Mô liên kết",
+      "box": {
+        "x": 0.2959,
+        "y": 0.7827,
+        "w": 0.0867,
+        "h": 0.0263
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 10"
+    }
+  ]
 }

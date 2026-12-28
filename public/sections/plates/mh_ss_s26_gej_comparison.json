@@ -17,5 +17,90 @@
   "attribution": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 26",
   "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
   "sourcePage": 26,
-  "labels": []
+  "labels": [
+    {
+      "id": "mh_ss_s26_gej_comparison_l1",
+      "text": "Phễu",
+      "box": {
+        "x": 0.2191,
+        "y": 0.0863,
+        "w": 0.0457,
+        "h": 0.031
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 26"
+    },
+    {
+      "id": "mh_ss_s26_gej_comparison_l2",
+      "text": "Đáy vị",
+      "box": {
+        "x": 0.7271,
+        "y": 0.0791,
+        "w": 0.069,
+        "h": 0.0346
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 26"
+    },
+    {
+      "id": "mh_ss_s26_gej_comparison_l3",
+      "text": "Thực quản",
+      "box": {
+        "x": 0.5486,
+        "y": 0.0946,
+        "w": 0.1028,
+        "h": 0.0358
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 26"
+    },
+    {
+      "id": "mh_ss_s26_gej_comparison_l4",
+      "text": "Tâm vị",
+      "box": {
+        "x": 0.5611,
+        "y": 0.172,
+        "w": 0.0698,
+        "h": 0.0334
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 26"
+    },
+    {
+      "id": "mh_ss_s26_gej_comparison_l5",
+      "text": "Thân vị",
+      "box": {
+        "x": 0.7146,
+        "y": 0.2565,
+        "w": 0.0574,
+        "h": 0.0251
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 26"
+    },
+    {
+      "id": "mh_ss_s26_gej_comparison_l6",
+      "text": "Cơ thắt môn vị",
+      "box": {
+        "x": 0.4861,
+        "y": 0.2815,
+        "w": 0.1126,
+        "h": 0.0298
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 26"
+    },
+    {
+      "id": "mh_ss_s26_gej_comparison_l7",
+      "text": "Tá tràng",
+      "box": {
+        "x": 0.3736,
+        "y": 0.4018,
+        "w": 0.0653,
+        "h": 0.0286
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 26"
+    }
+  ]
 }

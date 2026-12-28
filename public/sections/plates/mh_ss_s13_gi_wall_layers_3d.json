@@ -15,5 +15,186 @@
   "attribution": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 13",
   "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
   "sourcePage": 13,
-  "labels": []
+  "labels": [
+    {
+      "id": "mh_ss_s13_gi_wall_layers_3d_l1",
+      "text": "Biểu mô",
+      "box": {
+        "x": 0.0816,
+        "y": 0.1744,
+        "w": 0.0761,
+        "h": 0.0322
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 13"
+    },
+    {
+      "id": "mh_ss_s13_gi_wall_layers_3d_l2",
+      "text": "Lớp đệm",
+      "box": {
+        "x": 0.0789,
+        "y": 0.2077,
+        "w": 0.0787,
+        "h": 0.0322
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 13"
+    },
+    {
+      "id": "mh_ss_s13_gi_wall_layers_3d_l3",
+      "text": "Cơ niêm",
+      "box": {
+        "x": 0.0843,
+        "y": 0.2399,
+        "w": 0.0752,
+        "h": 0.0262
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 13"
+    },
+    {
+      "id": "mh_ss_s13_gi_wall_layers_3d_l4",
+      "text": "Mạc treo",
+      "box": {
+        "x": 0.8298,
+        "y": 0.2887,
+        "w": 0.0877,
+        "h": 0.031
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 13"
+    },
+    {
+      "id": "mh_ss_s13_gi_wall_layers_3d_l5",
+      "text": "Van ruột",
+      "box": {
+        "x": 0.1095,
+        "y": 0.2944,
+        "w": 0.0767,
+        "h": 0.0254
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 13"
+    },
+    {
+      "id": "mh_ss_s13_gi_wall_layers_3d_l6",
+      "text": "Tĩnh mạch",
+      "box": {
+        "x": 0.8396,
+        "y": 0.3839,
+        "w": 0.1029,
+        "h": 0.0322
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 13"
+    },
+    {
+      "id": "mh_ss_s13_gi_wall_layers_3d_l7",
+      "text": "Động mạch",
+      "box": {
+        "x": 0.8405,
+        "y": 0.422,
+        "w": 0.1073,
+        "h": 0.0334
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 13"
+    },
+    {
+      "id": "mh_ss_s13_gi_wall_layers_3d_l8",
+      "text": "Mạch bạch huyết",
+      "box": {
+        "x": 0.8441,
+        "y": 0.4553,
+        "w": 0.1559,
+        "h": 0.0334
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 13"
+    },
+    {
+      "id": "mh_ss_s13_gi_wall_layers_3d_l9",
+      "text": "Các tuyến dưới niêm",
+      "box": {
+        "x": 0.0379,
+        "y": 0.4708,
+        "w": 0.1734,
+        "h": 0.037
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 13"
+    },
+    {
+      "id": "mh_ss_s13_gi_wall_layers_3d_l10",
+      "text": "Mạch máu",
+      "box": {
+        "x": 0.1254,
+        "y": 0.5113,
+        "w": 0.0956,
+        "h": 0.0274
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 13"
+    },
+    {
+      "id": "mh_ss_s13_gi_wall_layers_3d_l11",
+      "text": "Lòng ống tiêu hóa",
+      "box": {
+        "x": 0.83,
+        "y": 0.5111,
+        "w": 0.1248,
+        "h": 0.0614
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 13"
+    },
+    {
+      "id": "mh_ss_s13_gi_wall_layers_3d_l12",
+      "text": "Đám rối thần kinh Meissner",
+      "box": {
+        "x": 0.0664,
+        "y": 0.5351,
+        "w": 0.2323,
+        "h": 0.0702
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 13"
+    },
+    {
+      "id": "mh_ss_s13_gi_wall_layers_3d_l13",
+      "text": "Cơ vòng",
+      "box": {
+        "x": 0.1334,
+        "y": 0.6422,
+        "w": 0.0779,
+        "h": 0.0322
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 13"
+    },
+    {
+      "id": "mh_ss_s13_gi_wall_layers_3d_l14",
+      "text": "Đám rối thần kinh Auerbach",
+      "box": {
+        "x": 0.0566,
+        "y": 0.6744,
+        "w": 0.1556,
+        "h": 0.0643
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 13"
+    },
+    {
+      "id": "mh_ss_s13_gi_wall_layers_3d_l15",
+      "text": "Cơ dọc",
+      "box": {
+        "x": 0.145,
+        "y": 0.7589,
+        "w": 0.0645,
+        "h": 0.031
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 13"
+    }
+  ]
 }

@@ -15,5 +15,126 @@
   "attribution": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 7",
   "sourceFile": "SlideShare-Presentation.pdf (Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh, ĐHYK PNT)",
   "sourcePage": 7,
-  "labels": []
+  "labels": [
+    {
+      "id": "mh_ss_s07_tooth_section_l1",
+      "text": "Men răng",
+      "box": {
+        "x": 0.7548,
+        "y": 0.1018,
+        "w": 0.052,
+        "h": 0.0215
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 7"
+    },
+    {
+      "id": "mh_ss_s07_tooth_section_l2",
+      "text": "Ngà răng",
+      "box": {
+        "x": 0.762,
+        "y": 0.2768,
+        "w": 0.0439,
+        "h": 0.0346
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 7"
+    },
+    {
+      "id": "mh_ss_s07_tooth_section_l3",
+      "text": "Buồng tủy",
+      "box": {
+        "x": 0.8004,
+        "y": 0.4113,
+        "w": 0.1029,
+        "h": 0.037
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 7"
+    },
+    {
+      "id": "mh_ss_s07_tooth_section_l4",
+      "text": "Tạo ngà bào",
+      "box": {
+        "x": 0.4361,
+        "y": 0.4827,
+        "w": 0.0885,
+        "h": 0.056
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 7"
+    },
+    {
+      "id": "mh_ss_s07_tooth_section_l5",
+      "text": "Xương ổ răng",
+      "box": {
+        "x": 0.828,
+        "y": 0.5053,
+        "w": 0.085,
+        "h": 0.0394
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 7"
+    },
+    {
+      "id": "mh_ss_s07_tooth_section_l6",
+      "text": "Dây chằng nha chu",
+      "box": {
+        "x": 0.8129,
+        "y": 0.5756,
+        "w": 0.1046,
+        "h": 0.0595
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 7"
+    },
+    {
+      "id": "mh_ss_s07_tooth_section_l7",
+      "text": "Nướu",
+      "box": {
+        "x": 0.8289,
+        "y": 0.6565,
+        "w": 0.0546,
+        "h": 0.0286
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 7"
+    },
+    {
+      "id": "mh_ss_s07_tooth_section_l8",
+      "text": "Ống tủy",
+      "box": {
+        "x": 0.8316,
+        "y": 0.7244,
+        "w": 0.0806,
+        "h": 0.0382
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 7"
+    },
+    {
+      "id": "mh_ss_s07_tooth_section_l9",
+      "text": "Xê măng",
+      "box": {
+        "x": 0.828,
+        "y": 0.7649,
+        "w": 0.0913,
+        "h": 0.0345
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 7"
+    },
+    {
+      "id": "mh_ss_s07_tooth_section_l10",
+      "text": "Lỗ đỉnh",
+      "box": {
+        "x": 0.8298,
+        "y": 0.7982,
+        "w": 0.0743,
+        "h": 0.0322
+      },
+      "core": true,
+      "source": "Mô học Ống tiêu hóa — ThS. BS. Huỳnh Ngọc Linh (ĐHYK PNT, 2013), slide 7"
+    }
+  ]
 }

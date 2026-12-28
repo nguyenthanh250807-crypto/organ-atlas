@@ -17,5 +17,414 @@
   "attribution": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82",
   "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
   "sourcePage": 82,
-  "labels": []
+  "labels": [
+    {
+      "id": "netter_p82_nerves_large_intestine_l1",
+      "text": "Thân lang thang trước và nhánh gan",
+      "box": {
+        "x": 0.1007,
+        "y": 0.1101,
+        "w": 0.2672,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l2",
+      "text": "Động mạch bờ và đám rối",
+      "box": {
+        "x": 0.6855,
+        "y": 0.1181,
+        "w": 0.1956,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l3",
+      "text": "Thân lang thang sau",
+      "box": {
+        "x": 0.1807,
+        "y": 0.1424,
+        "w": 0.1529,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l4",
+      "text": "Thực quản",
+      "box": {
+        "x": 0.7312,
+        "y": 0.141,
+        "w": 0.0843,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l5",
+      "text": "Thần kinh tạng ngực lớn phải",
+      "box": {
+        "x": 0.0864,
+        "y": 0.2197,
+        "w": 0.1177,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l6",
+      "text": "Thần kinh tạng ngực lớn trái",
+      "box": {
+        "x": 0.7912,
+        "y": 0.2298,
+        "w": 0.1185,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l7",
+      "text": "Các hạch tạng và đám rối",
+      "box": {
+        "x": 0.0921,
+        "y": 0.2554,
+        "w": 0.1129,
+        "h": 0.0269
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l8",
+      "text": "Đám rối thượng thận trái",
+      "box": {
+        "x": 0.8055,
+        "y": 0.2763,
+        "w": 0.1224,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l9",
+      "text": "Các thần kinh tạng ngực bé và bé nhất trái",
+      "box": {
+        "x": 0.8055,
+        "y": 0.3086,
+        "w": 0.1138,
+        "h": 0.0396
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l10",
+      "text": "Hạch chủ thận phải",
+      "box": {
+        "x": 0.036,
+        "y": 0.32,
+        "w": 0.0776,
+        "h": 0.0302
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l11",
+      "text": "Hạch mạc treo tràng trên",
+      "box": {
+        "x": 0.0312,
+        "y": 0.359,
+        "w": 0.0833,
+        "h": 0.039
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l12",
+      "text": "Hạch chủ thận trái",
+      "box": {
+        "x": 0.7807,
+        "y": 0.355,
+        "w": 0.1443,
+        "h": 0.0168
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l13",
+      "text": "Động mạch thận trái và đám rối",
+      "box": {
+        "x": 0.7798,
+        "y": 0.39,
+        "w": 0.1299,
+        "h": 0.0262
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l14",
+      "text": "Động mạch kết tràng giữa và đám rối",
+      "box": {
+        "x": 0.0093,
+        "y": 0.4109,
+        "w": 0.1043,
+        "h": 0.0389
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l15",
+      "text": "Thần kinh tạng thắt lưng trái",
+      "box": {
+        "x": 0.7798,
+        "y": 0.4223,
+        "w": 0.1385,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l16",
+      "text": "Thân giao cảm thắt lưng trái",
+      "box": {
+        "x": 0.7798,
+        "y": 0.4573,
+        "w": 0.1157,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l17",
+      "text": "Đám rối gian mạc treo (chủ)",
+      "box": {
+        "x": 0.7807,
+        "y": 0.4903,
+        "w": 0.1386,
+        "h": 0.0289
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l18",
+      "text": "Động mạch kết tràng phải và đám rối",
+      "box": {
+        "x": 0.0074,
+        "y": 0.5158,
+        "w": 0.1062,
+        "h": 0.0383
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l19",
+      "text": "Động mạch kết tràng trái và đám rối",
+      "box": {
+        "x": 0.7807,
+        "y": 0.5239,
+        "w": 0.1615,
+        "h": 0.0282
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l20",
+      "text": "Động mạch hồi kết tràng và đám rối",
+      "box": {
+        "x": 0.016,
+        "y": 0.5636,
+        "w": 0.0985,
+        "h": 0.0383
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l21",
+      "text": "Hạch, động mạch và đám rối mạc treo tràng dưới",
+      "box": {
+        "x": 0.8112,
+        "y": 0.5582,
+        "w": 0.1376,
+        "h": 0.0417
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l22",
+      "text": "Các động mạch manh tràng, ruột thừa và các đám rối",
+      "box": {
+        "x": 0.0207,
+        "y": 0.6121,
+        "w": 0.0938,
+        "h": 0.0625
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l23",
+      "text": "Các động mạch xích - ma và các đám rối",
+      "box": {
+        "x": 0.8255,
+        "y": 0.6161,
+        "w": 0.1214,
+        "h": 0.0383
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l24",
+      "text": "Đám rối hạ vị trên",
+      "box": {
+        "x": 0.8483,
+        "y": 0.6605,
+        "w": 0.0767,
+        "h": 0.0296
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l25",
+      "text": "Thân giao cảm cùng",
+      "box": {
+        "x": 0.0521,
+        "y": 0.6955,
+        "w": 0.1539,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l26",
+      "text": "Động mạch trực tràng trên và đám rối",
+      "box": {
+        "x": 0.8502,
+        "y": 0.6969,
+        "w": 0.0928,
+        "h": 0.0504
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l27",
+      "text": "Đám rối cùng phải",
+      "box": {
+        "x": 0.0636,
+        "y": 0.7164,
+        "w": 0.1414,
+        "h": 0.0194
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l28",
+      "text": "Các thần kinh tạng cùng (các thần kinh cương)",
+      "box": {
+        "x": 0.0226,
+        "y": 0.7406,
+        "w": 0.1833,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l29",
+      "text": "Các thần kinh hạ vị phải và trái",
+      "box": {
+        "x": 0.8207,
+        "y": 0.7615,
+        "w": 0.11,
+        "h": 0.0396
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l30",
+      "text": "Động mạch trực tràng giữa và đám rối",
+      "box": {
+        "x": 0.0664,
+        "y": 0.7749,
+        "w": 0.1643,
+        "h": 0.0295
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l31",
+      "text": "Đám rối hạ vị dưới (chậu) phải",
+      "box": {
+        "x": 0.1055,
+        "y": 0.8106,
+        "w": 0.1242,
+        "h": 0.0309
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l32",
+      "text": "Đám rối bàng quang",
+      "box": {
+        "x": 0.1445,
+        "y": 0.8469,
+        "w": 0.1548,
+        "h": 0.0188
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l33",
+      "text": "Đám rối trực tràng",
+      "box": {
+        "x": 0.1845,
+        "y": 0.8705,
+        "w": 0.1405,
+        "h": 0.0187
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    },
+    {
+      "id": "netter_p82_nerves_large_intestine_l34",
+      "text": "Bàng quang",
+      "box": {
+        "x": 0.2693,
+        "y": 0.8893,
+        "w": 0.0928,
+        "h": 0.0181
+      },
+      "core": true,
+      "source": "Atlas Giải phẫu Người Netter Tiếng Việt (hinhanhykhoa.com), tr. 82"
+    }
+  ]
 }
