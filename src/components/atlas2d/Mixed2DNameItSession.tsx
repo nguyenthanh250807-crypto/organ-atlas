@@ -818,9 +818,9 @@ export default function Mixed2DNameItSession({
   const pct = queue.length > 0 ? Math.min(100, Math.round((answeredCount / queue.length) * 100)) : 0;
 
   return (
-    <div className="flex h-screen flex-col overflow-hidden bg-[#0b0f17] text-slate-100">
+    <div className="flex h-dvh flex-col overflow-hidden bg-[#0b0f17] text-slate-100">
       {/* Top Header */}
-      <header className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 bg-[#0f1623] px-3 py-2">
+      <header className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 bg-[#0f1623] px-2.5 py-2 sm:px-3">
         <div className="flex items-center gap-2">
           <a
             href="#/atlas-2d"
@@ -1496,7 +1496,7 @@ export default function Mixed2DNameItSession({
                   src={resolvePlateImageUrl(currentPlate)}
                   alt={currentPlate.title}
                   draggable={false}
-                  className="block h-auto w-auto max-h-[calc(100vh-185px)] max-w-full rounded-lg object-contain select-none"
+                  className="block h-auto w-auto max-h-[calc(100dvh-185px)] max-w-full rounded-lg object-contain select-none"
                 />
 
                 {/* Solid opaque cover boxes */}

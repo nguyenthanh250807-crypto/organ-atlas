@@ -139,7 +139,7 @@ export default function RootRouter() {
     return (
       <Suspense
         fallback={
-          <div className="flex h-screen items-center justify-center bg-[#0b0f17] text-sm text-slate-300">
+          <div className="flex h-dvh items-center justify-center bg-[#0b0f17] text-sm text-slate-300">
             Đang mở Bổ sung 2D · Name It...
           </div>
         }
@@ -155,7 +155,7 @@ export default function RootRouter() {
     return (
       <Suspense
         fallback={
-          <div className="flex h-screen items-center justify-center bg-[#0b0f17] text-sm text-slate-300">
+          <div className="flex h-dvh items-center justify-center bg-[#0b0f17] text-sm text-slate-300">
             Đang mở Masking Studio...
           </div>
         }
@@ -168,7 +168,7 @@ export default function RootRouter() {
     return (
       <Suspense
         fallback={
-          <div className="flex h-screen items-center justify-center bg-[#0b0f17] text-sm text-slate-300">
+          <div className="flex h-dvh items-center justify-center bg-[#0b0f17] text-sm text-slate-300">
             Đang mở thư viện Atlas 2D...
           </div>
         }
@@ -181,7 +181,7 @@ export default function RootRouter() {
   return (
     <Suspense
       fallback={
-        <div className="flex h-screen items-center justify-center bg-[#0b0f17] text-sm text-slate-300">
+        <div className="flex h-dvh items-center justify-center bg-[#0b0f17] text-sm text-slate-300">
           Đang khởi tạo 3D Organ Atlas...
         </div>
       }

@@ -1627,7 +1627,7 @@ export function PlateNameItWorkspace({
   const renderStageCanvas = (isModal: boolean) => {
     const imgClasses = isModal
       ? 'block h-auto w-auto max-w-none select-none rounded-lg'
-      : 'block h-auto w-auto max-h-[calc(100vh-140px)] max-w-full object-contain select-none rounded-lg';
+      : 'block h-auto w-auto max-h-[calc(100dvh-140px)] max-w-full object-contain select-none rounded-lg';
 
     const imgStyle: React.CSSProperties | undefined = isModal
       ? {

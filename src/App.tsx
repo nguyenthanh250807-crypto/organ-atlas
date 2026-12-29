@@ -2316,11 +2316,11 @@ export default function App({
   return (
     <div
       ref={appRootRef}
-      className="flex h-screen w-screen flex-col overflow-hidden bg-[#0b0f17] text-slate-100"
+      className="flex h-dvh w-full flex-col overflow-hidden bg-[#0b0f17] text-slate-100"
     >
       {/* TopBar */}
-      <header className="flex min-h-12 shrink-0 flex-wrap items-center justify-between gap-2 border-b border-slate-800 bg-[#0f1623] px-3 py-1.5">
-        <div className="flex shrink-0 items-center gap-2">
+      <header className="flex min-h-12 shrink-0 items-center justify-between gap-1.5 border-b border-slate-800 bg-[#0f1623] px-2 py-1.5 sm:gap-2 sm:px-3">
+        <div className="flex min-w-0 shrink-0 items-center gap-1.5 sm:gap-2">
           <button
             type="button"
             onClick={() => setMobileLeftOpen(true)}
@@ -2329,8 +2329,9 @@ export default function App({
           >
             <Menu className="h-4 w-4" />
           </button>
-          <span className="whitespace-nowrap text-sm font-extrabold tracking-wide text-slate-100">
-            3D ORGAN ATLAS
+          <span className="whitespace-nowrap text-xs font-extrabold tracking-wide text-slate-100 sm:text-sm">
+            <span className="sm:hidden">3D ATLAS</span>
+            <span className="hidden sm:inline">3D ORGAN ATLAS</span>
           </span>
           <span className="hidden whitespace-nowrap rounded-full border border-sky-400/30 bg-sky-500/10 px-2 py-0.5 text-[10px] font-semibold text-sky-300 xl:inline">
             12 hệ · GLB
@@ -2350,7 +2351,7 @@ export default function App({
             : ''}
         </div>
 
-        <div className="flex shrink-0 flex-wrap items-center justify-end gap-1.5">
+        <div className="flex shrink-0 items-center justify-end gap-1 sm:flex-wrap sm:gap-1.5">
           <button
             type="button"
             onClick={() => setGuideOpen(true)}

@@ -1007,28 +1007,31 @@ export function Atlas2DApp({ plateId, highlightLabelId = null }: Atlas2DAppProps
         : 'study';
 
   return (
-    <div className="flex h-screen w-screen flex-col overflow-hidden bg-[#0b0f17] text-slate-100">
-      <header className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-b border-slate-800 bg-[#0f1623] px-4 py-2.5">
-        <div className="flex flex-wrap items-center gap-2">
+    <div className="flex h-dvh w-full flex-col overflow-hidden bg-[#0b0f17] text-slate-100">
+      <header className="flex shrink-0 items-center justify-between gap-1.5 border-b border-slate-800 bg-[#0f1623] px-2.5 py-2 sm:flex-wrap sm:gap-2 sm:px-4 sm:py-2.5">
+        <div className="flex items-center gap-1.5 sm:flex-wrap sm:gap-2">
           <a
             href="#/atlas"
-            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-[#0b0f17] px-2.5 py-1.5 text-xs font-medium text-slate-200 transition hover:border-[#7DD1FF]/60 hover:text-[#7DD1FF]"
+            className="inline-flex items-center gap-1 whitespace-nowrap rounded-lg border border-slate-700 bg-[#0b0f17] px-2 py-1.5 text-xs font-medium text-slate-200 transition hover:border-[#7DD1FF]/60 hover:text-[#7DD1FF] sm:gap-1.5 sm:px-2.5"
           >
             <ArrowLeft className="h-3.5 w-3.5" />
-            3D Organ Atlas
+            <span className="hidden sm:inline">3D Organ Atlas</span>
+            <span className="sm:hidden">3D</span>
           </a>
 
-          <span className="inline-flex items-center gap-1.5 rounded-lg border border-[#7DD1FF]/45 bg-[#7DD1FF]/15 px-2.5 py-1.5 text-xs font-semibold text-[#7DD1FF]">
+          <span className="inline-flex items-center gap-1 whitespace-nowrap rounded-lg border border-[#7DD1FF]/45 bg-[#7DD1FF]/15 px-2 py-1.5 text-xs font-semibold text-[#7DD1FF] sm:gap-1.5 sm:px-2.5">
             <Layers className="h-3.5 w-3.5" />
-            Atlas 2D (đang mở)
+            <span className="hidden sm:inline">Atlas 2D (đang mở)</span>
+            <span className="sm:hidden">Atlas 2D</span>
           </span>
 
           <a
             href="#/hub/tieu-hoa"
-            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-[#0b0f17] px-2.5 py-1.5 text-xs font-medium text-slate-200 transition hover:border-[#7DD1FF]/60 hover:text-[#7DD1FF]"
+            className="inline-flex items-center gap-1 whitespace-nowrap rounded-lg border border-slate-700 bg-[#0b0f17] px-2 py-1.5 text-xs font-medium text-slate-200 transition hover:border-[#7DD1FF]/60 hover:text-[#7DD1FF] sm:gap-1.5 sm:px-2.5"
           >
             <Sparkles className="h-3.5 w-3.5 text-[#7DD1FF]" />
-            Module (4)
+            <span className="hidden sm:inline">Module (4)</span>
+            <span className="sm:hidden">Hub</span>
           </a>
         </div>
 
@@ -1256,12 +1259,12 @@ export function Atlas2DApp({ plateId, highlightLabelId = null }: Atlas2DAppProps
               </div>
             )}
 
-            <section className="space-y-3 rounded-2xl border border-slate-800 bg-[#0f1623] p-4">
-              <div className="flex flex-wrap gap-1.5">
+            <section className="space-y-3 rounded-2xl border border-slate-800 bg-[#0f1623] p-3 sm:p-4">
+              <div className="no-scrollbar flex flex-nowrap gap-1.5 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible sm:pb-0">
                 <button
                   type="button"
                   onClick={() => setSelectedGroup('ALL')}
-                  className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium transition ${
+                  className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1 text-xs font-medium transition ${
                     selectedGroup === 'ALL'
                       ? 'border-[#7DD1FF] bg-[#7DD1FF] text-slate-950'
                       : 'border-slate-800 bg-[#0b0f17] text-slate-300 hover:border-slate-700 hover:text-slate-100'
@@ -1288,7 +1291,7 @@ export function Atlas2DApp({ plateId, highlightLabelId = null }: Atlas2DAppProps
                       type="button"
                       onClick={() => setSelectedGroup(group.id)}
                       title={group.description}
-                      className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium transition ${
+                      className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1 text-xs font-medium transition ${
                         isActive
                           ? 'border-[#7DD1FF] bg-[#7DD1FF]/20 text-[#7DD1FF]'
                           : 'border-slate-800 bg-[#0b0f17] text-slate-300 hover:border-slate-700 hover:text-slate-100'
@@ -1336,7 +1339,7 @@ export function Atlas2DApp({ plateId, highlightLabelId = null }: Atlas2DAppProps
                   </button>
                 </div>
 
-                <div className="relative min-w-[220px] flex-1">
+                <div className="relative w-full min-w-0 sm:min-w-[220px] sm:flex-1">
                   <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400" />
                   <input
                     type="text"
@@ -1365,7 +1368,7 @@ export function Atlas2DApp({ plateId, highlightLabelId = null }: Atlas2DAppProps
                   aria-label="Lọc theo nguồn tài liệu"
                   value={selectedSourceFile}
                   onChange={(e) => setSelectedSourceFile(e.target.value)}
-                  className="max-w-[220px] rounded-lg border border-slate-700 bg-[#0b0f17] px-2.5 py-1.5 text-xs text-slate-200 focus:border-[#7DD1FF] focus:outline-none"
+                  className="w-full rounded-lg border border-slate-700 bg-[#0b0f17] px-2.5 py-1.5 text-xs text-slate-200 focus:border-[#7DD1FF] focus:outline-none sm:w-auto sm:max-w-[220px]"
                 >
                   <option value="ALL">Tất cả nguồn tài liệu</option>
                   {sourceFileOptions.map((src) => (

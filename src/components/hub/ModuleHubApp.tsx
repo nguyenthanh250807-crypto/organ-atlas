@@ -269,7 +269,7 @@ export default function ModuleHubApp({ route }: ModuleHubAppProps) {
   );
 
   return (
-    <div className="min-h-screen bg-[#0b0f17] text-slate-100">
+    <div className="min-h-dvh bg-[#0b0f17] text-slate-100">
       {/* Sticky Top Navbar */}
       <header className="sticky top-0 z-30 border-b border-slate-800 bg-[#111827]/95 backdrop-blur">
         <div className="mx-auto flex h-12 max-w-7xl items-center justify-between gap-2 px-3 sm:px-5">

@@ -112,6 +112,7 @@ export default function ModelMaskingStudio({ initialPlateId = null }: ModelMaski
   const [listFilter, setListFilter] = useState<ListFilter>('all');
   const [listSearch, setListSearch] = useState('');
   const [rightTab, setRightTab] = useState<RightTab>('labels');
+  const [mobilePane, setMobilePane] = useState<'list' | 'stage' | 'panel'>('stage');
   const [checklistSearch, setChecklistSearch] = useState('');
 
   const [tool, setTool] = useState<StudioTool>('select');
@@ -528,29 +529,29 @@ export default function ModelMaskingStudio({ initialPlateId = null }: ModelMaski
   const draftBox = dragStart && dragNow ? normalizeBoxFromPoints(dragStart, dragNow) : null;
 
   return (
-    <div className="flex h-screen flex-col bg-[#0b0f17] text-slate-100">
+    <div className="flex h-dvh flex-col overflow-hidden bg-[#0b0f17] text-slate-100">
       {/* Header */}
-      <header className="flex shrink-0 flex-wrap items-center justify-between gap-3 border-b border-slate-800 bg-[#0f1623] px-4 py-2.5">
-        <div className="flex items-center gap-3">
+      <header className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-b border-slate-800 bg-[#0f1623] px-3 py-2 sm:px-4 sm:py-2.5">
+        <div className="flex min-w-0 items-center gap-2 sm:gap-3">
           <a
             href="#/atlas-2d"
-            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-[#0b0f17] px-2.5 py-1.5 text-xs font-medium text-slate-200 hover:border-[#7DD1FF]/60"
+            className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-slate-700 bg-[#0b0f17] px-2 py-1.5 text-xs font-medium text-slate-200 hover:border-[#7DD1FF]/60 sm:gap-1.5 sm:px-2.5"
           >
             <ArrowLeft className="h-3.5 w-3.5" />
-            Atlas 2D
+            <span className="hidden sm:inline">Atlas 2D</span>
           </a>
-          <div>
-            <h1 className="flex items-center gap-2 text-sm font-bold text-slate-100">
-              <Sparkles className="h-4 w-4 text-teal-400" />
-              Masking Studio · Mô hình thực hành tiêu hóa
+          <div className="min-w-0">
+            <h1 className="flex items-center gap-1.5 truncate text-xs font-bold text-slate-100 sm:gap-2 sm:text-sm">
+              <Sparkles className="h-3.5 w-3.5 shrink-0 text-teal-400 sm:h-4 sm:w-4" />
+              <span className="truncate">Masking Studio · Mô hình lab</span>
             </h1>
-            <p className="text-[11px] text-slate-400">
+            <p className="hidden text-[11px] text-slate-400 sm:block">
               Che chữ bằng Box dịu (ảnh có chữ) · Chấm Pin định vị (mô hình trơn) · Tự lưu nháp trên trình duyệt
             </p>
           </div>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
           <input
             ref={fileInputRef}
             type="file"
@@ -586,10 +587,36 @@ export default function ModelMaskingStudio({ initialPlateId = null }: ModelMaski
         </div>
       </header>
 
+      {/* Mobile 3-pane tab switcher (< lg) */}
+      <div className="grid shrink-0 grid-cols-3 border-b border-slate-800 bg-[#0f1623] text-xs font-semibold lg:hidden">
+        {(
+          [
+            ['list', `Ảnh (${labSummaries.length})`],
+            ['stage', 'Vẽ Mask'],
+            ['panel', `Nhãn (${activePlate?.labels.length ?? 0})`],
+          ] as const
+        ).map(([id, label]) => (
+          <button
+            key={id}
+            type="button"
+            onClick={() => setMobilePane(id)}
+            className={`py-2.5 text-center transition ${
+              mobilePane === id
+                ? 'border-b-2 border-teal-400 bg-teal-500/10 text-teal-200'
+                : 'text-slate-400'
+            }`}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+
       {/* Main 3-column workbench */}
       <div className="grid min-h-0 flex-1 grid-cols-1 lg:grid-cols-[270px_1fr_320px]">
         {/* Left: Plate list */}
-        <aside className="flex min-h-0 flex-col border-b border-slate-800 bg-[#0f1623]/70 lg:border-b-0 lg:border-r">
+        <aside
+          className={`${mobilePane === 'list' ? 'flex' : 'hidden'} min-h-0 flex-col border-b border-slate-800 bg-[#0f1623]/70 lg:flex lg:border-b-0 lg:border-r`}
+        >
           <div className="space-y-2 border-b border-slate-800 p-3">
             <div className="relative">
               <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-500" />
@@ -644,7 +671,10 @@ export default function ModelMaskingStudio({ initialPlateId = null }: ModelMaski
                   <button
                     key={s.plateId}
                     type="button"
-                    onClick={() => setSelectedPlateId(s.plateId)}
+                    onClick={() => {
+                      setSelectedPlateId(s.plateId);
+                      setMobilePane('stage');
+                    }}
                     className={`w-full rounded-lg border px-2.5 py-2 text-left transition ${
                       active
                         ? 'border-teal-400/70 bg-teal-500/10'
@@ -684,7 +714,9 @@ export default function ModelMaskingStudio({ initialPlateId = null }: ModelMaski
         </aside>
 
         {/* Center: Masking Stage */}
-        <section className="flex min-h-0 flex-col bg-[#080c12]">
+        <section
+          className={`${mobilePane === 'stage' ? 'flex' : 'hidden'} min-h-0 flex-col bg-[#080c12] lg:flex`}
+        >
           {/* Stage Toolbar */}
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 bg-[#0f1623] px-3 py-2">
             <div className="flex flex-wrap items-center gap-1.5">
@@ -801,7 +833,7 @@ export default function ModelMaskingStudio({ initialPlateId = null }: ModelMaski
                   onPointerMove={handleStagePointerMove}
                   onPointerUp={handleStagePointerUp}
                   className={`absolute inset-0 h-full w-full ${
-                    tool === 'box' || tool === 'pin' ? 'cursor-crosshair' : 'cursor-default'
+                    tool === 'box' || tool === 'pin' ? 'cursor-crosshair touch-none' : 'cursor-default'
                   }`}
                 >
                   {activePlate.labels.map((lbl, idx) => {
@@ -964,7 +996,9 @@ export default function ModelMaskingStudio({ initialPlateId = null }: ModelMaski
         </section>
 
         {/* Right: Labels Inspector & 5-PDF Checklist Quick-Add */}
-        <aside className="flex min-h-0 flex-col border-t border-slate-800 bg-[#0f1623]/70 lg:border-l lg:border-t-0">
+        <aside
+          className={`${mobilePane === 'panel' ? 'flex' : 'hidden'} min-h-0 flex-col border-t border-slate-800 bg-[#0f1623]/70 lg:flex lg:border-l lg:border-t-0`}
+        >
           <div className="grid grid-cols-2 border-b border-slate-800">
             <button
               type="button"
