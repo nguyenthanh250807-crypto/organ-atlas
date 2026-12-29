@@ -1063,21 +1063,22 @@ export function Atlas2DApp({ plateId, highlightLabelId = null }: Atlas2DAppProps
 
       {activePlateId ? (
         <div className="flex min-h-0 flex-1 flex-col overflow-hidden">
-          <div className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-b border-slate-800 bg-[#0b0f17] px-4 py-1.5 text-xs">
-            <div className="flex min-w-0 items-center gap-2">
+          <div className="flex shrink-0 items-center justify-between gap-1.5 border-b border-slate-800 bg-[#0b0f17] px-2.5 py-1 text-xs sm:flex-wrap sm:gap-2 sm:px-4 sm:py-1.5">
+            <div className="flex min-w-0 items-center gap-1.5 sm:gap-2">
               <button
                 type="button"
                 onClick={navigateToList}
                 className="inline-flex shrink-0 items-center gap-1 rounded-md border border-slate-800 bg-[#0f1623] px-2 py-1 text-slate-300 transition hover:border-[#7DD1FF]/50 hover:text-[#7DD1FF]"
               >
                 <ArrowLeft className="h-3.5 w-3.5" />
-                Thư viện Atlas 2D
+                <span className="hidden sm:inline">Thư viện Atlas 2D</span>
+                <span className="sm:hidden">Thư viện</span>
               </button>
 
               {activeGroupNavigation && (
                 <>
-                  <span className="text-slate-600">/</span>
-                  <span className="inline-flex items-center gap-1.5 truncate text-slate-300">
+                  <span className="hidden text-slate-600 sm:inline">/</span>
+                  <span className="hidden items-center gap-1.5 truncate text-slate-300 sm:inline-flex">
                     <span
                       className="h-2 w-2 shrink-0 rounded-full"
                       style={{ backgroundColor: activeGroupNavigation.groupMeta.accent }}
@@ -1087,8 +1088,9 @@ export function Atlas2DApp({ plateId, highlightLabelId = null }: Atlas2DAppProps
                     </span>
                   </span>
                   {activeGroupNavigation.index >= 0 && (
-                    <span className="shrink-0 rounded bg-slate-800/80 px-1.5 py-0.5 font-mono text-[11px] text-slate-400">
-                      {activeGroupNavigation.index + 1} / {activeGroupNavigation.siblings.length} trong nhóm
+                    <span className="shrink-0 rounded bg-slate-800/80 px-1.5 py-0.5 font-mono text-[10px] text-slate-400 sm:text-[11px]">
+                      {activeGroupNavigation.index + 1}/{activeGroupNavigation.siblings.length}
+                      <span className="hidden sm:inline"> trong nhóm</span>
                     </span>
                   )}
                 </>
@@ -1096,31 +1098,33 @@ export function Atlas2DApp({ plateId, highlightLabelId = null }: Atlas2DAppProps
             </div>
 
             {activeGroupNavigation && activeGroupNavigation.siblings.length > 1 && (
-              <div className="flex items-center gap-1.5">
+              <div className="flex shrink-0 items-center gap-1 sm:gap-1.5">
                 <button
                   type="button"
                   disabled={!activeGroupNavigation.prevId}
+                  aria-label="Ảnh trước"
                   onClick={() => {
                     if (activeGroupNavigation.prevId) {
                       navigateToPlate(activeGroupNavigation.prevId);
                     }
                   }}
-                  className="inline-flex items-center gap-1 rounded-md border border-slate-700 bg-[#0f1623] px-2.5 py-1 text-xs font-medium text-slate-200 transition hover:border-[#7DD1FF]/50 hover:text-[#7DD1FF] disabled:cursor-not-allowed disabled:opacity-40"
+                  className="inline-flex items-center gap-1 rounded-md border border-slate-700 bg-[#0f1623] px-2 py-1 text-xs font-medium text-slate-200 transition hover:border-[#7DD1FF]/50 hover:text-[#7DD1FF] disabled:cursor-not-allowed disabled:opacity-40 sm:px-2.5"
                 >
                   <ChevronLeft className="h-3.5 w-3.5" />
-                  Ảnh trước
+                  <span className="hidden sm:inline">Ảnh trước</span>
                 </button>
                 <button
                   type="button"
                   disabled={!activeGroupNavigation.nextId}
+                  aria-label="Ảnh sau"
                   onClick={() => {
                     if (activeGroupNavigation.nextId) {
                       navigateToPlate(activeGroupNavigation.nextId);
                     }
                   }}
-                  className="inline-flex items-center gap-1 rounded-md border border-slate-700 bg-[#0f1623] px-2.5 py-1 text-xs font-medium text-slate-200 transition hover:border-[#7DD1FF]/50 hover:text-[#7DD1FF] disabled:cursor-not-allowed disabled:opacity-40"
+                  className="inline-flex items-center gap-1 rounded-md border border-slate-700 bg-[#0f1623] px-2 py-1 text-xs font-medium text-slate-200 transition hover:border-[#7DD1FF]/50 hover:text-[#7DD1FF] disabled:cursor-not-allowed disabled:opacity-40 sm:px-2.5"
                 >
-                  Ảnh sau
+                  <span className="hidden sm:inline">Ảnh sau</span>
                   <ChevronRight className="h-3.5 w-3.5" />
                 </button>
               </div>

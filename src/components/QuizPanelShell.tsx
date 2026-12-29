@@ -169,8 +169,10 @@ export default function QuizPanelShell({
     wrapperStyle = { width: collapsed ? 230 : sideWidth };
   } else if (effectiveDockMode === 'bottom') {
     wrapperClass =
-      'relative z-20 flex w-full shrink-0 flex-col border-t border-[#3A404D] bg-[#1E2024]';
-    wrapperStyle = collapsed ? {} : { height: bottomHeight };
+      'relative z-20 flex w-full shrink-0 flex-col border-t border-[#3A404D] bg-[#1E2024] pb-[env(safe-area-inset-bottom)]';
+    wrapperStyle = collapsed
+      ? {}
+      : { height: Math.min(bottomHeight, Math.max(220, Math.round(containerSize.h * 0.46))) };
   } else {
     wrapperClass =
       'absolute z-30 flex flex-col overflow-hidden rounded-xl border border-[#3A404D] bg-[#1E2024]/96 shadow-2xl backdrop-blur';

@@ -31,6 +31,7 @@ import {
   Search,
   Shuffle,
   SkipForward,
+  SlidersHorizontal,
   Sparkles,
   Square,
   Trash2,
@@ -408,6 +409,7 @@ export function PlateNameItWorkspace({
   const [zoomModalOpen, setZoomModalOpen] = useState<boolean>(false);
   const [zoomScale, setZoomScale] = useState<number>(1);
   const [autoFocusTarget, setAutoFocusTarget] = useState<boolean>(true);
+  const [mobileToolbarOpen, setMobileToolbarOpen] = useState<boolean>(false);
   const [statusToast, setStatusToast] = useState<string | null>(null);
 
   // Study selection & In-plate Label Search / Spotlight
@@ -1627,7 +1629,7 @@ export function PlateNameItWorkspace({
   const renderStageCanvas = (isModal: boolean) => {
     const imgClasses = isModal
       ? 'block h-auto w-auto max-w-none select-none rounded-lg'
-      : 'block h-auto w-auto max-h-[calc(100dvh-140px)] max-w-full object-contain select-none rounded-lg';
+      : 'block h-auto w-auto max-h-full max-w-full object-contain select-none rounded-lg';
 
     const imgStyle: React.CSSProperties | undefined = isModal
       ? {
@@ -3325,26 +3327,68 @@ export function PlateNameItWorkspace({
     >
       {/* LEFT / MAIN 2D STAGE */}
       <div className="flex min-h-0 min-w-0 flex-1 flex-col overflow-hidden">
-        <header className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-b border-slate-800 bg-[#0f1623] px-3 py-1.5">
-          <div className="flex min-w-0 items-center gap-2">
-            {onBack && (
-              <button
-                type="button"
-                onClick={onBack}
-                className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-slate-700 bg-[#0b0f17] px-2 py-1 text-xs text-slate-200 transition hover:border-[#7DD1FF]/50 hover:text-[#7DD1FF]"
-              >
-                <ArrowLeft className="h-3.5 w-3.5" />
-                Quay lại
-              </button>
-            )}
-            <div className="min-w-0">
-              <h2 className="truncate text-sm font-semibold text-slate-100" title={workingPlate.title}>
+        <header className="flex shrink-0 flex-col gap-1.5 border-b border-slate-800 bg-[#0f1623] px-2.5 py-1.5 sm:px-3 md:flex-row md:flex-wrap md:items-center md:justify-between md:gap-2">
+          <div className="flex min-w-0 items-center justify-between gap-2">
+            <div className="flex min-w-0 items-center gap-1.5">
+              {onBack && (
+                <button
+                  type="button"
+                  onClick={onBack}
+                  className="hidden shrink-0 items-center gap-1 rounded-lg border border-slate-700 bg-[#0b0f17] px-2 py-1 text-xs text-slate-200 transition hover:border-[#7DD1FF]/50 hover:text-[#7DD1FF] md:inline-flex"
+                >
+                  <ArrowLeft className="h-3.5 w-3.5" />
+                  Quay lại
+                </button>
+              )}
+              <h2 className="truncate text-xs font-semibold text-slate-100 sm:text-sm" title={workingPlate.title}>
                 {workingPlate.title}
               </h2>
             </div>
+
+            {/* Compact mobile quick actions (always 1 single line!) */}
+            <div className="flex shrink-0 items-center gap-1 md:hidden">
+              <button
+                type="button"
+                onClick={() => setHideLabels((prev) => !prev)}
+                aria-label="Bật/tắt ẩn nhãn"
+                className={`inline-flex items-center gap-1 rounded-md border px-2 py-1 text-[11px] font-semibold transition ${
+                  hideLabels
+                    ? 'border-[#7DD1FF]/50 bg-[#7DD1FF]/15 text-[#7DD1FF]'
+                    : 'border-slate-700 bg-[#0b0f17] text-slate-300'
+                }`}
+              >
+                {hideLabels ? <EyeOff className="h-3.5 w-3.5" /> : <Eye className="h-3.5 w-3.5" />}
+                <span>{hideLabels ? 'Che' : 'Hiện'}</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setZoomScale(1);
+                  setZoomModalOpen(true);
+                }}
+                aria-label="Phóng to ảnh"
+                className="inline-flex items-center rounded-md border border-slate-700 bg-[#0b0f17] p-1.5 text-slate-200"
+              >
+                <Maximize2 className="h-3.5 w-3.5" />
+              </button>
+              <button
+                type="button"
+                onClick={() => setMobileToolbarOpen((v) => !v)}
+                aria-label="Tùy chọn hiển thị"
+                className={`inline-flex items-center gap-1 rounded-md border px-2 py-1 text-[11px] font-semibold transition ${
+                  mobileToolbarOpen
+                    ? 'border-teal-400/60 bg-teal-500/20 text-teal-200'
+                    : 'border-slate-700 bg-[#0b0f17] text-slate-300'
+                }`}
+              >
+                <SlidersHorizontal className="h-3.5 w-3.5" />
+              </button>
+            </div>
           </div>
 
-          <div className="flex flex-wrap items-center gap-1.5">
+          <div
+            className={`${mobileToolbarOpen ? 'flex' : 'hidden'} flex-wrap items-center gap-1.5 md:flex`}
+          >
             <button
               type="button"
               onClick={() => setHideLabels((prev) => !prev)}
@@ -3504,7 +3548,7 @@ export function PlateNameItWorkspace({
           )}
         </div>
 
-        <footer className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-t border-slate-800 bg-[#0f1623] px-3 py-1.5 text-[11px] text-slate-400">
+        <footer className="hidden shrink-0 flex-wrap items-center justify-between gap-2 border-t border-slate-800 bg-[#0f1623] px-3 py-1.5 text-[11px] text-slate-400 sm:flex">
           <div className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-0.5">
             {workingPlate.attribution && (
               <span className="truncate" title={workingPlate.attribution}>
@@ -3548,7 +3592,7 @@ export function PlateNameItWorkspace({
         onResetLayout={panelLayout.resetPanelLayout}
         onExitToStudy={() => handleModeChange('study')}
       >
-        <div className="flex h-full flex-col gap-3 p-3">
+        <div className="flex flex-col gap-2.5 lg:h-full lg:gap-3">
           <div className="flex items-center gap-0.5 rounded-xl border border-slate-800 bg-[#0b0f17] p-1">
             {MODE_TABS.map((tab) => {
               const active = mode === tab.id;
@@ -3572,7 +3616,7 @@ export function PlateNameItWorkspace({
             })}
           </div>
 
-          <div className="min-h-0 flex-1 overflow-y-auto pr-0.5">
+          <div className="lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:pr-0.5">
             {mode === 'study' && renderStudyTab()}
             {mode === 'nameit' && renderNameItTab()}
             {mode === 'mcq-name' && renderMcqTab('name')}
