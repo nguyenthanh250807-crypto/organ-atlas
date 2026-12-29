@@ -2,42 +2,13 @@ import { describe, expect, it } from 'vitest';
 import {
   MAX_RECENT_ITEMS,
   applyRecentItem,
-  applySessionVisit,
   createEmptyVisitStore,
   formatRelativeVisitTime,
-  getLocalDateKey,
 } from '../visitHistory';
 
 describe('visitHistory helpers', () => {
-  it('increments totalVisits and tracks consecutive day streak', () => {
-    const day1 = new Date(2026, 11, 28, 9, 0);
-    const day1Later = new Date(2026, 11, 28, 20, 0);
-    const day2 = new Date(2026, 11, 29, 8, 30);
-    const day5 = new Date(2027, 0, 1, 10, 0);
-
-    let store = createEmptyVisitStore(getLocalDateKey(day1));
-    store = applySessionVisit(store, day1);
-    expect(store.totalVisits).toBe(1);
-    expect(store.streakDays).toBe(1);
-
-    // Same day visit increases count but keeps streak at 1
-    store = applySessionVisit(store, day1Later);
-    expect(store.totalVisits).toBe(2);
-    expect(store.streakDays).toBe(1);
-
-    // Next day increments streak to 2
-    store = applySessionVisit(store, day2);
-    expect(store.totalVisits).toBe(3);
-    expect(store.streakDays).toBe(2);
-
-    // Gap resets streak to 1
-    store = applySessionVisit(store, day5);
-    expect(store.totalVisits).toBe(4);
-    expect(store.streakDays).toBe(1);
-  });
-
   it('deduplicates and caps recent MRU list at MAX_RECENT_ITEMS', () => {
-    let store = createEmptyVisitStore('2026-12-29');
+    let store = createEmptyVisitStore();
     for (let i = 1; i <= MAX_RECENT_ITEMS + 3; i += 1) {
       store = applyRecentItem(
         store,

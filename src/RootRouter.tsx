@@ -5,7 +5,7 @@ import type { EmbryologySystemId } from './data/embryologyTimeline';
 import type { LessonTab } from './components/hub/LessonReader';
 import type { AtlasUrlState } from './types/anatomy';
 import { parseAtlasUrlState } from './utils/atlasUrlState';
-import { recordRecentVisit, recordSessionVisitOnce } from './utils/visitHistory';
+import { recordRecentVisit } from './utils/visitHistory';
 
 // Lazy-load the 3D Atlas and Atlas 2D so neither waits for unrelated bundles
 const AtlasApp = lazy(() => import('./App'));
@@ -119,7 +119,6 @@ export default function RootRouter() {
   );
 
   useEffect(() => {
-    recordSessionVisitOnce();
     const onHash = () => setParsed(parseHash(window.location.hash));
     window.addEventListener('hashchange', onHash);
     return () => window.removeEventListener('hashchange', onHash);

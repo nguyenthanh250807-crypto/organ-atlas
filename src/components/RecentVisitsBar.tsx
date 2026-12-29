@@ -1,4 +1,4 @@
-import { Clock, Flame, History, Trash2, ArrowRight } from 'lucide-react';
+import { ArrowRight, History, Trash2 } from 'lucide-react';
 import {
   formatRelativeVisitTime,
   type VisitHistoryItem,
@@ -30,7 +30,7 @@ export default function RecentVisitsBar({
     ? store.recent.filter((it) => it.href !== excludeHref)
     : store.recent;
 
-  if (store.totalVisits === 0 && items.length === 0) {
+  if (items.length === 0) {
     return null;
   }
 
@@ -44,16 +44,6 @@ export default function RecentVisitsBar({
             <History className="h-3.5 w-3.5 text-[#7DD1FF]" />
             Gần đây
           </span>
-          <span className="inline-flex items-center gap-1 rounded-full border border-slate-700/80 bg-[#0b0f17] px-2 py-0.5 text-[11px] text-slate-300">
-            <Clock className="h-3 w-3 text-slate-400" />
-            {store.totalVisits} lượt truy cập
-          </span>
-          {store.streakDays > 0 && (
-            <span className="inline-flex items-center gap-1 rounded-full border border-amber-500/35 bg-amber-500/10 px-2 py-0.5 text-[11px] font-medium text-amber-200">
-              <Flame className="h-3 w-3 text-amber-400" />
-              Chuỗi {store.streakDays} ngày
-            </span>
-          )}
         </div>
 
         <div className="flex items-center gap-2">

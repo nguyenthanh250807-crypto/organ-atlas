@@ -11,9 +11,6 @@ export interface VisitHistoryItem {
 
 export interface VisitHistoryStore {
   version: 1;
-  totalVisits: number;
-  streakDays: number;
-  lastVisitDate: string; // YYYY-MM-DD (local date)
   lastHref: string;
   recent: VisitHistoryItem[];
 }
@@ -25,30 +22,12 @@ export interface Atlas2DFilterPrefs {
 }
 
 export const VISIT_HISTORY_KEY = 'organ_atlas_visit_history_v1';
-export const VISIT_SESSION_FLAG_KEY = 'organ_atlas_visit_counted_session_v1';
 export const ATLAS2D_FILTERS_KEY = 'organ_atlas_2d_filters_v1';
 export const MAX_RECENT_ITEMS = 12;
 
-export function getLocalDateKey(now = new Date()): string {
-  const y = now.getFullYear();
-  const m = String(now.getMonth() + 1).padStart(2, '0');
-  const d = String(now.getDate()).padStart(2, '0');
-  return `${y}-${m}-${d}`;
-}
-
-function getPreviousDateKey(dateKey: string): string {
-  const [y, m, d] = dateKey.split('-').map(Number);
-  const dt = new Date(y, (m || 1) - 1, d || 1);
-  dt.setDate(dt.getDate() - 1);
-  return getLocalDateKey(dt);
-}
-
-export function createEmptyVisitStore(todayKey = getLocalDateKey()): VisitHistoryStore {
+export function createEmptyVisitStore(): VisitHistoryStore {
   return {
     version: 1,
-    totalVisits: 0,
-    streakDays: 0,
-    lastVisitDate: todayKey,
     lastHref: '#/atlas',
     recent: [],
   };
@@ -64,18 +43,6 @@ export function loadVisitHistory(): VisitHistoryStore {
     if (!parsed || typeof parsed !== 'object') return fallback;
     return {
       version: 1,
-      totalVisits:
-        typeof parsed.totalVisits === 'number' && Number.isFinite(parsed.totalVisits) && parsed.totalVisits >= 0
-          ? Math.floor(parsed.totalVisits)
-          : 0,
-      streakDays:
-        typeof parsed.streakDays === 'number' && Number.isFinite(parsed.streakDays) && parsed.streakDays >= 0
-          ? Math.floor(parsed.streakDays)
-          : 0,
-      lastVisitDate:
-        typeof parsed.lastVisitDate === 'string' && parsed.lastVisitDate
-          ? parsed.lastVisitDate
-          : fallback.lastVisitDate,
       lastHref:
         typeof parsed.lastHref === 'string' && parsed.lastHref.startsWith('#')
           ? parsed.lastHref
@@ -101,54 +68,6 @@ export function saveVisitHistory(store: VisitHistoryStore): void {
     window.localStorage.setItem(VISIT_HISTORY_KEY, JSON.stringify(store));
   } catch {
     // Ignore storage quota or private mode restrictions
-  }
-}
-
-/**
- * Pure update helper to record a new browser session visit & update daily streak.
- */
-export function applySessionVisit(
-  prev: VisitHistoryStore,
-  now = new Date(),
-): VisitHistoryStore {
-  const today = getLocalDateKey(now);
-  const yesterday = getPreviousDateKey(today);
-  let nextStreak = prev.streakDays;
-
-  if (prev.totalVisits === 0) {
-    nextStreak = 1;
-  } else if (prev.lastVisitDate === today) {
-    nextStreak = Math.max(1, prev.streakDays);
-  } else if (prev.lastVisitDate === yesterday) {
-    nextStreak = Math.max(1, prev.streakDays) + 1;
-  } else {
-    nextStreak = 1;
-  }
-
-  return {
-    ...prev,
-    totalVisits: prev.totalVisits + 1,
-    streakDays: nextStreak,
-    lastVisitDate: today,
-  };
-}
-
-/**
- * Counts a visit once per browser tab session so F5 reloads do not inflate totalVisits.
- */
-export function recordSessionVisitOnce(now = new Date()): VisitHistoryStore {
-  const current = loadVisitHistory();
-  if (typeof window === 'undefined') return current;
-  try {
-    if (window.sessionStorage.getItem(VISIT_SESSION_FLAG_KEY) === '1') {
-      return current;
-    }
-    const next = applySessionVisit(current, now);
-    saveVisitHistory(next);
-    window.sessionStorage.setItem(VISIT_SESSION_FLAG_KEY, '1');
-    return next;
-  } catch {
-    return current;
   }
 }
 
