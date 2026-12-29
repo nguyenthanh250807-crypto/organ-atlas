@@ -5,6 +5,7 @@ import type { EmbryologySystemId } from './data/embryologyTimeline';
 import type { LessonTab } from './components/hub/LessonReader';
 import type { AtlasUrlState } from './types/anatomy';
 import { parseAtlasUrlState } from './utils/atlasUrlState';
+import { recordRecentVisit, recordSessionVisitOnce } from './utils/visitHistory';
 
 // Lazy-load the 3D Atlas and Atlas 2D so neither waits for unrelated bundles
 const AtlasApp = lazy(() => import('./App'));
@@ -118,10 +119,37 @@ export default function RootRouter() {
   );
 
   useEffect(() => {
+    recordSessionVisitOnce();
     const onHash = () => setParsed(parseHash(window.location.hash));
     window.addEventListener('hashchange', onHash);
     return () => window.removeEventListener('hashchange', onHash);
   }, []);
+
+  useEffect(() => {
+    if (parsed.view === 'atlas2d-quiz') {
+      recordRecentVisit({
+        id: 'quiz2d:mixed',
+        kind: 'quiz2d',
+        title: 'Bổ sung 2D · Name It',
+        href: window.location.hash || '#/atlas-2d/quiz',
+      });
+    } else if (parsed.view === 'hub') {
+      const mod = parsed.hubRoute.moduleId;
+      recordRecentVisit({
+        id: `hub:${mod}`,
+        kind: 'hub',
+        title: `Module ${mod === 'tieu-hoa' ? 'Tiêu hóa' : mod === 'ho-hap' ? 'Hô hấp' : mod === 'tim-mach' ? 'Tim mạch' : mod === 'tiet-nieu' ? 'Tiết niệu' : mod}`,
+        href: window.location.hash || `#/hub/${mod}`,
+      });
+    } else if (parsed.view === 'embryology') {
+      recordRecentVisit({
+        id: `hub:embryo:${parsed.systemId}`,
+        kind: 'hub',
+        title: `Phôi thai · ${parsed.systemId === 'tim-mach' ? 'Tim mạch' : 'Tiêu hóa'}`,
+        href: `#/embryology/${parsed.systemId}`,
+      });
+    }
+  }, [parsed]);
 
   if (parsed.view === 'hub') {
     return <ModuleHubApp route={parsed.hubRoute} />;

@@ -52,6 +52,7 @@ import {
   LAB_MODEL_DIGESTIVE_CHECKLIST,
   type LabChecklistItem,
 } from '../../data/labModelChecklist';
+import { recordRecentVisit } from '../../utils/visitHistory';
 
 type StudioTool = 'select' | 'box' | 'pin';
 type ListFilter = 'all' | 'box' | 'pin' | 'draft';
@@ -236,6 +237,16 @@ export default function ModelMaskingStudio({ initialPlateId = null }: ModelMaski
     if (!selectedPlateId) return null;
     return drafts[selectedPlateId] ?? basePlate;
   }, [selectedPlateId, drafts, basePlate]);
+
+  useEffect(() => {
+    if (!activePlate || activePlate.localOnly) return;
+    recordRecentVisit({
+      id: `masking:${activePlate.plateId}`,
+      kind: 'masking',
+      title: activePlate.title,
+      href: `#/atlas-2d/masking?plate=${encodeURIComponent(activePlate.plateId)}`,
+    });
+  }, [activePlate?.plateId]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const activeImageUrl = useMemo(() => {
     if (!activePlate) return '';

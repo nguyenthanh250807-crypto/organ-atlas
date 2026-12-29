@@ -41,6 +41,15 @@ import {
 } from '../../utils/sectionsLoader';
 import { loadSectionProgress } from '../../utils/sectionStorage';
 import { normalizeAnswer } from '../../utils/matching';
+import {
+  clearRecentVisits,
+  loadAtlas2DFilterPrefs,
+  loadVisitHistory,
+  recordRecentVisit,
+  saveAtlas2DFilterPrefs,
+  type VisitHistoryStore,
+} from '../../utils/visitHistory';
+import RecentVisitsBar from '../RecentVisitsBar';
 import PlateNameItWorkspace from './PlateNameItWorkspace';
 
 export interface Atlas2DAppProps {
@@ -432,12 +441,28 @@ export function Atlas2DApp({ plateId, highlightLabelId = null }: Atlas2DAppProps
   const [labelsIndex, setLabelsIndex] = useState<SectionLabelsIndex | null>(null);
   const [labelsIndexLoading, setLabelsIndexLoading] = useState<boolean>(false);
   const [labelsIndexError, setLabelsIndexError] = useState<string | null>(null);
-  const [searchScope, setSearchScope] = useState<'plates' | 'labels'>('plates');
+  const [savedFilters] = useState(() => loadAtlas2DFilterPrefs());
+  const [visitStore, setVisitStore] = useState<VisitHistoryStore>(() => loadVisitHistory());
+  const [searchScope, setSearchScope] = useState<'plates' | 'labels'>(
+    savedFilters.searchScope === 'labels' ? 'labels' : 'plates',
+  );
 
-  const [selectedGroup, setSelectedGroup] = useState<SectionAtlasGroup | 'ALL'>('ALL');
+  const [selectedGroup, setSelectedGroup] = useState<SectionAtlasGroup | 'ALL'>(() => {
+    const g = savedFilters.selectedGroup;
+    return g && g !== 'ALL' && SECTION_ATLAS_GROUPS.some((item) => item.id === g)
+      ? (g as SectionAtlasGroup)
+      : 'ALL';
+  });
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [selectedSourceFile, setSelectedSourceFile] = useState<string>('ALL');
-  const [statusFilter, setStatusFilter] = useState<StatusFilter>('all');
+  const [statusFilter, setStatusFilter] = useState<StatusFilter>(() => {
+    const s = savedFilters.statusFilter;
+    return s === 'ready' || s === 'draft-labels' || s === 'empty' ? s : 'all';
+  });
+
+  useEffect(() => {
+    saveAtlas2DFilterPrefs({ selectedGroup, statusFilter, searchScope });
+  }, [selectedGroup, statusFilter, searchScope]);
 
   const [customPlates, setCustomPlates] = useState<Record<string, CustomPlateEntry>>({});
   const [editedPlates, setEditedPlates] = useState<Record<string, SectionPlate>>({});
@@ -453,6 +478,23 @@ export function Atlas2DApp({ plateId, highlightLabelId = null }: Atlas2DAppProps
 
   const normalizedRoutePlateId = useMemo(() => safeDecodePlateId(plateId), [plateId]);
   const activePlateId = normalizedRoutePlateId ?? adHocPlateId;
+
+  useEffect(() => {
+    if (!loadedPlate || loadedPlate.localOnly) return;
+    const next = recordRecentVisit({
+      id: `plate2d:${loadedPlate.plateId}`,
+      kind: 'plate2d',
+      title: loadedPlate.title,
+      href: `#/atlas-2d/${encodeURIComponent(loadedPlate.plateId)}`,
+    });
+    setVisitStore(next);
+  }, [loadedPlate]);
+
+  useEffect(() => {
+    if (!activePlateId) {
+      setVisitStore(loadVisitHistory());
+    }
+  }, [activePlateId]);
 
   useEffect(() => {
     const urls = blobUrlsRef.current;
@@ -1239,6 +1281,11 @@ export function Atlas2DApp({ plateId, highlightLabelId = null }: Atlas2DAppProps
                 </div>
               </div>
             </section>
+
+            <RecentVisitsBar
+              store={visitStore}
+              onClear={() => setVisitStore(clearRecentVisits())}
+            />
 
             {uploadNotice && (
               <div

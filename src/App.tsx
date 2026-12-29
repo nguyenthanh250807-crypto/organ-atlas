@@ -76,6 +76,7 @@ import {
 } from './utils/moduleStorage';
 import { speakOrgan, stopSpeaking } from './utils/voice';
 import { loadEasyFirstPref, saveEasyFirstPref } from './utils/maskStyle';
+import { recordRecentVisit } from './utils/visitHistory';
 
 const BASE = import.meta.env.BASE_URL;
 const SHOW_EN_KEY = 'organ_atlas_show_english_v1';
@@ -599,6 +600,18 @@ export default function App({
     if (!hit || !visibleSystemIds.includes(hit.system)) return null;
     return hit;
   }, [selectedItemId, allLoadedItems, visibleSystemIds]);
+
+  // Remember viewed 3D organ in recent history (only in study mode so quiz answers are never spoiled)
+  useEffect(() => {
+    if (!selectedItem || mode !== 'study') return;
+    const label = selectedItem.nameVi ?? selectedItem.nameEn ?? selectedItem.id;
+    recordRecentVisit({
+      id: `3d:${selectedItem.id}`,
+      kind: '3d',
+      title: label,
+      href: `#/atlas?systems=${encodeURIComponent(selectedItem.system)}&fma=${encodeURIComponent(selectedItem.id)}`,
+    });
+  }, [selectedItem?.id, mode]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Select default item & frame when switching primary system (no FMA deep-link active)
   const lastFocusedSystemRef = useRef<string | null>(null);
