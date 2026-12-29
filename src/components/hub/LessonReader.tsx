@@ -88,12 +88,13 @@ export default function LessonReader({
   useEffect(() => {
     if (!highlightSectionId) return;
     setTab('summary');
-    window.setTimeout(() => {
+    const id = window.setTimeout(() => {
       sectionRefs.current[highlightSectionId]?.scrollIntoView({
         behavior: 'smooth',
         block: 'start',
       });
     }, 80);
+    return () => window.clearTimeout(id);
   }, [highlightSectionId, lesson.id]);
 
   const lessonWrongQuestions = useMemo(
@@ -282,7 +283,7 @@ export default function LessonReader({
               className="inline-flex items-center gap-1.5 rounded-lg border border-amber-400/50 bg-amber-500/15 px-3 py-1 text-xs font-bold text-amber-200 transition hover:bg-amber-500/25"
             >
               <Clock className="h-3.5 w-3.5" />
-              Mở Timeline Phôi thai tương tác (6 buổi · 13 hình) →
+              Mở Timeline Phôi thai tương tác (6 buổi · 9 hình) →
             </a>
           </div>
         )}

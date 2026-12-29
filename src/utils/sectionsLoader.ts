@@ -12,6 +12,30 @@ const BOX_SCALE = 10_000;
 const DEFAULT_MIN_BOX_SIZE = 0.0001;
 const BOX_BOUND_TOLERANCE = 1.0001;
 
+export interface SectionLabelSearchEntry {
+  /** plateId */
+  p: string;
+  /** labelId */
+  id: string;
+  /** label text */
+  t: string;
+  /** 1 if box or pin exists, else 0 */
+  ok: 0 | 1;
+  /** optional synonyms */
+  s?: string[];
+  /** optional sourceGroup */
+  sg?: string;
+  /** optional fmaId */
+  f?: string;
+}
+
+export interface SectionLabelsIndex {
+  version: number;
+  generatedAt?: string;
+  count: number;
+  labels: SectionLabelSearchEntry[];
+}
+
 export interface LoadSectionIndexOptions {
   baseUrl?: string;
   includeLocal?: boolean;
@@ -27,6 +51,8 @@ const plateCache = new Map<string, SectionPlate>();
 const inFlightPlatePromises = new Map<string, Promise<SectionPlate>>();
 let cachedIndexPromise: Promise<SectionIndex> | null = null;
 let cachedIndexKey: string | null = null;
+let cachedLabelsIndexPromise: Promise<SectionLabelsIndex> | null = null;
+let cachedLabelsIndexKey: string | null = null;
 
 function getDefaultBaseUrl(): string {
   try {
@@ -282,8 +308,45 @@ export function loadSectionPlate(
 export function clearSectionsCache(): void {
   cachedIndexPromise = null;
   cachedIndexKey = null;
+  cachedLabelsIndexPromise = null;
+  cachedLabelsIndexKey = null;
   plateCache.clear();
   inFlightPlatePromises.clear();
+}
+
+/**
+ * Lazily load the compact global label search index (`sections/labels_index.json`)
+ * for instant accent-insensitive anatomical label search across all 2D plates.
+ */
+export function loadSectionLabelsIndex(
+  options: Pick<LoadSectionIndexOptions, 'baseUrl' | 'fetcher'> = {},
+): Promise<SectionLabelsIndex> {
+  const baseUrl = options.baseUrl ?? getDefaultBaseUrl();
+  const fetcher = options.fetcher ?? globalThis.fetch.bind(globalThis);
+  const cacheKey = resolveAssetUrl('sections/labels_index.json', baseUrl);
+
+  if (cachedLabelsIndexPromise && cachedLabelsIndexKey === cacheKey) {
+    return cachedLabelsIndexPromise;
+  }
+
+  cachedLabelsIndexKey = cacheKey;
+  cachedLabelsIndexPromise = (async (): Promise<SectionLabelsIndex> => {
+    const response = await fetcher(cacheKey, { cache: 'no-cache' });
+    if (!response.ok) {
+      throw new Error(`Không tải được chỉ mục nhãn 2D (HTTP ${response.status}).`);
+    }
+    const parsed = (await response.json()) as SectionLabelsIndex;
+    if (!parsed || !Array.isArray(parsed.labels)) {
+      throw new Error('Dữ liệu labels_index.json không hợp lệ.');
+    }
+    return parsed;
+  })().catch((err) => {
+    cachedLabelsIndexPromise = null;
+    cachedLabelsIndexKey = null;
+    throw err;
+  });
+
+  return cachedLabelsIndexPromise;
 }
 
 function normalizeFmaId(id: string | null | undefined): string | null {

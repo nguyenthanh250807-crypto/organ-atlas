@@ -33,10 +33,10 @@ export default function GlobalSearchModal({
 
   useEffect(() => {
     if (open) {
-      setTimeout(() => inputRef.current?.focus(), 40);
-    } else {
-      setQuery('');
+      const id = window.setTimeout(() => inputRef.current?.focus(), 40);
+      return () => window.clearTimeout(id);
     }
+    setQuery('');
   }, [open]);
 
   useEffect(() => {

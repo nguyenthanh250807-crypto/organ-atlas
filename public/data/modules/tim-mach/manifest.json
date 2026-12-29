@@ -12,7 +12,7 @@
       "easy",
       "medium"
     ],
-    "removedNote": "Đã bỏ độ khó 'hard' theo yêu cầu; mỗi bài gồm 7 câu Dễ + 8 câu Trung bình."
+    "removedNote": "Mỗi bài gồm 7 câu Dễ + 8 câu Trung bình (không gồm câu khó)."
   },
   "sources": [
     {

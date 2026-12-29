@@ -16,6 +16,87 @@
   "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
   "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
   "sourcePage": 4,
-  "labels": [],
+  "labels": [
+    {
+      "id": "pt_h4_gallbladder_pancreas_l1",
+      "text": "Nụ gan",
+      "box": {
+        "x": 0.105,
+        "y": 0.118,
+        "w": 0.175,
+        "h": 0.065
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.305,
+        "y": 0.365
+      }
+    },
+    {
+      "id": "pt_h4_gallbladder_pancreas_l2",
+      "text": "Dạ dày",
+      "box": {
+        "x": 0.795,
+        "y": 0.175,
+        "w": 0.178,
+        "h": 0.068
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.69,
+        "y": 0.28
+      }
+    },
+    {
+      "id": "pt_h4_gallbladder_pancreas_l3",
+      "text": "Túi mật",
+      "box": {
+        "x": 0.032,
+        "y": 0.635,
+        "w": 0.195,
+        "h": 0.068
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.285,
+        "y": 0.665
+      }
+    },
+    {
+      "id": "pt_h4_gallbladder_pancreas_l4",
+      "text": "Nụ tụy bụng",
+      "box": {
+        "x": 0.245,
+        "y": 0.812,
+        "w": 0.175,
+        "h": 0.132
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.452,
+        "y": 0.665
+      }
+    },
+    {
+      "id": "pt_h4_gallbladder_pancreas_l5",
+      "text": "Nụ tụy lưng",
+      "box": {
+        "x": 0.752,
+        "y": 0.672,
+        "w": 0.178,
+        "h": 0.135
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.692,
+        "y": 0.562
+      }
+    }
+  ],
   "atlasGroup": "embryology"
 }

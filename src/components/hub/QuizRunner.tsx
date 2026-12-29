@@ -84,12 +84,13 @@ export default function QuizRunner({
     const idx = deck.findIndex((it) => it.question.id === highlightQuestionId);
     if (idx >= 0) {
       setPage(Math.floor(idx / PAGE_SIZE) + 1);
-      setTimeout(() => {
+      const id = window.setTimeout(() => {
         cardRefs.current[highlightQuestionId]?.scrollIntoView({
           behavior: 'smooth',
           block: 'center',
         });
       }, 80);
+      return () => window.clearTimeout(id);
     }
   }, [highlightQuestionId, deck]);
 

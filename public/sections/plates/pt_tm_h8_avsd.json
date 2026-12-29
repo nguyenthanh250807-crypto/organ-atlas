@@ -19,67 +19,111 @@
       "id": "pt_tm_h8_avsd_l1",
       "text": "1. Thiếu vách nhĩ",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13",
+      "pin": {
+        "x": 0.195,
+        "y": 0.245
+      }
     },
     {
       "id": "pt_tm_h8_avsd_l2",
       "text": "2. Vách nhĩ",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13",
+      "pin": {
+        "x": 0.242,
+        "y": 0.215
+      }
     },
     {
       "id": "pt_tm_h8_avsd_l3",
       "text": "3. Lá van",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13",
+      "pin": {
+        "x": 0.21,
+        "y": 0.315
+      }
     },
     {
       "id": "pt_tm_h8_avsd_l4",
       "text": "4. Thiếu vách thất",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13",
+      "pin": {
+        "x": 0.2,
+        "y": 0.335
+      }
     },
     {
       "id": "pt_tm_h8_avsd_l5",
       "text": "5. Vách thất",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13",
+      "pin": {
+        "x": 0.16,
+        "y": 0.435
+      }
     },
     {
       "id": "pt_tm_h8_avsd_l6",
       "text": "6. Lá trước van mũ",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13",
+      "pin": {
+        "x": 0.515,
+        "y": 0.165
+      }
     },
     {
       "id": "pt_tm_h8_avsd_l7",
       "text": "7. Lá thành van 3 lá",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13",
+      "pin": {
+        "x": 0.46,
+        "y": 0.22
+      }
     },
     {
       "id": "pt_tm_h8_avsd_l8",
       "text": "8. Còn ống nhĩ thất chung",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13",
+      "pin": {
+        "x": 0.475,
+        "y": 0.435
+      }
     },
     {
       "id": "pt_tm_h8_avsd_l9",
       "text": "9. Vách thứ phát",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13",
+      "pin": {
+        "x": 0.79,
+        "y": 0.295
+      }
     },
     {
       "id": "pt_tm_h8_avsd_l10",
       "text": "10. Vách nguyên phát",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13",
+      "pin": {
+        "x": 0.818,
+        "y": 0.33
+      }
     },
     {
       "id": "pt_tm_h8_avsd_l11",
       "text": "11. Còn lỗ nguyên phát",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13",
+      "pin": {
+        "x": 0.81,
+        "y": 0.382
+      }
     }
   ],
   "atlasGroup": "embryology"

@@ -21,31 +21,51 @@
       "id": "pt_tm_h10_fallot_truncus_l1",
       "text": "1. Hẹp ĐM phổi",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 14"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 14",
+      "pin": {
+        "x": 0.18,
+        "y": 0.34
+      }
     },
     {
       "id": "pt_tm_h10_fallot_truncus_l2",
       "text": "2. Thông liên thất",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 14"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 14",
+      "pin": {
+        "x": 0.22,
+        "y": 0.405
+      }
     },
     {
       "id": "pt_tm_h10_fallot_truncus_l3",
       "text": "3. ĐM chủ",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 14"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 14",
+      "pin": {
+        "x": 0.625,
+        "y": 0.205
+      }
     },
     {
       "id": "pt_tm_h10_fallot_truncus_l4",
       "text": "4. ĐM phổi",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 14"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 14",
+      "pin": {
+        "x": 0.692,
+        "y": 0.235
+      }
     },
     {
       "id": "pt_tm_h10_fallot_truncus_l5",
       "text": "5. Thân ĐM chung",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 14"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 14",
+      "pin": {
+        "x": 0.665,
+        "y": 0.305
+      }
     }
   ],
   "atlasGroup": "embryology"

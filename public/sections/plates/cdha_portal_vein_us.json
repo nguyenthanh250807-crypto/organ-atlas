@@ -16,6 +16,83 @@
   "attribution": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 3 (chú thích in sẵn trên hình)",
   "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
   "sourcePage": 3,
-  "labels": [],
+  "labels": [
+    {
+      "id": "cdha_portal_vein_us_l1",
+      "text": "Tĩnh mạch cửa phân nhánh đến hạ phân thùy I",
+      "box": {
+        "x": 0.022,
+        "y": 0.158,
+        "w": 0.545,
+        "h": 0.145
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 3 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.428,
+        "y": 0.518
+      },
+      "synonyms": [
+        "TMC phân nhánh đến hạ phân thùy I"
+      ]
+    },
+    {
+      "id": "cdha_portal_vein_us_l2",
+      "text": "Dây chằng tĩnh mạch",
+      "box": {
+        "x": 0.455,
+        "y": 0.368,
+        "w": 0.515,
+        "h": 0.072
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 3 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.678,
+        "y": 0.538
+      },
+      "synonyms": [
+        "DC tĩnh mạch"
+      ]
+    },
+    {
+      "id": "cdha_portal_vein_us_l3",
+      "text": "Tĩnh mạch cửa",
+      "box": {
+        "x": 0.205,
+        "y": 0.432,
+        "w": 0.132,
+        "h": 0.068
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 3 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.275,
+        "y": 0.532
+      },
+      "synonyms": [
+        "TMC"
+      ]
+    },
+    {
+      "id": "cdha_portal_vein_us_l4",
+      "text": "Tĩnh mạch chủ dưới",
+      "box": {
+        "x": 0.405,
+        "y": 0.728,
+        "w": 0.172,
+        "h": 0.068
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 3 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.488,
+        "y": 0.645
+      },
+      "synonyms": [
+        "TMCD"
+      ]
+    }
+  ],
   "atlasGroup": "radiology"
 }

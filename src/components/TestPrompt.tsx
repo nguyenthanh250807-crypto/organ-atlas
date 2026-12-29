@@ -167,7 +167,7 @@ export default function TestPrompt({
                   return (
                     <span
                       key={cIdx}
-                      className="flex h-8 w-5 items-center justify-center border-b-2 border-emerald-400 font-mono text-base font-bold text-emerald-400 drop-shadow-[0_0_8px_rgba(52,211,153,0.45)] sm:w-6 sm:text-lg"
+                      className="flex h-8 w-5 items-center justify-center border-b-2 border-emerald-400 text-base font-bold text-emerald-400 drop-shadow-[0_0_8px_rgba(52,211,153,0.45)] sm:w-6 sm:text-lg"
                     >
                       {slot.targetChar}
                     </span>
@@ -185,7 +185,7 @@ export default function TestPrompt({
                 return (
                   <span
                     key={cIdx}
-                    className={`flex h-8 w-5 items-center justify-center border-b-2 font-mono text-base font-semibold transition-colors sm:w-6 sm:text-lg ${
+                    className={`flex h-8 w-5 items-center justify-center border-b-2 text-base font-semibold transition-colors sm:w-6 sm:text-lg ${
                       slot.isActive
                         ? 'border-l-2 border-l-[#7DD1FF] border-b-[#7DD1FF] bg-[#7DD1FF]/10'
                         : slot.typedChar !== null

@@ -15,6 +15,151 @@
   "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 124 (PDF tr. 125, Hình 36.5)",
   "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
   "sourcePage": 125,
-  "labels": [],
+  "labels": [
+    {
+      "id": "nqq2_pancreas_embryo_l1",
+      "text": "Nụ tụy lưng",
+      "box": {
+        "x": 0.415,
+        "y": 0.038,
+        "w": 0.148,
+        "h": 0.052
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 124 (PDF tr. 125, Hình 36.5)",
+      "core": true,
+      "pin": {
+        "x": 0.495,
+        "y": 0.195
+      }
+    },
+    {
+      "id": "nqq2_pancreas_embryo_l2",
+      "text": "Tá tràng",
+      "box": {
+        "x": 0.808,
+        "y": 0.278,
+        "w": 0.118,
+        "h": 0.052
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 124 (PDF tr. 125, Hình 36.5)",
+      "core": true,
+      "pin": {
+        "x": 0.735,
+        "y": 0.268
+      }
+    },
+    {
+      "id": "nqq2_pancreas_embryo_l3",
+      "text": "Nụ gan",
+      "box": {
+        "x": 0.168,
+        "y": 0.422,
+        "w": 0.095,
+        "h": 0.052
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 124 (PDF tr. 125, Hình 36.5)",
+      "core": true,
+      "pin": {
+        "x": 0.295,
+        "y": 0.405
+      }
+    },
+    {
+      "id": "nqq2_pancreas_embryo_l4",
+      "text": "Nụ tụy bụng",
+      "box": {
+        "x": 0.418,
+        "y": 0.462,
+        "w": 0.155,
+        "h": 0.055
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 124 (PDF tr. 125, Hình 36.5)",
+      "core": true,
+      "pin": {
+        "x": 0.435,
+        "y": 0.355
+      }
+    },
+    {
+      "id": "nqq2_pancreas_embryo_l5",
+      "text": "Ống tụy phụ",
+      "box": {
+        "x": 0.188,
+        "y": 0.598,
+        "w": 0.155,
+        "h": 0.052
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 124 (PDF tr. 125, Hình 36.5)",
+      "core": true,
+      "pin": {
+        "x": 0.388,
+        "y": 0.635
+      }
+    },
+    {
+      "id": "nqq2_pancreas_embryo_l6",
+      "text": "Ống mật chủ",
+      "box": {
+        "x": 0.152,
+        "y": 0.668,
+        "w": 0.162,
+        "h": 0.052
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 124 (PDF tr. 125, Hình 36.5)",
+      "core": true,
+      "pin": {
+        "x": 0.378,
+        "y": 0.688
+      }
+    },
+    {
+      "id": "nqq2_pancreas_embryo_l7",
+      "text": "Ống tụy chính",
+      "box": {
+        "x": 0.195,
+        "y": 0.842,
+        "w": 0.168,
+        "h": 0.052
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 124 (PDF tr. 125, Hình 36.5)",
+      "core": true,
+      "pin": {
+        "x": 0.388,
+        "y": 0.728
+      }
+    },
+    {
+      "id": "nqq2_pancreas_embryo_l8",
+      "text": "Tụy bụng",
+      "box": {
+        "x": 0.378,
+        "y": 0.822,
+        "w": 0.118,
+        "h": 0.052
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 124 (PDF tr. 125, Hình 36.5)",
+      "core": true,
+      "pin": {
+        "x": 0.412,
+        "y": 0.742
+      }
+    },
+    {
+      "id": "nqq2_pancreas_embryo_l9",
+      "text": "Tụy lưng",
+      "box": {
+        "x": 0.658,
+        "y": 0.805,
+        "w": 0.118,
+        "h": 0.052
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 124 (PDF tr. 125, Hình 36.5)",
+      "core": true,
+      "pin": {
+        "x": 0.665,
+        "y": 0.708
+      }
+    }
+  ],
   "atlasGroup": "embryology"
 }

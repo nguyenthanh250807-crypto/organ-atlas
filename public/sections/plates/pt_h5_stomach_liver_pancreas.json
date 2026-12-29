@@ -18,6 +18,279 @@
   "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
   "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
   "sourcePage": 4,
-  "labels": [],
+  "labels": [
+    {
+      "id": "pt_h5_stomach_liver_pancreas_l1",
+      "text": "Vách ngang",
+      "box": {
+        "x": 0.088,
+        "y": 0.022,
+        "w": 0.108,
+        "h": 0.048
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.238,
+        "y": 0.125
+      }
+    },
+    {
+      "id": "pt_h5_stomach_liver_pancreas_l2",
+      "text": "Gan",
+      "box": {
+        "x": 0.082,
+        "y": 0.095,
+        "w": 0.052,
+        "h": 0.048
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.195,
+        "y": 0.24
+      }
+    },
+    {
+      "id": "pt_h5_stomach_liver_pancreas_l3",
+      "text": "Dây chằng liềm",
+      "box": {
+        "x": 0.045,
+        "y": 0.395,
+        "w": 0.148,
+        "h": 0.055
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.168,
+        "y": 0.335
+      }
+    },
+    {
+      "id": "pt_h5_stomach_liver_pancreas_l4",
+      "text": "Nụ tụy trước",
+      "box": {
+        "x": 0.098,
+        "y": 0.482,
+        "w": 0.122,
+        "h": 0.052
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.222,
+        "y": 0.368
+      }
+    },
+    {
+      "id": "pt_h5_stomach_liver_pancreas_l5",
+      "text": "Dạ dày",
+      "box": {
+        "x": 0.352,
+        "y": 0.125,
+        "w": 0.078,
+        "h": 0.055
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.305,
+        "y": 0.198
+      }
+    },
+    {
+      "id": "pt_h5_stomach_liver_pancreas_l6",
+      "text": "Mạc treo tràng sau",
+      "box": {
+        "x": 0.35,
+        "y": 0.185,
+        "w": 0.095,
+        "h": 0.095
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.315,
+        "y": 0.24
+      }
+    },
+    {
+      "id": "pt_h5_stomach_liver_pancreas_l7",
+      "text": "Nụ tụy sau",
+      "box": {
+        "x": 0.352,
+        "y": 0.295,
+        "w": 0.102,
+        "h": 0.048
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.285,
+        "y": 0.368
+      }
+    },
+    {
+      "id": "pt_h5_stomach_liver_pancreas_l8",
+      "text": "Mầm sinh túi mật",
+      "box": {
+        "x": 0.15,
+        "y": 0.608,
+        "w": 0.168,
+        "h": 0.052
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.335,
+        "y": 0.56
+      }
+    },
+    {
+      "id": "pt_h5_stomach_liver_pancreas_l9",
+      "text": "Ống mật",
+      "box": {
+        "x": 0.415,
+        "y": 0.412,
+        "w": 0.052,
+        "h": 0.082
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.395,
+        "y": 0.525
+      }
+    },
+    {
+      "id": "pt_h5_stomach_liver_pancreas_l10",
+      "text": "Hệ dẫn mật trong gan",
+      "box": {
+        "x": 0.678,
+        "y": 0.355,
+        "w": 0.102,
+        "h": 0.082
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.635,
+        "y": 0.478
+      }
+    },
+    {
+      "id": "pt_h5_stomach_liver_pancreas_l11",
+      "text": "Ống túi mật",
+      "box": {
+        "x": 0.718,
+        "y": 0.448,
+        "w": 0.108,
+        "h": 0.048
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.682,
+        "y": 0.506
+      }
+    },
+    {
+      "id": "pt_h5_stomach_liver_pancreas_l12",
+      "text": "Túi mật",
+      "box": {
+        "x": 0.588,
+        "y": 0.625,
+        "w": 0.072,
+        "h": 0.048
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.628,
+        "y": 0.565
+      }
+    },
+    {
+      "id": "pt_h5_stomach_liver_pancreas_l13",
+      "text": "Ống mật chủ",
+      "box": {
+        "x": 0.665,
+        "y": 0.585,
+        "w": 0.052,
+        "h": 0.108
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.688,
+        "y": 0.562
+      }
+    },
+    {
+      "id": "pt_h5_stomach_liver_pancreas_l14",
+      "text": "Nhú tá bé",
+      "box": {
+        "x": 0.578,
+        "y": 0.748,
+        "w": 0.095,
+        "h": 0.048
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.77,
+        "y": 0.755
+      }
+    },
+    {
+      "id": "pt_h5_stomach_liver_pancreas_l15",
+      "text": "Ống tụy phụ",
+      "box": {
+        "x": 0.642,
+        "y": 0.795,
+        "w": 0.108,
+        "h": 0.048
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.795,
+        "y": 0.735
+      }
+    },
+    {
+      "id": "pt_h5_stomach_liver_pancreas_l16",
+      "text": "Nhú tá lớn",
+      "box": {
+        "x": 0.582,
+        "y": 0.848,
+        "w": 0.102,
+        "h": 0.048
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.772,
+        "y": 0.795
+      }
+    },
+    {
+      "id": "pt_h5_stomach_liver_pancreas_l17",
+      "text": "Mỏm móc câu",
+      "box": {
+        "x": 0.785,
+        "y": 0.908,
+        "w": 0.135,
+        "h": 0.052
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 4 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.845,
+        "y": 0.818
+      }
+    }
+  ],
   "atlasGroup": "embryology"
 }

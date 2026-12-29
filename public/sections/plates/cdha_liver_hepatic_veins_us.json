@@ -15,6 +15,66 @@
   "attribution": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 3 (chú thích in sẵn trên hình)",
   "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
   "sourcePage": 3,
-  "labels": [],
+  "labels": [
+    {
+      "id": "cdha_liver_hepatic_veins_us_l1",
+      "text": "Tĩnh mạch gan giữa",
+      "box": {
+        "x": 0.115,
+        "y": 0.215,
+        "w": 0.248,
+        "h": 0.062
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 3 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.425,
+        "y": 0.42
+      },
+      "synonyms": [
+        "TM gan giữa"
+      ]
+    },
+    {
+      "id": "cdha_liver_hepatic_veins_us_l2",
+      "text": "Tĩnh mạch gan trái",
+      "box": {
+        "x": 0.715,
+        "y": 0.13,
+        "w": 0.215,
+        "h": 0.062
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 3 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.735,
+        "y": 0.365
+      },
+      "synonyms": [
+        "TM gan (T)",
+        "TM gan trái"
+      ]
+    },
+    {
+      "id": "cdha_liver_hepatic_veins_us_l3",
+      "text": "Tĩnh mạch gan phải",
+      "box": {
+        "x": 0.108,
+        "y": 0.65,
+        "w": 0.218,
+        "h": 0.062
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 3 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.395,
+        "y": 0.645
+      },
+      "synonyms": [
+        "TM gan (P)",
+        "TM gan phải"
+      ]
+    }
+  ],
   "atlasGroup": "radiology"
 }

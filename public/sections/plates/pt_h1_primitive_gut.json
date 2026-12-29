@@ -18,6 +18,138 @@
   "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 1 (chú thích in sẵn trên hình)",
   "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
   "sourcePage": 1,
-  "labels": [],
+  "labels": [
+    {
+      "id": "pt_h1_primitive_gut_l1",
+      "text": "Túi thừa khí – phế quản",
+      "box": {
+        "x": 0.252,
+        "y": 0.095,
+        "w": 0.205,
+        "h": 0.098
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 1 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.44,
+        "y": 0.335
+      },
+      "synonyms": [
+        "Túi thừa khí-phế quản"
+      ]
+    },
+    {
+      "id": "pt_h1_primitive_gut_l2",
+      "text": "Nụ gan",
+      "box": {
+        "x": 0.46,
+        "y": 0.088,
+        "w": 0.125,
+        "h": 0.055
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 1 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.518,
+        "y": 0.295
+      }
+    },
+    {
+      "id": "pt_h1_primitive_gut_l3",
+      "text": "Ruột giữa",
+      "box": {
+        "x": 0.665,
+        "y": 0.138,
+        "w": 0.175,
+        "h": 0.058
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 1 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.655,
+        "y": 0.388
+      }
+    },
+    {
+      "id": "pt_h1_primitive_gut_l4",
+      "text": "Niệu nang",
+      "box": {
+        "x": 0.84,
+        "y": 0.228,
+        "w": 0.155,
+        "h": 0.06
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 1 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.818,
+        "y": 0.478
+      }
+    },
+    {
+      "id": "pt_h1_primitive_gut_l5",
+      "text": "Màng họng",
+      "box": {
+        "x": 0.012,
+        "y": 0.285,
+        "w": 0.185,
+        "h": 0.06
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 1 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.252,
+        "y": 0.49
+      }
+    },
+    {
+      "id": "pt_h1_primitive_gut_l6",
+      "text": "Khoang ối",
+      "box": {
+        "x": 0.048,
+        "y": 0.87,
+        "w": 0.185,
+        "h": 0.062
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 1 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.238,
+        "y": 0.722
+      }
+    },
+    {
+      "id": "pt_h1_primitive_gut_l7",
+      "text": "Ống noãn hoàng",
+      "box": {
+        "x": 0.392,
+        "y": 0.818,
+        "w": 0.158,
+        "h": 0.152
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 1 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.542,
+        "y": 0.64
+      }
+    },
+    {
+      "id": "pt_h1_primitive_gut_l8",
+      "text": "Túi noãn hoàng",
+      "box": {
+        "x": 0.595,
+        "y": 0.775,
+        "w": 0.132,
+        "h": 0.185
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 1 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.628,
+        "y": 0.562
+      }
+    }
+  ],
   "atlasGroup": "embryology"
 }

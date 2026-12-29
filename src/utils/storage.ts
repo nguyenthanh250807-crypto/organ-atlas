@@ -62,7 +62,11 @@ export function loadProgressStore(): ProgressStore {
 }
 
 export function saveProgressStore(store: ProgressStore): void {
-  window.localStorage.setItem(STORAGE_KEY, serializeProgressStore(store));
+  try {
+    window.localStorage.setItem(STORAGE_KEY, serializeProgressStore(store));
+  } catch {
+    // Ignore storage quota or private-browsing access errors
+  }
 }
 
 export function serializeProgressStore(store: ProgressStore): string {

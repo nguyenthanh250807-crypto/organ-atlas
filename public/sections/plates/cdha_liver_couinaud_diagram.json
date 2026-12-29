@@ -21,6 +21,235 @@
   "attribution": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
   "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
   "sourcePage": 2,
-  "labels": [],
+  "labels": [
+    {
+      "id": "cdha_liver_couinaud_diagram_l1",
+      "text": "Tĩnh mạch gan phải",
+      "box": {
+        "x": 0.058,
+        "y": 0.052,
+        "w": 0.168,
+        "h": 0.036
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "pin": {
+        "x": 0.285,
+        "y": 0.165
+      },
+      "synonyms": [
+        "Right hepatic vein",
+        "TM gan phải"
+      ]
+    },
+    {
+      "id": "cdha_liver_couinaud_diagram_l2",
+      "text": "Tĩnh mạch gan giữa",
+      "box": {
+        "x": 0.478,
+        "y": 0.068,
+        "w": 0.178,
+        "h": 0.036
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "pin": {
+        "x": 0.422,
+        "y": 0.258
+      },
+      "synonyms": [
+        "Middle hepatic vein",
+        "TM gan giữa"
+      ]
+    },
+    {
+      "id": "cdha_liver_couinaud_diagram_l3",
+      "text": "Tĩnh mạch gan trái",
+      "box": {
+        "x": 0.768,
+        "y": 0.118,
+        "w": 0.162,
+        "h": 0.036
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "pin": {
+        "x": 0.685,
+        "y": 0.335
+      },
+      "synonyms": [
+        "Left hepatic vein",
+        "TM gan trái"
+      ]
+    },
+    {
+      "id": "cdha_liver_couinaud_diagram_l4",
+      "text": "Hạ phân thùy I",
+      "box": {
+        "x": 0.455,
+        "y": 0.618,
+        "w": 0.042,
+        "h": 0.052
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "synonyms": [
+        "Phân thùy I",
+        "Thùy đuôi",
+        "HPT I"
+      ]
+    },
+    {
+      "id": "cdha_liver_couinaud_diagram_l5",
+      "text": "Hạ phân thùy II",
+      "box": {
+        "x": 0.778,
+        "y": 0.328,
+        "w": 0.058,
+        "h": 0.055
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "synonyms": [
+        "Phân thùy II",
+        "HPT II"
+      ]
+    },
+    {
+      "id": "cdha_liver_couinaud_diagram_l6",
+      "text": "Hạ phân thùy III",
+      "box": {
+        "x": 0.788,
+        "y": 0.482,
+        "w": 0.068,
+        "h": 0.055
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "synonyms": [
+        "Phân thùy III",
+        "HPT III"
+      ]
+    },
+    {
+      "id": "cdha_liver_couinaud_diagram_l7",
+      "text": "Hạ phân thùy IV",
+      "box": {
+        "x": 0.555,
+        "y": 0.478,
+        "w": 0.062,
+        "h": 0.055
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "synonyms": [
+        "Phân thùy IV",
+        "HPT IV"
+      ]
+    },
+    {
+      "id": "cdha_liver_couinaud_diagram_l8",
+      "text": "Hạ phân thùy V",
+      "box": {
+        "x": 0.326,
+        "y": 0.665,
+        "w": 0.048,
+        "h": 0.052
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "synonyms": [
+        "Phân thùy V",
+        "HPT V"
+      ]
+    },
+    {
+      "id": "cdha_liver_couinaud_diagram_l9",
+      "text": "Hạ phân thùy VI",
+      "box": {
+        "x": 0.15,
+        "y": 0.772,
+        "w": 0.062,
+        "h": 0.052
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "synonyms": [
+        "Phân thùy VI",
+        "HPT VI"
+      ]
+    },
+    {
+      "id": "cdha_liver_couinaud_diagram_l10",
+      "text": "Hạ phân thùy VII",
+      "box": {
+        "x": 0.105,
+        "y": 0.402,
+        "w": 0.075,
+        "h": 0.055
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "synonyms": [
+        "Phân thùy VII",
+        "HPT VII"
+      ]
+    },
+    {
+      "id": "cdha_liver_couinaud_diagram_l11",
+      "text": "Hạ phân thùy VIII",
+      "box": {
+        "x": 0.285,
+        "y": 0.258,
+        "w": 0.088,
+        "h": 0.052
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "synonyms": [
+        "Phân thùy VIII",
+        "HPT VIII"
+      ]
+    },
+    {
+      "id": "cdha_liver_couinaud_diagram_l12",
+      "text": "Dây chằng liềm",
+      "box": {
+        "x": 0.742,
+        "y": 0.732,
+        "w": 0.168,
+        "h": 0.036
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "pin": {
+        "x": 0.71,
+        "y": 0.7
+      },
+      "synonyms": [
+        "Falciform ligament"
+      ]
+    },
+    {
+      "id": "cdha_liver_couinaud_diagram_l13",
+      "text": "Tĩnh mạch cửa",
+      "box": {
+        "x": 0.518,
+        "y": 0.842,
+        "w": 0.125,
+        "h": 0.042
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "pin": {
+        "x": 0.478,
+        "y": 0.835
+      },
+      "synonyms": [
+        "Portal vein",
+        "TMC"
+      ]
+    }
+  ],
   "atlasGroup": "radiology"
 }

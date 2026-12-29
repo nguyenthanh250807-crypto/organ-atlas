@@ -33,8 +33,11 @@ import {
   getCachedSectionPlate,
   isLabelTestable,
   loadSectionIndex,
+  loadSectionLabelsIndex,
   loadSectionPlate,
   resolvePlateImageUrl,
+  type SectionLabelSearchEntry,
+  type SectionLabelsIndex,
 } from '../../utils/sectionsLoader';
 import { loadSectionProgress } from '../../utils/sectionStorage';
 import { normalizeAnswer } from '../../utils/matching';
@@ -43,6 +46,8 @@ import PlateNameItWorkspace from './PlateNameItWorkspace';
 export interface Atlas2DAppProps {
   /** plateId đang mở từ route #/atlas-2d/<plateId>, hoặc null nếu ở trang danh sách */
   plateId: string | null;
+  /** labelId cần soi sáng ngay khi mở tấm ảnh từ tìm kiếm chi tiết */
+  highlightLabelId?: string | null;
 }
 
 type StatusFilter = 'all' | 'ready' | 'draft-labels' | 'empty';
@@ -84,6 +89,15 @@ function shortenSourceFile(sourceFile: string | undefined): string {
   const normalized = sourceFile.replace(/\\/g, '/');
   const lastSegment = normalized.split('/').pop() ?? normalized;
   return lastSegment.replace(/\.(pdf|pptx|ppt|docx|zip)$/i, '');
+}
+
+function formatSourceOptionLabel(sourceFile: string, maxLen = 42): string {
+  const clean = shortenSourceFile(sourceFile).replace(/_/g, ' ').trim();
+  if (clean.length <= maxLen) return clean;
+  const cut = clean.slice(0, maxLen);
+  const lastSpace = cut.lastIndexOf(' ');
+  const trimmed = (lastSpace > maxLen * 0.6 ? cut.slice(0, lastSpace) : cut).replace(/[\s\-–—,(]+$/, '');
+  return `${trimmed}…`;
 }
 
 function readPlateMasteryInfo(
@@ -405,7 +419,7 @@ function PlateCard({
   );
 }
 
-export function Atlas2DApp({ plateId }: Atlas2DAppProps) {
+export function Atlas2DApp({ plateId, highlightLabelId = null }: Atlas2DAppProps) {
   const localImageInputRef = useRef<HTMLInputElement>(null);
   const localJsonInputRef = useRef<HTMLInputElement>(null);
   const blobUrlsRef = useRef<Set<string>>(new Set());
@@ -414,6 +428,11 @@ export function Atlas2DApp({ plateId }: Atlas2DAppProps) {
   const [indexLoading, setIndexLoading] = useState<boolean>(true);
   const [indexError, setIndexError] = useState<string | null>(null);
   const [indexReloadTick, setIndexReloadTick] = useState<number>(0);
+
+  const [labelsIndex, setLabelsIndex] = useState<SectionLabelsIndex | null>(null);
+  const [labelsIndexLoading, setLabelsIndexLoading] = useState<boolean>(false);
+  const [labelsIndexError, setLabelsIndexError] = useState<string | null>(null);
+  const [searchScope, setSearchScope] = useState<'plates' | 'labels'>('plates');
 
   const [selectedGroup, setSelectedGroup] = useState<SectionAtlasGroup | 'ALL'>('ALL');
   const [searchQuery, setSearchQuery] = useState<string>('');
@@ -865,12 +884,126 @@ export function Atlas2DApp({ plateId }: Atlas2DAppProps) {
     setStatusFilter('all');
   }, []);
 
+  // Lazily fetch compact labels_index.json once user enters label-search mode
+  useEffect(() => {
+    if (searchScope !== 'labels' || labelsIndex) return;
+    let cancelled = false;
+    setLabelsIndexLoading(true);
+    setLabelsIndexError(null);
+    loadSectionLabelsIndex()
+      .then((data) => {
+        if (cancelled) return;
+        setLabelsIndex(data);
+        setLabelsIndexLoading(false);
+      })
+      .catch((err: unknown) => {
+        if (cancelled) return;
+        setLabelsIndexError(
+          err instanceof Error ? err.message : 'Không tải được chỉ mục chi tiết nhãn.'
+        );
+        setLabelsIndexLoading(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [searchScope, labelsIndex]);
+
+  // Ranked global search across all 2D labels + user-uploaded plates in memory
+  const labelSearchResults = useMemo(() => {
+    if (searchScope !== 'labels') {
+      return { total: 0, items: [] as Array<SectionLabelSearchEntry & { plateTitle: string; group: SectionAtlasGroup }> };
+    }
+    const q = normalizeAnswer(searchQuery);
+    const pool: SectionLabelSearchEntry[] = [];
+    const overriddenPlateIds = new Set<string>([
+      ...Object.keys(editedPlates),
+      ...Object.keys(customPlates),
+    ]);
+    if (labelsIndex) {
+      for (const row of labelsIndex.labels) {
+        if (!overriddenPlateIds.has(row.p)) pool.push(row);
+      }
+    }
+    for (const p of Object.values(editedPlates)) {
+      for (const l of p.labels) {
+        pool.push({
+          p: p.plateId,
+          id: l.id,
+          t: l.text,
+          ok: isLabelTestable(l) ? 1 : 0,
+          s: l.synonyms,
+          sg: l.sourceGroup,
+          f: l.fmaId ?? undefined,
+        });
+      }
+    }
+    for (const entry of Object.values(customPlates)) {
+      if (editedPlates[entry.plate.plateId]) continue;
+      for (const l of entry.plate.labels) {
+        pool.push({
+          p: entry.plate.plateId,
+          id: l.id,
+          t: l.text,
+          ok: isLabelTestable(l) ? 1 : 0,
+          s: l.synonyms,
+          sg: l.sourceGroup,
+          f: l.fmaId ?? undefined,
+        });
+      }
+    }
+
+    const scored: Array<{
+      item: SectionLabelSearchEntry & { plateTitle: string; group: SectionAtlasGroup };
+      rank: number;
+      len: number;
+    }> = [];
+    for (const row of pool) {
+      const summary = summaryById.get(row.p);
+      if (!summary) continue;
+      const group = resolvePlateAtlasGroup(summary);
+      if (selectedGroup !== 'ALL' && group !== selectedGroup) continue;
+      if (selectedSourceFile !== 'ALL' && summary.sourceFile !== selectedSourceFile) continue;
+      if (statusFilter === 'ready' && row.ok !== 1) continue;
+      if (statusFilter === 'draft-labels' && row.ok === 1) continue;
+
+      const textNorm = normalizeAnswer(row.t);
+      if (!q) {
+        scored.push({ item: { ...row, plateTitle: summary.title, group }, rank: 0, len: textNorm.length });
+        continue;
+      }
+      const synNorm = (row.s ?? []).map(normalizeAnswer).join(' ');
+      const sgNorm = normalizeAnswer(row.sg ?? '');
+      const fNorm = normalizeAnswer(row.f ?? '');
+      const hay = `${textNorm} ${synNorm} ${sgNorm} ${fNorm}`;
+      if (!hay.includes(q)) continue;
+      let rank = 4;
+      if (textNorm === q) rank = 0;
+      else if (textNorm.startsWith(q)) rank = 1;
+      else if (textNorm.split(/\s+/).some((w) => w === q)) rank = 2;
+      else if (textNorm.includes(q)) rank = 3;
+      scored.push({
+        item: { ...row, plateTitle: summary.title, group },
+        rank,
+        len: textNorm.length,
+      });
+    }
+    if (q) {
+      scored.sort((a, b) => a.rank - b.rank || a.len - b.len || a.item.t.localeCompare(b.item.t, 'vi'));
+    }
+    return {
+      total: scored.length,
+      items: scored.slice(0, 80).map((s) => s.item),
+    };
+  }, [searchScope, searchQuery, labelsIndex, editedPlates, customPlates, summaryById, selectedGroup, selectedSourceFile, statusFilter]);
+
   const activeCustomEntry = activePlateId ? customPlates[activePlateId] : undefined;
-  const activeInitialMode: WorkspaceInitialMode = activeCustomEntry
-    ? activeCustomEntry.initialMode
-    : loadedPlate && loadedPlate.labels.some((lbl) => isLabelTestable(lbl))
-      ? 'nameit'
-      : 'study';
+  const activeInitialMode: WorkspaceInitialMode = highlightLabelId
+    ? 'study'
+    : activeCustomEntry
+      ? activeCustomEntry.initialMode
+      : loadedPlate && loadedPlate.labels.some((lbl) => isLabelTestable(lbl))
+        ? 'nameit'
+        : 'study';
 
   return (
     <div className="flex h-screen w-screen flex-col overflow-hidden bg-[#0b0f17] text-slate-100">
@@ -1034,6 +1167,7 @@ export function Atlas2DApp({ plateId }: Atlas2DAppProps) {
                 onPlateChange={handlePlateChange}
                 onBack={navigateToList}
                 initialMode={activeInitialMode}
+                initialHighlightLabelId={highlightLabelId}
               />
             )}
           </div>
@@ -1125,7 +1259,7 @@ export function Atlas2DApp({ plateId }: Atlas2DAppProps) {
                 >
                   <span>Tất cả</span>
                   <span
-                    className={`rounded-full px-1.5 py-0.2 font-mono text-[10px] ${
+                    className={`rounded-full px-1.5 py-0.5 font-mono text-[10px] ${
                       selectedGroup === 'ALL'
                         ? 'bg-slate-950/20 text-slate-950'
                         : 'bg-slate-800 text-slate-400'
@@ -1155,7 +1289,7 @@ export function Atlas2DApp({ plateId }: Atlas2DAppProps) {
                         style={{ backgroundColor: group.accent }}
                       />
                       <span>{group.shortLabel}</span>
-                      <span className="rounded-full bg-slate-800/90 px-1.5 py-0.2 font-mono text-[10px] text-slate-400">
+                      <span className="rounded-full bg-slate-800/90 px-1.5 py-0.5 font-mono text-[10px] text-slate-400">
                         {count}
                       </span>
                     </button>
@@ -1163,14 +1297,46 @@ export function Atlas2DApp({ plateId }: Atlas2DAppProps) {
                 })}
               </div>
 
-              <div className="flex flex-wrap items-center gap-2 border-t border-slate-800/80 pt-1">
+              <div className="flex flex-wrap items-center gap-2 border-t border-slate-800/80 pt-2">
+                <div className="inline-flex shrink-0 items-center rounded-lg border border-slate-700 bg-[#0b0f17] p-0.5 text-[11px] font-semibold">
+                  <button
+                    type="button"
+                    onClick={() => setSearchScope('plates')}
+                    className={`rounded-md px-2.5 py-1 transition ${
+                      searchScope === 'plates'
+                        ? 'bg-[#7DD1FF] text-slate-950'
+                        : 'text-slate-300 hover:text-white'
+                    }`}
+                  >
+                    Tìm ảnh
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setSearchScope('labels')}
+                    className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1 transition ${
+                      searchScope === 'labels'
+                        ? 'bg-amber-400 text-slate-950'
+                        : 'text-amber-200 hover:text-white'
+                    }`}
+                    title={`Tìm trực tiếp tên chi tiết giải phẫu trong tất cả ${quickStats.total} ảnh 2D và nhảy thẳng tới soi sáng vị trí đó`}
+                  >
+                    <Sparkles className="h-3 w-3" />
+                    Tìm chi tiết nhãn
+                    {labelsIndex ? ` (${labelsIndex.count})` : ''}
+                  </button>
+                </div>
+
                 <div className="relative min-w-[220px] flex-1">
                   <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400" />
                   <input
                     type="text"
                     value={searchQuery}
                     onChange={(e) => setSearchQuery(e.target.value)}
-                    placeholder="Tìm tên ảnh, plateId hoặc nguồn (gõ không dấu)..."
+                    placeholder={
+                      searchScope === 'labels'
+                        ? 'Gõ chi tiết cần soi (vd: tinh mach cua, tuy, co hoanh)…'
+                        : 'Tìm tên ảnh, plateId hoặc nguồn (gõ không dấu)...'
+                    }
                     className="w-full rounded-lg border border-slate-700 bg-[#0b0f17] py-1.5 pl-8 pr-8 text-xs text-slate-100 placeholder-slate-500 focus:border-[#7DD1FF] focus:outline-none"
                   />
                   {searchQuery && (
@@ -1193,8 +1359,8 @@ export function Atlas2DApp({ plateId }: Atlas2DAppProps) {
                 >
                   <option value="ALL">Tất cả nguồn tài liệu</option>
                   {sourceFileOptions.map((src) => (
-                    <option key={src} value={src}>
-                      {shortenSourceFile(src)}
+                    <option key={src} value={src} title={shortenSourceFile(src)}>
+                      {formatSourceOptionLabel(src)}
                     </option>
                   ))}
                 </select>
@@ -1232,7 +1398,90 @@ export function Atlas2DApp({ plateId }: Atlas2DAppProps) {
               </div>
             </section>
 
-            {indexLoading ? (
+            {searchScope === 'labels' ? (
+              <section className="space-y-3 rounded-2xl border border-amber-400/35 bg-[#0f1623] p-4">
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-2">
+                  <div>
+                    <h2 className="inline-flex items-center gap-1.5 text-sm font-bold text-slate-100">
+                      <Sparkles className="h-4 w-4 text-amber-400" />
+                      {searchQuery.trim()
+                        ? `Kết quả tìm chi tiết nhãn (${labelSearchResults.total} khớp${labelSearchResults.total > 80 ? ', hiện 80 đầu' : ''})`
+                        : `Tất cả chú giải / chi tiết nhãn (${labelSearchResults.total}${labelSearchResults.total > 80 ? ', hiện 80 đầu — gõ từ khóa để lọc nhanh' : ''})`}
+                    </h2>
+                    <p className="mt-0.5 text-[11px] text-slate-400">
+                      Bấm vào bất kỳ chi tiết nào để mở thẳng tấm ảnh và soi sáng đúng vị trí đó.
+                    </p>
+                  </div>
+                </div>
+
+                {labelsIndexLoading ? (
+                  <div className="flex items-center justify-center gap-2 py-12 text-xs text-slate-400">
+                    <Loader2 className="h-5 w-5 animate-spin text-amber-400" />
+                    Đang nạp chỉ mục chú giải 2D...
+                  </div>
+                ) : labelsIndexError ? (
+                  <div className="rounded-xl border border-rose-500/35 bg-rose-500/10 p-4 text-xs text-rose-200">
+                    {labelsIndexError}
+                  </div>
+                ) : labelSearchResults.items.length === 0 ? (
+                  <div className="py-12 text-center text-xs text-slate-400">
+                    Không tìm thấy chi tiết nhãn nào khớp &ldquo;{searchQuery}&rdquo;.
+                  </div>
+                ) : (
+                  <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
+                    {labelSearchResults.items.map((item) => {
+                      const grpMeta = getAtlasGroupMeta(item.group);
+                      return (
+                        <button
+                          key={`${item.p}::${item.id}`}
+                          type="button"
+                          onClick={() => {
+                            if (typeof window !== 'undefined') {
+                              window.location.hash = `#/atlas-2d/${encodeURIComponent(item.p)}?highlight=${encodeURIComponent(item.id)}`;
+                            }
+                          }}
+                          className="group flex items-start gap-2.5 rounded-xl border border-slate-800 bg-[#0b0f17] p-3 text-left transition hover:border-amber-400/70 hover:bg-[#131d2e]"
+                        >
+                          <span
+                            className="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full"
+                            style={{ backgroundColor: grpMeta.accent }}
+                          />
+                          <div className="min-w-0 flex-1 space-y-1">
+                            <div className="text-xs font-bold leading-snug text-slate-100 group-hover:text-amber-200">
+                              {item.t}
+                            </div>
+                            <div className="truncate text-[11px] text-slate-400">
+                              {item.plateTitle}
+                            </div>
+                            <div className="flex flex-wrap items-center gap-1.5 text-[10px]">
+                              <span
+                                className={`rounded px-1.5 py-0.5 font-semibold ${
+                                  item.ok === 1
+                                    ? 'bg-emerald-500/15 text-emerald-300'
+                                    : 'bg-amber-500/15 text-amber-300'
+                                }`}
+                              >
+                                {item.ok === 1 ? 'Soi được vị trí' : 'Chỉ chú giải'}
+                              </span>
+                              {item.sg && (
+                                <span className="rounded bg-slate-800 px-1.5 py-0.5 text-slate-300">
+                                  {item.sg}
+                                </span>
+                              )}
+                              {item.s && item.s.length > 0 && (
+                                <span className="truncate text-slate-500">
+                                  {item.s.slice(0, 2).join(', ')}
+                                </span>
+                              )}
+                            </div>
+                          </div>
+                        </button>
+                      );
+                    })}
+                  </div>
+                )}
+              </section>
+            ) : indexLoading ? (
               <div className="flex flex-col items-center justify-center gap-3 rounded-2xl border border-slate-800 bg-[#0f1623] py-16 text-slate-400">
                 <Loader2 className="h-7 w-7 animate-spin text-[#7DD1FF]" />
                 <p className="text-sm">Đang tải danh mục Atlas 2D...</p>

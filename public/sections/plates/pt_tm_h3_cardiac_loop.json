@@ -19,93 +19,153 @@
   "labels": [
     {
       "id": "pt_tm_h3_cardiac_loop_l1",
-      "text": "1. hành tim",
+      "text": "1. Hành tim",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5",
+      "pin": {
+        "x": 0.415,
+        "y": 0.145
+      }
     },
     {
       "id": "pt_tm_h3_cardiac_loop_l2",
       "text": "2. Tâm thất",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5",
+      "pin": {
+        "x": 0.435,
+        "y": 0.228
+      }
     },
     {
       "id": "pt_tm_h3_cardiac_loop_l3",
       "text": "3. Tâm nhĩ",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5",
+      "pin": {
+        "x": 0.482,
+        "y": 0.258
+      }
     },
     {
       "id": "pt_tm_h3_cardiac_loop_l4",
       "text": "4. Xoang TM",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5",
+      "pin": {
+        "x": 0.502,
+        "y": 0.292
+      }
     },
     {
       "id": "pt_tm_h3_cardiac_loop_l5",
       "text": "5. Rễ ĐM",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5",
+      "pin": {
+        "x": 0.485,
+        "y": 0.085
+      }
     },
     {
       "id": "pt_tm_h3_cardiac_loop_l6",
       "text": "6. Màng ngoài tim",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5",
+      "pin": {
+        "x": 0.545,
+        "y": 0.115
+      }
     },
     {
       "id": "pt_tm_h3_cardiac_loop_l7",
       "text": "7. Khoang màng ngoài tim",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5",
+      "pin": {
+        "x": 0.548,
+        "y": 0.18
+      }
     },
     {
       "id": "pt_tm_h3_cardiac_loop_l8",
       "text": "8. Rãnh hành thất",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5",
+      "pin": {
+        "x": 0.715,
+        "y": 0.22
+      }
     },
     {
       "id": "pt_tm_h3_cardiac_loop_l9",
       "text": "9. Nhĩ trái",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5",
+      "pin": {
+        "x": 0.84,
+        "y": 0.232
+      }
     },
     {
       "id": "pt_tm_h3_cardiac_loop_l10",
-      "text": "10. tâm thất trái",
+      "text": "10. Tâm thất trái",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5",
+      "pin": {
+        "x": 0.32,
+        "y": 0.595
+      }
     },
     {
       "id": "pt_tm_h3_cardiac_loop_l11",
       "text": "11. Thân ĐM",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5",
+      "pin": {
+        "x": 0.72,
+        "y": 0.435
+      }
     },
     {
       "id": "pt_tm_h3_cardiac_loop_l12",
       "text": "12. Nhĩ phải",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5",
+      "pin": {
+        "x": 0.655,
+        "y": 0.482
+      }
     },
     {
       "id": "pt_tm_h3_cardiac_loop_l13",
       "text": "13. Nón ĐM",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5",
+      "pin": {
+        "x": 0.72,
+        "y": 0.515
+      }
     },
     {
       "id": "pt_tm_h3_cardiac_loop_l14",
       "text": "14. Phần vách thất phải",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5",
+      "pin": {
+        "x": 0.71,
+        "y": 0.575
+      }
     },
     {
       "id": "pt_tm_h3_cardiac_loop_l15",
       "text": "15. Rãnh liên thất",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 5",
+      "pin": {
+        "x": 0.755,
+        "y": 0.61
+      }
     }
   ],
   "atlasGroup": "embryology"

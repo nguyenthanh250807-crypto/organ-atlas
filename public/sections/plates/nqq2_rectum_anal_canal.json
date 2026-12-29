@@ -13,6 +13,231 @@
   "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 176 (PDF tr. 177, Hình 39.6)",
   "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
   "sourcePage": 177,
-  "labels": [],
+  "labels": [
+    {
+      "id": "nqq2_rectum_anal_canal_l1",
+      "text": "Chỗ nối trực tràng – xích ma",
+      "box": {
+        "x": 0.565,
+        "y": 0.135,
+        "w": 0.252,
+        "h": 0.045
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 176 (PDF tr. 177, Hình 39.6)",
+      "core": true,
+      "pin": {
+        "x": 0.522,
+        "y": 0.098
+      }
+    },
+    {
+      "id": "nqq2_rectum_anal_canal_l2",
+      "text": "Van trực tràng giữa",
+      "box": {
+        "x": 0.118,
+        "y": 0.205,
+        "w": 0.185,
+        "h": 0.042
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 176 (PDF tr. 177, Hình 39.6)",
+      "core": true,
+      "pin": {
+        "x": 0.365,
+        "y": 0.322
+      }
+    },
+    {
+      "id": "nqq2_rectum_anal_canal_l3",
+      "text": "Van trực tràng trên",
+      "box": {
+        "x": 0.585,
+        "y": 0.215,
+        "w": 0.185,
+        "h": 0.042
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 176 (PDF tr. 177, Hình 39.6)",
+      "core": true,
+      "pin": {
+        "x": 0.528,
+        "y": 0.238
+      }
+    },
+    {
+      "id": "nqq2_rectum_anal_canal_l4",
+      "text": "Chỗ lật lại của phúc mạc",
+      "box": {
+        "x": 0.088,
+        "y": 0.268,
+        "w": 0.178,
+        "h": 0.072
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 176 (PDF tr. 177, Hình 39.6)",
+      "core": true,
+      "pin": {
+        "x": 0.305,
+        "y": 0.388
+      }
+    },
+    {
+      "id": "nqq2_rectum_anal_canal_l5",
+      "text": "Van trực tràng dưới",
+      "box": {
+        "x": 0.602,
+        "y": 0.302,
+        "w": 0.188,
+        "h": 0.042
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 176 (PDF tr. 177, Hình 39.6)",
+      "core": true,
+      "pin": {
+        "x": 0.542,
+        "y": 0.458
+      }
+    },
+    {
+      "id": "nqq2_rectum_anal_canal_l6",
+      "text": "Cột hậu môn",
+      "box": {
+        "x": 0.618,
+        "y": 0.355,
+        "w": 0.128,
+        "h": 0.042
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 176 (PDF tr. 177, Hình 39.6)",
+      "core": true,
+      "pin": {
+        "x": 0.528,
+        "y": 0.635
+      }
+    },
+    {
+      "id": "nqq2_rectum_anal_canal_l7",
+      "text": "Van hậu môn",
+      "box": {
+        "x": 0.642,
+        "y": 0.405,
+        "w": 0.128,
+        "h": 0.042
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 176 (PDF tr. 177, Hình 39.6)",
+      "core": true,
+      "pin": {
+        "x": 0.535,
+        "y": 0.688
+      }
+    },
+    {
+      "id": "nqq2_rectum_anal_canal_l8",
+      "text": "Đường lược",
+      "box": {
+        "x": 0.105,
+        "y": 0.385,
+        "w": 0.115,
+        "h": 0.042
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 176 (PDF tr. 177, Hình 39.6)",
+      "core": true,
+      "pin": {
+        "x": 0.415,
+        "y": 0.685
+      }
+    },
+    {
+      "id": "nqq2_rectum_anal_canal_l9",
+      "text": "Cơ dọc kết hợp",
+      "box": {
+        "x": 0.678,
+        "y": 0.482,
+        "w": 0.148,
+        "h": 0.042
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 176 (PDF tr. 177, Hình 39.6)",
+      "core": true,
+      "pin": {
+        "x": 0.565,
+        "y": 0.615
+      }
+    },
+    {
+      "id": "nqq2_rectum_anal_canal_l10",
+      "text": "Đám rối tĩnh mạch trực tràng trong",
+      "box": {
+        "x": 0.025,
+        "y": 0.455,
+        "w": 0.195,
+        "h": 0.072
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 176 (PDF tr. 177, Hình 39.6)",
+      "core": true,
+      "pin": {
+        "x": 0.398,
+        "y": 0.665
+      }
+    },
+    {
+      "id": "nqq2_rectum_anal_canal_l11",
+      "text": "Xoang hậu môn",
+      "box": {
+        "x": 0.682,
+        "y": 0.565,
+        "w": 0.145,
+        "h": 0.042
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 176 (PDF tr. 177, Hình 39.6)",
+      "core": true,
+      "pin": {
+        "x": 0.565,
+        "y": 0.682
+      }
+    },
+    {
+      "id": "nqq2_rectum_anal_canal_l12",
+      "text": "Tuyến hậu môn",
+      "box": {
+        "x": 0.692,
+        "y": 0.65,
+        "w": 0.145,
+        "h": 0.042
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 176 (PDF tr. 177, Hình 39.6)",
+      "core": true,
+      "pin": {
+        "x": 0.558,
+        "y": 0.725
+      }
+    },
+    {
+      "id": "nqq2_rectum_anal_canal_l13",
+      "text": "Rãnh gian cơ thắt",
+      "box": {
+        "x": 0.675,
+        "y": 0.742,
+        "w": 0.168,
+        "h": 0.042
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 176 (PDF tr. 177, Hình 39.6)",
+      "core": true,
+      "pin": {
+        "x": 0.565,
+        "y": 0.788
+      }
+    },
+    {
+      "id": "nqq2_rectum_anal_canal_l14",
+      "text": "Đám rối tĩnh mạch trực tràng ngoài",
+      "box": {
+        "x": 0.638,
+        "y": 0.805,
+        "w": 0.312,
+        "h": 0.045
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 176 (PDF tr. 177, Hình 39.6)",
+      "core": true,
+      "pin": {
+        "x": 0.558,
+        "y": 0.822
+      }
+    }
+  ],
   "atlasGroup": "gi_organs"
 }

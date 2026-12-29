@@ -15,6 +15,160 @@
   "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
   "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
   "sourcePage": 7,
-  "labels": [],
+  "labels": [
+    {
+      "id": "pt_h9_hindgut_l1",
+      "text": "Màng nhớp",
+      "box": {
+        "x": 0.015,
+        "y": 0.068,
+        "w": 0.132,
+        "h": 0.088
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.078,
+        "y": 0.398
+      }
+    },
+    {
+      "id": "pt_h9_hindgut_l2",
+      "text": "Ổ nhớp",
+      "box": {
+        "x": 0.028,
+        "y": 0.865,
+        "w": 0.085,
+        "h": 0.085
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.088,
+        "y": 0.545
+      }
+    },
+    {
+      "id": "pt_h9_hindgut_l3",
+      "text": "Ruột sau",
+      "box": {
+        "x": 0.112,
+        "y": 0.858,
+        "w": 0.105,
+        "h": 0.085
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.158,
+        "y": 0.625
+      }
+    },
+    {
+      "id": "pt_h9_hindgut_l4",
+      "text": "Vách niệu – trực tràng",
+      "box": {
+        "x": 0.175,
+        "y": 0.715,
+        "w": 0.158,
+        "h": 0.145
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.152,
+        "y": 0.515
+      },
+      "synonyms": [
+        "Vách niệu trực tràng"
+      ]
+    },
+    {
+      "id": "pt_h9_hindgut_l5",
+      "text": "Xoang niệu – sinh dục (B)",
+      "box": {
+        "x": 0.365,
+        "y": 0.095,
+        "w": 0.258,
+        "h": 0.088
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.478,
+        "y": 0.368
+      },
+      "synonyms": [
+        "Xoang niệu sinh dục"
+      ]
+    },
+    {
+      "id": "pt_h9_hindgut_l6",
+      "text": "Màng niệu – sinh dục",
+      "box": {
+        "x": 0.652,
+        "y": 0.048,
+        "w": 0.132,
+        "h": 0.148
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.732,
+        "y": 0.448
+      },
+      "synonyms": [
+        "Màng niệu sinh dục"
+      ]
+    },
+    {
+      "id": "pt_h9_hindgut_l7",
+      "text": "Đáy chậu",
+      "box": {
+        "x": 0.715,
+        "y": 0.475,
+        "w": 0.062,
+        "h": 0.145
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.785,
+        "y": 0.558
+      }
+    },
+    {
+      "id": "pt_h9_hindgut_l8",
+      "text": "Màng hậu môn",
+      "box": {
+        "x": 0.688,
+        "y": 0.668,
+        "w": 0.068,
+        "h": 0.195
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.79,
+        "y": 0.58
+      }
+    },
+    {
+      "id": "pt_h9_hindgut_l9",
+      "text": "Trực tràng",
+      "box": {
+        "x": 0.848,
+        "y": 0.848,
+        "w": 0.132,
+        "h": 0.082
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.852,
+        "y": 0.542
+      }
+    }
+  ],
   "atlasGroup": "embryology"
 }

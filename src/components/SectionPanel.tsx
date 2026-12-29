@@ -1966,10 +1966,12 @@ export default function SectionPanel({
 
     return (
       <div className="space-y-2.5">
-        {/* Top bar: Mode tabs + Expand button (sticky in expanded modal, no duplicate X) */}
+        {/* Top bar: Mode tabs + Expand / Atlas 2D actions (stacked cleanly when inside narrow InfoCard) */}
         <div
-          className={`flex items-center gap-1.5 ${
-            expanded ? 'sticky top-0 z-10 -mx-4 -mt-4 border-b border-slate-800/80 bg-[#0f1623]/95 px-4 py-2.5 backdrop-blur' : ''
+          className={`flex gap-1.5 ${
+            expanded
+              ? 'sticky top-0 z-10 -mx-4 -mt-4 items-center border-b border-slate-800/80 bg-[#0f1623]/95 px-4 py-2.5 backdrop-blur'
+              : 'flex-col'
           }`}
         >
           <div className="grid flex-1 grid-cols-3 gap-1 rounded-lg border border-slate-800 bg-slate-950/70 p-0.5">
@@ -1987,37 +1989,42 @@ export default function SectionPanel({
                   key={tab.id}
                   type="button"
                   onClick={() => handleSwitchMode(tab.id)}
-                  className={`flex min-h-[32px] items-center justify-center gap-1 rounded-md px-1.5 py-1 text-[11px] font-semibold transition ${
+                  className={`flex min-h-[30px] items-center justify-center gap-1 whitespace-nowrap rounded-md px-1.5 py-1 text-[11px] font-semibold transition ${
                     active
                       ? 'bg-[#1E2024] text-[#7DD1FF] shadow'
-                      : 'text-slate-400 hover:text-slate-200'
+                      : 'text-slate-300 hover:text-white'
                   }`}
                 >
                   <Icon className="h-3 w-3 shrink-0" />
-                  <span className="truncate">{tab.label}</span>
+                  <span>{tab.label}</span>
                 </button>
               );
             })}
           </div>
 
-          {!expanded && activePlate && !activePlate.localOnly && (
-            <a
-              href={`#/atlas-2d/${encodeURIComponent(activePlate.plateId)}`}
-              title="Mở tấm ảnh này trong Atlas 2D (Test Name It & Editor)"
-              className="flex min-h-[36px] shrink-0 items-center justify-center rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-2 text-[10px] font-semibold text-emerald-200 transition hover:border-emerald-300 hover:bg-emerald-500/20"
-            >
-              Atlas 2D →
-            </a>
-          )}
           {!expanded && (
-            <button
-              type="button"
-              onClick={() => setIsExpanded(true)}
-              title="Phóng to toàn màn hình"
-              className="flex min-h-[36px] min-w-[36px] shrink-0 items-center justify-center rounded-lg border border-slate-700/80 bg-slate-900 text-slate-200 transition hover:border-[#7DD1FF]/60 hover:text-[#7DD1FF]"
-            >
-              <Maximize2 className="h-3.5 w-3.5" />
-            </button>
+            <div className="flex items-center justify-between gap-1.5">
+              {activePlate && !activePlate.localOnly ? (
+                <a
+                  href={`#/atlas-2d/${encodeURIComponent(activePlate.plateId)}`}
+                  title="Mở tấm ảnh này trong Atlas 2D (Test Name It & Editor)"
+                  className="inline-flex min-h-[30px] flex-1 items-center justify-center rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-2.5 text-[11px] font-semibold text-emerald-200 transition hover:border-emerald-300 hover:bg-emerald-500/20"
+                >
+                  Mở Atlas 2D →
+                </a>
+              ) : (
+                <span className="flex-1" />
+              )}
+              <button
+                type="button"
+                onClick={() => setIsExpanded(true)}
+                title="Phóng to toàn màn hình"
+                className="inline-flex min-h-[30px] shrink-0 items-center justify-center gap-1 rounded-lg border border-slate-700/80 bg-slate-900 px-2.5 text-[11px] font-medium text-slate-200 transition hover:border-[#7DD1FF]/60 hover:text-[#7DD1FF]"
+              >
+                <Maximize2 className="h-3 w-3" />
+                <span>Phóng to</span>
+              </button>
+            </div>
           )}
         </div>
 

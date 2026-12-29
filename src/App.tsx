@@ -111,10 +111,14 @@ const DEFAULT_BUNDLE_LAYERS: Record<OrganBundleLayerId, boolean> = {
 };
 
 function loadDistinctColors(): boolean {
-  if (typeof window === 'undefined' || !window.localStorage) return true;
-  const raw = window.localStorage.getItem(DISTINCT_COLORS_KEY);
-  if (raw === '0' || raw === 'false') return false;
-  return true;
+  try {
+    if (typeof window === 'undefined' || !window.localStorage) return true;
+    const raw = window.localStorage.getItem(DISTINCT_COLORS_KEY);
+    if (raw === '0' || raw === 'false') return false;
+    return true;
+  } catch {
+    return true;
+  }
 }
 
 const NINE_EXPANDED_SYSTEMS = [
@@ -207,10 +211,14 @@ function shuffle<T>(arr: T[]): T[] {
 }
 
 function loadShowEnglish(): boolean {
-  if (typeof window === 'undefined' || !window.localStorage) return true;
-  const raw = window.localStorage.getItem(SHOW_EN_KEY);
-  if (raw === '0' || raw === 'false') return false;
-  return true;
+  try {
+    if (typeof window === 'undefined' || !window.localStorage) return true;
+    const raw = window.localStorage.getItem(SHOW_EN_KEY);
+    if (raw === '0' || raw === 'false') return false;
+    return true;
+  } catch {
+    return true;
+  }
 }
 
 export default function App({
@@ -232,10 +240,14 @@ export default function App({
     useState<Record<MuscleTagId, boolean>>(DEFAULT_MUSCLE_TAGS);
   const [distinctColors, setDistinctColors] = useState<boolean>(() => loadDistinctColors());
   const [deepSpotlight, setDeepSpotlight] = useState<boolean>(() => {
-    if (typeof window === 'undefined' || !window.localStorage) return true;
-    const raw = window.localStorage.getItem('organ-atlas:deep-spotlight:v1');
-    if (raw === '0' || raw === 'false') return false;
-    return true;
+    try {
+      if (typeof window === 'undefined' || !window.localStorage) return true;
+      const raw = window.localStorage.getItem('organ-atlas:deep-spotlight:v1');
+      if (raw === '0' || raw === 'false') return false;
+      return true;
+    } catch {
+      return true;
+    }
   });
   const toggleDeepSpotlight = useCallback(() => {
     setDeepSpotlight((prev) => {
@@ -1422,14 +1434,39 @@ export default function App({
     showToast,
   ]);
 
-  // Global search results (over all 12 systems in search_index.json, capped at 80)
+  // Global search results (over all 12 systems in search_index.json, ranked by relevance, capped at 80)
   const searchActiveLocked = (mode === 'test' || mode === 'mcq') && currentTargetId !== null;
   const { globalMatches, cappedGlobalMatches } = useMemo(() => {
     const q = normalizeAnswer(searchQuery);
     if (!q) return { globalMatches: [] as SearchIndexEntry[], cappedGlobalMatches: [] as SearchIndexEntry[] };
-    const hits = searchIndex.filter((e) =>
-      normalizeAnswer(`${e.id} ${e.vi} ${e.en} ${e.lat ?? ''}`).includes(q),
-    );
+    const scored: Array<{ entry: SearchIndexEntry; rank: number; len: number }> = [];
+    for (const e of searchIndex) {
+      const idNorm = normalizeAnswer(e.id);
+      const viNorm = normalizeAnswer(e.vi);
+      const enNorm = normalizeAnswer(e.en);
+      const latNorm = normalizeAnswer(e.lat ?? '');
+      const allNorm = `${idNorm} ${viNorm} ${enNorm} ${latNorm}`;
+      if (!allNorm.includes(q)) continue;
+
+      let rank = 5;
+      if (idNorm === q || viNorm === q || enNorm === q) {
+        rank = 0;
+      } else if (viNorm.startsWith(q) || enNorm.startsWith(q)) {
+        rank = 1;
+      } else {
+        const words = allNorm.split(/\s+/).filter(Boolean);
+        if (words.some((w) => w === q)) {
+          rank = 2;
+        } else if (words.some((w) => w.startsWith(q))) {
+          rank = 3;
+        } else if (viNorm.includes(q) || enNorm.includes(q)) {
+          rank = 4;
+        }
+      }
+      scored.push({ entry: e, rank, len: viNorm.length || enNorm.length });
+    }
+    scored.sort((a, b) => a.rank - b.rank || a.len - b.len || a.entry.vi.localeCompare(b.entry.vi, 'vi'));
+    const hits = scored.map((s) => s.entry);
     return { globalMatches: hits, cappedGlobalMatches: hits.slice(0, 80) };
   }, [searchQuery, searchIndex]);
 
@@ -2210,8 +2247,8 @@ export default function App({
       className="flex h-screen w-screen flex-col overflow-hidden bg-[#0b0f17] text-slate-100"
     >
       {/* TopBar */}
-      <header className="flex h-12 shrink-0 items-center justify-between gap-2 border-b border-slate-800 bg-[#0f1623] px-3">
-        <div className="flex items-center gap-2">
+      <header className="flex min-h-12 shrink-0 flex-wrap items-center justify-between gap-2 border-b border-slate-800 bg-[#0f1623] px-3 py-1.5">
+        <div className="flex shrink-0 items-center gap-2">
           <button
             type="button"
             onClick={() => setMobileLeftOpen(true)}
@@ -2220,15 +2257,15 @@ export default function App({
           >
             <Menu className="h-4 w-4" />
           </button>
-          <span className="text-sm font-extrabold tracking-wide text-slate-100">
+          <span className="whitespace-nowrap text-sm font-extrabold tracking-wide text-slate-100">
             3D ORGAN ATLAS
           </span>
-          <span className="hidden rounded-full border border-sky-400/30 bg-sky-500/10 px-2 py-0.5 text-[10px] font-semibold text-sky-300 sm:inline">
+          <span className="hidden whitespace-nowrap rounded-full border border-sky-400/30 bg-sky-500/10 px-2 py-0.5 text-[10px] font-semibold text-sky-300 xl:inline">
             12 hệ · GLB
           </span>
         </div>
 
-        <div className="hidden min-w-0 truncate text-center text-xs text-slate-300 lg:block">
+        <div className="hidden min-w-0 max-w-[340px] truncate text-center text-xs text-slate-300 xl:block">
           <span className="font-bold uppercase text-sky-300">{mode}</span>
           {' · '}
           <span className="font-medium text-slate-100">
@@ -2241,32 +2278,32 @@ export default function App({
             : ''}
         </div>
 
-        <div className="flex items-center gap-1.5">
+        <div className="flex shrink-0 flex-wrap items-center justify-end gap-1.5">
           <button
             type="button"
             onClick={() => setGuideOpen(true)}
-            className="hidden items-center gap-1 rounded-lg border border-slate-700 bg-slate-900/70 px-2 py-1 text-[11px] font-semibold text-slate-200 hover:border-sky-400 md:inline-flex"
+            className="hidden items-center gap-1 whitespace-nowrap rounded-lg border border-slate-700 bg-slate-900/70 px-2 py-1 text-[11px] font-semibold text-slate-200 hover:border-sky-400 md:inline-flex"
             title="Hướng dẫn thao tác"
           >
-            <HelpCircle className="h-3 w-3" />
+            <HelpCircle className="h-3 w-3 shrink-0" />
             Hướng dẫn
           </button>
           <button
             type="button"
             onClick={handleShareUrl}
-            className="hidden items-center gap-1 rounded-lg border border-slate-700 bg-slate-900/70 px-2 py-1 text-[11px] font-semibold text-slate-200 hover:border-sky-400 md:inline-flex"
+            className="hidden items-center gap-1 whitespace-nowrap rounded-lg border border-slate-700 bg-slate-900/70 px-2 py-1 text-[11px] font-semibold text-slate-200 hover:border-sky-400 md:inline-flex"
             title="Chia sẻ liên kết (gồm hệ, góc nhìn & FMA)"
           >
-            <Share2 className="h-3 w-3" />
+            <Share2 className="h-3 w-3 shrink-0" />
             Chia sẻ
           </button>
           <button
             type="button"
             onClick={() => setCreditsOpen(true)}
-            className="hidden items-center gap-1 rounded-lg border border-slate-700 bg-slate-900/70 px-2 py-1 text-[11px] font-semibold text-slate-200 hover:border-sky-400 lg:inline-flex"
+            className="hidden items-center gap-1 whitespace-nowrap rounded-lg border border-slate-700 bg-slate-900/70 px-2 py-1 text-[11px] font-semibold text-slate-200 hover:border-sky-400 lg:inline-flex"
             title="Nguồn dữ liệu & trích dẫn"
           >
-            <Database className="h-3 w-3" />
+            <Database className="h-3 w-3 shrink-0" />
             Nguồn
           </button>
           <button
@@ -2281,33 +2318,33 @@ export default function App({
           <button
             type="button"
             onClick={() => setRefModalOpen(true)}
-            className="hidden items-center gap-1 rounded-full border border-purple-400/50 bg-purple-500/15 px-2.5 py-1 text-[11px] font-bold text-purple-200 transition hover:border-purple-300 hover:bg-purple-500/25 md:inline-flex"
+            className="hidden items-center gap-1 whitespace-nowrap rounded-full border border-purple-400/50 bg-purple-500/15 px-2.5 py-1 text-[11px] font-bold text-purple-200 transition hover:border-purple-300 hover:bg-purple-500/25 md:inline-flex"
             title="Thư viện 9 mô hình 3D chuyên đề"
           >
-            <Layers className="h-3 w-3" />
+            <Layers className="h-3 w-3 shrink-0" />
             3D Chuyên đề
           </button>
           <a
             href="#/atlas-2d"
-            className="inline-flex items-center gap-1 rounded-full border border-emerald-400/50 bg-emerald-500/15 px-2.5 py-1 text-[11px] font-bold text-emerald-200 transition hover:border-emerald-300 hover:bg-emerald-500/25"
+            className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-emerald-400/50 bg-emerald-500/15 px-2.5 py-1 text-[11px] font-bold text-emerald-200 transition hover:border-emerald-300 hover:bg-emerald-500/25"
             title="Mở thư viện ảnh 2D & Test Name It (tách biệt với 3D)"
           >
-            <ImageIcon className="h-3 w-3" />
+            <ImageIcon className="h-3 w-3 shrink-0" />
             <span className="hidden sm:inline">Atlas 2D</span>
             <span className="sm:hidden">2D</span>
           </a>
           <a
             href="#/atlas-2d/quiz"
-            className="inline-flex items-center gap-1 rounded-full border border-amber-400/55 bg-amber-500/15 px-2.5 py-1 text-[11px] font-bold text-amber-200 transition hover:border-amber-300 hover:bg-amber-500/25"
+            className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-amber-400/55 bg-amber-500/15 px-2.5 py-1 text-[11px] font-bold text-amber-200 transition hover:border-amber-300 hover:bg-amber-500/25"
             title="Bổ sung 2D: chạy ngay lượt câu hỏi Name It liên tục trên ảnh 2D giống 3D"
           >
-            <Sparkles className="h-3 w-3" />
+            <Sparkles className="h-3 w-3 shrink-0" />
             <span className="hidden sm:inline">Bổ sung 2D</span>
             <span className="sm:hidden">Quiz 2D</span>
           </a>
           <a
             href="#/hub/tieu-hoa"
-            className="inline-flex items-center gap-1 rounded-full border border-sky-400/50 bg-sky-500/15 px-2.5 py-1 text-[11px] font-bold text-[#7DD1FF] transition hover:border-[#7DD1FF] hover:bg-sky-500/25"
+            className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-sky-400/50 bg-sky-500/15 px-2.5 py-1 text-[11px] font-bold text-[#7DD1FF] transition hover:border-[#7DD1FF] hover:bg-sky-500/25"
             title="Mở thư viện lý thuyết & trắc nghiệm (4 Module)"
           >
             <BookOpen className="h-3 w-3" />
@@ -2683,8 +2720,8 @@ export default function App({
       </div>
 
       {/* Bottom Lab Footer Bar (RASA parity) */}
-      <footer className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-t border-slate-800 bg-[#0f1623] px-3 py-1.5 text-[11px]">
-        <div className="flex flex-wrap items-center gap-2.5">
+      <footer className="flex shrink-0 flex-wrap items-center justify-between gap-x-2 gap-y-1.5 border-t border-slate-800 bg-[#0f1623] px-2.5 py-1.5 text-[11px]">
+        <div className="flex flex-wrap items-center gap-1.5">
           <button
             type="button"
             onClick={() =>

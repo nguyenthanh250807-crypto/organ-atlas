@@ -195,7 +195,7 @@ export default function EmbryologyTimeline({ systemId }: EmbryologyTimelineProps
             </span>
             {(
               [
-                { id: 'tieu-hoa', label: 'Tiêu hóa (6 buổi · 13 hình)', dot: '#f59e0b' },
+                { id: 'tieu-hoa', label: 'Tiêu hóa (6 buổi · 9 hình)', dot: '#f59e0b' },
                 { id: 'tim-mach', label: 'Tim mạch (6 giai đoạn · 17 hình)', dot: '#ef4444' },
               ] as { id: EmbryologySystemId; label: string; dot: string }[]
             ).map((opt) => {
@@ -444,13 +444,12 @@ export default function EmbryologyTimeline({ systemId }: EmbryologyTimelineProps
                         <button
                           type="button"
                           onClick={() => setLightboxPlate(plate)}
-                          className="group relative flex h-52 items-center justify-center bg-white p-2 transition hover:brightness-95"
+                          className="group relative flex h-52 items-center justify-center border-b border-slate-200 bg-white p-2 transition hover:brightness-95"
                           title="Phóng to hình phôi thai"
                         >
                           <img
                             src={resolvePlateImageUrl(plate)}
                             alt={plate.title}
-                            loading="lazy"
                             className="max-h-full max-w-full object-contain"
                           />
                           <span className="absolute right-2 top-2 inline-flex items-center gap-1 rounded-md bg-slate-950/75 px-1.5 py-1 text-[10px] font-semibold text-white opacity-90 transition group-hover:opacity-100">

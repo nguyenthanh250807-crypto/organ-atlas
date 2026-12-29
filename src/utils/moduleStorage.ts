@@ -210,7 +210,11 @@ export function importCombinedBackupJson(
       saveProgressStore(nextAtlas);
     }
   } else {
-    window.localStorage.setItem(ATLAS_STORAGE_KEY, JSON.stringify(baseAtlas));
+    try {
+      window.localStorage.setItem(ATLAS_STORAGE_KEY, JSON.stringify(baseAtlas));
+    } catch {
+      // Ignore storage quota or private-browsing access errors
+    }
   }
 
   let nextHub = baseHub;

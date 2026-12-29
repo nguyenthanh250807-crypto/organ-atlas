@@ -17,6 +17,140 @@
   "attribution": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
   "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
   "sourcePage": 2,
-  "labels": [],
+  "labels": [
+    {
+      "id": "cdha_liver_couinaud_us_l1",
+      "text": "Hạ phân thùy IV",
+      "box": {
+        "x": 0.605,
+        "y": 0.14,
+        "w": 0.075,
+        "h": 0.082
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "synonyms": [
+        "IV",
+        "HPT IV",
+        "Phân thùy IV"
+      ]
+    },
+    {
+      "id": "cdha_liver_couinaud_us_l2",
+      "text": "Hạ phân thùy II",
+      "box": {
+        "x": 0.9,
+        "y": 0.265,
+        "w": 0.068,
+        "h": 0.082
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "synonyms": [
+        "II",
+        "HPT II",
+        "Phân thùy II"
+      ]
+    },
+    {
+      "id": "cdha_liver_couinaud_us_l3",
+      "text": "Hạ phân thùy VIII",
+      "box": {
+        "x": 0.24,
+        "y": 0.265,
+        "w": 0.105,
+        "h": 0.082
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "synonyms": [
+        "VIII",
+        "HPT VIII",
+        "Phân thùy VIII"
+      ]
+    },
+    {
+      "id": "cdha_liver_couinaud_us_l4",
+      "text": "Hạ phân thùy VII",
+      "box": {
+        "x": 0.245,
+        "y": 0.72,
+        "w": 0.092,
+        "h": 0.082
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "synonyms": [
+        "VII",
+        "HPT VII",
+        "Phân thùy VII"
+      ]
+    },
+    {
+      "id": "cdha_liver_couinaud_us_l5",
+      "text": "Tĩnh mạch gan giữa",
+      "box": {
+        "x": 0.488,
+        "y": 0.255,
+        "w": 0.068,
+        "h": 0.082
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "synonyms": [
+        "M",
+        "TM gan giữa"
+      ]
+    },
+    {
+      "id": "cdha_liver_couinaud_us_l6",
+      "text": "Tĩnh mạch gan trái",
+      "box": {
+        "x": 0.768,
+        "y": 0.24,
+        "w": 0.055,
+        "h": 0.082
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "synonyms": [
+        "L",
+        "TM gan trái"
+      ]
+    },
+    {
+      "id": "cdha_liver_couinaud_us_l7",
+      "text": "Tĩnh mạch gan phải",
+      "box": {
+        "x": 0.348,
+        "y": 0.515,
+        "w": 0.055,
+        "h": 0.082
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "synonyms": [
+        "R",
+        "TM gan phải"
+      ]
+    },
+    {
+      "id": "cdha_liver_couinaud_us_l8",
+      "text": "Tĩnh mạch chủ dưới",
+      "box": {
+        "x": 0.665,
+        "y": 0.515,
+        "w": 0.118,
+        "h": 0.082
+      },
+      "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
+      "core": true,
+      "synonyms": [
+        "IVC",
+        "TMCD",
+        "TM chủ dưới"
+      ]
+    }
+  ],
   "atlasGroup": "radiology"
 }

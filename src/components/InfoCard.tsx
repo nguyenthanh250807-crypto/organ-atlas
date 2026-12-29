@@ -184,7 +184,7 @@ export default function InfoCard({
   );
 
   return (
-    <div className="absolute bottom-3 left-3 z-20 max-h-[calc(100%-68px)] w-[min(340px,calc(100%-60px))] overflow-y-auto rounded-xl border border-slate-700/80 bg-[#0f1623]/94 p-3.5 shadow-2xl backdrop-blur">
+    <div className="absolute bottom-3 left-3 z-20 max-h-[calc(100%-24px)] w-[min(340px,calc(100%-24px))] overflow-x-hidden overflow-y-auto rounded-xl border border-slate-700/80 bg-[#0f1623]/95 p-3 shadow-2xl backdrop-blur">
       <div className="flex items-start justify-between gap-2">
         <div className="min-w-0">
           {systemLabel && (
@@ -196,7 +196,7 @@ export default function InfoCard({
               {systemLabel}
             </div>
           )}
-          <h3 className="truncate text-base font-bold text-slate-100">
+          <h3 className="break-words text-base font-bold leading-snug text-slate-100">
             {item.nameVi ?? item.nameEn}
           </h3>
           {showEnglish && <p className="text-xs text-sky-300">{item.nameEn}</p>}
@@ -285,10 +285,10 @@ export default function InfoCard({
             </div>
           )}
 
-          <p className="mt-2 max-h-24 overflow-y-auto text-xs leading-relaxed text-slate-200">
+          <p className="mt-2 max-h-24 overflow-y-auto break-words text-xs leading-relaxed text-slate-200 [overflow-wrap:anywhere]">
             {item.description}
           </p>
-          <p className="mt-1 text-[10px] text-slate-500">
+          <p className="mt-1 break-words text-[10px] leading-snug text-slate-400 [overflow-wrap:anywhere]">
             Nguồn: {item.descriptionSource ?? 'Chưa có trong PDF đối chiếu'}
           </p>
         </>
@@ -315,7 +315,7 @@ export default function InfoCard({
                     >
                       <p className="font-semibold text-slate-100">{h.label}</p>
                       <p className="mt-0.5 leading-relaxed text-slate-300">{h.text}</p>
-                      <p className="mt-1 text-[10px] text-slate-500">
+                      <p className="mt-1 break-words text-[10px] text-slate-400 [overflow-wrap:anywhere]">
                         Nguồn: {h.sourceFile} · tr.{h.sourcePage}
                       </p>
                     </div>
@@ -334,7 +334,7 @@ export default function InfoCard({
                     >
                       <p className="font-semibold text-slate-100">{e.label}</p>
                       <p className="mt-0.5 leading-relaxed text-slate-300">{e.text}</p>
-                      <p className="mt-1 text-[10px] text-slate-500">
+                      <p className="mt-1 break-words text-[10px] text-slate-400 [overflow-wrap:anywhere]">
                         Nguồn: {e.sourceFile} · tr.{e.sourcePage}
                       </p>
                     </div>
@@ -424,46 +424,46 @@ export default function InfoCard({
       )}
 
       {/* RASA / BioDigital Dissection & Reference Actions */}
-      <div className="mt-2 grid grid-cols-4 gap-1">
+      <div className="mt-2 grid grid-cols-2 gap-1 sm:grid-cols-4">
         <button
           type="button"
           onClick={onToggleIsolate}
-          className={`flex items-center justify-center gap-1 rounded-md border px-1.5 py-1 text-[10px] font-semibold transition ${
+          className={`flex items-center justify-center gap-1 whitespace-nowrap rounded-md border px-1.5 py-1 text-[10px] font-semibold transition ${
             isIsolated
               ? 'border-[#7DD1FF] bg-sky-500/20 text-[#7DD1FF]'
-              : 'border-slate-700 bg-slate-900/70 text-slate-300 hover:border-sky-400'
+              : 'border-slate-700 bg-slate-900/70 text-slate-200 hover:border-sky-400'
           }`}
           title={isIsolated ? 'Hiện lại các cấu trúc xung quanh' : 'Cô lập cấu trúc đang chọn'}
         >
-          <Focus className="h-3 w-3" />
-          {isIsolated ? 'Hiện xung quanh' : 'Cô lập'}
+          <Focus className="h-3 w-3 shrink-0" />
+          {isIsolated ? 'Hiện hết' : 'Cô lập'}
         </button>
         <button
           type="button"
           onClick={onHideItem}
-          className="flex items-center justify-center gap-1 rounded-md border border-slate-700 bg-slate-900/70 px-1.5 py-1 text-[10px] font-semibold text-slate-300 hover:border-amber-400 hover:text-amber-200"
+          className="flex items-center justify-center gap-1 whitespace-nowrap rounded-md border border-slate-700 bg-slate-900/70 px-1.5 py-1 text-[10px] font-semibold text-slate-200 hover:border-amber-400 hover:text-amber-200"
           title="Ẩn mảnh này để xem cấu trúc sâu hơn"
         >
-          <EyeOff className="h-3 w-3" />
+          <EyeOff className="h-3 w-3 shrink-0" />
           Ẩn mảnh
         </button>
         <a
           href={`https://www.rasa.org.vn/vi/human-atlas?body=male&fma=${item.id}#atlas-lab`}
           target="_blank"
           rel="noreferrer"
-          className="flex items-center justify-center gap-0.5 rounded-md border border-slate-700 bg-slate-900/70 px-1.5 py-1 text-[10px] font-semibold text-sky-300 hover:border-sky-400"
+          className="flex items-center justify-center gap-0.5 whitespace-nowrap rounded-md border border-slate-700 bg-slate-900/70 px-1.5 py-1 text-[10px] font-semibold text-sky-300 hover:border-sky-400"
           title="Đối chiếu trực tiếp trên RASA Human Atlas"
         >
           RASA
-          <ExternalLink className="h-2.5 w-2.5" />
+          <ExternalLink className="h-2.5 w-2.5 shrink-0" />
         </a>
         <button
           type="button"
           onClick={onCopyDeepLink}
-          className="flex items-center justify-center gap-1 rounded-md border border-slate-700 bg-slate-900/70 px-1.5 py-1 text-[10px] font-semibold text-slate-300 hover:border-sky-400"
+          className="flex items-center justify-center gap-1 whitespace-nowrap rounded-md border border-slate-700 bg-slate-900/70 px-1.5 py-1 text-[10px] font-semibold text-slate-200 hover:border-sky-400"
           title="Sao chép đường dẫn tới cơ quan 3D này"
         >
-          <Link2 className="h-3 w-3" />
+          <Link2 className="h-3 w-3 shrink-0" />
           Link
         </button>
       </div>

@@ -14,6 +14,71 @@
   "attribution": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 5)",
   "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
   "sourcePage": 5,
-  "labels": [],
+  "labels": [
+    {
+      "id": "tn72_male_urethra_l1",
+      "text": "Niệu đạo đoạn trước tiền liệt",
+      "box": {
+        "x": 0.692,
+        "y": 0.028,
+        "w": 0.292,
+        "h": 0.118
+      },
+      "source": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 5)",
+      "core": true,
+      "pin": {
+        "x": 0.378,
+        "y": 0.358
+      }
+    },
+    {
+      "id": "tn72_male_urethra_l2",
+      "text": "Niệu đạo đoạn tiền liệt",
+      "box": {
+        "x": 0.698,
+        "y": 0.382,
+        "w": 0.225,
+        "h": 0.118
+      },
+      "source": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 5)",
+      "core": true,
+      "pin": {
+        "x": 0.382,
+        "y": 0.448
+      }
+    },
+    {
+      "id": "tn72_male_urethra_l3",
+      "text": "Niệu đạo đoạn màng",
+      "box": {
+        "x": 0.618,
+        "y": 0.605,
+        "w": 0.178,
+        "h": 0.118
+      },
+      "source": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 5)",
+      "core": true,
+      "pin": {
+        "x": 0.375,
+        "y": 0.558
+      }
+    },
+    {
+      "id": "tn72_male_urethra_l4",
+      "text": "Niệu đạo đoạn xốp",
+      "box": {
+        "x": 0.245,
+        "y": 0.785,
+        "w": 0.172,
+        "h": 0.128
+      },
+      "source": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 5)",
+      "core": true,
+      "pin": {
+        "x": 0.112,
+        "y": 0.59
+      }
+    }
+  ],
   "atlasGroup": "other_systems"
 }

@@ -13,6 +13,127 @@
   "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 2 (chú thích in sẵn trên hình)",
   "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
   "sourcePage": 2,
-  "labels": [],
+  "labels": [
+    {
+      "id": "pt_h2_stomach_rotation_l1",
+      "text": "Dây thần kinh lang thang phải và trái",
+      "box": {
+        "x": 0.002,
+        "y": 0.002,
+        "w": 0.132,
+        "h": 0.225
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 2 (chú thích in sẵn trên hình)",
+      "core": true,
+      "synonyms": [
+        "Dây tk lang thang P & T",
+        "TK lang thang P & T"
+      ]
+    },
+    {
+      "id": "pt_h2_stomach_rotation_l2",
+      "text": "Mạc treo tràng sau",
+      "box": {
+        "x": 0.185,
+        "y": 0.012,
+        "w": 0.105,
+        "h": 0.125
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 2 (chú thích in sẵn trên hình)",
+      "core": true
+    },
+    {
+      "id": "pt_h2_stomach_rotation_l3",
+      "text": "Mạc treo tràng trước",
+      "box": {
+        "x": 0.002,
+        "y": 0.23,
+        "w": 0.095,
+        "h": 0.178
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 2 (chú thích in sẵn trên hình)",
+      "core": true
+    },
+    {
+      "id": "pt_h2_stomach_rotation_l4",
+      "text": "Khuyết tâm vị",
+      "box": {
+        "x": 0.758,
+        "y": 0.032,
+        "w": 0.165,
+        "h": 0.068
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 2 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.735,
+        "y": 0.242
+      }
+    },
+    {
+      "id": "pt_h2_stomach_rotation_l5",
+      "text": "Đáy vị",
+      "box": {
+        "x": 0.88,
+        "y": 0.145,
+        "w": 0.092,
+        "h": 0.068
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 2 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.815,
+        "y": 0.258
+      }
+    },
+    {
+      "id": "pt_h2_stomach_rotation_l6",
+      "text": "Bờ cong nhỏ",
+      "box": {
+        "x": 0.578,
+        "y": 0.312,
+        "w": 0.138,
+        "h": 0.062
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 2 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.71,
+        "y": 0.515
+      }
+    },
+    {
+      "id": "pt_h2_stomach_rotation_l7",
+      "text": "Bờ cong lớn",
+      "box": {
+        "x": 0.905,
+        "y": 0.445,
+        "w": 0.092,
+        "h": 0.115
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 2 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.858,
+        "y": 0.502
+      }
+    },
+    {
+      "id": "pt_h2_stomach_rotation_l8",
+      "text": "Thân vị",
+      "box": {
+        "x": 0.855,
+        "y": 0.715,
+        "w": 0.092,
+        "h": 0.068
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 2 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.768,
+        "y": 0.558
+      }
+    }
+  ],
   "atlasGroup": "embryology"
 }

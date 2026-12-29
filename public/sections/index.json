@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T17:33:33.167028+00:00",
+  "generatedAt": "2026-12-29T05:07:18.437043+00:00",
   "plates": [
     {
       "plateId": "cdha_liver_couinaud_ct",
@@ -18,8 +18,8 @@
       "license": "user-provided",
       "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
+      "labelCount": 8,
+      "boxedCount": 8,
       "pinnedCount": 0
     },
     {
@@ -42,9 +42,9 @@
       "license": "user-provided",
       "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 13,
+      "boxedCount": 13,
+      "pinnedCount": 5
     },
     {
       "plateId": "cdha_liver_couinaud_us",
@@ -62,8 +62,8 @@
       "license": "user-provided",
       "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
+      "labelCount": 8,
+      "boxedCount": 8,
       "pinnedCount": 0
     },
     {
@@ -80,9 +80,9 @@
       "license": "user-provided",
       "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 3,
+      "boxedCount": 3,
+      "pinnedCount": 3
     },
     {
       "plateId": "cdha_portal_vein_us",
@@ -99,9 +99,9 @@
       "license": "user-provided",
       "sourceFile": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 4,
+      "boxedCount": 4,
+      "pinnedCount": 4
     },
     {
       "plateId": "gp_abdomen_9_regions",
@@ -2477,9 +2477,9 @@
       "license": "user-provided",
       "sourceFile": "atlas giai phau nguoi netter tieng viet_hinhanhykh_202612282201_33110.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 17,
+      "labelCount": 30,
       "boxedCount": 0,
-      "pinnedCount": 17
+      "pinnedCount": 30
     },
     {
       "plateId": "netter_p95_pelvic_organs_female",
@@ -2613,9 +2613,9 @@
       "license": "user-provided",
       "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 12,
+      "boxedCount": 12,
+      "pinnedCount": 12
     },
     {
       "plateId": "nqq2_bladder_interior",
@@ -2648,9 +2648,9 @@
       "license": "user-provided",
       "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 10,
+      "boxedCount": 10,
+      "pinnedCount": 10
     },
     {
       "plateId": "nqq2_duodenum_pancreas_arteries",
@@ -2668,9 +2668,9 @@
       "license": "user-provided",
       "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 17,
+      "boxedCount": 17,
+      "pinnedCount": 17
     },
     {
       "plateId": "nqq2_heart_anterior",
@@ -2802,9 +2802,9 @@
       "license": "user-provided",
       "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 13,
+      "boxedCount": 13,
+      "pinnedCount": 5
     },
     {
       "plateId": "nqq2_lung_tree_bronchi",
@@ -2842,9 +2842,9 @@
       "license": "user-provided",
       "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 5,
+      "boxedCount": 5,
+      "pinnedCount": 5
     },
     {
       "plateId": "nqq2_pancreas_embryo",
@@ -2860,9 +2860,9 @@
       "license": "user-provided",
       "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 9,
+      "boxedCount": 9,
+      "pinnedCount": 9
     },
     {
       "plateId": "nqq2_rectum_anal_canal",
@@ -2876,9 +2876,9 @@
       "license": "user-provided",
       "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 14,
+      "boxedCount": 14,
+      "pinnedCount": 14
     },
     {
       "plateId": "nqq2_stomach_arteries",
@@ -2894,9 +2894,9 @@
       "license": "user-provided",
       "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 13,
+      "boxedCount": 13,
+      "pinnedCount": 13
     },
     {
       "plateId": "pt_h1_primitive_gut",
@@ -2915,9 +2915,9 @@
       "license": "user-provided",
       "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 8,
+      "boxedCount": 8,
+      "pinnedCount": 8
     },
     {
       "plateId": "pt_h2_stomach_rotation",
@@ -2931,9 +2931,9 @@
       "license": "user-provided",
       "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 8,
+      "boxedCount": 8,
+      "pinnedCount": 5
     },
     {
       "plateId": "pt_h3_duodenum",
@@ -2950,9 +2950,9 @@
       "license": "user-provided",
       "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 15,
+      "boxedCount": 15,
+      "pinnedCount": 15
     },
     {
       "plateId": "pt_h4_gallbladder_pancreas",
@@ -2969,9 +2969,9 @@
       "license": "user-provided",
       "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 5,
+      "boxedCount": 5,
+      "pinnedCount": 5
     },
     {
       "plateId": "pt_h5_stomach_liver_pancreas",
@@ -2990,9 +2990,9 @@
       "license": "user-provided",
       "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 17,
+      "boxedCount": 17,
+      "pinnedCount": 17
     },
     {
       "plateId": "pt_h6_midgut_dev",
@@ -3011,9 +3011,9 @@
       "license": "user-provided",
       "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 8,
+      "boxedCount": 8,
+      "pinnedCount": 8
     },
     {
       "plateId": "pt_h7_midgut_rotation",
@@ -3031,9 +3031,9 @@
       "license": "user-provided",
       "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 8,
+      "boxedCount": 8,
+      "pinnedCount": 7
     },
     {
       "plateId": "pt_h8_midgut_return",
@@ -3053,9 +3053,9 @@
       "license": "user-provided",
       "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 12,
+      "boxedCount": 12,
+      "pinnedCount": 12
     },
     {
       "plateId": "pt_h9_hindgut",
@@ -3071,9 +3071,9 @@
       "license": "user-provided",
       "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 9,
+      "boxedCount": 9,
+      "pinnedCount": 9
     },
     {
       "plateId": "pt_tm_aortic_arches",
@@ -3129,7 +3129,7 @@
       "hasDeepDiveGlb": false,
       "labelCount": 5,
       "boxedCount": 0,
-      "pinnedCount": 0
+      "pinnedCount": 5
     },
     {
       "plateId": "pt_tm_h11_tga_pulm",
@@ -3148,7 +3148,7 @@
       "hasDeepDiveGlb": false,
       "labelCount": 5,
       "boxedCount": 0,
-      "pinnedCount": 0
+      "pinnedCount": 5
     },
     {
       "plateId": "pt_tm_h12_aortic_valve",
@@ -3165,7 +3165,7 @@
       "hasDeepDiveGlb": false,
       "labelCount": 4,
       "boxedCount": 0,
-      "pinnedCount": 0
+      "pinnedCount": 4
     },
     {
       "plateId": "pt_tm_h1_embryo_1_4mm",
@@ -3216,7 +3216,7 @@
       "hasDeepDiveGlb": false,
       "labelCount": 15,
       "boxedCount": 0,
-      "pinnedCount": 0
+      "pinnedCount": 15
     },
     {
       "plateId": "pt_tm_h7_asd",
@@ -3233,7 +3233,7 @@
       "hasDeepDiveGlb": false,
       "labelCount": 3,
       "boxedCount": 0,
-      "pinnedCount": 0
+      "pinnedCount": 3
     },
     {
       "plateId": "pt_tm_h8_avsd",
@@ -3250,7 +3250,7 @@
       "hasDeepDiveGlb": false,
       "labelCount": 11,
       "boxedCount": 0,
-      "pinnedCount": 0
+      "pinnedCount": 11
     },
     {
       "plateId": "pt_tm_h9_tricuspid_vsd",
@@ -3502,9 +3502,9 @@
       "license": "user-provided",
       "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 4,
+      "boxedCount": 4,
+      "pinnedCount": 4
     },
     {
       "plateId": "tn72_renal_fascia",
@@ -3519,9 +3519,9 @@
       "license": "user-provided",
       "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
       "hasDeepDiveGlb": false,
-      "labelCount": 0,
-      "boxedCount": 0,
-      "pinnedCount": 0
+      "labelCount": 4,
+      "boxedCount": 4,
+      "pinnedCount": 4
     },
     {
       "plateId": "tvm2_abdomen_fascia_section",

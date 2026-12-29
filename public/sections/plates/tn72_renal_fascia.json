@@ -14,6 +14,71 @@
   "attribution": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 2)",
   "sourceFile": "7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf",
   "sourcePage": 2,
-  "labels": [],
+  "labels": [
+    {
+      "id": "tn72_renal_fascia_l1",
+      "text": "Mỡ cạnh thận",
+      "box": {
+        "x": 0.015,
+        "y": 0.532,
+        "w": 0.175,
+        "h": 0.058
+      },
+      "source": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 2)",
+      "core": true,
+      "pin": {
+        "x": 0.242,
+        "y": 0.268
+      }
+    },
+    {
+      "id": "tn72_renal_fascia_l2",
+      "text": "Mạc thận",
+      "box": {
+        "x": 0.275,
+        "y": 0.682,
+        "w": 0.125,
+        "h": 0.058
+      },
+      "source": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 2)",
+      "core": true,
+      "pin": {
+        "x": 0.325,
+        "y": 0.345
+      }
+    },
+    {
+      "id": "tn72_renal_fascia_l3",
+      "text": "Mỡ quanh thận",
+      "box": {
+        "x": 0.768,
+        "y": 0.568,
+        "w": 0.215,
+        "h": 0.058
+      },
+      "source": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 2)",
+      "core": true,
+      "pin": {
+        "x": 0.422,
+        "y": 0.282
+      }
+    },
+    {
+      "id": "tn72_renal_fascia_l4",
+      "text": "Thận",
+      "box": {
+        "x": 0.672,
+        "y": 0.908,
+        "w": 0.088,
+        "h": 0.062
+      },
+      "source": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 2)",
+      "core": true,
+      "pin": {
+        "x": 0.338,
+        "y": 0.258
+      }
+    }
+  ],
   "atlasGroup": "other_systems"
 }

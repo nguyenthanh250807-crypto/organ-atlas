@@ -17,6 +17,141 @@
   "attribution": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
   "sourceFile": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf",
   "sourcePage": 6,
-  "labels": [],
+  "labels": [
+    {
+      "id": "pt_h7_midgut_rotation_l1",
+      "text": "Tá tràng",
+      "box": {
+        "x": 0.32,
+        "y": 0.068,
+        "w": 0.092,
+        "h": 0.145
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.242,
+        "y": 0.39
+      }
+    },
+    {
+      "id": "pt_h7_midgut_rotation_l2",
+      "text": "Tiểu tràng",
+      "box": {
+        "x": 0.312,
+        "y": 0.235,
+        "w": 0.125,
+        "h": 0.075
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.225,
+        "y": 0.445
+      }
+    },
+    {
+      "id": "pt_h7_midgut_rotation_l3",
+      "text": "Mặt cắt B",
+      "box": {
+        "x": 0.295,
+        "y": 0.392,
+        "w": 0.132,
+        "h": 0.068
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
+      "core": true
+    },
+    {
+      "id": "pt_h7_midgut_rotation_l4",
+      "text": "Ống noãn hoàng",
+      "box": {
+        "x": 0.065,
+        "y": 0.818,
+        "w": 0.088,
+        "h": 0.148
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.118,
+        "y": 0.68
+      },
+      "synonyms": [
+        "Ống noãn"
+      ]
+    },
+    {
+      "id": "pt_h7_midgut_rotation_l5",
+      "text": "Động mạch chủ",
+      "box": {
+        "x": 0.915,
+        "y": 0.058,
+        "w": 0.078,
+        "h": 0.118
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.768,
+        "y": 0.175
+      },
+      "synonyms": [
+        "ĐM chủ"
+      ]
+    },
+    {
+      "id": "pt_h7_midgut_rotation_l6",
+      "text": "Động mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.912,
+        "y": 0.258,
+        "w": 0.082,
+        "h": 0.118
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.752,
+        "y": 0.388
+      },
+      "synonyms": [
+        "ĐM MTTT",
+        "ĐM mạc treo tràng trên"
+      ]
+    },
+    {
+      "id": "pt_h7_midgut_rotation_l7",
+      "text": "Rốn",
+      "box": {
+        "x": 0.588,
+        "y": 0.848,
+        "w": 0.058,
+        "h": 0.068
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.592,
+        "y": 0.665
+      }
+    },
+    {
+      "id": "pt_h7_midgut_rotation_l8",
+      "text": "Túi thừa manh tràng",
+      "box": {
+        "x": 0.708,
+        "y": 0.805,
+        "w": 0.158,
+        "h": 0.125
+      },
+      "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
+      "core": true,
+      "pin": {
+        "x": 0.678,
+        "y": 0.488
+      }
+    }
+  ],
   "atlasGroup": "embryology"
 }

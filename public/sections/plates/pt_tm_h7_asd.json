@@ -17,21 +17,33 @@
   "labels": [
     {
       "id": "pt_tm_h7_asd_l1",
-      "text": "1. vách thứ phát",
+      "text": "1. Vách thứ phát",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13",
+      "pin": {
+        "x": 0.155,
+        "y": 0.275
+      }
     },
     {
       "id": "pt_tm_h7_asd_l2",
       "text": "2. TM phổi",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13",
+      "pin": {
+        "x": 0.2,
+        "y": 0.255
+      }
     },
     {
       "id": "pt_tm_h7_asd_l3",
-      "text": "3. vách nguyên phát",
+      "text": "3. Vách nguyên phát",
       "box": null,
-      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13"
+      "source": "1.Phôi thai học hệ tim mạch mới.pdf · tr. 13",
+      "pin": {
+        "x": 0.495,
+        "y": 0.305
+      }
     }
   ],
   "atlasGroup": "embryology"

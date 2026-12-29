@@ -183,6 +183,16 @@ export default function Mixed2DNameItSession({
   const timerRef = useRef<number | null>(null);
   const advanceRef = useRef<number | null>(null);
 
+  // Clear pending advance timer on unmount
+  useEffect(() => {
+    return () => {
+      if (advanceRef.current !== null) {
+        window.clearTimeout(advanceRef.current);
+        advanceRef.current = null;
+      }
+    };
+  }, []);
+
   // Load section index once
   useEffect(() => {
     let cancelled = false;
@@ -535,13 +545,13 @@ export default function Mixed2DNameItSession({
     };
   }, [queue, currentIndex, loadedPlates]);
 
-  // Auto-focus hidden input whenever question or format changes
+  // Auto-focus hidden input whenever question or format changes (never steal focus from setup screen)
   useEffect(() => {
-    if (format === 'nameit' && currentEntry && !finished && !loadingPool) {
+    if (!setupOpen && format === 'nameit' && currentEntry && !finished && !loadingPool) {
       const id = window.setTimeout(() => inputRef.current?.focus(), 20);
       return () => window.clearTimeout(id);
     }
-  }, [format, currentEntry, finished, loadingPool]);
+  }, [setupOpen, format, currentEntry, finished, loadingPool]);
 
   const targetInfo = useMemo(
     () => (currentEntry ? buildTargetAndAccepted(currentEntry.label) : null),
@@ -572,12 +582,39 @@ export default function Mixed2DNameItSession({
       used.add(n);
       distractors.push(candidate);
     }
+    // Fallback to any loaded plate labels so short plates (<4 labels) still offer 4 choices
+    if (distractors.length < 3) {
+      const extra: string[] = [];
+      for (const plate of Object.values(loadedPlates)) {
+        for (const lbl of plate.labels) {
+          if (isLabelTestable(lbl)) extra.push(stripNumberPrefix(lbl.text));
+        }
+      }
+      for (const candidate of shuffle(extra)) {
+        if (distractors.length >= 3) break;
+        const n = normalizeAnswer(candidate);
+        if (!n || used.has(n)) continue;
+        used.add(n);
+        distractors.push(candidate);
+      }
+    }
     const items: McqOption[] = [
       { id: 'correct', text: correctClean, isCorrect: true },
       ...distractors.map((t, i) => ({ id: `d_${i}`, text: t, isCorrect: false })),
     ];
     return shuffle(items);
-  }, [currentEntry, format, queue]);
+  }, [currentEntry, format, queue, loadedPlates]);
+
+  const handleSwitchFormat = useCallback((nextFormat: QuizFormat) => {
+    if (advanceRef.current !== null) {
+      window.clearTimeout(advanceRef.current);
+      advanceRef.current = null;
+    }
+    setTypedInput('');
+    setNameItFeedback(null);
+    setMcqPickedId(null);
+    setFormat(nextFormat);
+  }, []);
 
   const advanceNext = useCallback(() => {
     if (advanceRef.current !== null) {
@@ -827,7 +864,7 @@ export default function Mixed2DNameItSession({
 
       {/* Group filter strip (shown during live quiz) */}
       {!setupOpen && (
-      <div className="flex items-center gap-1.5 overflow-x-auto border-b border-slate-800/80 bg-[#0d131f] px-3 py-1.5">
+      <div className="flex flex-wrap items-center gap-1.5 border-b border-slate-800/80 bg-[#0d131f] px-3 py-1.5">
         <button
           type="button"
           onClick={() => {
@@ -1358,10 +1395,13 @@ export default function Mixed2DNameItSession({
                     const isActive = lbl.id === currentEntry.labelId;
                     const isRevealed =
                       isActive &&
-                      (nameItFeedback?.kind === 'correct' ||
-                        nameItFeedback?.kind === 'skipped' ||
-                        mcqPickedId !== null);
+                      (format === 'mcq'
+                        ? mcqPickedId !== null
+                        : nameItFeedback?.kind === 'correct' ||
+                          nameItFeedback?.kind === 'skipped');
                     const covered = hideLabels && !isRevealed;
+                    const isCorrectDone =
+                      format === 'nameit' && nameItFeedback?.kind === 'correct';
                     return (
                       <g key={lbl.id}>
                         <rect
@@ -1371,9 +1411,9 @@ export default function Mixed2DNameItSession({
                           height={lbl.box.h * 100}
                           rx={0.4}
                           ry={0.4}
-                          fill={covered ? '#111827' : isActive ? (nameItFeedback?.kind === 'correct' ? '#22c55e' : '#ef4444') : 'transparent'}
+                          fill={covered ? '#111827' : isActive ? (isCorrectDone ? '#22c55e' : '#ef4444') : 'transparent'}
                           fillOpacity={covered ? 1 : isActive ? 0.2 : 0}
-                          stroke={isActive ? (nameItFeedback?.kind === 'correct' ? '#22c55e' : '#ef4444') : covered ? '#334155' : 'transparent'}
+                          stroke={isActive ? (isCorrectDone ? '#22c55e' : '#ef4444') : covered ? '#334155' : 'transparent'}
                           strokeWidth={isActive ? 2.6 : 1.0}
                           vectorEffect="non-scaling-stroke"
                         />
@@ -1440,18 +1480,18 @@ export default function Mixed2DNameItSession({
             <div className="grid grid-cols-2 gap-1 rounded-xl border border-slate-800 bg-[#0b0f17] p-1">
               <button
                 type="button"
-                onClick={() => setFormat('nameit')}
+                onClick={() => handleSwitchFormat('nameit')}
                 className={`rounded-lg py-1.5 text-xs font-semibold transition ${
-                  format === 'nameit' ? 'bg-[#7DD1FF] text-slate-950' : 'text-slate-400 hover:text-slate-100'
+                  format === 'nameit' ? 'bg-[#7DD1FF] text-slate-950' : 'text-slate-300 hover:text-slate-100'
                 }`}
               >
                 Name It (Ô chữ)
               </button>
               <button
                 type="button"
-                onClick={() => setFormat('mcq')}
+                onClick={() => handleSwitchFormat('mcq')}
                 className={`rounded-lg py-1.5 text-xs font-semibold transition ${
-                  format === 'mcq' ? 'bg-[#7DD1FF] text-slate-950' : 'text-slate-400 hover:text-slate-100'
+                  format === 'mcq' ? 'bg-[#7DD1FF] text-slate-950' : 'text-slate-300 hover:text-slate-100'
                 }`}
               >
                 MCQ 2 · Tên
@@ -1527,7 +1567,7 @@ export default function Mixed2DNameItSession({
                             return (
                               <span
                                 key={ci}
-                                className="flex h-8 w-5 items-center justify-center border-b-2 border-emerald-400 font-mono text-base font-bold text-emerald-400 drop-shadow-[0_0_8px_rgba(52,211,153,0.45)]"
+                                className="flex h-8 w-5 items-center justify-center border-b-2 border-emerald-400 text-base font-bold text-emerald-400 drop-shadow-[0_0_8px_rgba(52,211,153,0.45)]"
                               >
                                 {slot.targetChar}
                               </span>
@@ -1538,7 +1578,7 @@ export default function Mixed2DNameItSession({
                           return (
                             <span
                               key={ci}
-                              className={`flex h-8 w-5 items-center justify-center border-b-2 font-mono text-base font-semibold ${
+                              className={`flex h-8 w-5 items-center justify-center border-b-2 text-base font-semibold ${
                                 slot.isActive
                                   ? 'border-l-2 border-l-[#7DD1FF] border-b-[#7DD1FF] bg-[#7DD1FF]/10 text-slate-100'
                                   : hasTyped

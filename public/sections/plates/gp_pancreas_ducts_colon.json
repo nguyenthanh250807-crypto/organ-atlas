@@ -64,7 +64,8 @@
         "x": 0.48,
         "y": 0.435
       },
-      "core": true
+      "core": true,
+      "note": "Lưu ý đối chiếu: nguyên văn PDF tr.31 ghi 'Tĩnh mạch mạc treo tràng dưới'; trên mô hình mũi tên số 5 chỉ thân tĩnh mạch mạc treo tràng trên (cạnh ĐM mạc treo tràng trên số 4)."
     },
     {
       "id": "gp_pancreas_ducts_colon_l6",
@@ -144,7 +145,8 @@
         "x": 0.326,
         "y": 0.878
       },
-      "core": true
+      "core": true,
+      "note": "Lưu ý đối chiếu: nguyên văn PDF tr.31 ghi 'Ruột thừa'; trên mô hình mũi tên số 10 chỉ vào lòng manh tràng mở."
     },
     {
       "id": "gp_pancreas_ducts_colon_l11",

@@ -290,7 +290,7 @@ export const EMBRYOLOGY_PLANS: Record<EmbryologySystemId, EmbryologySystemPlan> 
     moduleId: 'tieu-hoa',
     default3DSystem: 'alimentary',
     title: 'Timeline Phôi thai học: Hệ Tiêu hóa',
-    subtitle: 'Từ giữa tuần thứ 3 đến cuối tháng thứ 3 (6 buổi + 13 hình phôi thai đối chiếu)',
+    subtitle: 'Từ giữa tuần thứ 3 đến cuối tháng thứ 3 (6 buổi + 9 hình phôi thai đối chiếu)',
     sourceFile: 'PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf',
     sourceNote:
       'Nội dung bám sát 100% tài liệu PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf (9 trang, Hình 1–9), đối chiếu bổ sung hình phúc mạc & nụ tụy từ NQQ Tập 2 và Trịnh Văn Minh Tập 2.',

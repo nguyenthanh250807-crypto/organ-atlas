@@ -13,12 +13,20 @@ const Mixed2DNameItSession = lazy(() => import('./components/atlas2d/Mixed2DName
 
 type ParsedRoute =
   | { view: 'atlas'; urlState: AtlasUrlState }
-  | { view: 'atlas2d'; plateId: string | null }
+  | { view: 'atlas2d'; plateId: string | null; highlightLabelId: string | null }
   | { view: 'atlas2d-quiz'; group: string; count: string }
   | { view: 'hub'; hubRoute: HubRoute }
   | { view: 'embryology'; systemId: EmbryologySystemId };
 
 const VALID_TABS = new Set<LessonTab>(['summary', 'pdf', 'split', 'quiz', 'retry']);
+
+function safeDecode(raw: string): string {
+  try {
+    return decodeURIComponent(raw);
+  } catch {
+    return raw;
+  }
+}
 
 function parseHash(rawHash: string): ParsedRoute {
   const hash = rawHash.startsWith('#') ? rawHash.slice(1) : rawHash;
@@ -31,7 +39,7 @@ function parseHash(rawHash: string): ParsedRoute {
   }
   const hubMatch = path.match(/^\/hub\/([^/]+)/);
   if (hubMatch) {
-    return { view: 'hub', hubRoute: { kind: 'hub', moduleId: decodeURIComponent(hubMatch[1]) } };
+    return { view: 'hub', hubRoute: { kind: 'hub', moduleId: safeDecode(hubMatch[1]) } };
   }
   const folderMatch = path.match(/^\/folder\/([^/]+)\/([^/]+)/);
   if (folderMatch) {
@@ -39,8 +47,8 @@ function parseHash(rawHash: string): ParsedRoute {
       view: 'hub',
       hubRoute: {
         kind: 'folder',
-        moduleId: decodeURIComponent(folderMatch[1]),
-        folderId: decodeURIComponent(folderMatch[2]),
+        moduleId: safeDecode(folderMatch[1]),
+        folderId: safeDecode(folderMatch[2]),
       },
     };
   }
@@ -51,8 +59,8 @@ function parseHash(rawHash: string): ParsedRoute {
       view: 'hub',
       hubRoute: {
         kind: 'lesson',
-        moduleId: decodeURIComponent(lessonMatch[1]),
-        lessonId: decodeURIComponent(lessonMatch[2]),
+        moduleId: safeDecode(lessonMatch[1]),
+        lessonId: safeDecode(lessonMatch[2]),
         tab: t && VALID_TABS.has(t) ? t : 'summary',
         questionId: params.get('q'),
       },
@@ -60,15 +68,15 @@ function parseHash(rawHash: string): ParsedRoute {
   }
   const mixMatch = path.match(/^\/mix-exam\/([^/]+)/);
   if (mixMatch) {
-    return { view: 'hub', hubRoute: { kind: 'mix', moduleId: decodeURIComponent(mixMatch[1]) } };
+    return { view: 'hub', hubRoute: { kind: 'mix', moduleId: safeDecode(mixMatch[1]) } };
   }
   const retryMatch = path.match(/^\/retry\/([^/]+)/);
   if (retryMatch) {
-    return { view: 'hub', hubRoute: { kind: 'retry', moduleId: decodeURIComponent(retryMatch[1]) } };
+    return { view: 'hub', hubRoute: { kind: 'retry', moduleId: safeDecode(retryMatch[1]) } };
   }
   const embryoMatch = path.match(/^\/embryology(?:\/([^/]+))?/);
   if (embryoMatch) {
-    const rawSys = embryoMatch[1] ? decodeURIComponent(embryoMatch[1]) : 'tieu-hoa';
+    const rawSys = embryoMatch[1] ? safeDecode(embryoMatch[1]) : 'tieu-hoa';
     const systemId: EmbryologySystemId = rawSys === 'tim-mach' ? 'tim-mach' : 'tieu-hoa';
     return { view: 'embryology', systemId };
   }
@@ -83,7 +91,8 @@ function parseHash(rawHash: string): ParsedRoute {
   if (atlas2dMatch) {
     return {
       view: 'atlas2d',
-      plateId: atlas2dMatch[1] ? decodeURIComponent(atlas2dMatch[1]) : null,
+      plateId: atlas2dMatch[1] ? safeDecode(atlas2dMatch[1]) : null,
+      highlightLabelId: params.get('highlight') || null,
     };
   }
 
@@ -143,7 +152,7 @@ export default function RootRouter() {
           </div>
         }
       >
-        <Atlas2DApp plateId={parsed.plateId} />
+        <Atlas2DApp plateId={parsed.plateId} highlightLabelId={parsed.highlightLabelId} />
       </Suspense>
     );
   }

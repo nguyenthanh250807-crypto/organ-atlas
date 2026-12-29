@@ -7,6 +7,8 @@ import {
   BookOpen,
   Check,
   CheckCircle2,
+  ChevronLeft,
+  ChevronRight,
   Clock,
   Crosshair,
   Download,
@@ -26,8 +28,10 @@ import {
   Play,
   Plus,
   RotateCcw,
+  Search,
   Shuffle,
   SkipForward,
+  Sparkles,
   Square,
   Trash2,
   Trophy,
@@ -81,6 +85,8 @@ export interface PlateNameItWorkspaceProps {
   onBack?: () => void;
   /** Tùy chọn chế độ mở ban đầu */
   initialMode?: WorkspaceMode;
+  /** Tùy chọn labelId cần soi sáng ngay khi mở ảnh (từ tìm kiếm chi tiết toàn cục) */
+  initialHighlightLabelId?: string | null;
   /** Hiển thị gọn (dùng khi nhúng modal) */
   compact?: boolean;
 }
@@ -355,6 +361,7 @@ export function PlateNameItWorkspace({
   onPlateChange,
   onBack,
   initialMode = 'nameit',
+  initialHighlightLabelId = null,
   compact = false,
 }: PlateNameItWorkspaceProps) {
   const workspaceRef = useRef<HTMLDivElement>(null);
@@ -384,11 +391,18 @@ export function PlateNameItWorkspace({
   const [autoFocusTarget, setAutoFocusTarget] = useState<boolean>(true);
   const [statusToast, setStatusToast] = useState<string | null>(null);
 
-  // Study selection
+  // Study selection & In-plate Label Search / Spotlight
   const [selectedStudyLabelId, setSelectedStudyLabelId] = useState<string | null>(
-    plate.labels[0]?.id ?? null
+    () =>
+      initialHighlightLabelId && plate.labels.some((l) => l.id === initialHighlightLabelId)
+        ? initialHighlightLabelId
+        : (plate.labels[0]?.id ?? null)
   );
   const [studyRevealedIds, setStudyRevealedIds] = useState<Record<string, boolean>>({});
+  const [studySearchQuery, setStudySearchQuery] = useState<string>('');
+  const [studySpotlightOn, setStudySpotlightOn] = useState<boolean>(() => Boolean(initialHighlightLabelId));
+  const [studyZoomToLabel, setStudyZoomToLabel] = useState<boolean>(() => Boolean(initialHighlightLabelId));
+  const [studyMatchCursor, setStudyMatchCursor] = useState<number>(0);
 
   // Quiz filters & settings
   const [coreOnly, setCoreOnly] = useState<boolean>(false);
@@ -485,8 +499,18 @@ export function PlateNameItWorkspace({
     clearAdvanceTimer();
     const cloned = clonePlate(plate);
     setWorkingPlate(cloned);
-    setSelectedStudyLabelId(cloned.labels[0]?.id ?? null);
+    const hasHighlight =
+      initialHighlightLabelId && cloned.labels.some((l) => l.id === initialHighlightLabelId);
+    setSelectedStudyLabelId(hasHighlight ? initialHighlightLabelId : (cloned.labels[0]?.id ?? null));
     setStudyRevealedIds({});
+    setStudySearchQuery('');
+    setStudySpotlightOn(Boolean(hasHighlight));
+    setStudyZoomToLabel(Boolean(hasHighlight));
+    setStudyMatchCursor(0);
+    if (hasHighlight) {
+      setMode('study');
+      setHideLabels(false);
+    }
     setEditorLabelId(cloned.labels[0]?.id ?? null);
     setCoreOnly(false);
     setSelectedSourceGroup('ALL');
@@ -1485,8 +1509,66 @@ export function PlateNameItWorkspace({
     [selectedStudyLabelId, labelMap]
   );
 
+  // Instant accent-insensitive search across all labels of the current plate
+  const studyMatchingLabels = useMemo<SectionLabel[]>(() => {
+    const q = normalizeAnswer(studySearchQuery);
+    if (!q) return workingPlate.labels;
+    const scored: Array<{ lbl: SectionLabel; rank: number; len: number }> = [];
+    for (const lbl of workingPlate.labels) {
+      const textNorm = normalizeAnswer(lbl.text);
+      const synNorm = (lbl.synonyms ?? []).map((s) => normalizeAnswer(s)).join(' ');
+      const grpNorm = normalizeAnswer(lbl.sourceGroup ?? '');
+      const fmaNorm = normalizeAnswer(lbl.fmaId ?? '');
+      const haystack = `${textNorm} ${synNorm} ${grpNorm} ${fmaNorm}`;
+      if (!haystack.includes(q)) continue;
+      let rank = 4;
+      if (textNorm === q) rank = 0;
+      else if (textNorm.startsWith(q)) rank = 1;
+      else if (textNorm.split(/\s+/).some((w) => w === q)) rank = 2;
+      else if (textNorm.includes(q)) rank = 3;
+      scored.push({ lbl, rank, len: textNorm.length });
+    }
+    scored.sort((a, b) => a.rank - b.rank || a.len - b.len);
+    return scored.map((s) => s.lbl);
+  }, [workingPlate.labels, studySearchQuery]);
+
+  // Apply explicit highlight deep-link if it changes without remounting
+  useEffect(() => {
+    if (!initialHighlightLabelId) return;
+    if (!workingPlate.labels.some((l) => l.id === initialHighlightLabelId)) return;
+    setMode('study');
+    setHideLabels(false);
+    setSelectedStudyLabelId(initialHighlightLabelId);
+    setStudySpotlightOn(true);
+    setStudyZoomToLabel(true);
+  }, [initialHighlightLabelId, workingPlate.labels]);
+
+  const stepStudyMatch = useCallback(
+    (delta: number) => {
+      if (studyMatchingLabels.length === 0) return;
+      const nextIdx =
+        (studyMatchCursor + delta + studyMatchingLabels.length) % studyMatchingLabels.length;
+      setStudyMatchCursor(nextIdx);
+      setSelectedStudyLabelId(studyMatchingLabels[nextIdx].id);
+      setStudySpotlightOn(true);
+    },
+    [studyMatchingLabels, studyMatchCursor]
+  );
+
   // Reusable Stage Canvas Renderer (used in main view AND Zoom Modal)
   const activeFocusOrigin = useMemo<{ x: number; y: number } | null>(() => {
+    if (mode === 'study' && studyZoomToLabel && studySpotlightOn && selectedStudyLabel) {
+      if (selectedStudyLabel.pin) {
+        return { x: selectedStudyLabel.pin.x, y: selectedStudyLabel.pin.y };
+      }
+      if (selectedStudyLabel.box) {
+        return {
+          x: selectedStudyLabel.box.x + selectedStudyLabel.box.w / 2,
+          y: selectedStudyLabel.box.y + selectedStudyLabel.box.h / 2,
+        };
+      }
+      return null;
+    }
     if (
       !autoFocusTarget ||
       !isTestMode(mode) ||
@@ -1506,7 +1588,16 @@ export function PlateNameItWorkspace({
       };
     }
     return null;
-  }, [autoFocusTarget, mode, nameItSetupOpen, currentQuestionLabel, sessionCompleted]);
+  }, [
+    mode,
+    studyZoomToLabel,
+    studySpotlightOn,
+    selectedStudyLabel,
+    autoFocusTarget,
+    nameItSetupOpen,
+    currentQuestionLabel,
+    sessionCompleted,
+  ]);
 
   const renderStageCanvas = (isModal: boolean) => {
     const imgClasses = isModal
@@ -1724,6 +1815,68 @@ export function PlateNameItWorkspace({
           )}
         </svg>
 
+        {/* Spotlight dimming mask in Study mode so the searched/selected detail pops immediately */}
+        {mode === 'study' &&
+          studySpotlightOn &&
+          selectedStudyLabel &&
+          (selectedStudyLabel.box || selectedStudyLabel.pin) && (
+            <svg
+              viewBox="0 0 100 100"
+              preserveAspectRatio="none"
+              className="pointer-events-none absolute inset-0 h-full w-full"
+            >
+              <defs>
+                <mask id={isModal ? 'study-spot-modal' : 'study-spot-stage'}>
+                  <rect x={0} y={0} width={100} height={100} fill="white" />
+                  {selectedStudyLabel.box && (
+                    <rect
+                      x={Math.max(0, selectedStudyLabel.box.x * 100 - 0.8)}
+                      y={Math.max(0, selectedStudyLabel.box.y * 100 - 0.6)}
+                      width={selectedStudyLabel.box.w * 100 + 1.6}
+                      height={selectedStudyLabel.box.h * 100 + 1.2}
+                      rx={0.9}
+                      ry={0.9}
+                      fill="black"
+                    />
+                  )}
+                  {selectedStudyLabel.pin && (
+                    <ellipse
+                      cx={selectedStudyLabel.pin.x * 100}
+                      cy={selectedStudyLabel.pin.y * 100}
+                      rx={3.6}
+                      ry={3.6}
+                      fill="black"
+                    />
+                  )}
+                </mask>
+              </defs>
+              <rect
+                x={0}
+                y={0}
+                width={100}
+                height={100}
+                fill="#090e17"
+                fillOpacity={0.58}
+                mask={`url(#${isModal ? 'study-spot-modal' : 'study-spot-stage'})`}
+              />
+              {selectedStudyLabel.box && (
+                <rect
+                  x={selectedStudyLabel.box.x * 100}
+                  y={selectedStudyLabel.box.y * 100}
+                  width={selectedStudyLabel.box.w * 100}
+                  height={selectedStudyLabel.box.h * 100}
+                  rx={0.6}
+                  ry={0.6}
+                  fill="none"
+                  stroke="#fbbf24"
+                  strokeWidth={3.2}
+                  vectorEffect="non-scaling-stroke"
+                  className="animate-pulse"
+                />
+              )}
+            </svg>
+          )}
+
         {/* Crisp circular pin overlay (immune to SVG aspect-ratio distortion) */}
         <div className="pointer-events-none absolute inset-0">
           {workingPlate.labels.map((label) => {
@@ -1760,7 +1913,9 @@ export function PlateNameItWorkspace({
                 ? 'bg-[#7DD1FF] border-slate-950 ring-2 ring-[#7DD1FF]/60'
                 : 'bg-[#ef4444] border-white';
             } else if (isStudySelected) {
-              dotColor = 'bg-[#7DD1FF] border-slate-950 ring-2 ring-[#7DD1FF]/60';
+              dotColor = studySpotlightOn
+                ? 'bg-amber-400 border-slate-950 ring-4 ring-amber-300/70'
+                : 'bg-[#7DD1FF] border-slate-950 ring-2 ring-[#7DD1FF]/60';
             }
 
             const canClickPin =
@@ -1790,8 +1945,12 @@ export function PlateNameItWorkspace({
                   canClickPin ? 'pointer-events-auto cursor-pointer' : 'pointer-events-none'
                 } flex h-5 w-5 items-center justify-center rounded-full focus:outline-none`}
               >
-                {isActiveQuestion && !outcome && (
-                  <span className="absolute inline-flex h-5 w-5 animate-ping rounded-full bg-[#ef4444]/75" />
+                {((isActiveQuestion && !outcome) || (isStudySelected && studySpotlightOn)) && (
+                  <span
+                    className={`absolute inline-flex h-6 w-6 animate-ping rounded-full ${
+                      isStudySelected && studySpotlightOn ? 'bg-amber-400/80' : 'bg-[#ef4444]/75'
+                    }`}
+                  />
                 )}
                 <span
                   className={`relative block h-3.5 w-3.5 rounded-full border-2 shadow-md transition-transform hover:scale-125 ${dotColor}`}
@@ -2051,10 +2210,137 @@ export function PlateNameItWorkspace({
       );
     }
 
+    const hasQuery = studySearchQuery.trim().length > 0;
     return (
       <div className="space-y-3">
+        {/* In-plate label search & spotlight control */}
+        <div className="space-y-2 rounded-xl border border-slate-800 bg-[#0b0f17] p-2.5">
+          <div className="flex items-center justify-between gap-2 text-[11px]">
+            <span className="inline-flex items-center gap-1 font-semibold text-amber-200">
+              <Sparkles className="h-3.5 w-3.5 text-amber-400" />
+              Tìm &amp; soi chi tiết trong ảnh
+            </span>
+            <div className="flex items-center gap-1">
+              <button
+                type="button"
+                onClick={() => setStudySpotlightOn((v) => !v)}
+                className={`rounded-md border px-1.5 py-0.5 text-[10px] font-semibold transition ${
+                  studySpotlightOn
+                    ? 'border-amber-400/70 bg-amber-500/20 text-amber-200'
+                    : 'border-slate-700 bg-slate-900 text-slate-400 hover:text-slate-200'
+                }`}
+                title="Làm mờ nền xung quanh để soi nổi bật chi tiết đang chọn"
+              >
+                Soi: {studySpotlightOn ? 'BẬT' : 'TẮT'}
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setStudyZoomToLabel((v) => !v);
+                  if (!studyZoomToLabel) setStudySpotlightOn(true);
+                }}
+                className={`rounded-md border px-1.5 py-0.5 text-[10px] font-semibold transition ${
+                  studyZoomToLabel
+                    ? 'border-emerald-400/60 bg-emerald-500/15 text-emerald-200'
+                    : 'border-slate-700 bg-slate-900 text-slate-400 hover:text-slate-200'
+                }`}
+                title="Phóng to thẳng vào vị trí nhãn đang soi"
+              >
+                Zoom: {studyZoomToLabel ? 'BẬT' : 'TẮT'}
+              </button>
+            </div>
+          </div>
+
+          <div className="relative flex items-center gap-1">
+            <div className="relative flex-1">
+              <Search className="pointer-events-none absolute left-2.5 top-2 h-3.5 w-3.5 text-slate-500" />
+              <input
+                type="text"
+                value={studySearchQuery}
+                onChange={(e) => {
+                  const val = e.target.value;
+                  setStudySearchQuery(val);
+                  setStudyMatchCursor(0);
+                  const q = normalizeAnswer(val);
+                  if (q) {
+                    const hit = workingPlate.labels.find((lbl) => {
+                      const hay = `${normalizeAnswer(lbl.text)} ${(lbl.synonyms ?? []).map(normalizeAnswer).join(' ')} ${normalizeAnswer(lbl.sourceGroup ?? '')} ${normalizeAnswer(lbl.fmaId ?? '')}`;
+                      return hay.includes(q);
+                    });
+                    if (hit) {
+                      setSelectedStudyLabelId(hit.id);
+                      setStudySpotlightOn(true);
+                    }
+                  }
+                }}
+                onKeyDown={(e) => {
+                  e.stopPropagation();
+                  if (e.key === 'Enter') {
+                    e.preventDefault();
+                    stepStudyMatch(1);
+                  } else if (e.key === 'ArrowDown') {
+                    e.preventDefault();
+                    stepStudyMatch(1);
+                  } else if (e.key === 'ArrowUp') {
+                    e.preventDefault();
+                    stepStudyMatch(-1);
+                  } else if (e.key === 'Escape') {
+                    setStudySearchQuery('');
+                    setStudyMatchCursor(0);
+                  }
+                }}
+                placeholder="Gõ tên chi tiết (không dấu, vd: tinh mach)…"
+                className="w-full rounded-lg border border-slate-700 bg-[#0f1623] py-1.5 pl-8 pr-7 text-xs text-slate-100 placeholder:text-slate-500 focus:border-amber-400/80 focus:outline-none"
+              />
+              {hasQuery && (
+                <button
+                  type="button"
+                  aria-label="Xóa tìm kiếm nhãn"
+                  onClick={() => {
+                    setStudySearchQuery('');
+                    setStudyMatchCursor(0);
+                  }}
+                  className="absolute right-2 top-1.5 text-slate-400 hover:text-slate-100"
+                >
+                  <X className="h-3.5 w-3.5" />
+                </button>
+              )}
+            </div>
+
+            {hasQuery && studyMatchingLabels.length > 0 && (
+              <div className="flex shrink-0 items-center gap-0.5">
+                <button
+                  type="button"
+                  onClick={() => stepStudyMatch(-1)}
+                  title="Kết quả trước (↑)"
+                  className="rounded border border-slate-700 bg-[#0f1623] p-1 text-slate-300 hover:border-amber-400/60 hover:text-amber-200"
+                >
+                  <ChevronLeft className="h-3.5 w-3.5" />
+                </button>
+                <span className="min-w-[2.2rem] text-center font-mono text-[10px] text-amber-300">
+                  {Math.min(studyMatchCursor + 1, studyMatchingLabels.length)}/{studyMatchingLabels.length}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => stepStudyMatch(1)}
+                  title="Kết quả tiếp (↓ / Enter)"
+                  className="rounded border border-slate-700 bg-[#0f1623] p-1 text-slate-300 hover:border-amber-400/60 hover:text-amber-200"
+                >
+                  <ChevronRight className="h-3.5 w-3.5" />
+                </button>
+              </div>
+            )}
+          </div>
+
+          {hasQuery && studyMatchingLabels.length === 0 && (
+            <p className="text-[11px] text-amber-300/90">
+              Không tìm thấy chi tiết khớp &ldquo;{studySearchQuery}&rdquo; trong ảnh này.
+            </p>
+          )}
+        </div>
+
         {selectedStudyLabel && (
-          <div className="space-y-2 rounded-xl border border-[#7DD1FF]/35 bg-[#0b0f17] p-3">
+          <div className="space-y-2 rounded-xl border border-amber-400/40 bg-[#0b0f17] p-3">
             <div className="flex items-start justify-between gap-2">
               <div>
                 <div className="text-sm font-semibold text-slate-100">
@@ -2072,9 +2358,13 @@ export function PlateNameItWorkspace({
                     </span>
                   )}
                   {selectedStudyLabel.fmaId && (
-                    <span className="rounded bg-slate-800 px-1.5 py-0.5 font-mono text-slate-400">
-                      {selectedStudyLabel.fmaId}
-                    </span>
+                    <a
+                      href={`#/atlas?fma=${encodeURIComponent(selectedStudyLabel.fmaId)}`}
+                      className="inline-flex items-center gap-1 rounded border border-sky-500/40 bg-sky-500/10 px-1.5 py-0.5 font-mono text-[#7DD1FF] hover:bg-sky-500/20"
+                      title="Mở đúng cấu trúc này trên mô hình 3D"
+                    >
+                      {selectedStudyLabel.fmaId} →
+                    </a>
                   )}
                   {!isLabelTestable(selectedStudyLabel) && (
                     <span className="rounded bg-amber-500/15 px-1.5 py-0.5 text-amber-300">
@@ -2120,7 +2410,7 @@ export function PlateNameItWorkspace({
             )}
 
             {selectedStudyLabel.source && (
-              <div className="text-[11px] text-slate-400">
+              <div className="break-words text-[11px] text-slate-400 [overflow-wrap:anywhere]">
                 Nguồn: <span className="text-slate-300">{selectedStudyLabel.source}</span>
               </div>
             )}
@@ -2131,28 +2421,34 @@ export function PlateNameItWorkspace({
           <div className="flex items-center justify-between text-xs text-slate-400">
             <span className="inline-flex items-center gap-1">
               <BookOpen className="h-3.5 w-3.5" />
-              Danh sách nhãn ({workingPlate.labels.length})
+              {hasQuery
+                ? `Kết quả chú giải (${studyMatchingLabels.length}/${workingPlate.labels.length})`
+                : `Chú giải / Nhãn (${workingPlate.labels.length})`}
             </span>
             <span>{allTestableLabels.length} có tọa độ</span>
           </div>
 
           <div className="flex max-h-64 flex-wrap gap-1.5 overflow-y-auto pr-1">
-            {workingPlate.labels.map((label) => {
+            {studyMatchingLabels.map((label, idx) => {
               const isSelected = label.id === selectedStudyLabelId;
               const testable = isLabelTestable(label);
               return (
                 <button
                   key={label.id}
                   type="button"
-                  onClick={() => setSelectedStudyLabelId(label.id)}
+                  onClick={() => {
+                    setSelectedStudyLabelId(label.id);
+                    setStudyMatchCursor(idx);
+                    setStudySpotlightOn(true);
+                  }}
                   className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-left text-xs transition ${
                     isSelected
-                      ? 'border-[#7DD1FF] bg-[#7DD1FF]/15 text-[#7DD1FF]'
+                      ? 'border-amber-400 bg-amber-500/20 text-amber-100'
                       : 'border-slate-800 bg-[#0b0f17] text-slate-200 hover:border-slate-700'
                   }`}
                 >
                   <span
-                    className={`h-1.5 w-1.5 rounded-full ${
+                    className={`h-1.5 w-1.5 shrink-0 rounded-full ${
                       testable ? 'bg-emerald-400' : 'bg-amber-400/70'
                     }`}
                   />
@@ -2365,7 +2661,7 @@ export function PlateNameItWorkspace({
                         return (
                           <span
                             key={`c_${wordIdx}_${charIdx}`}
-                            className="flex h-8 w-5 items-center justify-center border-b-2 border-emerald-400 font-mono text-base font-bold text-emerald-400 drop-shadow-[0_0_8px_rgba(52,211,153,0.45)]"
+                            className="flex h-8 w-5 items-center justify-center border-b-2 border-emerald-400 text-base font-bold text-emerald-400 drop-shadow-[0_0_8px_rgba(52,211,153,0.45)]"
                           >
                             {slot.targetChar}
                           </span>
@@ -2383,7 +2679,7 @@ export function PlateNameItWorkspace({
                       return (
                         <span
                           key={`c_${wordIdx}_${charIdx}`}
-                          className={`flex h-8 w-5 items-center justify-center border-b-2 font-mono text-base font-semibold transition-colors ${
+                          className={`flex h-8 w-5 items-center justify-center border-b-2 text-base font-semibold transition-colors ${
                             slot.isActive
                               ? 'border-l-2 border-l-[#7DD1FF] border-b-[#7DD1FF] bg-[#7DD1FF]/10 text-slate-100'
                               : hasTyped
@@ -3162,7 +3458,7 @@ export function PlateNameItWorkspace({
                   className={`inline-flex shrink-0 flex-auto items-center justify-center gap-1 whitespace-nowrap rounded-lg px-2 py-1.5 text-[11px] font-semibold transition ${
                     active
                       ? 'bg-[#7DD1FF] text-slate-950'
-                      : 'text-slate-400 hover:bg-slate-800/70 hover:text-slate-100'
+                      : 'text-slate-200/85 hover:bg-slate-800/70 hover:text-white'
                   }`}
                 >
                   {lockedFn && <Lock className="h-2.5 w-2.5 shrink-0 opacity-75" />}

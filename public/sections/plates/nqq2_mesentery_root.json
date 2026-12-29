@@ -18,6 +18,87 @@
   "attribution": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 160 (PDF tr. 161, Hình 38.5)",
   "sourceFile": "409748407-Bai-Giảng-Giải-Phẫu-Học-Tập-2-Nguyễn-Quang-Quyền_1.pdf",
   "sourcePage": 161,
-  "labels": [],
+  "labels": [
+    {
+      "id": "nqq2_mesentery_root_l1",
+      "text": "Rễ mạc treo kết tràng ngang",
+      "box": {
+        "x": 0.798,
+        "y": 0.055,
+        "w": 0.165,
+        "h": 0.068
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 160 (PDF tr. 161, Hình 38.5)",
+      "core": true,
+      "pin": {
+        "x": 0.708,
+        "y": 0.115
+      }
+    },
+    {
+      "id": "nqq2_mesentery_root_l2",
+      "text": "Góc tá hỗng tràng",
+      "box": {
+        "x": 0.778,
+        "y": 0.212,
+        "w": 0.168,
+        "h": 0.038
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 160 (PDF tr. 161, Hình 38.5)",
+      "core": true,
+      "pin": {
+        "x": 0.715,
+        "y": 0.232
+      }
+    },
+    {
+      "id": "nqq2_mesentery_root_l3",
+      "text": "Tá tràng",
+      "box": {
+        "x": 0.758,
+        "y": 0.318,
+        "w": 0.085,
+        "h": 0.038
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 160 (PDF tr. 161, Hình 38.5)",
+      "core": true,
+      "pin": {
+        "x": 0.635,
+        "y": 0.335
+      }
+    },
+    {
+      "id": "nqq2_mesentery_root_l4",
+      "text": "Động và tĩnh mạch mạc treo tràng trên",
+      "box": {
+        "x": 0.738,
+        "y": 0.435,
+        "w": 0.195,
+        "h": 0.068
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 160 (PDF tr. 161, Hình 38.5)",
+      "core": true,
+      "pin": {
+        "x": 0.552,
+        "y": 0.465
+      }
+    },
+    {
+      "id": "nqq2_mesentery_root_l5",
+      "text": "Kết tràng lên",
+      "box": {
+        "x": 0.082,
+        "y": 0.592,
+        "w": 0.128,
+        "h": 0.038
+      },
+      "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 160 (PDF tr. 161, Hình 38.5)",
+      "core": true,
+      "pin": {
+        "x": 0.285,
+        "y": 0.61
+      }
+    }
+  ],
   "atlasGroup": "oral_pharynx_peritoneum"
 }
