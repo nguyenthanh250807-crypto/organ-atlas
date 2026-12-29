@@ -14,6 +14,7 @@ export type SectionAtlasGroup =
   | 'histology'
   | 'embryology'
   | 'radiology'
+  | 'lab_models'
   | 'other_systems';
 
 export type SectionStudyMode = 'study' | 'occlusion' | 'editor';

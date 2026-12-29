@@ -1,0 +1,49 @@
+{
+  "plateId": "lab_m18_pelvis_male",
+  "title": "Mô hình lab 18 · Thiết đồ đứng dọc chậu nam (chờ đối chiếu chìa khóa)",
+  "image": "sections/images/lab_m18_pelvis_male.jpg",
+  "width": 1240,
+  "height": 1586,
+  "fmaIds": [
+    "FMA14544"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 19,
+  "labels": [
+    {
+      "id": "lab_m18_pelvis_male_l1",
+      "text": "Trực tràng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Trực tràng – Hậu môn",
+      "note": "Mô hình chậu nam sơn màu giản lược không có số — để dạng draft chờ bạn đối chiếu chìa khóa phòng thực hành trong Masking Studio.",
+      "fmaId": "FMA14544"
+    },
+    {
+      "id": "lab_m18_pelvis_male_l2",
+      "text": "Ống hậu môn",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Trực tràng – Hậu môn",
+      "synonyms": [
+        "Hậu môn"
+      ],
+      "note": "Để dạng draft tránh gắn pin sai vị trí."
+    },
+    {
+      "id": "lab_m18_pelvis_male_l3",
+      "text": "Cơ thắt ngoài hậu môn",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Trực tràng – Hậu môn",
+      "note": "Để dạng draft tránh gắn pin sai vị trí.",
+      "fmaId": "FMA21930"
+    }
+  ]
+}

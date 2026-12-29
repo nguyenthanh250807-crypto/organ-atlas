@@ -1,0 +1,154 @@
+{
+  "plateId": "lab_m12_stomach_pancreas_post",
+  "title": "Mô hình lab 12 · Mặt sau dạ dày, tụy & tá tràng",
+  "image": "sections/images/lab_m12_stomach_pancreas_post.jpg",
+  "width": 1240,
+  "height": 1586,
+  "fmaIds": [
+    "FMA7148"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 13,
+  "labels": [
+    {
+      "id": "lab_m12_stomach_pancreas_post_l1",
+      "text": "Đáy vị",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.36,
+        "y": 0.16
+      }
+    },
+    {
+      "id": "lab_m12_stomach_pancreas_post_l2",
+      "text": "Thực quản (đoạn bụng)",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Thực quản",
+      "pin": {
+        "x": 0.65,
+        "y": 0.21
+      },
+      "synonyms": [
+        "Đoạn bụng thực quản"
+      ],
+      "fmaId": "FMA7131"
+    },
+    {
+      "id": "lab_m12_stomach_pancreas_post_l3",
+      "text": "Thân vị",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.44,
+        "y": 0.34
+      }
+    },
+    {
+      "id": "lab_m12_stomach_pancreas_post_l4",
+      "text": "Bờ cong vị nhỏ",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.585,
+        "y": 0.41
+      }
+    },
+    {
+      "id": "lab_m12_stomach_pancreas_post_l5",
+      "text": "Đuôi tụy",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.145,
+        "y": 0.49
+      }
+    },
+    {
+      "id": "lab_m12_stomach_pancreas_post_l6",
+      "text": "Thân tụy",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.4,
+        "y": 0.625
+      }
+    },
+    {
+      "id": "lab_m12_stomach_pancreas_post_l7",
+      "text": "Đầu tụy",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.71,
+        "y": 0.7
+      }
+    },
+    {
+      "id": "lab_m12_stomach_pancreas_post_l8",
+      "text": "Ống tụy chính (Wirsung)",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.48,
+        "y": 0.665
+      },
+      "synonyms": [
+        "Ống tụy chính"
+      ],
+      "fmaId": "FMA10419"
+    },
+    {
+      "id": "lab_m12_stomach_pancreas_post_l9",
+      "text": "Ống tụy phụ (Santorini)",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.71,
+        "y": 0.675
+      },
+      "synonyms": [
+        "Ống tụy phụ"
+      ]
+    },
+    {
+      "id": "lab_m12_stomach_pancreas_post_l10",
+      "text": "Ống mật chủ",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.77,
+        "y": 0.775
+      },
+      "fmaId": "FMA9706"
+    },
+    {
+      "id": "lab_m12_stomach_pancreas_post_l11",
+      "text": "Tá tràng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.865,
+        "y": 0.68
+      },
+      "fmaId": "FMA7206"
+    }
+  ]
+}

@@ -1761,9 +1761,10 @@
       "ta2Id": null,
       "nameEn": "ligament organ component",
       "nameLatin": null,
-      "nameVi": "Thành phần cơ quan dây chằng",
+      "nameVi": "Cấu trúc dây chằng",
       "aliases": [
-        "ligament organ component"
+        "ligament organ component",
+        "Thành phần cơ quan dây chằng"
       ],
       "hint": null,
       "system": "connective",
@@ -2503,9 +2504,10 @@
       "ta2Id": null,
       "nameEn": "membrane organ component",
       "nameLatin": null,
-      "nameVi": "Thành phần cơ quan màng",
+      "nameVi": "Cấu trúc màng",
       "aliases": [
-        "membrane organ component"
+        "membrane organ component",
+        "Thành phần cơ quan màng"
       ],
       "hint": null,
       "system": "connective",

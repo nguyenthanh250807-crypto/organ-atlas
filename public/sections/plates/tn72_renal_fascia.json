@@ -19,10 +19,10 @@
       "id": "tn72_renal_fascia_l1",
       "text": "Mỡ cạnh thận",
       "box": {
-        "x": 0.015,
-        "y": 0.532,
-        "w": 0.175,
-        "h": 0.058
+        "x": 0.018,
+        "y": 0.642,
+        "w": 0.228,
+        "h": 0.062
       },
       "source": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 2)",
       "core": true,
@@ -35,9 +35,9 @@
       "id": "tn72_renal_fascia_l2",
       "text": "Mạc thận",
       "box": {
-        "x": 0.275,
-        "y": 0.682,
-        "w": 0.125,
+        "x": 0.318,
+        "y": 0.802,
+        "w": 0.158,
         "h": 0.058
       },
       "source": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 2)",
@@ -51,10 +51,10 @@
       "id": "tn72_renal_fascia_l3",
       "text": "Mỡ quanh thận",
       "box": {
-        "x": 0.768,
-        "y": 0.568,
-        "w": 0.215,
-        "h": 0.058
+        "x": 0.754,
+        "y": 0.732,
+        "w": 0.242,
+        "h": 0.062
       },
       "source": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 2)",
       "core": true,
@@ -67,10 +67,10 @@
       "id": "tn72_renal_fascia_l4",
       "text": "Thận",
       "box": {
-        "x": 0.672,
-        "y": 0.908,
-        "w": 0.088,
-        "h": 0.062
+        "x": 0.652,
+        "y": 0.946,
+        "w": 0.098,
+        "h": 0.052
       },
       "source": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 2)",
       "core": true,

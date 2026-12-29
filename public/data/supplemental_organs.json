@@ -36,8 +36,8 @@
       ],
       "license": "CC BY-SA 4.0",
       "source": "Z-Anatomy (Startup.glb)",
-      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
-      "descriptionSource": null
+      "description": "Thanh mạc gồm màng phổi thành (trung thất, sườn, hoành, đỉnh màng phổi) và màng phổi tạng (dính sát nhu mô phổi, lách vào khe gian thùy); giữa hai lá là ổ màng phổi. Nơi màng phổi sườn gặp màng phổi hoành tạo ngách sườn hoành (chiếu ngang xương sườn 10 ở đường nách giữa).",
+      "descriptionSource": "Bài giảng Giải phẫu học Tập 2 — Nguyễn Quang Quyền · tr.72"
     },
     {
       "nodeName": "ZA_THYROID",
@@ -228,8 +228,8 @@
       ],
       "license": "CC BY-SA 4.0",
       "source": "Z-Anatomy (Startup.glb)",
-      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
-      "descriptionSource": null
+      "description": "Tuyến nước bọt lớn nhất, nằm từ sau ngoài cơ cắn và ngành hàm đến trước lỗ tai ngoài, cơ ức đòn chũm và mỏm chũm. Thần kinh mặt chia tuyến thành phần nông và sâu; ống bài xuất đi trên mặt nông cơ cắn đổ vào tiền đình miệng ngang răng cối thứ 2 hàm trên.",
+      "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf · tr.1"
     },
     {
       "nodeName": "ZA_PAROTID_R",
@@ -260,8 +260,8 @@
       ],
       "license": "CC BY-SA 4.0",
       "source": "Z-Anatomy (Startup.glb)",
-      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
-      "descriptionSource": null
+      "description": "Tuyến nước bọt lớn nhất, nằm từ sau ngoài cơ cắn và ngành hàm đến trước lỗ tai ngoài, cơ ức đòn chũm và mỏm chũm. Thần kinh mặt chia tuyến thành phần nông và sâu; ống bài xuất đi trên mặt nông cơ cắn đổ vào tiền đình miệng ngang răng cối thứ 2 hàm trên.",
+      "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf · tr.1"
     },
     {
       "nodeName": "ZA_PAROTID_ACC_L",
@@ -356,8 +356,8 @@
       ],
       "license": "CC BY-SA 4.0",
       "source": "Z-Anatomy (Startup.glb)",
-      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
-      "descriptionSource": null
+      "description": "Nằm trong hố hạnh nhân — hố lõm giữa cung khẩu cái lưỡi và cung khẩu cái hầu ở thành bên eo họng.",
+      "descriptionSource": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf · tr.2"
     },
     {
       "nodeName": "ZA_PALATINE_TONSIL_R",
@@ -388,8 +388,8 @@
       ],
       "license": "CC BY-SA 4.0",
       "source": "Z-Anatomy (Startup.glb)",
-      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
-      "descriptionSource": null
+      "description": "Nằm trong hố hạnh nhân — hố lõm giữa cung khẩu cái lưỡi và cung khẩu cái hầu ở thành bên eo họng.",
+      "descriptionSource": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf · tr.2"
     }
   ]
 }

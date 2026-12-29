@@ -44,6 +44,22 @@ import { recordSectionLabelAttempt } from '../../utils/sectionStorage';
 import { evaluateSlotProgress } from '../../utils/letterSlots';
 import { normalizeAnswer } from '../../utils/matching';
 import { loadNameItSetupPref, saveNameItSetupPref } from '../../utils/nameItSetupPref';
+import {
+  MASK_SCOPE_OPTIONS,
+  MASK_THEME_OPTIONS,
+  getMaskColors,
+  isDarkBackgroundPlate,
+  isRecognizableLandmarkLabel,
+  loadEasyFirstPref,
+  loadMaskScope,
+  loadMaskTheme,
+  saveEasyFirstPref,
+  saveMaskScope,
+  saveMaskTheme,
+  shouldCoverBox,
+  type MaskScopeMode,
+  type MaskThemeId,
+} from '../../utils/maskStyle';
 
 export interface Mixed2DNameItSessionProps {
   initialGroup?: SectionAtlasGroup | 'all';
@@ -173,6 +189,9 @@ export default function Mixed2DNameItSession({
   const [bestStreak, setBestStreak] = useState<number>(0);
   const [elapsedSec, setElapsedSec] = useState<number>(0);
   const [finished, setFinished] = useState<boolean>(false);
+  const [maskTheme, setMaskTheme] = useState<MaskThemeId>(() => loadMaskTheme());
+  const [maskScope, setMaskScope] = useState<MaskScopeMode>(() => loadMaskScope());
+  const [easyFirst, setEasyFirst] = useState<boolean>(() => loadEasyFirstPref());
 
   // Per-question input state
   const [typedInput, setTypedInput] = useState<string>('');
@@ -231,9 +250,19 @@ export default function Mixed2DNameItSession({
     return counts;
   }, [readySummaries]);
 
-  const totalReadyLabels = useMemo(
-    () => readySummaries.reduce((acc, s) => acc + Math.max(s.boxedCount ?? 0, s.pinnedCount ?? 0), 0),
+  // Default anatomical pool excludes radiology (CĐHA) and lab_models so they stay separate unless chosen explicitly
+  const anatomySummaries = useMemo<SectionPlateSummary[]>(
+    () =>
+      readySummaries.filter((s) => {
+        const g = resolvePlateAtlasGroup(s);
+        return g !== 'radiology' && g !== 'lab_models';
+      }),
     [readySummaries],
+  );
+
+  const totalAnatomyLabels = useMemo(
+    () => anatomySummaries.reduce((acc, s) => acc + Math.max(s.boxedCount ?? 0, s.pinnedCount ?? 0), 0),
+    [anatomySummaries],
   );
 
   // Build shuffled mixed session across ready plates matching selectedGroup
@@ -264,7 +293,7 @@ export default function Mixed2DNameItSession({
 
       const poolSummaries =
         group === 'all'
-          ? readySummaries
+          ? anatomySummaries
           : readySummaries.filter((s) => resolvePlateAtlasGroup(s) === group);
       if (poolSummaries.length === 0) {
         setQueue([]);
@@ -313,13 +342,26 @@ export default function Mixed2DNameItSession({
         }
 
         setLoadedPlates(newCache);
-        const mixed = shuffle(collected);
-        setQueue(size === 'all' ? mixed : mixed.slice(0, size));
+        const ordered = easyFirst
+          ? [
+              ...shuffle(
+                collected.filter(
+                  (e) => isRecognizableLandmarkLabel(e.label.text) || e.label.core === true,
+                ),
+              ),
+              ...shuffle(
+                collected.filter(
+                  (e) => !(isRecognizableLandmarkLabel(e.label.text) || e.label.core === true),
+                ),
+              ),
+            ]
+          : shuffle(collected);
+        setQueue(size === 'all' ? ordered : ordered.slice(0, size));
       } finally {
         setLoadingPool(false);
       }
     },
-    [readySummaries, loadedPlates],
+    [anatomySummaries, readySummaries, loadedPlates, easyFirst],
   );
 
   const loadedPlatesRef = useRef<Record<string, SectionPlate>>({});
@@ -334,20 +376,21 @@ export default function Mixed2DNameItSession({
   }, []);
 
   // Build candidate summaries matching setupGroups + optional setupPlateIds
+  // When setupGroups is empty, exclude radiology so CĐHA stays strictly separate from Anatomy
   const setupCandidateSummaries = useMemo<SectionPlateSummary[]>(() => {
     const byGroup =
       setupGroups.length === 0
-        ? readySummaries
+        ? anatomySummaries
         : readySummaries.filter((s) => setupGroups.includes(resolvePlateAtlasGroup(s)));
     if (setupPlateIds.length === 0) return byGroup;
     const picked = new Set(setupPlateIds);
     return byGroup.filter((s) => picked.has(s.plateId));
-  }, [readySummaries, setupGroups, setupPlateIds]);
+  }, [anatomySummaries, readySummaries, setupGroups, setupPlateIds]);
 
   const filteredPlateChoices = useMemo<SectionPlateSummary[]>(() => {
     const byGroup =
       setupGroups.length === 0
-        ? readySummaries
+        ? anatomySummaries
         : readySummaries.filter((s) => setupGroups.includes(resolvePlateAtlasGroup(s)));
     const q = normalizeAnswer(plateSearch);
     if (!q) return byGroup;
@@ -797,7 +840,7 @@ export default function Mixed2DNameItSession({
               BỔ SUNG 2D
             </span>
             <span className="hidden text-xs font-semibold text-slate-200 md:inline">
-              Luyện Name It liên tục ({totalReadyLabels} câu / {readySummaries.length} ảnh)
+              Luyện Name It liên tục ({totalAnatomyLabels} câu Giải phẫu · CĐHA tách riêng)
             </span>
           </div>
         </div>
@@ -877,7 +920,7 @@ export default function Mixed2DNameItSession({
               : 'border-slate-700 bg-[#0b0f17] text-slate-300 hover:border-slate-500'
           }`}
         >
-          Tất cả ({totalReadyLabels})
+          Giải phẫu chung ({totalAnatomyLabels})
         </button>
         {SECTION_ATLAS_GROUPS.map((g) => {
           const cnt = groupReadyCounts.get(g.id);
@@ -922,7 +965,7 @@ export default function Mixed2DNameItSession({
                       1. Chọn phần muốn học
                     </h2>
                     <p className="mt-0.5 text-[11px] text-slate-400">
-                      Chọn 1 hoặc nhiều nhóm (để trống = tất cả {readySummaries.length} ảnh / {totalReadyLabels} chi tiết).
+                      Mặc định chỉ chọn Giải phẫu / Mô phôi ({anatomySummaries.length} ảnh / {totalAnatomyLabels} chi tiết). Chọn riêng chip <strong>CĐHA</strong> nếu muốn luyện Chẩn đoán hình ảnh riêng.
                     </p>
                   </div>
                   <button
@@ -933,7 +976,7 @@ export default function Mixed2DNameItSession({
                     }}
                     className="shrink-0 rounded-md border border-slate-700 bg-[#0b0f17] px-2 py-1 text-[10px] font-medium text-slate-300 hover:border-[#7DD1FF]/50"
                   >
-                    Tất cả
+                    Giải phẫu
                   </button>
                 </div>
 
@@ -1336,6 +1379,78 @@ export default function Mixed2DNameItSession({
                   {hideLabels ? <EyeOff className="h-3 w-3" /> : <Eye className="h-3 w-3" />}
                   Che nhãn: {hideLabels ? 'BẬT' : 'TẮT'}
                 </button>
+                {hideLabels && (
+                  <>
+                    <div
+                      className="inline-flex items-center gap-0.5 rounded-md border border-slate-700/80 bg-[#0b0f17] px-1 py-0.5"
+                      title="Giữ hiện các mốc dễ nhận biết hoặc chỉ che câu đang hỏi"
+                    >
+                      {MASK_SCOPE_OPTIONS.map((opt) => (
+                        <button
+                          key={opt.id}
+                          type="button"
+                          onClick={() => {
+                            setMaskScope(opt.id);
+                            saveMaskScope(opt.id);
+                          }}
+                          title={opt.title}
+                          className={`rounded px-1.5 py-0.5 text-[10px] font-medium transition ${
+                            maskScope === opt.id
+                              ? 'bg-[#7DD1FF]/20 text-[#7DD1FF] ring-1 ring-[#7DD1FF]/60'
+                              : 'text-slate-400 hover:text-slate-200'
+                          }`}
+                        >
+                          {opt.label}
+                        </button>
+                      ))}
+                    </div>
+                    <div
+                      className="inline-flex items-center gap-0.5 rounded-md border border-slate-700/80 bg-[#0b0f17] px-1 py-0.5"
+                      title="Đổi màu ô che nhãn cho dịu mắt"
+                    >
+                      {MASK_THEME_OPTIONS.map((opt) => (
+                        <button
+                          key={opt.id}
+                          type="button"
+                          onClick={() => {
+                            setMaskTheme(opt.id);
+                            saveMaskTheme(opt.id);
+                          }}
+                          title={`Màu che: ${opt.label}`}
+                          className={`inline-flex items-center gap-1 rounded px-1 py-0.5 text-[10px] font-medium transition ${
+                            maskTheme === opt.id
+                              ? 'bg-slate-700 text-white ring-1 ring-[#7DD1FF]/70'
+                              : 'text-slate-400 hover:text-slate-200'
+                          }`}
+                        >
+                          <span
+                            className="h-2.5 w-2.5 rounded-sm border border-slate-500/60"
+                            style={{ backgroundColor: opt.swatch }}
+                          />
+                          <span className="hidden 2xl:inline">{opt.label}</span>
+                        </button>
+                      ))}
+                    </div>
+                  </>
+                )}
+                <button
+                  type="button"
+                  onClick={() => {
+                    setEasyFirst((prev) => {
+                      const next = !prev;
+                      saveEasyFirstPref(next);
+                      return next;
+                    });
+                  }}
+                  title="Ưu tiên hỏi mốc lớn / dễ nhận biết trước ở lượt tiếp theo"
+                  className={`inline-flex items-center gap-1 rounded-md border px-2 py-1 text-[11px] font-medium ${
+                    easyFirst
+                      ? 'border-sky-400/50 bg-sky-500/15 text-sky-200'
+                      : 'border-slate-700 bg-[#0b0f17] text-slate-300'
+                  }`}
+                >
+                  Dễ trước: {easyFirst ? 'BẬT' : 'TẮT'}
+                </button>
                 <button
                   type="button"
                   onClick={() => setShowAllPins((v) => !v)}
@@ -1399,9 +1514,17 @@ export default function Mixed2DNameItSession({
                         ? mcqPickedId !== null
                         : nameItFeedback?.kind === 'correct' ||
                           nameItFeedback?.kind === 'skipped');
-                    const covered = hideLabels && !isRevealed;
+                    const allowedByScope = shouldCoverBox(maskScope, {
+                      isActive,
+                      isLandmark: isRecognizableLandmarkLabel(lbl.text),
+                    });
+                    const covered = hideLabels && allowedByScope && !isRevealed;
                     const isCorrectDone =
                       format === 'nameit' && nameItFeedback?.kind === 'correct';
+                    const maskColors = getMaskColors(maskTheme, {
+                      isActive,
+                      isDarkBackground: isDarkBackgroundPlate(currentPlate),
+                    });
                     return (
                       <g key={lbl.id}>
                         <rect
@@ -1411,10 +1534,10 @@ export default function Mixed2DNameItSession({
                           height={lbl.box.h * 100}
                           rx={0.4}
                           ry={0.4}
-                          fill={covered ? '#111827' : isActive ? (isCorrectDone ? '#22c55e' : '#ef4444') : 'transparent'}
+                          fill={covered ? maskColors.fill : isActive ? (isCorrectDone ? '#22c55e' : '#ef4444') : 'transparent'}
                           fillOpacity={covered ? 1 : isActive ? 0.2 : 0}
-                          stroke={isActive ? (isCorrectDone ? '#22c55e' : '#ef4444') : covered ? '#334155' : 'transparent'}
-                          strokeWidth={isActive ? 2.6 : 1.0}
+                          stroke={isActive ? (isRevealed ? (isCorrectDone ? '#22c55e' : '#ef4444') : maskColors.stroke) : covered ? maskColors.stroke : 'transparent'}
+                          strokeWidth={isActive ? 2.4 : 1.0}
                           vectorEffect="non-scaling-stroke"
                         />
                         {isActive && !isRevealed && (
@@ -1426,8 +1549,8 @@ export default function Mixed2DNameItSession({
                             rx={0.4}
                             ry={0.4}
                             fill="none"
-                            stroke="#ef4444"
-                            strokeWidth={3.4}
+                            stroke={maskColors.stroke}
+                            strokeWidth={3.0}
                             vectorEffect="non-scaling-stroke"
                             className="animate-pulse"
                           />

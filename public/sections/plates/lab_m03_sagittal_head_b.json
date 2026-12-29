@@ -1,0 +1,261 @@
+{
+  "plateId": "lab_m03_sagittal_head_b",
+  "title": "Mô hình lab 03 · Thiết đồ đứng dọc miệng – lưỡi – hầu (cận cảnh)",
+  "image": "sections/images/lab_m03_sagittal_head_b.jpg",
+  "width": 948,
+  "height": 790,
+  "fmaIds": [
+    "FMA54640"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 3,
+  "labels": [
+    {
+      "id": "lab_m03_sagittal_head_b_l1",
+      "text": "Phần nền xương chẩm",
+      "box": {
+        "x": 0.22,
+        "y": 0.372,
+        "w": 0.175,
+        "h": 0.03
+      },
+      "core": false,
+      "sourceGroup": "Hầu"
+    },
+    {
+      "id": "lab_m03_sagittal_head_b_l2",
+      "text": "Hạnh nhân hầu",
+      "box": {
+        "x": 0.158,
+        "y": 0.436,
+        "w": 0.185,
+        "h": 0.038
+      },
+      "core": true,
+      "sourceGroup": "Hầu",
+      "synonyms": [
+        "VA"
+      ]
+    },
+    {
+      "id": "lab_m03_sagittal_head_b_l3",
+      "text": "Mảnh ngang xương khẩu cái",
+      "box": {
+        "x": 0.542,
+        "y": 0.464,
+        "w": 0.072,
+        "h": 0.026
+      },
+      "core": false,
+      "sourceGroup": "Miệng",
+      "synonyms": [
+        "Mảnh ngang"
+      ]
+    },
+    {
+      "id": "lab_m03_sagittal_head_b_l4",
+      "text": "Mỏm khẩu cái xương hàm trên",
+      "box": {
+        "x": 0.618,
+        "y": 0.456,
+        "w": 0.088,
+        "h": 0.026
+      },
+      "core": false,
+      "sourceGroup": "Miệng",
+      "synonyms": [
+        "Mỏm khẩu cái"
+      ]
+    },
+    {
+      "id": "lab_m03_sagittal_head_b_l5",
+      "text": "Lỗ vòi tai",
+      "box": {
+        "x": 0.43,
+        "y": 0.495,
+        "w": 0.032,
+        "h": 0.095
+      },
+      "core": false,
+      "sourceGroup": "Hầu",
+      "synonyms": [
+        "Lỗ hầu vòi tai"
+      ]
+    },
+    {
+      "id": "lab_m03_sagittal_head_b_l6",
+      "text": "Khẩu cái mềm",
+      "box": {
+        "x": 0.458,
+        "y": 0.502,
+        "w": 0.048,
+        "h": 0.105
+      },
+      "core": true,
+      "sourceGroup": "Miệng",
+      "fmaId": "FMA55021"
+    },
+    {
+      "id": "lab_m03_sagittal_head_b_l7",
+      "text": "Thân lưỡi",
+      "box": {
+        "x": 0.568,
+        "y": 0.514,
+        "w": 0.125,
+        "h": 0.04
+      },
+      "core": true,
+      "sourceGroup": "Lưỡi"
+    },
+    {
+      "id": "lab_m03_sagittal_head_b_l8",
+      "text": "Các cơ khít hầu",
+      "box": {
+        "x": 0.145,
+        "y": 0.558,
+        "w": 0.2,
+        "h": 0.036
+      },
+      "core": true,
+      "sourceGroup": "Hầu"
+    },
+    {
+      "id": "lab_m03_sagittal_head_b_l9",
+      "text": "Ngách hầu",
+      "box": {
+        "x": 0.402,
+        "y": 0.548,
+        "w": 0.028,
+        "h": 0.092
+      },
+      "core": false,
+      "sourceGroup": "Hầu",
+      "note": "Nhãn có trên mô hình (ngoài 5 PDF tiêu hóa)."
+    },
+    {
+      "id": "lab_m03_sagittal_head_b_l10",
+      "text": "Lỗ tịt",
+      "box": {
+        "x": 0.545,
+        "y": 0.64,
+        "w": 0.075,
+        "h": 0.04
+      },
+      "core": false,
+      "sourceGroup": "Lưỡi",
+      "synonyms": [
+        "Lỗ tịt lưỡi"
+      ]
+    },
+    {
+      "id": "lab_m03_sagittal_head_b_l11",
+      "text": "Hạnh nhân lưỡi",
+      "box": {
+        "x": 0.118,
+        "y": 0.664,
+        "w": 0.23,
+        "h": 0.038
+      },
+      "core": true,
+      "sourceGroup": "Lưỡi"
+    },
+    {
+      "id": "lab_m03_sagittal_head_b_l12",
+      "text": "Hạnh nhân khẩu cái",
+      "box": {
+        "x": 0.125,
+        "y": 0.716,
+        "w": 0.24,
+        "h": 0.038
+      },
+      "core": true,
+      "sourceGroup": "Hầu"
+    },
+    {
+      "id": "lab_m03_sagittal_head_b_l13",
+      "text": "Xương hàm dưới",
+      "box": {
+        "x": 0.818,
+        "y": 0.712,
+        "w": 0.178,
+        "h": 0.034
+      },
+      "core": false,
+      "sourceGroup": "Miệng",
+      "fmaId": "FMA52748"
+    },
+    {
+      "id": "lab_m03_sagittal_head_b_l14",
+      "text": "Nắp thanh môn",
+      "box": {
+        "x": 0.125,
+        "y": 0.768,
+        "w": 0.23,
+        "h": 0.038
+      },
+      "core": true,
+      "sourceGroup": "Hầu",
+      "synonyms": [
+        "Sụn nắp thanh môn"
+      ]
+    },
+    {
+      "id": "lab_m03_sagittal_head_b_l15",
+      "text": "Cơ cằm lưỡi",
+      "box": {
+        "x": 0.768,
+        "y": 0.766,
+        "w": 0.125,
+        "h": 0.11
+      },
+      "core": true,
+      "sourceGroup": "Lưỡi",
+      "fmaId": "FMA46690"
+    },
+    {
+      "id": "lab_m03_sagittal_head_b_l16",
+      "text": "Cơ cằm móng",
+      "box": {
+        "x": 0.728,
+        "y": 0.806,
+        "w": 0.12,
+        "h": 0.118
+      },
+      "core": false,
+      "sourceGroup": "Lưỡi",
+      "fmaId": "FMA46325"
+    },
+    {
+      "id": "lab_m03_sagittal_head_b_l17",
+      "text": "Cơ hàm móng",
+      "box": {
+        "x": 0.692,
+        "y": 0.84,
+        "w": 0.115,
+        "h": 0.118
+      },
+      "core": true,
+      "sourceGroup": "Miệng",
+      "fmaId": "FMA46320"
+    },
+    {
+      "id": "lab_m03_sagittal_head_b_l18",
+      "text": "Xương móng",
+      "box": {
+        "x": 0.665,
+        "y": 0.882,
+        "w": 0.108,
+        "h": 0.11
+      },
+      "core": false,
+      "sourceGroup": "Lưỡi",
+      "fmaId": "FMA52749"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "plateId": "lab_m01_head_salivary",
+  "title": "Mô hình lab 01 · Tuyến nước bọt mang tai, dưới hàm & cơ hầu",
+  "image": "sections/images/lab_m01_head_salivary.jpg",
+  "width": 1215,
+  "height": 1508,
+  "fmaIds": [
+    "FMA55093"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 1,
+  "labels": [
+    {
+      "id": "lab_m01_head_salivary_l1",
+      "text": "Cơ cắn",
+      "box": {
+        "x": 0.328,
+        "y": 0.436,
+        "w": 0.145,
+        "h": 0.036
+      },
+      "core": true,
+      "sourceGroup": "Miệng – Tuyến nước bọt",
+      "synonyms": [
+        "M. masseter"
+      ]
+    },
+    {
+      "id": "lab_m01_head_salivary_l2",
+      "text": "Tuyến mang tai",
+      "box": {
+        "x": 0.735,
+        "y": 0.448,
+        "w": 0.245,
+        "h": 0.038
+      },
+      "core": true,
+      "sourceGroup": "Miệng – Tuyến nước bọt",
+      "synonyms": [
+        "Tuyến nước bọt mang tai"
+      ],
+      "note": "Trên mô hình in số 8."
+    },
+    {
+      "id": "lab_m01_head_salivary_l3",
+      "text": "Tuyến dưới hàm",
+      "box": {
+        "x": 0.2,
+        "y": 0.525,
+        "w": 0.21,
+        "h": 0.034
+      },
+      "core": true,
+      "sourceGroup": "Miệng – Tuyến nước bọt",
+      "synonyms": [
+        "Tuyến nước bọt dưới hàm"
+      ],
+      "fmaId": "FMA55093"
+    },
+    {
+      "id": "lab_m01_head_salivary_l4",
+      "text": "Cơ nhị thân (bụng trước)",
+      "box": {
+        "x": 0.148,
+        "y": 0.556,
+        "w": 0.255,
+        "h": 0.026
+      },
+      "core": false,
+      "sourceGroup": "Miệng – Tuyến nước bọt",
+      "synonyms": [
+        "Bụng trước cơ hai thân",
+        "Bụng trước cơ nhị thân"
+      ]
+    },
+    {
+      "id": "lab_m01_head_salivary_l5",
+      "text": "Cơ khít hầu giữa",
+      "box": {
+        "x": 0.69,
+        "y": 0.576,
+        "w": 0.295,
+        "h": 0.036
+      },
+      "core": true,
+      "sourceGroup": "Hầu"
+    },
+    {
+      "id": "lab_m01_head_salivary_l6",
+      "text": "Cơ khít hầu dưới",
+      "box": {
+        "x": 0.618,
+        "y": 0.742,
+        "w": 0.305,
+        "h": 0.034
+      },
+      "core": false,
+      "sourceGroup": "Hầu",
+      "note": "Nhãn có sẵn trên mô hình (ngoài 5 PDF tiêu hóa)."
+    }
+  ]
+}

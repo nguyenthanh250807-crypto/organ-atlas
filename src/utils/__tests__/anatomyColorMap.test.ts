@@ -84,4 +84,23 @@ describe('anatomyColorMap', () => {
       }).groupId,
     ).toBe('skeletal');
   });
+
+  it('gives taenia coli its own distinct color group separate from descending colon', () => {
+    expect(
+      getDistinctAnatomyColor({
+        id: 'FMA15044',
+        nameEn: 'taenia libera',
+        system: 'alimentary',
+        region: 'large_intestine',
+      }).groupId,
+    ).toBe('taenia_coli');
+    expect(
+      getDistinctAnatomyColor({
+        id: 'FMA15041',
+        nameEn: 'taenia coli',
+        system: 'alimentary',
+        region: 'large_intestine',
+      }).groupId,
+    ).toBe('taenia_coli');
+  });
 });

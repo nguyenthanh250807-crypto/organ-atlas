@@ -24,10 +24,10 @@
       "id": "pt_h8_midgut_return_l1",
       "text": "Nụ manh tràng (A)",
       "box": {
-        "x": 0.008,
-        "y": 0.042,
-        "w": 0.062,
-        "h": 0.175
+        "x": 0.0,
+        "y": 0.228,
+        "w": 0.048,
+        "h": 0.14
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
       "core": true,
@@ -43,10 +43,10 @@
       "id": "pt_h8_midgut_return_l2",
       "text": "Manh tràng (B)",
       "box": {
-        "x": 0.212,
-        "y": 0.185,
-        "w": 0.092,
-        "h": 0.062
+        "x": 0.176,
+        "y": 0.324,
+        "w": 0.082,
+        "h": 0.046
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
       "core": true,
@@ -62,10 +62,10 @@
       "id": "pt_h8_midgut_return_l3",
       "text": "Quai hỗng hồi tràng (B)",
       "box": {
-        "x": 0.228,
-        "y": 0.618,
-        "w": 0.078,
-        "h": 0.135
+        "x": 0.2082,
+        "y": 0.7411,
+        "w": 0.083,
+        "h": 0.0903
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
       "core": true,
@@ -82,9 +82,9 @@
       "text": "Đại tràng xuống (C)",
       "box": {
         "x": 0.308,
-        "y": 0.178,
+        "y": 0.325,
         "w": 0.068,
-        "h": 0.118
+        "h": 0.082
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
       "core": true,
@@ -100,10 +100,10 @@
       "id": "pt_h8_midgut_return_l5",
       "text": "Hồi tràng",
       "box": {
-        "x": 0.415,
-        "y": 0.255,
-        "w": 0.068,
-        "h": 0.062
+        "x": 0.39,
+        "y": 0.415,
+        "w": 0.062,
+        "h": 0.045
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
       "core": true,
@@ -116,10 +116,10 @@
       "id": "pt_h8_midgut_return_l6",
       "text": "Dải cơ dọc",
       "box": {
-        "x": 0.305,
-        "y": 0.362,
-        "w": 0.038,
-        "h": 0.145
+        "x": 0.304,
+        "y": 0.495,
+        "w": 0.036,
+        "h": 0.115
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
       "core": true,
@@ -132,9 +132,9 @@
       "id": "pt_h8_midgut_return_l7",
       "text": "Dạ dày",
       "box": {
-        "x": 0.652,
+        "x": 0.65,
         "y": 0.112,
-        "w": 0.058,
+        "w": 0.062,
         "h": 0.058
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
@@ -148,10 +148,10 @@
       "id": "pt_h8_midgut_return_l8",
       "text": "Đại tràng ngang (D)",
       "box": {
-        "x": 0.512,
-        "y": 0.185,
-        "w": 0.068,
-        "h": 0.118
+        "x": 0.502,
+        "y": 0.252,
+        "w": 0.072,
+        "h": 0.084
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
       "core": true,
@@ -167,10 +167,10 @@
       "id": "pt_h8_midgut_return_l9",
       "text": "Tá tràng",
       "box": {
-        "x": 0.752,
+        "x": 0.785,
         "y": 0.205,
         "w": 0.062,
-        "h": 0.058
+        "h": 0.048
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
       "core": true,
@@ -183,10 +183,10 @@
       "id": "pt_h8_midgut_return_l10",
       "text": "Góc gan",
       "box": {
-        "x": 0.735,
-        "y": 0.322,
-        "w": 0.042,
-        "h": 0.118
+        "x": 0.746,
+        "y": 0.318,
+        "w": 0.038,
+        "h": 0.075
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
       "core": true,
@@ -199,10 +199,10 @@
       "id": "pt_h8_midgut_return_l11",
       "text": "Đại tràng lên",
       "box": {
-        "x": 0.708,
-        "y": 0.478,
-        "w": 0.052,
-        "h": 0.148
+        "x": 0.742,
+        "y": 0.46,
+        "w": 0.042,
+        "h": 0.112
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
       "core": true,
@@ -215,9 +215,9 @@
       "id": "pt_h8_midgut_return_l12",
       "text": "Đại tràng sigma",
       "box": {
-        "x": 0.902,
-        "y": 0.885,
-        "w": 0.078,
+        "x": 0.896,
+        "y": 0.878,
+        "w": 0.082,
         "h": 0.105
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",

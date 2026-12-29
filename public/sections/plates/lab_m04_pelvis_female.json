@@ -1,0 +1,62 @@
+{
+  "plateId": "lab_m04_pelvis_female",
+  "title": "Mô hình lab 04 · Thiết đồ đứng dọc chậu nữ (chỉ trực tràng & hậu môn)",
+  "image": "sections/images/lab_m04_pelvis_female.jpg",
+  "width": 1215,
+  "height": 1508,
+  "fmaIds": [
+    "FMA14544"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 4,
+  "labels": [
+    {
+      "id": "lab_m04_pelvis_female_l1",
+      "text": "Trực tràng",
+      "box": {
+        "x": 0.002,
+        "y": 0.46,
+        "w": 0.13,
+        "h": 0.034
+      },
+      "core": true,
+      "sourceGroup": "Trực tràng – Hậu môn",
+      "fmaId": "FMA14544"
+    },
+    {
+      "id": "lab_m04_pelvis_female_l2",
+      "text": "Hậu môn",
+      "box": {
+        "x": 0.056,
+        "y": 0.678,
+        "w": 0.088,
+        "h": 0.095
+      },
+      "core": true,
+      "sourceGroup": "Trực tràng – Hậu môn",
+      "synonyms": [
+        "Ống hậu môn"
+      ]
+    },
+    {
+      "id": "lab_m04_pelvis_female_l3",
+      "text": "Cơ thắt ngoài hậu môn",
+      "box": {
+        "x": 0.115,
+        "y": 0.73,
+        "w": 0.098,
+        "h": 0.115
+      },
+      "core": true,
+      "sourceGroup": "Trực tràng – Hậu môn",
+      "note": "Chú thích gốc trên mô hình (chỉ lấy chi tiết hệ tiêu hóa).",
+      "fmaId": "FMA21930"
+    }
+  ]
+}

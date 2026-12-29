@@ -75,6 +75,7 @@ import {
   triggerDownloadCombinedBackup,
 } from './utils/moduleStorage';
 import { speakOrgan, stopSpeaking } from './utils/voice';
+import { loadEasyFirstPref, saveEasyFirstPref } from './utils/maskStyle';
 
 const BASE = import.meta.env.BASE_URL;
 const SHOW_EN_KEY = 'organ_atlas_show_english_v1';
@@ -292,6 +293,8 @@ export default function App({
   const [mcqKind, setMcqKind] = useState<McqKind>('name');
   const [scope, setScope] = useState<ScopeMode>('core');
   const [regionFilter, setRegionFilter] = useState<string>('all');
+  const [layerFilter, setLayerFilter] = useState<'all' | 'superficial' | 'outer' | 'deep'>('all');
+  const [easyFirst, setEasyFirst] = useState<boolean>(() => loadEasyFirstPref());
   const [hintsOn, setHintsOn] = useState<boolean>(false);
   const [showEnglish, setShowEnglish] = useState<boolean>(() => loadShowEnglish());
   const [voiceOn, setVoiceOn] = useState<boolean>(false);
@@ -567,9 +570,14 @@ export default function App({
   }, [activeScopeItems]);
 
   const filteredPool = useMemo(() => {
-    if (regionFilter === 'all') return activeScopeItems;
-    return activeScopeItems.filter((it) => it.region === regionFilter);
-  }, [activeScopeItems, regionFilter]);
+    return activeScopeItems.filter((it) => {
+      if (regionFilter !== 'all' && it.region !== regionFilter) return false;
+      if (layerFilter === 'superficial' && it.layer !== 'superficial') return false;
+      if (layerFilter === 'outer' && it.layer === 'deep') return false;
+      if (layerFilter === 'deep' && it.layer !== 'deep') return false;
+      return true;
+    });
+  }, [activeScopeItems, regionFilter, layerFilter]);
 
   const verifiedDescCount = useMemo(() => {
     if (!activePayload) return 0;
@@ -836,7 +844,9 @@ export default function App({
       overrideMcqKind?: McqKind,
     ) => {
       const effectiveKind = overrideMcqKind ?? mcqKind;
-      let effectivePool = poolSource;
+      // Exclude coarse mega-containers (e.g. entire GI tract 136+ pieces) when specific single structures exist
+      const specificItems = poolSource.filter((x) => x.elementFiles.length < 60);
+      let effectivePool = specificItems.length >= 4 ? specificItems : poolSource;
 
       if (targetMode === 'mcq' && effectiveKind === 'function' && !missesOnly) {
         const verifiedInPool = poolSource.filter((x) => x.descriptionSource !== null);
@@ -865,12 +875,21 @@ export default function App({
       setQuizIsMissesRun(missesOnly);
       setQuizPoolIds(effectivePool.map((x) => x.id));
 
+      const orderQuizIds = (items: OrganItem[]): string[] => {
+        if (!easyFirst) return shuffle(items).map((x) => x.id);
+        // Visible outer/landmark organs first (superficial -> middle -> deep), shuffled within each tier
+        const sup = shuffle(items.filter((x) => x.layer === 'superficial'));
+        const mid = shuffle(items.filter((x) => x.layer === 'middle'));
+        const deep = shuffle(items.filter((x) => x.layer === 'deep'));
+        return [...sup, ...mid, ...deep].map((x) => x.id);
+      };
+
       let shuffled: string[];
       if (pinFirstItemId && effectivePool.some((x) => x.id === pinFirstItemId)) {
         const rest = effectivePool.filter((x) => x.id !== pinFirstItemId);
-        shuffled = [pinFirstItemId, ...shuffle(rest).map((x) => x.id)];
+        shuffled = [pinFirstItemId, ...orderQuizIds(rest)];
       } else {
-        shuffled = shuffle(effectivePool).map((x) => x.id);
+        shuffled = orderQuizIds(effectivePool);
       }
 
       setQuizQueueIds(shuffled);
@@ -887,7 +906,7 @@ export default function App({
         flyToFiles(first.elementFiles);
       }
     },
-    [mcqKind, activePayload, flyToFiles, showToast],
+    [mcqKind, activePayload, flyToFiles, showToast, easyFirst],
   );
 
   const handleSetMode = useCallback(
@@ -1445,7 +1464,8 @@ export default function App({
       const viNorm = normalizeAnswer(e.vi);
       const enNorm = normalizeAnswer(e.en);
       const latNorm = normalizeAnswer(e.lat ?? '');
-      const allNorm = `${idNorm} ${viNorm} ${enNorm} ${latNorm}`;
+      const altNorm = e.alt ? e.alt.map(normalizeAnswer).join(' ') : '';
+      const allNorm = `${idNorm} ${viNorm} ${enNorm} ${latNorm} ${altNorm}`;
       if (!allNorm.includes(q)) continue;
 
       let rank = 5;
@@ -2145,6 +2165,58 @@ export default function App({
           active={hintsOn}
           onClick={() => setHintsOn((v) => !v)}
         />
+        <ToggleRow
+          label="Dễ nhìn / Bề mặt trước"
+          active={easyFirst}
+          onClick={() => {
+            setEasyFirst((prev) => {
+              const next = !prev;
+              saveEasyFirstPref(next);
+              return next;
+            });
+          }}
+        />
+        <div className="pt-1">
+          <div className="mb-1 flex items-center justify-between text-[10px] font-semibold uppercase tracking-wide text-slate-400">
+            <span>Mức nhìn thấy (Lớp)</span>
+            <span className="font-mono text-sky-300">{filteredPool.length} câu</span>
+          </div>
+          <div className="grid grid-cols-2 gap-1">
+            {(
+              [
+                { id: 'all', label: 'Tất cả lớp' },
+                { id: 'superficial', label: 'Bề mặt (Nông)' },
+                { id: 'outer', label: 'Nông + Giữa' },
+                { id: 'deep', label: 'Lớp sâu' },
+              ] as const
+            ).map((opt) => (
+              <button
+                key={opt.id}
+                type="button"
+                onClick={() => {
+                  setLayerFilter(opt.id);
+                  if (mode !== 'study') {
+                    const nextPool = activeScopeItems.filter((it) => {
+                      if (regionFilter !== 'all' && it.region !== regionFilter) return false;
+                      if (opt.id === 'superficial' && it.layer !== 'superficial') return false;
+                      if (opt.id === 'outer' && it.layer === 'deep') return false;
+                      if (opt.id === 'deep' && it.layer !== 'deep') return false;
+                      return true;
+                    });
+                    if (nextPool.length > 0) startQuiz(mode, nextPool, false);
+                  }
+                }}
+                className={`rounded-md border px-2 py-1 text-[11px] font-medium transition ${
+                  layerFilter === opt.id
+                    ? 'border-sky-400 bg-sky-500/20 text-sky-100'
+                    : 'border-slate-800 bg-slate-900/60 text-slate-300 hover:border-slate-700'
+                }`}
+              >
+                {opt.label}
+              </button>
+            ))}
+          </div>
+        </div>
       </div>
 
       {activeMeta?.overviewVi && (

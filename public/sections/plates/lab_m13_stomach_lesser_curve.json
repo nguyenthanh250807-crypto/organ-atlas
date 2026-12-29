@@ -1,0 +1,86 @@
+{
+  "plateId": "lab_m13_stomach_lesser_curve",
+  "title": "Mô hình lab 13 · Lỗ tâm vị & bờ cong vị nhỏ dạ dày",
+  "image": "sections/images/lab_m13_stomach_lesser_curve.jpg",
+  "width": 1240,
+  "height": 1586,
+  "fmaIds": [
+    "FMA7148"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 14,
+  "labels": [
+    {
+      "id": "lab_m13_stomach_lesser_curve_l1",
+      "text": "Lỗ tâm vị",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.575,
+        "y": 0.145
+      },
+      "synonyms": [
+        "Đoạn bụng thực quản"
+      ]
+    },
+    {
+      "id": "lab_m13_stomach_lesser_curve_l2",
+      "text": "Bờ cong vị nhỏ",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.44,
+        "y": 0.51
+      }
+    },
+    {
+      "id": "lab_m13_stomach_lesser_curve_l3",
+      "text": "Vòng mạch bờ cong vị nhỏ",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Mạch máu tiêu hóa",
+      "pin": {
+        "x": 0.495,
+        "y": 0.45
+      },
+      "synonyms": [
+        "Vòng động mạch bờ cong vị nhỏ"
+      ]
+    },
+    {
+      "id": "lab_m13_stomach_lesser_curve_l4",
+      "text": "Môn vị / Tá tràng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.54,
+        "y": 0.76
+      },
+      "synonyms": [
+        "Tá tràng"
+      ],
+      "fmaId": "FMA7206"
+    },
+    {
+      "id": "lab_m13_stomach_lesser_curve_l5",
+      "text": "Tụy (mặt sau)",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.35,
+        "y": 0.55
+      },
+      "fmaId": "FMA63120"
+    }
+  ]
+}

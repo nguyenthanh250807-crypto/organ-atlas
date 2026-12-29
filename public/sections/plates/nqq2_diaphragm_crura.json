@@ -18,10 +18,10 @@
       "id": "nqq2_diaphragm_crura_l1",
       "text": "Dây chằng cung trong",
       "box": {
-        "x": 0.212,
-        "y": 0.205,
-        "w": 0.178,
-        "h": 0.038
+        "x": 0.1854,
+        "y": 0.3003,
+        "w": 0.2039,
+        "h": 0.0485
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 45 (PDF tr. 46, Hình 29.20)",
       "core": true,
@@ -34,10 +34,10 @@
       "id": "nqq2_diaphragm_crura_l2",
       "text": "Lỗ thực quản",
       "box": {
-        "x": 0.718,
-        "y": 0.232,
-        "w": 0.115,
-        "h": 0.038
+        "x": 0.7215,
+        "y": 0.3594,
+        "w": 0.1303,
+        "h": 0.0562
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 45 (PDF tr. 46, Hình 29.20)",
       "core": true,
@@ -50,10 +50,10 @@
       "id": "nqq2_diaphragm_crura_l3",
       "text": "Tam giác thắt lưng sườn",
       "box": {
-        "x": 0.185,
-        "y": 0.268,
-        "w": 0.202,
-        "h": 0.038
+        "x": 0.1875,
+        "y": 0.3852,
+        "w": 0.2215,
+        "h": 0.0429
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 45 (PDF tr. 46, Hình 29.20)",
       "core": true,
@@ -66,10 +66,10 @@
       "id": "nqq2_diaphragm_crura_l4",
       "text": "Dây chằng cung ngoài",
       "box": {
-        "x": 0.128,
-        "y": 0.355,
-        "w": 0.188,
-        "h": 0.038
+        "x": 0.1046,
+        "y": 0.447,
+        "w": 0.2072,
+        "h": 0.0485
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 45 (PDF tr. 46, Hình 29.20)",
       "core": true,
@@ -82,10 +82,10 @@
       "id": "nqq2_diaphragm_crura_l5",
       "text": "Lỗ động mạch chủ",
       "box": {
-        "x": 0.708,
-        "y": 0.398,
-        "w": 0.112,
-        "h": 0.038
+        "x": 0.7168,
+        "y": 0.5261,
+        "w": 0.1218,
+        "h": 0.0378
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 45 (PDF tr. 46, Hình 29.20)",
       "core": true,
@@ -101,10 +101,10 @@
       "id": "nqq2_diaphragm_crura_l6",
       "text": "Trụ trái",
       "box": {
-        "x": 0.708,
-        "y": 0.468,
-        "w": 0.078,
-        "h": 0.038
+        "x": 0.7173,
+        "y": 0.6055,
+        "w": 0.0789,
+        "h": 0.0485
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 45 (PDF tr. 46, Hình 29.20)",
       "core": true,
@@ -117,10 +117,10 @@
       "id": "nqq2_diaphragm_crura_l7",
       "text": "Dây chằng cung giữa",
       "box": {
-        "x": 0.708,
-        "y": 0.542,
-        "w": 0.182,
-        "h": 0.038
+        "x": 0.7181,
+        "y": 0.6796,
+        "w": 0.1985,
+        "h": 0.0485
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 45 (PDF tr. 46, Hình 29.20)",
       "core": true,
@@ -133,10 +133,10 @@
       "id": "nqq2_diaphragm_crura_l8",
       "text": "Trụ phải",
       "box": {
-        "x": 0.705,
-        "y": 0.648,
-        "w": 0.082,
-        "h": 0.038
+        "x": 0.718,
+        "y": 0.761,
+        "w": 0.088,
+        "h": 0.049
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 45 (PDF tr. 46, Hình 29.20)",
       "core": true,
@@ -149,10 +149,10 @@
       "id": "nqq2_diaphragm_crura_l9",
       "text": "Cơ vuông thắt lưng",
       "box": {
-        "x": 0.175,
-        "y": 0.728,
-        "w": 0.165,
-        "h": 0.038
+        "x": 0.174,
+        "y": 0.834,
+        "w": 0.1779,
+        "h": 0.0485
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 45 (PDF tr. 46, Hình 29.20)",
       "core": true,
@@ -165,10 +165,10 @@
       "id": "nqq2_diaphragm_crura_l10",
       "text": "Cơ thắt lưng",
       "box": {
-        "x": 0.212,
-        "y": 0.805,
-        "w": 0.118,
-        "h": 0.038
+        "x": 0.1763,
+        "y": 0.8979,
+        "w": 0.1194,
+        "h": 0.0412
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 45 (PDF tr. 46, Hình 29.20)",
       "core": true,

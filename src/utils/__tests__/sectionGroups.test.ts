@@ -35,17 +35,18 @@ describe('SECTION_ATLAS_GROUPS & metadata', () => {
     'embryology',
     'radiology',
     'other_systems',
+    'lab_models',
   ];
 
-  it('contains all 8 unique atlas groups ordered sequentially from 1 to 8', () => {
-    expect(SECTION_ATLAS_GROUPS).toHaveLength(8);
+  it('contains all 9 unique atlas groups ordered sequentially from 1 to 9', () => {
+    expect(SECTION_ATLAS_GROUPS).toHaveLength(9);
 
     const ids = SECTION_ATLAS_GROUPS.map((group) => group.id);
-    expect(new Set(ids).size).toBe(8);
+    expect(new Set(ids).size).toBe(9);
     expect(ids).toEqual(expect.arrayContaining(EXPECTED_GROUP_IDS));
 
     const orders = SECTION_ATLAS_GROUPS.map((group) => group.order);
-    expect(orders).toEqual([1, 2, 3, 4, 5, 6, 7, 8]);
+    expect(orders).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9]);
   });
 
   it('keeps SECTION_ATLAS_GROUP_MAP and getAtlasGroupMeta consistent for every group', () => {
@@ -152,6 +153,11 @@ describe('resolvePlateAtlasGroup', () => {
         makePlateInput('custom_plate_02', { atlasGroup: 'gi_organs' })
       )
     ).toBe('gi_organs');
+  });
+
+  it('classifies lab_m* plates into lab_models', () => {
+    expect(resolvePlateAtlasGroup(makePlateInput('lab_m01_head_salivary'))).toBe('lab_models');
+    expect(resolvePlateAtlasGroup(makePlateInput('lab_m11_duodenum_pancreas'))).toBe('lab_models');
   });
 });
 

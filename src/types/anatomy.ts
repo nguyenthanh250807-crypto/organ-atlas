@@ -72,6 +72,7 @@ export interface SearchIndexEntry {
   sys: string;
   cnt: number;
   core: boolean;
+  alt?: string[];
 }
 
 export type TransformTool = 'rotate' | 'pan';

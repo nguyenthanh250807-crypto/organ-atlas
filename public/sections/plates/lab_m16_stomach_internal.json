@@ -1,0 +1,116 @@
+{
+  "plateId": "lab_m16_stomach_internal",
+  "title": "Mô hình lab 16 · Dạ dày bổ đôi (niêm mạc & môn vị)",
+  "image": "sections/images/lab_m16_stomach_internal.jpg",
+  "width": 1240,
+  "height": 1586,
+  "fmaIds": [
+    "FMA7148"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 17,
+  "labels": [
+    {
+      "id": "lab_m16_stomach_internal_l1",
+      "text": "Lỗ tâm vị",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.295,
+        "y": 0.295
+      }
+    },
+    {
+      "id": "lab_m16_stomach_internal_l2",
+      "text": "Đáy vị",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.54,
+        "y": 0.22
+      }
+    },
+    {
+      "id": "lab_m16_stomach_internal_l3",
+      "text": "Nếp niêm mạc dạ dày",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.58,
+        "y": 0.42
+      },
+      "synonyms": [
+        "Nếp gấp dọc niêm mạc dạ dày"
+      ]
+    },
+    {
+      "id": "lab_m16_stomach_internal_l4",
+      "text": "Bờ cong vị nhỏ",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.45,
+        "y": 0.49
+      }
+    },
+    {
+      "id": "lab_m16_stomach_internal_l5",
+      "text": "Bờ cong vị lớn",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.76,
+        "y": 0.6
+      }
+    },
+    {
+      "id": "lab_m16_stomach_internal_l6",
+      "text": "Hang môn vị",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.42,
+        "y": 0.76
+      }
+    },
+    {
+      "id": "lab_m16_stomach_internal_l7",
+      "text": "Cơ thắt môn vị / Lỗ môn vị",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.2,
+        "y": 0.755
+      },
+      "synonyms": [
+        "Lỗ môn vị",
+        "Cơ thắt môn vị"
+      ]
+    },
+    {
+      "id": "lab_m16_stomach_internal_l8",
+      "text": "Tá tràng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.165,
+        "y": 0.88
+      },
+      "fmaId": "FMA7206"
+    }
+  ]
+}

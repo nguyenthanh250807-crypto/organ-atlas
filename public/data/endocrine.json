@@ -70,7 +70,8 @@
       "nameVi": "Tuyến thượng thận trái",
       "aliases": [
         "left adrenal gland",
-        "tuyen thuong than trai"
+        "tuyen thuong than trai",
+        "Tuyến thượng thận"
       ],
       "hint": "Nằm trên cực trên thận trái trong mạc thận",
       "system": "endocrine",
@@ -266,8 +267,8 @@
       "pieceCount": 7,
       "glbShard": "endocrine-general.glb",
       "source": "partof",
-      "description": "Hệ nội tiết (endocrine system) — cơ quan tuyến thuộc hệ nội tiết, phân nhóm vùng chung.",
-      "descriptionSource": "RASA Human Atlas (BodyParts3D 4.0 / FMA) & TA2"
+      "description": "Nhóm phân loại chung trong mô hình 3D BodyParts3D gồm các tạng nội tiết (tuyến thượng thận phải/trái, tuyến ức, tuyến yên) và phần nhu mô/ống tụy (tụy vừa là tuyến ngoại tiết vừa là tuyến nội tiết). Để xem chi tiết từng cấu trúc, hãy chọn riêng từng tạng.",
+      "descriptionSource": "BodyParts3D 4.0 / FMA · 7.1. HỆ TIÊU HOÁ_1.pdf"
     }
   ]
 }

@@ -23,10 +23,10 @@
       "id": "pt_h6_midgut_dev_l1",
       "text": "Vách ngang",
       "box": {
-        "x": 0.088,
-        "y": 0.35,
-        "w": 0.095,
-        "h": 0.108
+        "x": 0.015,
+        "y": 0.415,
+        "w": 0.105,
+        "h": 0.088
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 5",
       "core": true,
@@ -39,10 +39,10 @@
       "id": "pt_h6_midgut_dev_l2",
       "text": "Gan",
       "box": {
-        "x": 0.082,
-        "y": 0.478,
+        "x": 0.06,
+        "y": 0.506,
         "w": 0.068,
-        "h": 0.052
+        "h": 0.046
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 5",
       "core": true,
@@ -55,10 +55,10 @@
       "id": "pt_h6_midgut_dev_l3",
       "text": "Ổ nhớp",
       "box": {
-        "x": 0.085,
-        "y": 0.812,
-        "w": 0.098,
-        "h": 0.058
+        "x": 0.048,
+        "y": 0.785,
+        "w": 0.105,
+        "h": 0.052
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 5",
       "core": true,
@@ -71,10 +71,10 @@
       "id": "pt_h6_midgut_dev_l4",
       "text": "Dạ dày",
       "box": {
-        "x": 0.838,
-        "y": 0.075,
-        "w": 0.108,
-        "h": 0.052
+        "x": 0.862,
+        "y": 0.135,
+        "w": 0.122,
+        "h": 0.058
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 5",
       "core": true,
@@ -87,10 +87,10 @@
       "id": "pt_h6_midgut_dev_l5",
       "text": "Tá tràng",
       "box": {
-        "x": 0.832,
-        "y": 0.258,
-        "w": 0.125,
-        "h": 0.052
+        "x": 0.854,
+        "y": 0.342,
+        "w": 0.134,
+        "h": 0.056
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 5",
       "core": true,
@@ -103,10 +103,10 @@
       "id": "pt_h6_midgut_dev_l6",
       "text": "Động mạch mạc treo tràng trên",
       "box": {
-        "x": 0.902,
-        "y": 0.388,
-        "w": 0.095,
-        "h": 0.228
+        "x": 0.896,
+        "y": 0.515,
+        "w": 0.098,
+        "h": 0.205
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 5",
       "core": true,
@@ -122,10 +122,10 @@
       "id": "pt_h6_midgut_dev_l7",
       "text": "Cành đầu quai ruột nguyên thủy",
       "box": {
-        "x": 0.525,
-        "y": 0.352,
-        "w": 0.162,
-        "h": 0.168
+        "x": 0.552,
+        "y": 0.495,
+        "w": 0.136,
+        "h": 0.122
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 5",
       "core": true,
@@ -141,10 +141,10 @@
       "id": "pt_h6_midgut_dev_l8",
       "text": "Cành đuôi quai ruột",
       "box": {
-        "x": 0.715,
-        "y": 0.842,
+        "x": 0.752,
+        "y": 0.878,
         "w": 0.148,
-        "h": 0.115
+        "h": 0.084
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 5",
       "core": true,

@@ -10,11 +10,13 @@ import { parseAtlasUrlState } from './utils/atlasUrlState';
 const AtlasApp = lazy(() => import('./App'));
 const Atlas2DApp = lazy(() => import('./components/atlas2d/Atlas2DApp'));
 const Mixed2DNameItSession = lazy(() => import('./components/atlas2d/Mixed2DNameItSession'));
+const ModelMaskingStudio = lazy(() => import('./components/atlas2d/ModelMaskingStudio'));
 
 type ParsedRoute =
   | { view: 'atlas'; urlState: AtlasUrlState }
   | { view: 'atlas2d'; plateId: string | null; highlightLabelId: string | null }
   | { view: 'atlas2d-quiz'; group: string; count: string }
+  | { view: 'atlas2d-masking'; plateId: string | null }
   | { view: 'hub'; hubRoute: HubRoute }
   | { view: 'embryology'; systemId: EmbryologySystemId };
 
@@ -87,6 +89,12 @@ function parseHash(rawHash: string): ParsedRoute {
       count: params.get('count') || '30',
     };
   }
+  if (path === '/atlas-2d/masking' || path === '/atlas-2d/masking/') {
+    return {
+      view: 'atlas2d-masking',
+      plateId: params.get('plate') ? safeDecode(params.get('plate')!) : null,
+    };
+  }
   const atlas2dMatch = path.match(/^\/atlas-2d(?:\/([^/]+))?\/?$/);
   if (atlas2dMatch) {
     return {
@@ -140,6 +148,19 @@ export default function RootRouter() {
           initialGroup={parsed.group as import('./types/sections').SectionAtlasGroup | 'all'}
           initialCount={parsedCount}
         />
+      </Suspense>
+    );
+  }
+  if (parsed.view === 'atlas2d-masking') {
+    return (
+      <Suspense
+        fallback={
+          <div className="flex h-screen items-center justify-center bg-[#0b0f17] text-sm text-slate-300">
+            Đang mở Masking Studio...
+          </div>
+        }
+      >
+        <ModelMaskingStudio initialPlateId={parsed.plateId} />
       </Suspense>
     );
   }

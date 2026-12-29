@@ -1,0 +1,221 @@
+{
+  "plateId": "lab_m17_altay_hepatobiliary",
+  "title": "Mô hình lab 17 · Thiết đồ gan – mật – tá tụy – dạ dày – lách (ALTAY MCG13.1)",
+  "image": "sections/images/lab_m17_altay_hepatobiliary.jpg",
+  "width": 1240,
+  "height": 893,
+  "fmaIds": [
+    "FMA7197",
+    "FMA7202",
+    "FMA7148"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 18,
+  "labels": [
+    {
+      "id": "lab_m17_altay_hepatobiliary_l1",
+      "text": "Gan",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.24,
+        "y": 0.34
+      },
+      "fmaId": "FMA7197"
+    },
+    {
+      "id": "lab_m17_altay_hepatobiliary_l2",
+      "text": "Túi mật",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.3,
+        "y": 0.62
+      },
+      "fmaId": "FMA7202"
+    },
+    {
+      "id": "lab_m17_altay_hepatobiliary_l3",
+      "text": "Ống túi mật",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.305,
+        "y": 0.45
+      },
+      "fmaId": "FMA14539"
+    },
+    {
+      "id": "lab_m17_altay_hepatobiliary_l4",
+      "text": "Ống gan phải",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.365,
+        "y": 0.37
+      },
+      "fmaId": "FMA14669"
+    },
+    {
+      "id": "lab_m17_altay_hepatobiliary_l5",
+      "text": "Ống gan trái",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.425,
+        "y": 0.35
+      },
+      "fmaId": "FMA14670"
+    },
+    {
+      "id": "lab_m17_altay_hepatobiliary_l6",
+      "text": "Ống mật chủ",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.48,
+        "y": 0.51
+      },
+      "fmaId": "FMA9706"
+    },
+    {
+      "id": "lab_m17_altay_hepatobiliary_l7",
+      "text": "Tĩnh mạch cửa",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Mạch máu tiêu hóa",
+      "pin": {
+        "x": 0.435,
+        "y": 0.33
+      },
+      "fmaId": "FMA14329"
+    },
+    {
+      "id": "lab_m17_altay_hepatobiliary_l8",
+      "text": "Dạ dày (cắt ngang)",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.62,
+        "y": 0.295
+      },
+      "fmaId": "FMA7148"
+    },
+    {
+      "id": "lab_m17_altay_hepatobiliary_l9",
+      "text": "Lách",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.755,
+        "y": 0.36
+      },
+      "fmaId": "FMA7196"
+    },
+    {
+      "id": "lab_m17_altay_hepatobiliary_l10",
+      "text": "Tá tràng D2",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.385,
+        "y": 0.55
+      },
+      "synonyms": [
+        "Phần xuống tá tràng"
+      ],
+      "note": "Số 11 in gần phần xuống tá tràng (D2) trên mô hình ALTAY MCG13.1."
+    },
+    {
+      "id": "lab_m17_altay_hepatobiliary_l11",
+      "text": "Nhú tá lớn",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.42,
+        "y": 0.61
+      }
+    },
+    {
+      "id": "lab_m17_altay_hepatobiliary_l12",
+      "text": "Tá tràng D4",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.695,
+        "y": 0.635
+      },
+      "note": "Số 14 in trên mô hình."
+    },
+    {
+      "id": "lab_m17_altay_hepatobiliary_l13",
+      "text": "Ống tụy chính (Wirsung)",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.6,
+        "y": 0.5
+      },
+      "synonyms": [
+        "Ống tụy chính"
+      ],
+      "fmaId": "FMA10419"
+    },
+    {
+      "id": "lab_m17_altay_hepatobiliary_l14",
+      "text": "Tụy (đầu / thân / đuôi)",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.55,
+        "y": 0.56
+      },
+      "synonyms": [
+        "Tụy"
+      ],
+      "fmaId": "FMA63120"
+    },
+    {
+      "id": "lab_m17_altay_hepatobiliary_l15",
+      "text": "ĐM mạc treo tràng trên (SMA)",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Mạch máu tiêu hóa",
+      "pin": {
+        "x": 0.59,
+        "y": 0.72
+      },
+      "fmaId": "FMA14749"
+    },
+    {
+      "id": "lab_m17_altay_hepatobiliary_l16",
+      "text": "TM mạc treo tràng trên (SMV)",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Mạch máu tiêu hóa",
+      "pin": {
+        "x": 0.555,
+        "y": 0.72
+      }
+    }
+  ]
+}

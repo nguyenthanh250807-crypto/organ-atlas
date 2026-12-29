@@ -20,10 +20,10 @@
       "id": "pt_h9_hindgut_l1",
       "text": "Màng nhớp",
       "box": {
-        "x": 0.015,
-        "y": 0.068,
-        "w": 0.132,
-        "h": 0.088
+        "x": 0.0074,
+        "y": 0.0955,
+        "w": 0.1259,
+        "h": 0.0811
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
       "core": true,
@@ -36,10 +36,10 @@
       "id": "pt_h9_hindgut_l2",
       "text": "Ổ nhớp",
       "box": {
-        "x": 0.028,
-        "y": 0.865,
-        "w": 0.085,
-        "h": 0.085
+        "x": 0.044,
+        "y": 0.8941,
+        "w": 0.0882,
+        "h": 0.0917
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
       "core": true,
@@ -52,10 +52,10 @@
       "id": "pt_h9_hindgut_l3",
       "text": "Ruột sau",
       "box": {
-        "x": 0.112,
-        "y": 0.858,
-        "w": 0.105,
-        "h": 0.085
+        "x": 0.161,
+        "y": 0.9117,
+        "w": 0.1047,
+        "h": 0.0635
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
       "core": true,
@@ -68,10 +68,10 @@
       "id": "pt_h9_hindgut_l4",
       "text": "Vách niệu – trực tràng",
       "box": {
-        "x": 0.175,
-        "y": 0.715,
-        "w": 0.158,
-        "h": 0.145
+        "x": 0.2272,
+        "y": 0.7563,
+        "w": 0.1449,
+        "h": 0.1306
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
       "core": true,
@@ -87,10 +87,10 @@
       "id": "pt_h9_hindgut_l5",
       "text": "Xoang niệu – sinh dục (B)",
       "box": {
-        "x": 0.365,
-        "y": 0.095,
-        "w": 0.258,
-        "h": 0.088
+        "x": 0.3632,
+        "y": 0.1025,
+        "w": 0.2158,
+        "h": 0.0812
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
       "core": true,
@@ -106,10 +106,10 @@
       "id": "pt_h9_hindgut_l6",
       "text": "Màng niệu – sinh dục",
       "box": {
-        "x": 0.652,
-        "y": 0.048,
-        "w": 0.132,
-        "h": 0.148
+        "x": 0.6338,
+        "y": 0.0637,
+        "w": 0.1201,
+        "h": 0.1482
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
       "core": true,
@@ -125,10 +125,10 @@
       "id": "pt_h9_hindgut_l7",
       "text": "Đáy chậu",
       "box": {
-        "x": 0.715,
-        "y": 0.475,
-        "w": 0.062,
-        "h": 0.145
+        "x": 0.6646,
+        "y": 0.4983,
+        "w": 0.0775,
+        "h": 0.12
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
       "core": true,
@@ -141,10 +141,10 @@
       "id": "pt_h9_hindgut_l8",
       "text": "Màng hậu môn",
       "box": {
-        "x": 0.688,
-        "y": 0.668,
-        "w": 0.068,
-        "h": 0.195
+        "x": 0.6445,
+        "y": 0.6785,
+        "w": 0.0869,
+        "h": 0.12
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
       "core": true,
@@ -157,10 +157,10 @@
       "id": "pt_h9_hindgut_l9",
       "text": "Trực tràng",
       "box": {
-        "x": 0.848,
-        "y": 0.848,
-        "w": 0.132,
-        "h": 0.082
+        "x": 0.8549,
+        "y": 0.8941,
+        "w": 0.1034,
+        "h": 0.0776
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 7 (chú thích in sẵn trên hình)",
       "core": true,

@@ -74,6 +74,14 @@ export const SECTION_ATLAS_GROUPS: readonly SectionAtlasGroupMeta[] = [
     accent: '#94a3b8',
     order: 8,
   },
+  {
+    id: 'lab_models',
+    label: 'Mô hình thực hành (Masking)',
+    shortLabel: 'Mô hình lab',
+    description: 'Ảnh chụp mô hình giải phẫu phòng thực hành hệ tiêu hóa (che chữ dịu hoặc ghim điểm cấu trúc).',
+    accent: '#2dd4bf',
+    order: 9,
+  },
 ] as const;
 
 export const SECTION_ATLAS_GROUP_MAP: Record<SectionAtlasGroup, SectionAtlasGroupMeta> =
@@ -152,6 +160,7 @@ export function resolvePlateAtlasGroup(
     return explicit;
   }
 
+  if (plate.plateId.startsWith('lab_m')) return 'lab_models';
   if (plate.category === 'histology') return 'histology';
   if (plate.category === 'embryology') return 'embryology';
   if (plate.category === 'radiology') return 'radiology';

@@ -1233,7 +1233,7 @@
       "ta2Id": null,
       "nameEn": "wall of inflow part of right ventricle",
       "nameLatin": null,
-      "nameVi": "Thành phần đường vào thất phải",
+      "nameVi": "Thành đường vào tâm thất phải",
       "aliases": [
         "thanh phan duong vao that phai",
         "thành phần đường vào thất phải",
@@ -1261,7 +1261,7 @@
       "pieceCount": 3,
       "glbShard": "muscular-trunk_back-2.glb",
       "source": "partof",
-      "description": "Thành phần đường vào thất phải (wall of inflow part of right ventricle) — cấu trúc tim hoặc mạch máu thuộc hệ tim mạch, phân nhóm buồng tim & van tim, thuộc Thành thất phải.",
+      "description": "Thành đường vào tâm thất phải (wall of inflow part of right ventricle) — cấu trúc tim hoặc mạch máu thuộc hệ tim mạch, phân nhóm buồng tim & van tim, thuộc Thành thất phải.",
       "descriptionSource": "RASA Human Atlas (BodyParts3D 4.0 / FMA) & TA2"
     },
     {

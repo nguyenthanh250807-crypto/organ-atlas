@@ -23,10 +23,10 @@
       "id": "pt_h1_primitive_gut_l1",
       "text": "Túi thừa khí – phế quản",
       "box": {
-        "x": 0.252,
-        "y": 0.095,
-        "w": 0.205,
-        "h": 0.098
+        "x": 0.2233,
+        "y": 0.0966,
+        "w": 0.264,
+        "h": 0.1056
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 1 (chú thích in sẵn trên hình)",
       "core": true,
@@ -42,10 +42,10 @@
       "id": "pt_h1_primitive_gut_l2",
       "text": "Nụ gan",
       "box": {
-        "x": 0.46,
-        "y": 0.088,
-        "w": 0.125,
-        "h": 0.055
+        "x": 0.488,
+        "y": 0.12,
+        "w": 0.152,
+        "h": 0.056
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 1 (chú thích in sẵn trên hình)",
       "core": true,
@@ -58,9 +58,9 @@
       "id": "pt_h1_primitive_gut_l3",
       "text": "Ruột giữa",
       "box": {
-        "x": 0.665,
-        "y": 0.138,
-        "w": 0.175,
+        "x": 0.678,
+        "y": 0.2,
+        "w": 0.198,
         "h": 0.058
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 1 (chú thích in sẵn trên hình)",
@@ -74,10 +74,10 @@
       "id": "pt_h1_primitive_gut_l4",
       "text": "Niệu nang",
       "box": {
-        "x": 0.84,
-        "y": 0.228,
-        "w": 0.155,
-        "h": 0.06
+        "x": 0.782,
+        "y": 0.336,
+        "w": 0.212,
+        "h": 0.072
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 1 (chú thích in sẵn trên hình)",
       "core": true,
@@ -90,10 +90,10 @@
       "id": "pt_h1_primitive_gut_l5",
       "text": "Màng họng",
       "box": {
-        "x": 0.012,
-        "y": 0.285,
-        "w": 0.185,
-        "h": 0.06
+        "x": 0.025,
+        "y": 0.342,
+        "w": 0.232,
+        "h": 0.072
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 1 (chú thích in sẵn trên hình)",
       "core": true,
@@ -106,10 +106,10 @@
       "id": "pt_h1_primitive_gut_l6",
       "text": "Khoang ối",
       "box": {
-        "x": 0.048,
-        "y": 0.87,
-        "w": 0.185,
-        "h": 0.062
+        "x": 0.055,
+        "y": 0.864,
+        "w": 0.218,
+        "h": 0.072
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 1 (chú thích in sẵn trên hình)",
       "core": true,
@@ -122,10 +122,10 @@
       "id": "pt_h1_primitive_gut_l7",
       "text": "Ống noãn hoàng",
       "box": {
-        "x": 0.392,
-        "y": 0.818,
-        "w": 0.158,
-        "h": 0.152
+        "x": 0.2953,
+        "y": 0.8454,
+        "w": 0.2431,
+        "h": 0.1092
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 1 (chú thích in sẵn trên hình)",
       "core": true,
@@ -138,10 +138,10 @@
       "id": "pt_h1_primitive_gut_l8",
       "text": "Túi noãn hoàng",
       "box": {
-        "x": 0.595,
-        "y": 0.775,
-        "w": 0.132,
-        "h": 0.185
+        "x": 0.546,
+        "y": 0.794,
+        "w": 0.138,
+        "h": 0.154
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 1 (chú thích in sẵn trên hình)",
       "core": true,

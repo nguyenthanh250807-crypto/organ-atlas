@@ -1,0 +1,142 @@
+{
+  "plateId": "lab_m15_stomach_external",
+  "title": "Mô hình lab 15 · Dạ dày mặt ngoài (lớp cơ & mạch bờ cong)",
+  "image": "sections/images/lab_m15_stomach_external.jpg",
+  "width": 1240,
+  "height": 1586,
+  "fmaIds": [
+    "FMA7148"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 16,
+  "labels": [
+    {
+      "id": "lab_m15_stomach_external_l1",
+      "text": "Thực quản (đoạn bụng)",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Thực quản",
+      "pin": {
+        "x": 0.285,
+        "y": 0.29
+      },
+      "fmaId": "FMA7131"
+    },
+    {
+      "id": "lab_m15_stomach_external_l2",
+      "text": "Đáy vị",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.54,
+        "y": 0.25
+      }
+    },
+    {
+      "id": "lab_m15_stomach_external_l3",
+      "text": "Thân vị",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.55,
+        "y": 0.55
+      }
+    },
+    {
+      "id": "lab_m15_stomach_external_l4",
+      "text": "Lớp cơ dọc",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.6,
+        "y": 0.285
+      }
+    },
+    {
+      "id": "lab_m15_stomach_external_l5",
+      "text": "Lớp cơ vòng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.52,
+        "y": 0.385
+      }
+    },
+    {
+      "id": "lab_m15_stomach_external_l6",
+      "text": "Bờ cong vị nhỏ",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.365,
+        "y": 0.53
+      }
+    },
+    {
+      "id": "lab_m15_stomach_external_l7",
+      "text": "Bờ cong vị lớn",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.66,
+        "y": 0.66
+      }
+    },
+    {
+      "id": "lab_m15_stomach_external_l8",
+      "text": "Hang môn vị / Ống môn vị",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.28,
+        "y": 0.77
+      },
+      "synonyms": [
+        "Ống môn vị",
+        "Hang môn vị"
+      ]
+    },
+    {
+      "id": "lab_m15_stomach_external_l9",
+      "text": "Cơ thắt môn vị",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Dạ dày",
+      "pin": {
+        "x": 0.115,
+        "y": 0.76
+      },
+      "synonyms": [
+        "Môn vị"
+      ]
+    },
+    {
+      "id": "lab_m15_stomach_external_l10",
+      "text": "Tá tràng (D1)",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.145,
+        "y": 0.875
+      },
+      "synonyms": [
+        "Tá tràng"
+      ],
+      "fmaId": "FMA7206"
+    }
+  ]
+}

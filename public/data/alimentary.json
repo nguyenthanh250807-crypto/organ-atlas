@@ -548,7 +548,8 @@
       "aliases": [
         "gallbladder",
         "tui mat",
-        "vesica biliaris"
+        "vesica biliaris",
+        "Đáy túi mật"
       ],
       "hint": "Tạng dưới thanh mạc nằm ở hố túi mật mặt tạng gan",
       "system": "alimentary",
@@ -678,12 +679,13 @@
       "ta2Id": "2982",
       "nameEn": "ascending colon",
       "nameLatin": "Colon ascendens",
-      "nameVi": "Kết tràng lên (Đại tràng lên)",
+      "nameVi": "Kết tràng lên",
       "aliases": [
         "ascending colon",
         "colon ascendens",
         "dai trang len",
-        "ket trang len"
+        "ket trang len",
+        "Kết tràng lên (Đại tràng lên)"
       ],
       "hint": "Chạy dọc bên phải ổ bụng",
       "system": "alimentary",
@@ -712,12 +714,13 @@
       "ta2Id": "2984",
       "nameEn": "transverse colon",
       "nameLatin": "Colon transversum",
-      "nameVi": "Kết tràng ngang (Đại tràng ngang)",
+      "nameVi": "Kết tràng ngang",
       "aliases": [
         "colon transversum",
         "dai trang ngang",
         "ket trang ngang",
-        "transverse colon"
+        "transverse colon",
+        "Kết tràng ngang (Đại tràng ngang)"
       ],
       "hint": "Vắt ngang ổ bụng qua 2/3 phải và 1/3 trái",
       "system": "alimentary",
@@ -746,12 +749,13 @@
       "ta2Id": "2986",
       "nameEn": "descending colon",
       "nameLatin": "Colon descendens",
-      "nameVi": "Kết tràng xuống (Đại tràng xuống)",
+      "nameVi": "Kết tràng xuống",
       "aliases": [
         "colon descendens",
         "dai trang xuong",
         "descending colon",
-        "ket trang xuong"
+        "ket trang xuong",
+        "Kết tràng xuống (Đại tràng xuống)"
       ],
       "hint": "Chạy dọc bên trái ổ bụng",
       "system": "alimentary",
@@ -962,7 +966,7 @@
       "hint": "Tham gia đảo lộn thức ăn khi nhai và nuốt",
       "system": "alimentary",
       "region": "mouth_pharynx",
-      "layer": "middle",
+      "layer": "superficial",
       "isCore": true,
       "isLeaf": true,
       "depth": 2,
@@ -1126,7 +1130,7 @@
       "hint": "Chiếm khoảng 1/5 cuối phần hỗng - hồi tràng",
       "system": "alimentary",
       "region": "small_intestine",
-      "layer": "middle",
+      "layer": "superficial",
       "isCore": true,
       "isLeaf": false,
       "depth": 1,
@@ -1220,7 +1224,7 @@
       "hint": "Chiếm khoảng 4/5 phần hỗng - hồi tràng",
       "system": "alimentary",
       "region": "small_intestine",
-      "layer": "middle",
+      "layer": "superficial",
       "isCore": true,
       "isLeaf": false,
       "depth": 1,
@@ -1330,7 +1334,7 @@
       "hint": "Nằm ở vùng thượng vị và dưới vòm hoành trái",
       "system": "alimentary",
       "region": "upper_gi",
-      "layer": "middle",
+      "layer": "superficial",
       "isCore": true,
       "isLeaf": true,
       "depth": 2,
@@ -2309,7 +2313,7 @@
       "system": "alimentary",
       "region": "biliary_pancreatic_ducts",
       "layer": "middle",
-      "isCore": false,
+      "isCore": true,
       "isLeaf": false,
       "depth": 1,
       "parentId": null,
@@ -2329,8 +2333,8 @@
       "pieceCount": 4,
       "glbShard": "alimentary-hepatobiliary_pancreas.glb",
       "source": "isa",
-      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
-      "descriptionSource": null
+      "description": "Hình thành tại bờ trên tá tràng từ ống gan chung và ống túi mật; gồm 4 đoạn (trên tá tràng, sau tá tràng, sau tụy, trong thành tá tràng). Cùng ống tụy chính đổ vào bóng gan tụy trước khi mở vào nhú tá lớn ở đoạn 2 tá tràng.",
+      "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf · tr.2–3"
     },
     {
       "id": "FMA14678",
@@ -2366,8 +2370,8 @@
       "pieceCount": 4,
       "glbShard": "alimentary-hepatobiliary_pancreas.glb",
       "source": "isa",
-      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
-      "descriptionSource": null
+      "description": "Đường dẫn mật ngoài gan gồm hai ống gan phải và trái hợp thành ống gan chung (dài 3 cm, Ø 5 mm), túi mật (dài ~8 cm, rộng nhất 3 cm), ống túi mật (dài 3 cm, Ø 3 mm) và ống mật chủ (4 đoạn: trên tá tràng, sau tá tràng, sau tụy, trong thành tá tràng).",
+      "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf · tr.2–3"
     },
     {
       "id": "FMA83563",
@@ -2477,7 +2481,7 @@
       "ta2Id": null,
       "nameEn": "wall of distal part of ileum",
       "nameLatin": null,
-      "nameVi": "Thành phần xa hồi tràng",
+      "nameVi": "Thành đoạn xa hồi tràng",
       "aliases": [
         "thanh phan xa hoi trang",
         "thành phần xa hồi tràng",
@@ -2501,7 +2505,7 @@
       "pieceCount": 1,
       "glbShard": "alimentary-small_intestine.glb",
       "source": "partof",
-      "description": "Thành phần xa hồi tràng (wall of distal part of ileum) — cấu trúc thuộc hệ tiêu hóa, phân nhóm mạch mạc treo & thành ống tiêu hóa, thuộc Phần xa hồi tràng.",
+      "description": "Thành đoạn xa hồi tràng (wall of distal part of ileum) — cấu trúc thuộc hệ tiêu hóa, phân nhóm mạch mạc treo & thành ống tiêu hóa, thuộc Phần xa hồi tràng.",
       "descriptionSource": "RASA Human Atlas (BodyParts3D 4.0 / FMA) & TA2"
     },
     {
@@ -2584,7 +2588,8 @@
         "ivc",
         "tinh mach chu duoi",
         "tm chu duoi",
-        "vena cava inferior"
+        "vena cava inferior",
+        "TMCD"
       ],
       "hint": "Nhận máu từ 3 tĩnh mạch gan, góp phần cố định gan",
       "system": "alimentary",
@@ -2626,7 +2631,7 @@
       "system": "alimentary",
       "region": "gi_vessels_walls",
       "layer": "deep",
-      "isCore": false,
+      "isCore": true,
       "isLeaf": true,
       "depth": 2,
       "parentId": null,
@@ -2661,7 +2666,7 @@
       "system": "alimentary",
       "region": "gi_vessels_walls",
       "layer": "deep",
-      "isCore": false,
+      "isCore": true,
       "isLeaf": true,
       "depth": 2,
       "parentId": null,
@@ -2695,7 +2700,7 @@
       "system": "alimentary",
       "region": "gi_vessels_walls",
       "layer": "deep",
-      "isCore": false,
+      "isCore": true,
       "isLeaf": true,
       "depth": 2,
       "parentId": null,
@@ -2863,8 +2868,8 @@
       "hint": "Nguồn tách ĐM thân tạng, ĐM mạc treo tràng trên và dưới",
       "system": "alimentary",
       "region": "gi_vessels_walls",
-      "layer": "deep",
-      "isCore": false,
+      "layer": "middle",
+      "isCore": true,
       "isLeaf": true,
       "depth": 2,
       "parentId": null,
@@ -2892,7 +2897,8 @@
         "arteria ileocolica",
         "dm hoi ket trang",
         "dong mach hoi ket trang",
-        "ileocolic artery"
+        "ileocolic artery",
+        "Động mạch hồi đại tràng"
       ],
       "hint": "Nhánh bờ phải ĐM mạc treo tràng trên đến manh tràng",
       "system": "alimentary",
@@ -2938,7 +2944,8 @@
         "arteria colica media",
         "dm ket trang giua",
         "dong mach ket trang giua",
-        "middle colic artery"
+        "middle colic artery",
+        "Động mạch đại tràng giữa"
       ],
       "hint": "Tạo cung mạch song song kết tràng ngang",
       "system": "alimentary",
@@ -2972,7 +2979,8 @@
         "arteria colica dextra",
         "dm ket trang phai",
         "dong mach ket trang phai",
-        "right colic artery"
+        "right colic artery",
+        "Động mạch đại tràng phải"
       ],
       "hint": "Đi đến góc phải kết tràng",
       "system": "alimentary",
@@ -3006,7 +3014,8 @@
         "arteria colica sinistra",
         "dm ket trang trai",
         "dong mach ket trang trai",
-        "left colic artery"
+        "left colic artery",
+        "Động mạch đại tràng trái"
       ],
       "hint": "Nhánh ĐM mạc treo tràng dưới nối ĐM kết tràng giữa",
       "system": "alimentary",
@@ -3039,7 +3048,9 @@
       "aliases": [
         "dm sigma",
         "dong mach ket trang xich ma",
-        "sigmoid artery"
+        "sigmoid artery",
+        "Động mạch đại tràng xích ma",
+        "Động mạch kết tràng sigma"
       ],
       "hint": "Nhánh ĐM mạc treo tràng dưới (2–4 nhánh)",
       "system": "alimentary",
@@ -3079,7 +3090,7 @@
       "system": "alimentary",
       "region": "gi_vessels_walls",
       "layer": "deep",
-      "isCore": false,
+      "isCore": true,
       "isLeaf": false,
       "depth": 1,
       "parentId": null,
@@ -3120,7 +3131,7 @@
       "system": "alimentary",
       "region": "gi_vessels_walls",
       "layer": "deep",
-      "isCore": false,
+      "isCore": true,
       "isLeaf": false,
       "depth": 1,
       "parentId": null,
@@ -3157,13 +3168,14 @@
         "dm mac treo trang tren",
         "dong mach mac treo trang tren",
         "sma",
-        "superior mesenteric artery"
+        "superior mesenteric artery",
+        "ĐM MTTT"
       ],
       "hint": "Tách dưới ĐM thân tạng 1 cm, ngang L1",
       "system": "alimentary",
       "region": "gi_vessels_walls",
       "layer": "deep",
-      "isCore": false,
+      "isCore": true,
       "isLeaf": false,
       "depth": 1,
       "parentId": null,
@@ -3223,7 +3235,7 @@
       "system": "alimentary",
       "region": "gi_vessels_walls",
       "layer": "deep",
-      "isCore": false,
+      "isCore": true,
       "isLeaf": true,
       "depth": 2,
       "parentId": null,
@@ -3606,7 +3618,7 @@
       "system": "alimentary",
       "region": "hepatobiliary_pancreas",
       "layer": "middle",
-      "isCore": false,
+      "isCore": true,
       "isLeaf": true,
       "depth": 2,
       "parentId": null,
@@ -3639,8 +3651,8 @@
       "hint": null,
       "system": "alimentary",
       "region": "hepatobiliary_pancreas",
-      "layer": "middle",
-      "isCore": false,
+      "layer": "superficial",
+      "isCore": true,
       "isLeaf": true,
       "depth": 2,
       "parentId": null,
@@ -3673,8 +3685,8 @@
       "hint": null,
       "system": "alimentary",
       "region": "hepatobiliary_pancreas",
-      "layer": "middle",
-      "isCore": false,
+      "layer": "superficial",
+      "isCore": true,
       "isLeaf": true,
       "depth": 2,
       "parentId": null,
@@ -3707,8 +3719,8 @@
       "hint": null,
       "system": "alimentary",
       "region": "hepatobiliary_pancreas",
-      "layer": "middle",
-      "isCore": false,
+      "layer": "superficial",
+      "isCore": true,
       "isLeaf": true,
       "depth": 2,
       "parentId": null,
@@ -3741,8 +3753,8 @@
       "hint": null,
       "system": "alimentary",
       "region": "hepatobiliary_pancreas",
-      "layer": "middle",
-      "isCore": false,
+      "layer": "superficial",
+      "isCore": true,
       "isLeaf": true,
       "depth": 2,
       "parentId": null,
@@ -3776,7 +3788,7 @@
       "system": "alimentary",
       "region": "hepatobiliary_pancreas",
       "layer": "middle",
-      "isCore": false,
+      "isCore": true,
       "isLeaf": true,
       "depth": 2,
       "parentId": null,
@@ -3809,8 +3821,8 @@
       "hint": null,
       "system": "alimentary",
       "region": "hepatobiliary_pancreas",
-      "layer": "middle",
-      "isCore": false,
+      "layer": "superficial",
+      "isCore": true,
       "isLeaf": false,
       "depth": 2,
       "parentId": null,
@@ -3917,8 +3929,8 @@
       "hint": "Nằm ở tầng trên ổ bụng bên trái, sát đuôi tụy",
       "system": "alimentary",
       "region": "hepatobiliary_pancreas",
-      "layer": "middle",
-      "isCore": false,
+      "layer": "superficial",
+      "isCore": true,
       "isLeaf": true,
       "depth": 2,
       "parentId": null,
@@ -4066,7 +4078,7 @@
       "system": "alimentary",
       "region": "hepatobiliary_pancreas",
       "layer": "deep",
-      "isCore": false,
+      "isCore": true,
       "isLeaf": true,
       "depth": 2,
       "parentId": null,
@@ -4099,7 +4111,7 @@
       "system": "alimentary",
       "region": "hepatobiliary_pancreas",
       "layer": "deep",
-      "isCore": false,
+      "isCore": true,
       "isLeaf": true,
       "depth": 2,
       "parentId": null,
@@ -4247,8 +4259,8 @@
       "pieceCount": 3,
       "glbShard": "alimentary-large_intestine.glb",
       "source": "partof",
-      "description": "Lớp cơ ruột già (muscle layer of large intestine) — cấu trúc thuộc hệ tiêu hóa, phân nhóm vùng chung, thuộc Thành ruột già.",
-      "descriptionSource": "RASA Human Atlas (BodyParts3D 4.0 / FMA) & TA2"
+      "description": "Cấu tạo thành ruột già gồm 5 lớp; trong đó cơ dọc tập trung thành 3 dải cơ dọc. Giữa các lớp cơ của ống tiêu hóa nói chung có đám rối thần kinh Auerbach.",
+      "descriptionSource": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf · tr.10–11; CẤU_TRÚC_VI_THỂ_CỦA_ỐNG_TIÊU_HÓA2.1.pdf"
     },
     {
       "id": "FMA7201",
@@ -4256,13 +4268,14 @@
       "ta2Id": "2963",
       "nameEn": "large intestine",
       "nameLatin": "Intestinum crassum",
-      "nameVi": "Ruột già (Đại tràng)",
+      "nameVi": "Ruột già (Kết tràng)",
       "aliases": [
         "dai trang",
         "intestinum crassum",
         "ket trang",
         "large intestine",
-        "ruot gia"
+        "ruot gia",
+        "Ruột già (Đại tràng)"
       ],
       "hint": "Đoạn cuối ống tiêu hóa có 3 dải cơ dọc",
       "system": "alimentary",
@@ -4305,9 +4318,11 @@
       "ta2Id": null,
       "nameEn": "segment of colon",
       "nameLatin": null,
-      "nameVi": "Đoạn của đại tràng",
+      "nameVi": "Đoạn kết tràng",
       "aliases": [
-        "segment of colon"
+        "segment of colon",
+        "Đoạn của đại tràng",
+        "Đoạn đại tràng"
       ],
       "hint": null,
       "system": "alimentary",
@@ -5116,8 +5131,8 @@
       "pieceCount": 1,
       "glbShard": "alimentary-hepatobiliary_pancreas.glb",
       "source": "isa",
-      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
-      "descriptionSource": null
+      "description": "Theo GS. Tôn Thất Tùng, gan được chia thành 5 phân thùy và 8 hạ phân thùy (bên: II–III, giữa: IV, trước: V–VIII, sau: VI–VII, đuôi: I). Lưu ý bài Siêu âm gan mật gộp hạ phân thùy I chung với IV vào phân thùy giữa gan trái.",
+      "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf · tr.2; CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf · tr.2"
     },
     {
       "id": "FMA14329",
@@ -5135,8 +5150,8 @@
       "hint": null,
       "system": "alimentary",
       "region": "liver_segments",
-      "layer": "deep",
-      "isCore": false,
+      "layer": "middle",
+      "isCore": true,
       "isLeaf": false,
       "depth": 2,
       "parentId": null,
@@ -5397,7 +5412,7 @@
       "system": "alimentary",
       "region": "liver_segments",
       "layer": "deep",
-      "isCore": false,
+      "isCore": true,
       "isLeaf": true,
       "depth": 2,
       "parentId": null,
@@ -5425,13 +5440,14 @@
         "right hepatic vein",
         "tinh mach gan phai",
         "tm gan phai",
-        "vena hepatica dextra"
+        "vena hepatica dextra",
+        "TM gan (P)"
       ],
       "hint": null,
       "system": "alimentary",
       "region": "liver_segments",
       "layer": "deep",
-      "isCore": false,
+      "isCore": true,
       "isLeaf": true,
       "depth": 2,
       "parentId": null,
@@ -5459,13 +5475,14 @@
         "left hepatic vein",
         "tinh mach gan trai",
         "tm gan trai",
-        "vena hepatica sinistra"
+        "vena hepatica sinistra",
+        "TM gan (T)"
       ],
       "hint": null,
       "system": "alimentary",
       "region": "liver_segments",
       "layer": "deep",
-      "isCore": false,
+      "isCore": true,
       "isLeaf": true,
       "depth": 2,
       "parentId": null,
@@ -5499,7 +5516,7 @@
       "system": "alimentary",
       "region": "liver_segments",
       "layer": "deep",
-      "isCore": false,
+      "isCore": true,
       "isLeaf": false,
       "depth": 1,
       "parentId": null,
@@ -6028,7 +6045,7 @@
       "system": "alimentary",
       "region": "liver_segments",
       "layer": "deep",
-      "isCore": false,
+      "isCore": true,
       "isLeaf": false,
       "depth": 1,
       "parentId": null,
@@ -6589,7 +6606,8 @@
       "nameVi": "Tuyến dưới hàm",
       "aliases": [
         "glandula submandibularis",
-        "submandibular gland"
+        "submandibular gland",
+        "Tuyến nước bọt dưới hàm"
       ],
       "hint": null,
       "system": "alimentary",
@@ -6611,8 +6629,8 @@
       "pieceCount": 2,
       "glbShard": "alimentary-mouth_pharynx.glb",
       "source": "isa",
-      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
-      "descriptionSource": null
+      "description": "Nằm ở tam giác dưới hàm, sát hõm dưới hàm mặt trong xương hàm dưới. Phần lớn nằm ở mặt nông cơ hàm móng, một mỏm nhỏ vòng bờ sau vào mặt sâu. Ống bài xuất xuất phát từ mỏm sâu, chạy ra trước vào trong đổ vào ổ miệng ở cục dưới lưỡi.",
+      "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf · tr.1"
     },
     {
       "id": "FMA59791",
@@ -6623,7 +6641,8 @@
       "nameVi": "Tuyến dưới lưỡi",
       "aliases": [
         "glandula sublingualis",
-        "sublingual gland"
+        "sublingual gland",
+        "Tuyến nước bọt dưới lưỡi"
       ],
       "hint": null,
       "system": "alimentary",
@@ -6645,8 +6664,8 @@
       "pieceCount": 2,
       "glbShard": "alimentary-mouth_pharynx.glb",
       "source": "isa",
-      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
-      "descriptionSource": null
+      "description": "Tuyến nước bọt lớn nhỏ nhất, nằm hai bên sàn miệng dưới lưỡi, sát hõm dưới lưỡi xương hàm dưới và trên mặt sâu cơ hàm móng. Có 5–15 ống tiết nhỏ đổ ở nếp dưới lưỡi; ống lớn nhất đổ ở cục dưới lưỡi cùng ống tuyến dưới hàm.",
+      "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf · tr.1"
     },
     {
       "id": "FMA9597",
@@ -6682,8 +6701,8 @@
       "pieceCount": 4,
       "glbShard": "alimentary-mouth_pharynx.glb",
       "source": "isa",
-      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
-      "descriptionSource": null
+      "description": "Các tuyến ngoại tiết bài tiết nước bọt vào khoang miệng. Ba đôi tuyến nước bọt lớn gồm tuyến mang tai (lớn nhất), tuyến dưới hàm và tuyến dưới lưỡi (nhỏ nhất).",
+      "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf · tr.1"
     },
     {
       "id": "FMA59788",
@@ -6719,8 +6738,8 @@
       "pieceCount": 4,
       "glbShard": "alimentary-mouth_pharynx.glb",
       "source": "isa",
-      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
-      "descriptionSource": null
+      "description": "Gồm ba đôi tuyến nước bọt chính: tuyến mang tai (đổ vào tiền đình miệng đối diện răng cối thứ 2 hàm trên), tuyến dưới hàm (đổ ở cục dưới lưỡi) và tuyến dưới lưỡi (5–15 ống nhỏ đổ ở nếp dưới lưỡi; ống lớn nhất đổ cùng ống tuyến dưới hàm ở cục dưới lưỡi).",
+      "descriptionSource": "ĐẠI_CƯƠNG_GIẢI_PHẪU_CÁC_TUYẾN_TIÊU_HÓA5.1.pdf · tr.1"
     },
     {
       "id": "FMA49184",
@@ -7411,13 +7430,15 @@
       "ta2Id": null,
       "nameEn": "taenia coli",
       "nameLatin": null,
-      "nameVi": "Dải cơ đại tràng",
+      "nameVi": "Dải cơ dọc kết tràng",
       "aliases": [
-        "taenia coli"
+        "taenia coli",
+        "Dải cơ đại tràng",
+        "Dải cơ dọc đại tràng"
       ],
       "hint": null,
       "system": "alimentary",
-      "region": "peritoneum",
+      "region": "large_intestine",
       "layer": "middle",
       "isCore": false,
       "isLeaf": false,
@@ -7437,8 +7458,8 @@
       "pieceCount": 3,
       "glbShard": "alimentary-large_intestine.glb",
       "source": "isa",
-      "description": "[Không có thông tin trong tài liệu / Chưa đủ dữ liệu xác thực]",
-      "descriptionSource": null
+      "description": "Ở ruột già, lớp cơ dọc không phân bố đều quanh thành mà tập trung thành 3 dải cơ dọc (dải tự do/dải sán, dải mạc treo và dải mạc nối).",
+      "descriptionSource": "GIẢI_PHẪU_MIỆNG_-_HẦU_-_THỰC_QUẢN1.2.pdf · tr.10–11"
     },
     {
       "id": "FMA14647",
@@ -7457,7 +7478,7 @@
       "system": "alimentary",
       "region": "peritoneum",
       "layer": "middle",
-      "isCore": false,
+      "isCore": true,
       "isLeaf": true,
       "depth": 2,
       "parentId": null,
@@ -7558,7 +7579,7 @@
       "system": "alimentary",
       "region": "peritoneum",
       "layer": "middle",
-      "isCore": false,
+      "isCore": true,
       "isLeaf": true,
       "depth": 2,
       "parentId": null,

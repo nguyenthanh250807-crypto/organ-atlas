@@ -22,10 +22,10 @@
       "id": "pt_h7_midgut_rotation_l1",
       "text": "Tá tràng",
       "box": {
-        "x": 0.32,
-        "y": 0.068,
-        "w": 0.092,
-        "h": 0.145
+        "x": 0.409,
+        "y": 0.118,
+        "w": 0.102,
+        "h": 0.116
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
       "core": true,
@@ -38,10 +38,10 @@
       "id": "pt_h7_midgut_rotation_l2",
       "text": "Tiểu tràng",
       "box": {
-        "x": 0.312,
-        "y": 0.235,
-        "w": 0.125,
-        "h": 0.075
+        "x": 0.3834,
+        "y": 0.3024,
+        "w": 0.1873,
+        "h": 0.0695
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
       "core": true,
@@ -54,10 +54,10 @@
       "id": "pt_h7_midgut_rotation_l3",
       "text": "Mặt cắt B",
       "box": {
-        "x": 0.295,
-        "y": 0.392,
-        "w": 0.132,
-        "h": 0.068
+        "x": 0.3605,
+        "y": 0.4718,
+        "w": 0.1613,
+        "h": 0.0661
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
       "core": true
@@ -66,10 +66,10 @@
       "id": "pt_h7_midgut_rotation_l4",
       "text": "Ống noãn hoàng",
       "box": {
-        "x": 0.065,
-        "y": 0.818,
-        "w": 0.088,
-        "h": 0.148
+        "x": 0.06,
+        "y": 0.875,
+        "w": 0.102,
+        "h": 0.106
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
       "core": true,
@@ -85,9 +85,9 @@
       "id": "pt_h7_midgut_rotation_l5",
       "text": "Động mạch chủ",
       "box": {
-        "x": 0.915,
+        "x": 0.9,
         "y": 0.058,
-        "w": 0.078,
+        "w": 0.094,
         "h": 0.118
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
@@ -104,10 +104,10 @@
       "id": "pt_h7_midgut_rotation_l6",
       "text": "Động mạch mạc treo tràng trên",
       "box": {
-        "x": 0.912,
+        "x": 0.896,
         "y": 0.258,
-        "w": 0.082,
-        "h": 0.118
+        "w": 0.098,
+        "h": 0.136
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
       "core": true,
@@ -124,10 +124,10 @@
       "id": "pt_h7_midgut_rotation_l7",
       "text": "Rốn",
       "box": {
-        "x": 0.588,
-        "y": 0.848,
-        "w": 0.058,
-        "h": 0.068
+        "x": 0.6143,
+        "y": 0.8236,
+        "w": 0.0741,
+        "h": 0.0498
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
       "core": true,
@@ -140,10 +140,10 @@
       "id": "pt_h7_midgut_rotation_l8",
       "text": "Túi thừa manh tràng",
       "box": {
-        "x": 0.708,
+        "x": 0.702,
         "y": 0.805,
-        "w": 0.158,
-        "h": 0.125
+        "w": 0.178,
+        "h": 0.128
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 6 (chú thích in sẵn trên hình)",
       "core": true,

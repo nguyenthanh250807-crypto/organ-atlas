@@ -128,7 +128,7 @@ export default function InfoCard({
 
   useEffect(() => {
     if (
-      cardTab === 'sections' &&
+      item &&
       sectionIndex === null &&
       !sectionIndexLoading &&
       sectionIndexError === null
@@ -136,7 +136,7 @@ export default function InfoCard({
       fetchSectionIndex();
     }
   }, [
-    cardTab,
+    item,
     sectionIndex,
     sectionIndexLoading,
     sectionIndexError,
@@ -227,7 +227,13 @@ export default function InfoCard({
           {item.id}
         </span>
         <span className="rounded bg-slate-800 px-1.5 py-0.5 text-slate-300">
-          {item.layer}
+          {item.layer === 'superficial'
+            ? 'Nông'
+            : item.layer === 'middle'
+              ? 'Giữa'
+              : item.layer === 'deep'
+                ? 'Sâu'
+                : item.layer}
         </span>
         <span className="rounded bg-slate-800 px-1.5 py-0.5 text-slate-300">
           Mảnh được chọn: {item.elementFiles.length}

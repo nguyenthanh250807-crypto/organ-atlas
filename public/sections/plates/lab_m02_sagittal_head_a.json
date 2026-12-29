@@ -1,0 +1,208 @@
+{
+  "plateId": "lab_m02_sagittal_head_a",
+  "title": "Mô hình lab 02 · Thiết đồ đứng dọc miệng – hầu – cơ dọc thực quản",
+  "image": "sections/images/lab_m02_sagittal_head_a.jpg",
+  "width": 1215,
+  "height": 1508,
+  "fmaIds": [
+    "FMA7131",
+    "FMA54640"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 2,
+  "labels": [
+    {
+      "id": "lab_m02_sagittal_head_a_l1",
+      "text": "Hạnh nhân hầu",
+      "box": {
+        "x": 0.19,
+        "y": 0.24,
+        "w": 0.19,
+        "h": 0.028
+      },
+      "core": true,
+      "sourceGroup": "Hầu",
+      "synonyms": [
+        "Hạnh nhân hầu (VA)",
+        "VA"
+      ]
+    },
+    {
+      "id": "lab_m02_sagittal_head_a_l2",
+      "text": "Gờ vòi",
+      "box": {
+        "x": 0.285,
+        "y": 0.268,
+        "w": 0.11,
+        "h": 0.026
+      },
+      "core": false,
+      "sourceGroup": "Hầu"
+    },
+    {
+      "id": "lab_m02_sagittal_head_a_l3",
+      "text": "Lỗ vòi tai",
+      "box": {
+        "x": 0.295,
+        "y": 0.296,
+        "w": 0.115,
+        "h": 0.03
+      },
+      "core": false,
+      "sourceGroup": "Hầu",
+      "synonyms": [
+        "Lỗ hầu của vòi tai"
+      ]
+    },
+    {
+      "id": "lab_m02_sagittal_head_a_l4",
+      "text": "Khẩu cái mềm",
+      "box": {
+        "x": 0.43,
+        "y": 0.29,
+        "w": 0.105,
+        "h": 0.075
+      },
+      "core": true,
+      "sourceGroup": "Miệng",
+      "fmaId": "FMA55021"
+    },
+    {
+      "id": "lab_m02_sagittal_head_a_l5",
+      "text": "Thân lưỡi",
+      "box": {
+        "x": 0.562,
+        "y": 0.278,
+        "w": 0.155,
+        "h": 0.032
+      },
+      "core": true,
+      "sourceGroup": "Lưỡi",
+      "synonyms": [
+        "Lưỡi"
+      ],
+      "fmaId": "FMA54640"
+    },
+    {
+      "id": "lab_m02_sagittal_head_a_l6",
+      "text": "Cơ cằm lưỡi",
+      "box": {
+        "x": 0.54,
+        "y": 0.34,
+        "w": 0.18,
+        "h": 0.03
+      },
+      "core": true,
+      "sourceGroup": "Lưỡi",
+      "fmaId": "FMA46690"
+    },
+    {
+      "id": "lab_m02_sagittal_head_a_l7",
+      "text": "Hạnh nhân lưỡi",
+      "box": {
+        "x": 0.535,
+        "y": 0.376,
+        "w": 0.18,
+        "h": 0.03
+      },
+      "core": true,
+      "sourceGroup": "Lưỡi"
+    },
+    {
+      "id": "lab_m02_sagittal_head_a_l8",
+      "text": "Cơ cằm móng",
+      "box": {
+        "x": 0.54,
+        "y": 0.408,
+        "w": 0.18,
+        "h": 0.03
+      },
+      "core": false,
+      "sourceGroup": "Lưỡi",
+      "note": "Nhãn có trên mô hình (ngoài 5 PDF tiêu hóa).",
+      "fmaId": "FMA46325"
+    },
+    {
+      "id": "lab_m02_sagittal_head_a_l9",
+      "text": "Hạnh nhân khẩu cái",
+      "box": {
+        "x": 0.165,
+        "y": 0.406,
+        "w": 0.25,
+        "h": 0.034
+      },
+      "core": true,
+      "sourceGroup": "Hầu",
+      "synonyms": [
+        "Amidan"
+      ]
+    },
+    {
+      "id": "lab_m02_sagittal_head_a_l10",
+      "text": "Cơ hàm móng",
+      "box": {
+        "x": 0.768,
+        "y": 0.438,
+        "w": 0.22,
+        "h": 0.034
+      },
+      "core": true,
+      "sourceGroup": "Miệng",
+      "fmaId": "FMA46320"
+    },
+    {
+      "id": "lab_m02_sagittal_head_a_l11",
+      "text": "Nắp thanh môn",
+      "box": {
+        "x": 0.29,
+        "y": 0.444,
+        "w": 0.175,
+        "h": 0.028
+      },
+      "core": true,
+      "sourceGroup": "Hầu",
+      "synonyms": [
+        "Sụn nắp thanh môn"
+      ]
+    },
+    {
+      "id": "lab_m02_sagittal_head_a_l12",
+      "text": "Hạ hầu",
+      "box": {
+        "x": 0.415,
+        "y": 0.47,
+        "w": 0.05,
+        "h": 0.076
+      },
+      "core": true,
+      "sourceGroup": "Hầu",
+      "synonyms": [
+        "Thanh hầu",
+        "Phần thanh quản của hầu"
+      ]
+    },
+    {
+      "id": "lab_m02_sagittal_head_a_l13",
+      "text": "Cơ dọc thực quản",
+      "box": {
+        "x": 0.068,
+        "y": 0.774,
+        "w": 0.29,
+        "h": 0.036
+      },
+      "core": true,
+      "sourceGroup": "Thực quản",
+      "synonyms": [
+        "Lớp cơ dọc thực quản",
+        "Lớp cơ thực quản"
+      ],
+      "note": "Bổ sung từ ảnh gốc — chi tiết trước đây chưa có trên Atlas 2D (PDF 1 gọi là lớp cơ dọc ở nông của lớp cơ thực quản)."
+    }
+  ]
+}

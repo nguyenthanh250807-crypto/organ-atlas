@@ -57,6 +57,22 @@ import { normalizeAnswer } from '../../utils/matching';
 import { loadMcqWriteExpPref, saveMcqWriteExpPref } from '../../utils/mcq';
 import { loadNameItSetupPref, saveNameItSetupPref } from '../../utils/nameItSetupPref';
 import {
+  MASK_SCOPE_OPTIONS,
+  MASK_THEME_OPTIONS,
+  getMaskColors,
+  isDarkBackgroundPlate,
+  isRecognizableLandmarkLabel,
+  loadEasyFirstPref,
+  loadMaskScope,
+  loadMaskTheme,
+  saveEasyFirstPref,
+  saveMaskScope,
+  saveMaskTheme,
+  shouldCoverBox,
+  type MaskScopeMode,
+  type MaskThemeId,
+} from '../../utils/maskStyle';
+import {
   clampNormalizedBox,
   clampNormalizedPoint,
   isLabelTestable,
@@ -385,6 +401,9 @@ export function PlateNameItWorkspace({
   // Mode & stage toggles
   const [mode, setMode] = useState<WorkspaceMode>(initialMode);
   const [hideLabels, setHideLabels] = useState<boolean>(isTestMode(initialMode));
+  const [maskTheme, setMaskTheme] = useState<MaskThemeId>(() => loadMaskTheme());
+  const [maskScope, setMaskScope] = useState<MaskScopeMode>(() => loadMaskScope());
+  const [easyFirst, setEasyFirst] = useState<boolean>(() => loadEasyFirstPref());
   const [showAllPins, setShowAllPins] = useState<boolean>(false);
   const [zoomModalOpen, setZoomModalOpen] = useState<boolean>(false);
   const [zoomScale, setZoomScale] = useState<number>(1);
@@ -649,12 +668,18 @@ export function PlateNameItWorkspace({
 
   // Sync setup preview order & default checked items whenever filteredPool changes
   useEffect(() => {
-    const ids = filteredPool.map((item) => item.id);
+    const orderedPool = easyFirst
+      ? [
+          ...filteredPool.filter((l) => isRecognizableLandmarkLabel(l.text) || l.core === true),
+          ...filteredPool.filter((l) => !(isRecognizableLandmarkLabel(l.text) || l.core === true)),
+        ]
+      : filteredPool;
+    const ids = orderedPool.map((item) => item.id);
     setSetupOrderIds(ids);
     const take = setupLimit === 'all' ? ids.length : Math.min(setupLimit, ids.length);
     setSetupCheckedIds(new Set(ids.slice(0, take)));
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [workingPlate.plateId, coreOnly, selectedSourceGroup, filteredPool.length]);
+  }, [workingPlate.plateId, coreOnly, selectedSourceGroup, filteredPool.length, easyFirst]);
 
   const orderedSetupLabels = useMemo(() => {
     const list: SectionLabel[] = [];
@@ -1666,8 +1691,14 @@ export function PlateNameItWorkspace({
                     nameItFeedback?.kind === 'skipped' ||
                     mcqSelectedOptionId !== null)));
 
+            const isLandmark = isRecognizableLandmarkLabel(label.text);
+            const allowedByScope = isTestMode(mode)
+              ? shouldCoverBox(maskScope, { isActive: isActiveQuestion, isLandmark })
+              : true;
+
             const isCovered =
               hideLabels &&
+              allowedByScope &&
               mode !== 'editor' &&
               !(mode === 'study' && studyRevealedIds[label.id]) &&
               !isRevealedInTest;
@@ -1679,19 +1710,16 @@ export function PlateNameItWorkspace({
             let strokeDasharray: string | undefined;
 
             if (isCovered) {
-              // 100% solid opaque cover — zero text leak
-              fill = '#111827';
+              // 100% solid opaque cover — zero text leak, gentle eye-friendly palette
+              const colors = getMaskColors(maskTheme, {
+                isActive: isActiveQuestion,
+                isSelected: isStudySelected,
+                isDarkBackground: isDarkBackgroundPlate(workingPlate),
+              });
+              fill = colors.fill;
               fillOpacity = 1;
-              if (isActiveQuestion) {
-                stroke = '#ef4444';
-                strokeWidth = 2.6;
-              } else if (isStudySelected) {
-                stroke = '#7DD1FF';
-                strokeWidth = 2.2;
-              } else {
-                stroke = '#334155';
-                strokeWidth = 1.2;
-              }
+              stroke = colors.stroke;
+              strokeWidth = isActiveQuestion ? 2.4 : isStudySelected ? 2.0 : 1.1;
             } else if (isTestMode(mode)) {
               if (outcome === 'correct') {
                 fill = '#22c55e';
@@ -3328,6 +3356,82 @@ export function PlateNameItWorkspace({
             >
               {hideLabels ? <EyeOff className="h-3.5 w-3.5" /> : <Eye className="h-3.5 w-3.5" />}
               Ẩn nhãn khi học: {hideLabels ? 'BẬT' : 'TẮT'}
+            </button>
+
+            {hideLabels && (
+              <>
+                <div
+                  className="inline-flex items-center gap-0.5 rounded-lg border border-slate-700/80 bg-[#0b0f17] px-1.5 py-1"
+                  title="Chọn che toàn bộ hay giữ hiện các mốc dễ nhận biết"
+                >
+                  {MASK_SCOPE_OPTIONS.map((opt) => (
+                    <button
+                      key={opt.id}
+                      type="button"
+                      onClick={() => {
+                        setMaskScope(opt.id);
+                        saveMaskScope(opt.id);
+                      }}
+                      title={opt.title}
+                      className={`rounded px-1.5 py-0.5 text-[10px] font-medium transition ${
+                        maskScope === opt.id
+                          ? 'bg-[#7DD1FF]/20 text-[#7DD1FF] ring-1 ring-[#7DD1FF]/60'
+                          : 'text-slate-400 hover:text-slate-200'
+                      }`}
+                    >
+                      {opt.label}
+                    </button>
+                  ))}
+                </div>
+
+                <div
+                  className="inline-flex items-center gap-1 rounded-lg border border-slate-700/80 bg-[#0b0f17] px-1.5 py-1"
+                  title="Đổi màu ô che nhãn cho dịu mắt"
+                >
+                  <span className="px-0.5 text-[10px] text-slate-400">Màu che:</span>
+                  {MASK_THEME_OPTIONS.map((opt) => (
+                    <button
+                      key={opt.id}
+                      type="button"
+                      onClick={() => {
+                        setMaskTheme(opt.id);
+                        saveMaskTheme(opt.id);
+                      }}
+                      title={opt.label}
+                      className={`inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-[10px] font-medium transition ${
+                        maskTheme === opt.id
+                          ? 'bg-slate-700/90 text-white ring-1 ring-[#7DD1FF]/70'
+                          : 'text-slate-400 hover:text-slate-200'
+                      }`}
+                    >
+                      <span
+                        className="h-2.5 w-2.5 rounded-sm border border-slate-500/60"
+                        style={{ backgroundColor: opt.swatch }}
+                      />
+                      <span className="hidden xl:inline">{opt.label}</span>
+                    </button>
+                  ))}
+                </div>
+              </>
+            )}
+
+            <button
+              type="button"
+              onClick={() => {
+                setEasyFirst((prev) => {
+                  const next = !prev;
+                  saveEasyFirstPref(next);
+                  return next;
+                });
+              }}
+              title="Ưu tiên hỏi các chi tiết dễ nhận biết / mốc chính trước"
+              className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-xs font-medium transition ${
+                easyFirst
+                  ? 'border-sky-400/50 bg-sky-500/15 text-sky-200'
+                  : 'border-slate-700 bg-[#0b0f17] text-slate-300 hover:border-slate-600'
+              }`}
+            >
+              Dễ trước: {easyFirst ? 'BẬT' : 'TẮT'}
             </button>
 
             <button

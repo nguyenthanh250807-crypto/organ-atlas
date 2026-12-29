@@ -13,6 +13,7 @@ const VALID_ATLAS_GROUPS = new Set([
   'histology',
   'embryology',
   'radiology',
+  'lab_models',
   'other_systems',
 ]);
 

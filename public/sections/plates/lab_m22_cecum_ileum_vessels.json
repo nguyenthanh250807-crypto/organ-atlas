@@ -1,0 +1,118 @@
+{
+  "plateId": "lab_m22_cecum_ileum_vessels",
+  "title": "Mô hình lab 22 · Manh tràng, kết tràng lên & ĐM hồi kết tràng (MT2)",
+  "image": "sections/images/lab_m22_cecum_ileum_vessels.jpg",
+  "width": 1240,
+  "height": 1586,
+  "fmaIds": [
+    "FMA14541",
+    "FMA14545"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 23,
+  "labels": [
+    {
+      "id": "lab_m22_cecum_ileum_vessels_l1",
+      "text": "Kết tràng lên",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Ruột già",
+      "pin": {
+        "x": 0.32,
+        "y": 0.25
+      },
+      "synonyms": [
+        "Đại tràng lên"
+      ],
+      "fmaId": "FMA14545"
+    },
+    {
+      "id": "lab_m22_cecum_ileum_vessels_l2",
+      "text": "Manh tràng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Ruột già",
+      "pin": {
+        "x": 0.32,
+        "y": 0.72
+      },
+      "fmaId": "FMA14541"
+    },
+    {
+      "id": "lab_m22_cecum_ileum_vessels_l3",
+      "text": "Dải cơ dọc",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Ruột già",
+      "pin": {
+        "x": 0.33,
+        "y": 0.42
+      },
+      "synonyms": [
+        "3 dải cơ dọc"
+      ]
+    },
+    {
+      "id": "lab_m22_cecum_ileum_vessels_l4",
+      "text": "Túi thừa mạc nối",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Ruột già",
+      "pin": {
+        "x": 0.285,
+        "y": 0.38
+      },
+      "synonyms": [
+        "Bờm mỡ ruột thừa"
+      ]
+    },
+    {
+      "id": "lab_m22_cecum_ileum_vessels_l5",
+      "text": "Đoạn cuối hồi tràng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Ruột non",
+      "pin": {
+        "x": 0.62,
+        "y": 0.68
+      },
+      "synonyms": [
+        "Hồi tràng"
+      ],
+      "fmaId": "FMA7208"
+    },
+    {
+      "id": "lab_m22_cecum_ileum_vessels_l6",
+      "text": "Động mạch hồi kết tràng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Mạch máu tiêu hóa",
+      "pin": {
+        "x": 0.555,
+        "y": 0.43
+      },
+      "synonyms": [
+        "ĐM hồi kết tràng",
+        "ĐM hồi đại tràng"
+      ],
+      "fmaId": "FMA14815"
+    },
+    {
+      "id": "lab_m22_cecum_ileum_vessels_l7",
+      "text": "Cung mạch kết tràng phải",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Mạch máu tiêu hóa",
+      "pin": {
+        "x": 0.67,
+        "y": 0.39
+      }
+    }
+  ]
+}

@@ -21,10 +21,10 @@
       "id": "nqq2_biliary_extrahepatic_l1",
       "text": "Ống gan phải",
       "box": {
-        "x": 0.688,
-        "y": 0.085,
-        "w": 0.145,
-        "h": 0.036
+        "x": 0.7012,
+        "y": 0.1431,
+        "w": 0.1509,
+        "h": 0.0465
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 149 (PDF tr. 150, Hình 37.11)",
       "core": true,
@@ -37,10 +37,10 @@
       "id": "nqq2_biliary_extrahepatic_l2",
       "text": "Ống gan trái",
       "box": {
-        "x": 0.708,
-        "y": 0.15,
-        "w": 0.132,
-        "h": 0.036
+        "x": 0.6937,
+        "y": 0.1916,
+        "w": 0.1406,
+        "h": 0.0465
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 149 (PDF tr. 150, Hình 37.11)",
       "core": true,
@@ -53,10 +53,10 @@
       "id": "nqq2_biliary_extrahepatic_l3",
       "text": "Cổ túi mật",
       "box": {
-        "x": 0.112,
-        "y": 0.18,
-        "w": 0.118,
-        "h": 0.036
+        "x": 0.1213,
+        "y": 0.2202,
+        "w": 0.1209,
+        "h": 0.0396
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 149 (PDF tr. 150, Hình 37.11)",
       "core": true,
@@ -69,10 +69,10 @@
       "id": "nqq2_biliary_extrahepatic_l4",
       "text": "Ống túi mật",
       "box": {
-        "x": 0.11,
-        "y": 0.27,
-        "w": 0.125,
-        "h": 0.036
+        "x": 0.1213,
+        "y": 0.2858,
+        "w": 0.1324,
+        "h": 0.046
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 149 (PDF tr. 150, Hình 37.11)",
       "core": true,
@@ -85,10 +85,10 @@
       "id": "nqq2_biliary_extrahepatic_l5",
       "text": "Ống gan chung",
       "box": {
-        "x": 0.692,
-        "y": 0.27,
-        "w": 0.158,
-        "h": 0.036
+        "x": 0.7017,
+        "y": 0.2935,
+        "w": 0.1679,
+        "h": 0.0465
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 149 (PDF tr. 150, Hình 37.11)",
       "core": true,
@@ -101,10 +101,10 @@
       "id": "nqq2_biliary_extrahepatic_l6",
       "text": "Thân túi mật",
       "box": {
-        "x": 0.085,
-        "y": 0.372,
-        "w": 0.138,
-        "h": 0.036
+        "x": 0.1156,
+        "y": 0.369,
+        "w": 0.141,
+        "h": 0.038
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 149 (PDF tr. 150, Hình 37.11)",
       "core": true,
@@ -117,10 +117,10 @@
       "id": "nqq2_biliary_extrahepatic_l7",
       "text": "Đáy túi mật",
       "box": {
-        "x": 0.085,
-        "y": 0.455,
-        "w": 0.132,
-        "h": 0.036
+        "x": 0.1069,
+        "y": 0.4474,
+        "w": 0.1324,
+        "h": 0.038
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 149 (PDF tr. 150, Hình 37.11)",
       "core": true,
@@ -133,10 +133,10 @@
       "id": "nqq2_biliary_extrahepatic_l8",
       "text": "Ống mật chủ",
       "box": {
-        "x": 0.652,
-        "y": 0.495,
-        "w": 0.145,
-        "h": 0.036
+        "x": 0.7032,
+        "y": 0.5066,
+        "w": 0.1439,
+        "h": 0.0444
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 149 (PDF tr. 150, Hình 37.11)",
       "core": true,
@@ -149,10 +149,10 @@
       "id": "nqq2_biliary_extrahepatic_l9",
       "text": "Cơ vòng gan tụy",
       "box": {
-        "x": 0.728,
-        "y": 0.642,
-        "w": 0.185,
-        "h": 0.038
+        "x": 0.7044,
+        "y": 0.6487,
+        "w": 0.1798,
+        "h": 0.0465
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 149 (PDF tr. 150, Hình 37.11)",
       "core": true,
@@ -168,10 +168,10 @@
       "id": "nqq2_biliary_extrahepatic_l10",
       "text": "Nhú tá lớn",
       "box": {
-        "x": 0.118,
-        "y": 0.742,
-        "w": 0.125,
-        "h": 0.036
+        "x": 0.1227,
+        "y": 0.7034,
+        "w": 0.1195,
+        "h": 0.0348
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 149 (PDF tr. 150, Hình 37.11)",
       "core": true,
@@ -184,10 +184,10 @@
       "id": "nqq2_biliary_extrahepatic_l11",
       "text": "Bóng gan tụy",
       "box": {
-        "x": 0.228,
-        "y": 0.878,
-        "w": 0.158,
-        "h": 0.038
+        "x": 0.3224,
+        "y": 0.8073,
+        "w": 0.1473,
+        "h": 0.0465
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 149 (PDF tr. 150, Hình 37.11)",
       "core": true,
@@ -203,10 +203,10 @@
       "id": "nqq2_biliary_extrahepatic_l12",
       "text": "Ống tụy chính",
       "box": {
-        "x": 0.482,
-        "y": 0.892,
-        "w": 0.148,
-        "h": 0.038
+        "x": 0.5049,
+        "y": 0.8218,
+        "w": 0.154,
+        "h": 0.0444
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 149 (PDF tr. 150, Hình 37.11)",
       "core": true,

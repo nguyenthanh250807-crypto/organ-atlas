@@ -21,10 +21,10 @@
       "id": "pt_h3_duodenum_l1",
       "text": "Ruột họng",
       "box": {
-        "x": 0.28,
-        "y": 0.062,
-        "w": 0.138,
-        "h": 0.052
+        "x": 0.3113,
+        "y": 0.0936,
+        "w": 0.1557,
+        "h": 0.0433
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 3 (chú thích in sẵn trên hình)",
       "core": true,
@@ -37,9 +37,9 @@
       "id": "pt_h3_duodenum_l2",
       "text": "Túi thừa khí – phế quản",
       "box": {
-        "x": 0.378,
-        "y": 0.135,
-        "w": 0.118,
+        "x": 0.386,
+        "y": 0.154,
+        "w": 0.128,
         "h": 0.118
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 3 (chú thích in sẵn trên hình)",
@@ -56,10 +56,10 @@
       "id": "pt_h3_duodenum_l3",
       "text": "Thực quản (A)",
       "box": {
-        "x": 0.415,
-        "y": 0.262,
-        "w": 0.088,
-        "h": 0.088
+        "x": 0.422,
+        "y": 0.282,
+        "w": 0.082,
+        "h": 0.074
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 3 (chú thích in sẵn trên hình)",
       "core": true,
@@ -75,10 +75,10 @@
       "id": "pt_h3_duodenum_l4",
       "text": "Dạ dày",
       "box": {
-        "x": 0.432,
-        "y": 0.365,
-        "w": 0.098,
-        "h": 0.055
+        "x": 0.4198,
+        "y": 0.3807,
+        "w": 0.1115,
+        "h": 0.0443
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 3 (chú thích in sẵn trên hình)",
       "core": true,
@@ -91,10 +91,10 @@
       "id": "pt_h3_duodenum_l5",
       "text": "Hố miệng",
       "box": {
-        "x": 0.012,
-        "y": 0.368,
-        "w": 0.105,
-        "h": 0.048
+        "x": 0.004,
+        "y": 0.362,
+        "w": 0.106,
+        "h": 0.044
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 3 (chú thích in sẵn trên hình)",
       "core": true,
@@ -107,10 +107,10 @@
       "id": "pt_h3_duodenum_l6",
       "text": "Gan",
       "box": {
-        "x": 0.135,
-        "y": 0.442,
-        "w": 0.052,
-        "h": 0.038
+        "x": 0.142,
+        "y": 0.434,
+        "w": 0.056,
+        "h": 0.036
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 3 (chú thích in sẵn trên hình)",
       "core": true,
@@ -124,9 +124,9 @@
       "text": "Túi mật",
       "box": {
         "x": 0.128,
-        "y": 0.495,
+        "y": 0.486,
         "w": 0.078,
-        "h": 0.042
+        "h": 0.046
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 3 (chú thích in sẵn trên hình)",
       "core": true,
@@ -139,10 +139,10 @@
       "id": "pt_h3_duodenum_l8",
       "text": "Tụy",
       "box": {
-        "x": 0.422,
-        "y": 0.502,
-        "w": 0.052,
-        "h": 0.048
+        "x": 0.4136,
+        "y": 0.5057,
+        "w": 0.0669,
+        "h": 0.0452
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 3 (chú thích in sẵn trên hình)",
       "core": true,
@@ -155,10 +155,10 @@
       "id": "pt_h3_duodenum_l9",
       "text": "Quai ruột nguyên thủy",
       "box": {
-        "x": 0.405,
-        "y": 0.585,
-        "w": 0.118,
-        "h": 0.078
+        "x": 0.3949,
+        "y": 0.5789,
+        "w": 0.1421,
+        "h": 0.0873
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 3 (chú thích in sẵn trên hình)",
       "core": true,
@@ -174,10 +174,10 @@
       "id": "pt_h3_duodenum_l10",
       "text": "Ruột sau",
       "box": {
-        "x": 0.365,
-        "y": 0.785,
-        "w": 0.118,
-        "h": 0.048
+        "x": 0.3534,
+        "y": 0.7977,
+        "w": 0.1354,
+        "h": 0.0413
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 3 (chú thích in sẵn trên hình)",
       "core": true,
@@ -190,9 +190,9 @@
       "id": "pt_h3_duodenum_l11",
       "text": "Ổ nhớp",
       "box": {
-        "x": 0.068,
-        "y": 0.718,
-        "w": 0.095,
+        "x": 0.062,
+        "y": 0.758,
+        "w": 0.108,
         "h": 0.048
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 3 (chú thích in sẵn trên hình)",
@@ -206,10 +206,10 @@
       "id": "pt_h3_duodenum_l12",
       "text": "Bàng quang",
       "box": {
-        "x": 0.542,
-        "y": 0.71,
-        "w": 0.125,
-        "h": 0.048
+        "x": 0.5128,
+        "y": 0.702,
+        "w": 0.1603,
+        "h": 0.0413
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 3 (chú thích in sẵn trên hình)",
       "core": true,
@@ -222,10 +222,10 @@
       "id": "pt_h3_duodenum_l13",
       "text": "Màng nhớp",
       "box": {
-        "x": 0.532,
-        "y": 0.812,
-        "w": 0.125,
-        "h": 0.048
+        "x": 0.5174,
+        "y": 0.7918,
+        "w": 0.1495,
+        "h": 0.0463
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 3 (chú thích in sẵn trên hình)",
       "core": true,
@@ -239,9 +239,9 @@
       "text": "Túi họng",
       "box": {
         "x": 0.84,
-        "y": 0.015,
-        "w": 0.105,
-        "h": 0.048
+        "y": 0.056,
+        "w": 0.114,
+        "h": 0.042
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 3 (chú thích in sẵn trên hình)",
       "core": true,
@@ -254,10 +254,10 @@
       "id": "pt_h3_duodenum_l15",
       "text": "Phình tim",
       "box": {
-        "x": 0.692,
-        "y": 0.44,
-        "w": 0.115,
-        "h": 0.048
+        "x": 0.69,
+        "y": 0.436,
+        "w": 0.12,
+        "h": 0.042
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 3 (chú thích in sẵn trên hình)",
       "core": true,

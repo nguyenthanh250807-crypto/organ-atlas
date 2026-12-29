@@ -1,0 +1,116 @@
+{
+  "plateId": "lab_m09_small_large_ant",
+  "title": "Mô hình lab 09 · Ruột non & cửa sổ mở manh tràng",
+  "image": "sections/images/lab_m09_small_large_ant.jpg",
+  "width": 1240,
+  "height": 893,
+  "fmaIds": [
+    "FMA7200",
+    "FMA14541"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 10,
+  "labels": [
+    {
+      "id": "lab_m09_small_large_ant_l1",
+      "text": "Kết tràng ngang",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Ruột già",
+      "pin": {
+        "x": 0.48,
+        "y": 0.085
+      },
+      "synonyms": [
+        "Đại tràng ngang"
+      ],
+      "fmaId": "FMA14546"
+    },
+    {
+      "id": "lab_m09_small_large_ant_l2",
+      "text": "Dải cơ dọc",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Ruột già",
+      "pin": {
+        "x": 0.6,
+        "y": 0.058
+      },
+      "synonyms": [
+        "3 dải cơ dọc"
+      ]
+    },
+    {
+      "id": "lab_m09_small_large_ant_l3",
+      "text": "Hỗng tràng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Ruột non",
+      "pin": {
+        "x": 0.45,
+        "y": 0.33
+      },
+      "fmaId": "FMA7207"
+    },
+    {
+      "id": "lab_m09_small_large_ant_l4",
+      "text": "Hồi tràng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Ruột non",
+      "pin": {
+        "x": 0.56,
+        "y": 0.7
+      },
+      "fmaId": "FMA7208"
+    },
+    {
+      "id": "lab_m09_small_large_ant_l5",
+      "text": "Manh tràng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Ruột già",
+      "pin": {
+        "x": 0.28,
+        "y": 0.67
+      },
+      "fmaId": "FMA14541"
+    },
+    {
+      "id": "lab_m09_small_large_ant_l6",
+      "text": "Lỗ ruột thừa / Ruột thừa",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Ruột già",
+      "pin": {
+        "x": 0.312,
+        "y": 0.805
+      },
+      "synonyms": [
+        "Ruột thừa"
+      ],
+      "fmaId": "FMA14542"
+    },
+    {
+      "id": "lab_m09_small_large_ant_l7",
+      "text": "Kết tràng xuống",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Ruột già",
+      "pin": {
+        "x": 0.75,
+        "y": 0.82
+      },
+      "synonyms": [
+        "Đại tràng xuống"
+      ],
+      "fmaId": "FMA14547"
+    }
+  ]
+}

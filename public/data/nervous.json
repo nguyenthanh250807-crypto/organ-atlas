@@ -1138,7 +1138,7 @@
       "pieceCount": 1,
       "glbShard": "nervous-overview.glb",
       "source": "partof",
-      "description": "Cuống tùng (habenula) (habenula · Latin: Habenula) — cấu trúc thuộc hệ thần kinh trung ương hoặc ngoại biên, phân nhóm tổng quan hệ, thuộc Vùng trên đồi (thượng đồi).",
+      "description": "Cuống tùng (habenula) (habenula) (habenula · Latin: Habenula) — cấu trúc thuộc hệ thần kinh trung ương hoặc ngoại biên, phân nhóm tổng quan hệ, thuộc Vùng trên đồi (thượng đồi).",
       "descriptionSource": "RASA Human Atlas (BodyParts3D 4.0 / FMA) & TA2"
     },
     {
@@ -10180,9 +10180,10 @@
       "ta2Id": null,
       "nameEn": "basicranial part of head proper",
       "nameLatin": null,
-      "nameVi": "Phần nền sọ của đầu",
+      "nameVi": "Phần nền sọ của đầu (chính danh)",
       "aliases": [
-        "basicranial part of head proper"
+        "basicranial part of head proper",
+        "Phần nền sọ của đầu"
       ],
       "hint": null,
       "system": "nervous",
@@ -10446,9 +10447,10 @@
       "ta2Id": null,
       "nameEn": "organ component of neuraxis",
       "nameLatin": null,
-      "nameVi": "Thành phần cơ quan trục thần kinh",
+      "nameVi": "Cấu trúc thuộc trục thần kinh",
       "aliases": [
-        "organ component of neuraxis"
+        "organ component of neuraxis",
+        "Thành phần cơ quan trục thần kinh"
       ],
       "hint": null,
       "system": "nervous",

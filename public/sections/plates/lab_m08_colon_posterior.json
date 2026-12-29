@@ -1,0 +1,120 @@
+{
+  "plateId": "lab_m08_colon_posterior",
+  "title": "Mô hình lab 08 · Mặt sau khung kết tràng & mạc treo (KM7)",
+  "image": "sections/images/lab_m08_colon_posterior.jpg",
+  "width": 1240,
+  "height": 893,
+  "fmaIds": [
+    "FMA14545",
+    "FMA14546",
+    "FMA14547"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 9,
+  "labels": [
+    {
+      "id": "lab_m08_colon_posterior_l1",
+      "text": "Kết tràng xuống",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Ruột già",
+      "pin": {
+        "x": 0.25,
+        "y": 0.38
+      },
+      "synonyms": [
+        "Đại tràng xuống"
+      ],
+      "fmaId": "FMA14547"
+    },
+    {
+      "id": "lab_m08_colon_posterior_l2",
+      "text": "Kết tràng ngang",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Ruột già",
+      "pin": {
+        "x": 0.52,
+        "y": 0.145
+      },
+      "synonyms": [
+        "Đại tràng ngang"
+      ],
+      "fmaId": "FMA14546"
+    },
+    {
+      "id": "lab_m08_colon_posterior_l3",
+      "text": "Kết tràng lên",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Ruột già",
+      "pin": {
+        "x": 0.79,
+        "y": 0.38
+      },
+      "synonyms": [
+        "Đại tràng lên"
+      ],
+      "fmaId": "FMA14545"
+    },
+    {
+      "id": "lab_m08_colon_posterior_l4",
+      "text": "Mạc treo kết tràng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Phúc mạc – Mạc treo",
+      "pin": {
+        "x": 0.39,
+        "y": 0.42
+      },
+      "synonyms": [
+        "Mạc treo"
+      ]
+    },
+    {
+      "id": "lab_m08_colon_posterior_l5",
+      "text": "Dải cơ dọc",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Ruột già",
+      "pin": {
+        "x": 0.845,
+        "y": 0.42
+      },
+      "synonyms": [
+        "3 dải cơ dọc"
+      ]
+    },
+    {
+      "id": "lab_m08_colon_posterior_l6",
+      "text": "Bó mạch mạc treo tràng trên",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Mạch máu tiêu hóa",
+      "pin": {
+        "x": 0.505,
+        "y": 0.455
+      },
+      "synonyms": [
+        "ĐM và TM mạc treo tràng trên"
+      ]
+    },
+    {
+      "id": "lab_m08_colon_posterior_l7",
+      "text": "Đoạn cuối kết tràng (cắt)",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Ruột già",
+      "pin": {
+        "x": 0.49,
+        "y": 0.78
+      }
+    }
+  ]
+}

@@ -574,6 +574,7 @@ export function Atlas2DApp({ plateId, highlightLabelId = null }: Atlas2DAppProps
       histology: 0,
       embryology: 0,
       radiology: 0,
+      lab_models: 0,
       other_systems: 0,
     };
     for (const item of allSummaries) {
@@ -1185,14 +1186,23 @@ export function Atlas2DApp({ plateId, highlightLabelId = null }: Atlas2DAppProps
                     Học giải phẫu, mô học, phôi thai và CĐHA qua hình ảnh 2D độc lập (tiến độ lưu riêng).
                   </p>
                 </div>
-                <a
-                  href={`#/atlas-2d/quiz${selectedGroup !== 'ALL' ? `?group=${encodeURIComponent(selectedGroup)}` : ''}`}
-                  className="inline-flex items-center gap-1.5 rounded-xl bg-amber-400 px-3.5 py-2 text-xs font-bold text-slate-950 shadow-lg shadow-amber-500/15 transition hover:bg-amber-300"
-                >
-                  <Sparkles className="h-3.5 w-3.5" />
-                  Bổ sung 2D · Chạy Name It liên tục
-                  {selectedGroup !== 'ALL' ? ' (nhóm đang lọc)' : ''}
-                </a>
+                <div className="flex flex-wrap items-center gap-2">
+                  <a
+                    href={`#/atlas-2d/quiz${selectedGroup !== 'ALL' ? `?group=${encodeURIComponent(selectedGroup)}` : ''}`}
+                    className="inline-flex items-center gap-1.5 rounded-xl bg-amber-400 px-3.5 py-2 text-xs font-bold text-slate-950 shadow-lg shadow-amber-500/15 transition hover:bg-amber-300"
+                  >
+                    <Sparkles className="h-3.5 w-3.5" />
+                    Bổ sung 2D · Chạy Name It liên tục
+                    {selectedGroup !== 'ALL' ? ' (nhóm đang lọc)' : ''}
+                  </a>
+                  <a
+                    href="#/atlas-2d/masking"
+                    className="inline-flex items-center gap-1.5 rounded-xl border border-teal-400/50 bg-teal-500/15 px-3.5 py-2 text-xs font-bold text-teal-200 transition hover:bg-teal-500/25"
+                  >
+                    <Layers className="h-3.5 w-3.5 text-teal-300" />
+                    Masking Studio · Mô hình lab (22)
+                  </a>
+                </div>
               </div>
 
               <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">

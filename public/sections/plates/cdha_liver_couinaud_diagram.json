@@ -26,10 +26,10 @@
       "id": "cdha_liver_couinaud_diagram_l1",
       "text": "Tĩnh mạch gan phải",
       "box": {
-        "x": 0.058,
-        "y": 0.052,
-        "w": 0.168,
-        "h": 0.036
+        "x": 0.04,
+        "y": 0.088,
+        "w": 0.195,
+        "h": 0.046
       },
       "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
       "core": true,
@@ -46,10 +46,10 @@
       "id": "cdha_liver_couinaud_diagram_l2",
       "text": "Tĩnh mạch gan giữa",
       "box": {
-        "x": 0.478,
-        "y": 0.068,
-        "w": 0.178,
-        "h": 0.036
+        "x": 0.466,
+        "y": 0.098,
+        "w": 0.21,
+        "h": 0.044
       },
       "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
       "core": true,
@@ -66,10 +66,10 @@
       "id": "cdha_liver_couinaud_diagram_l3",
       "text": "Tĩnh mạch gan trái",
       "box": {
-        "x": 0.768,
-        "y": 0.118,
-        "w": 0.162,
-        "h": 0.036
+        "x": 0.722,
+        "y": 0.152,
+        "w": 0.18,
+        "h": 0.046
       },
       "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
       "core": true,
@@ -86,10 +86,10 @@
       "id": "cdha_liver_couinaud_diagram_l4",
       "text": "Hạ phân thùy I",
       "box": {
-        "x": 0.455,
-        "y": 0.618,
-        "w": 0.042,
-        "h": 0.052
+        "x": 0.452,
+        "y": 0.598,
+        "w": 0.038,
+        "h": 0.056
       },
       "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
       "core": true,
@@ -103,10 +103,10 @@
       "id": "cdha_liver_couinaud_diagram_l5",
       "text": "Hạ phân thùy II",
       "box": {
-        "x": 0.778,
-        "y": 0.328,
-        "w": 0.058,
-        "h": 0.055
+        "x": 0.78,
+        "y": 0.338,
+        "w": 0.052,
+        "h": 0.054
       },
       "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
       "core": true,
@@ -119,10 +119,10 @@
       "id": "cdha_liver_couinaud_diagram_l6",
       "text": "Hạ phân thùy III",
       "box": {
-        "x": 0.788,
-        "y": 0.482,
-        "w": 0.068,
-        "h": 0.055
+        "x": 0.794,
+        "y": 0.487,
+        "w": 0.064,
+        "h": 0.054
       },
       "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
       "core": true,
@@ -135,10 +135,10 @@
       "id": "cdha_liver_couinaud_diagram_l7",
       "text": "Hạ phân thùy IV",
       "box": {
-        "x": 0.555,
-        "y": 0.478,
-        "w": 0.062,
-        "h": 0.055
+        "x": 0.538,
+        "y": 0.464,
+        "w": 0.068,
+        "h": 0.058
       },
       "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
       "core": true,
@@ -151,10 +151,10 @@
       "id": "cdha_liver_couinaud_diagram_l8",
       "text": "Hạ phân thùy V",
       "box": {
-        "x": 0.326,
-        "y": 0.665,
-        "w": 0.048,
-        "h": 0.052
+        "x": 0.324,
+        "y": 0.654,
+        "w": 0.052,
+        "h": 0.056
       },
       "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
       "core": true,
@@ -167,10 +167,10 @@
       "id": "cdha_liver_couinaud_diagram_l9",
       "text": "Hạ phân thùy VI",
       "box": {
-        "x": 0.15,
-        "y": 0.772,
-        "w": 0.062,
-        "h": 0.052
+        "x": 0.146,
+        "y": 0.808,
+        "w": 0.064,
+        "h": 0.056
       },
       "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
       "core": true,
@@ -183,10 +183,10 @@
       "id": "cdha_liver_couinaud_diagram_l10",
       "text": "Hạ phân thùy VII",
       "box": {
-        "x": 0.105,
-        "y": 0.402,
-        "w": 0.075,
-        "h": 0.055
+        "x": 0.102,
+        "y": 0.434,
+        "w": 0.078,
+        "h": 0.054
       },
       "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
       "core": true,
@@ -199,10 +199,10 @@
       "id": "cdha_liver_couinaud_diagram_l11",
       "text": "Hạ phân thùy VIII",
       "box": {
-        "x": 0.285,
-        "y": 0.258,
-        "w": 0.088,
-        "h": 0.052
+        "x": 0.272,
+        "y": 0.246,
+        "w": 0.096,
+        "h": 0.054
       },
       "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
       "core": true,
@@ -215,10 +215,10 @@
       "id": "cdha_liver_couinaud_diagram_l12",
       "text": "Dây chằng liềm",
       "box": {
-        "x": 0.742,
-        "y": 0.732,
-        "w": 0.168,
-        "h": 0.036
+        "x": 0.758,
+        "y": 0.73,
+        "w": 0.205,
+        "h": 0.052
       },
       "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
       "core": true,
@@ -234,10 +234,10 @@
       "id": "cdha_liver_couinaud_diagram_l13",
       "text": "Tĩnh mạch cửa",
       "box": {
-        "x": 0.518,
-        "y": 0.842,
-        "w": 0.125,
-        "h": 0.042
+        "x": 0.542,
+        "y": 0.85,
+        "w": 0.122,
+        "h": 0.04
       },
       "source": "CÁC_PHƯƠNG_PHÁP_CHẨN_ĐOÁN_HÌNH_ẢNH_HỆ_TIÊU_HÓA_KHÁC9.2.pdf, tr. 2",
       "core": true,

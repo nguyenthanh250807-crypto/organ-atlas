@@ -18,10 +18,10 @@
       "id": "pt_h2_stomach_rotation_l1",
       "text": "Dây thần kinh lang thang phải và trái",
       "box": {
-        "x": 0.002,
-        "y": 0.002,
-        "w": 0.132,
-        "h": 0.225
+        "x": 0.0,
+        "y": 0.0,
+        "w": 0.118,
+        "h": 0.168
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 2 (chú thích in sẵn trên hình)",
       "core": true,
@@ -34,10 +34,10 @@
       "id": "pt_h2_stomach_rotation_l2",
       "text": "Mạc treo tràng sau",
       "box": {
-        "x": 0.185,
-        "y": 0.012,
-        "w": 0.105,
-        "h": 0.125
+        "x": 0.1799,
+        "y": 0.0192,
+        "w": 0.1077,
+        "h": 0.1167
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 2 (chú thích in sẵn trên hình)",
       "core": true
@@ -46,10 +46,10 @@
       "id": "pt_h2_stomach_rotation_l3",
       "text": "Mạc treo tràng trước",
       "box": {
-        "x": 0.002,
-        "y": 0.23,
-        "w": 0.095,
-        "h": 0.178
+        "x": 0.0,
+        "y": 0.238,
+        "w": 0.108,
+        "h": 0.165
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 2 (chú thích in sẵn trên hình)",
       "core": true
@@ -59,9 +59,9 @@
       "text": "Khuyết tâm vị",
       "box": {
         "x": 0.758,
-        "y": 0.032,
-        "w": 0.165,
-        "h": 0.068
+        "y": 0.025,
+        "w": 0.155,
+        "h": 0.074
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 2 (chú thích in sẵn trên hình)",
       "core": true,
@@ -74,10 +74,10 @@
       "id": "pt_h2_stomach_rotation_l5",
       "text": "Đáy vị",
       "box": {
-        "x": 0.88,
-        "y": 0.145,
-        "w": 0.092,
-        "h": 0.068
+        "x": 0.8725,
+        "y": 0.1594,
+        "w": 0.0787,
+        "h": 0.0682
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 2 (chú thích in sẵn trên hình)",
       "core": true,
@@ -90,10 +90,10 @@
       "id": "pt_h2_stomach_rotation_l6",
       "text": "Bờ cong nhỏ",
       "box": {
-        "x": 0.578,
-        "y": 0.312,
-        "w": 0.138,
-        "h": 0.062
+        "x": 0.56,
+        "y": 0.348,
+        "w": 0.145,
+        "h": 0.068
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 2 (chú thích in sẵn trên hình)",
       "core": true,
@@ -106,10 +106,10 @@
       "id": "pt_h2_stomach_rotation_l7",
       "text": "Bờ cong lớn",
       "box": {
-        "x": 0.905,
-        "y": 0.445,
-        "w": 0.092,
-        "h": 0.115
+        "x": 0.888,
+        "y": 0.456,
+        "w": 0.098,
+        "h": 0.116
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 2 (chú thích in sẵn trên hình)",
       "core": true,
@@ -122,10 +122,10 @@
       "id": "pt_h2_stomach_rotation_l8",
       "text": "Thân vị",
       "box": {
-        "x": 0.855,
-        "y": 0.715,
-        "w": 0.092,
-        "h": 0.068
+        "x": 0.8609,
+        "y": 0.7294,
+        "w": 0.0845,
+        "h": 0.0551
       },
       "source": "PHÔI_THAI_HỌC_HỆ_TIÊU_HÓA_1.1.pdf, tr. 2 (chú thích in sẵn trên hình)",
       "core": true,

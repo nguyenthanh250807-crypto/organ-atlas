@@ -1,0 +1,144 @@
+{
+  "plateId": "lab_m14_liver_visceral",
+  "title": "Mô hình lab 14 · Gan mặt tạng & cửa gan",
+  "image": "sections/images/lab_m14_liver_visceral.jpg",
+  "width": 1240,
+  "height": 893,
+  "fmaIds": [
+    "FMA7197",
+    "FMA7202"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 15,
+  "labels": [
+    {
+      "id": "lab_m14_liver_visceral_l1",
+      "text": "Thùy gan trái",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.24,
+        "y": 0.47
+      }
+    },
+    {
+      "id": "lab_m14_liver_visceral_l2",
+      "text": "Thùy gan phải",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.8,
+        "y": 0.52
+      }
+    },
+    {
+      "id": "lab_m14_liver_visceral_l3",
+      "text": "Thùy đuôi",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.44,
+        "y": 0.42
+      }
+    },
+    {
+      "id": "lab_m14_liver_visceral_l4",
+      "text": "Thùy vuông",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.52,
+        "y": 0.72
+      }
+    },
+    {
+      "id": "lab_m14_liver_visceral_l5",
+      "text": "Dây chằng tròn",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.46,
+        "y": 0.73
+      },
+      "synonyms": [
+        "Khe dây chằng tròn"
+      ]
+    },
+    {
+      "id": "lab_m14_liver_visceral_l6",
+      "text": "Dây chằng tĩnh mạch",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.39,
+        "y": 0.44
+      }
+    },
+    {
+      "id": "lab_m14_liver_visceral_l7",
+      "text": "Tĩnh mạch chủ dưới",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.52,
+        "y": 0.395
+      },
+      "synonyms": [
+        "TM chủ dưới"
+      ],
+      "fmaId": "FMA10951"
+    },
+    {
+      "id": "lab_m14_liver_visceral_l8",
+      "text": "Cửa gan (TM cửa / ĐM gan riêng / ống gan)",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.515,
+        "y": 0.56
+      },
+      "synonyms": [
+        "Cửa gan",
+        "Cuống gan"
+      ]
+    },
+    {
+      "id": "lab_m14_liver_visceral_l9",
+      "text": "Túi mật",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.615,
+        "y": 0.76
+      },
+      "fmaId": "FMA7202"
+    },
+    {
+      "id": "lab_m14_liver_visceral_l10",
+      "text": "Ống túi mật",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.58,
+        "y": 0.6
+      },
+      "fmaId": "FMA14539"
+    }
+  ]
+}

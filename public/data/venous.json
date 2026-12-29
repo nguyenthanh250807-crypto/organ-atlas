@@ -1397,9 +1397,10 @@
       "ta2Id": null,
       "nameEn": "sigmoid vein",
       "nameLatin": null,
-      "nameVi": "Tĩnh mạch sigma",
+      "nameVi": "Tĩnh mạch xích ma",
       "aliases": [
-        "sigmoid vein"
+        "sigmoid vein",
+        "Tĩnh mạch sigma"
       ],
       "hint": null,
       "system": "venous",
@@ -1711,10 +1712,11 @@
       "ta2Id": "5122",
       "nameEn": "middle colic vein",
       "nameLatin": "Vena colica media",
-      "nameVi": "Tĩnh mạch đại tràng giữa",
+      "nameVi": "Tĩnh mạch kết tràng giữa",
       "aliases": [
         "middle colic vein",
-        "vena colica media"
+        "vena colica media",
+        "Tĩnh mạch đại tràng giữa"
       ],
       "hint": null,
       "system": "venous",
@@ -1743,10 +1745,11 @@
       "ta2Id": "5121",
       "nameEn": "right colic vein",
       "nameLatin": "Vena colica dextra",
-      "nameVi": "Tĩnh mạch đại tràng phải",
+      "nameVi": "Tĩnh mạch kết tràng phải",
       "aliases": [
         "right colic vein",
-        "vena colica dextra"
+        "vena colica dextra",
+        "Tĩnh mạch đại tràng phải"
       ],
       "hint": null,
       "system": "venous",
@@ -4705,7 +4708,8 @@
         "ivc",
         "tinh mach chu duoi",
         "tm chu duoi",
-        "vena cava inferior"
+        "vena cava inferior",
+        "TMCD"
       ],
       "hint": "Nhận máu từ 3 tĩnh mạch gan, góp phần cố định gan",
       "system": "venous",
@@ -4738,7 +4742,8 @@
       "nameLatin": null,
       "nameVi": "Tĩnh mạch cửa",
       "aliases": [
-        "portal vein"
+        "portal vein",
+        "TMC"
       ],
       "hint": null,
       "system": "venous",
@@ -5103,7 +5108,8 @@
         "right hepatic vein",
         "tinh mach gan phai",
         "tm gan phai",
-        "vena hepatica dextra"
+        "vena hepatica dextra",
+        "TM gan (P)"
       ],
       "hint": null,
       "system": "venous",
@@ -5137,7 +5143,8 @@
         "left hepatic vein",
         "tinh mach gan trai",
         "tm gan trai",
-        "vena hepatica sinistra"
+        "vena hepatica sinistra",
+        "TM gan (T)"
       ],
       "hint": null,
       "system": "venous",
@@ -5250,9 +5257,10 @@
       "ta2Id": null,
       "nameEn": "ileocolic vein",
       "nameLatin": null,
-      "nameVi": "Tĩnh mạch hồi đại tràng",
+      "nameVi": "Tĩnh mạch hồi kết tràng",
       "aliases": [
-        "ileocolic vein"
+        "ileocolic vein",
+        "Tĩnh mạch hồi đại tràng"
       ],
       "hint": null,
       "system": "venous",
@@ -6120,10 +6128,11 @@
       "ta2Id": "5128",
       "nameEn": "left colic vein",
       "nameLatin": "Vena colica sinistra",
-      "nameVi": "Tĩnh mạch đại tràng trái",
+      "nameVi": "Tĩnh mạch kết tràng trái",
       "aliases": [
         "left colic vein",
-        "vena colica sinistra"
+        "vena colica sinistra",
+        "Tĩnh mạch đại tràng trái"
       ],
       "hint": null,
       "system": "venous",

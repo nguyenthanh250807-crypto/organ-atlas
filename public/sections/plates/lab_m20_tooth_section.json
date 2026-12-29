@@ -1,0 +1,94 @@
+{
+  "plateId": "lab_m20_tooth_section",
+  "title": "Mô hình lab 20 · Răng cối cắt dọc (có số 4–7)",
+  "image": "sections/images/lab_m20_tooth_section.jpg",
+  "width": 1240,
+  "height": 1586,
+  "fmaIds": [
+    "FMA7152"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 21,
+  "labels": [
+    {
+      "id": "lab_m20_tooth_section_l1",
+      "text": "Men răng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Răng",
+      "pin": {
+        "x": 0.275,
+        "y": 0.125
+      },
+      "note": "Số 4 in trên mô hình."
+    },
+    {
+      "id": "lab_m20_tooth_section_l2",
+      "text": "Xương răng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Răng",
+      "pin": {
+        "x": 0.275,
+        "y": 0.425
+      },
+      "note": "Số 5 in trên mô hình."
+    },
+    {
+      "id": "lab_m20_tooth_section_l3",
+      "text": "Ngà răng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Răng",
+      "pin": {
+        "x": 0.29,
+        "y": 0.215
+      },
+      "note": "Số 6 in trên mô hình."
+    },
+    {
+      "id": "lab_m20_tooth_section_l4",
+      "text": "Tủy răng / Buồng tủy",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Răng",
+      "pin": {
+        "x": 0.515,
+        "y": 0.315
+      },
+      "synonyms": [
+        "Buồng tủy",
+        "Tủy răng"
+      ],
+      "note": "Số 7 in trên mô hình."
+    },
+    {
+      "id": "lab_m20_tooth_section_l5",
+      "text": "Ống chân răng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Răng",
+      "pin": {
+        "x": 0.325,
+        "y": 0.65
+      }
+    },
+    {
+      "id": "lab_m20_tooth_section_l6",
+      "text": "Lỗ đỉnh chân răng",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Răng",
+      "pin": {
+        "x": 0.33,
+        "y": 0.885
+      }
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "plateId": "lab_m10_rectum_anal",
+  "title": "Mô hình lab 10 · Thiết đồ trán trực tràng & ống hậu môn",
+  "image": "sections/images/lab_m10_rectum_anal.jpg",
+  "width": 1240,
+  "height": 1586,
+  "fmaIds": [
+    "FMA14544"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 11,
+  "labels": [
+    {
+      "id": "lab_m10_rectum_anal_l1",
+      "text": "Trực tràng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Trực tràng – Hậu môn",
+      "pin": {
+        "x": 0.53,
+        "y": 0.16
+      },
+      "fmaId": "FMA14544"
+    },
+    {
+      "id": "lab_m10_rectum_anal_l2",
+      "text": "3 nếp ngang trực tràng (nếp Houston)",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Trực tràng – Hậu môn",
+      "pin": {
+        "x": 0.425,
+        "y": 0.275
+      },
+      "synonyms": [
+        "Nếp ngang trực tràng",
+        "Van Houston",
+        "3 nếp ngang hình lưỡi liềm trong trực tràng"
+      ],
+      "note": "Bổ sung từ ảnh mô hình thực hành — PDF 1 (tr. 11) mô tả '3 nếp ngang hình lưỡi liềm trong trực tràng (trên, giữa, dưới)'."
+    },
+    {
+      "id": "lab_m10_rectum_anal_l3",
+      "text": "Cơ nâng hậu môn",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Trực tràng – Hậu môn",
+      "pin": {
+        "x": 0.26,
+        "y": 0.56
+      },
+      "fmaId": "FMA19089"
+    },
+    {
+      "id": "lab_m10_rectum_anal_l4",
+      "text": "Cột hậu môn (Morgagni)",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Trực tràng – Hậu môn",
+      "pin": {
+        "x": 0.54,
+        "y": 0.42
+      },
+      "synonyms": [
+        "Cột hậu môn"
+      ]
+    },
+    {
+      "id": "lab_m10_rectum_anal_l5",
+      "text": "Đường lược",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Trực tràng – Hậu môn",
+      "pin": {
+        "x": 0.5,
+        "y": 0.45
+      }
+    },
+    {
+      "id": "lab_m10_rectum_anal_l6",
+      "text": "Van hậu môn",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Trực tràng – Hậu môn",
+      "pin": {
+        "x": 0.44,
+        "y": 0.475
+      }
+    },
+    {
+      "id": "lab_m10_rectum_anal_l7",
+      "text": "Xoang hậu môn",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Trực tràng – Hậu môn",
+      "pin": {
+        "x": 0.59,
+        "y": 0.475
+      }
+    },
+    {
+      "id": "lab_m10_rectum_anal_l8",
+      "text": "Cơ thắt trong hậu môn",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Trực tràng – Hậu môn",
+      "pin": {
+        "x": 0.355,
+        "y": 0.65
+      },
+      "synonyms": [
+        "Cơ thắt hậu môn trong"
+      ],
+      "note": "Bổ sung từ ảnh mô hình thực hành — trước đây Atlas 2D chỉ mới có Rãnh gian cơ thắt."
+    },
+    {
+      "id": "lab_m10_rectum_anal_l9",
+      "text": "Cơ thắt ngoài hậu môn",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Trực tràng – Hậu môn",
+      "pin": {
+        "x": 0.315,
+        "y": 0.72
+      },
+      "fmaId": "FMA21930"
+    },
+    {
+      "id": "lab_m10_rectum_anal_l10",
+      "text": "Đám rối tĩnh mạch hậu môn",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Trực tràng – Hậu môn",
+      "pin": {
+        "x": 0.655,
+        "y": 0.665
+      },
+      "synonyms": [
+        "Đám rối tĩnh mạch niêm mạc hậu môn"
+      ]
+    },
+    {
+      "id": "lab_m10_rectum_anal_l11",
+      "text": "Ống hậu môn",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Trực tràng – Hậu môn",
+      "pin": {
+        "x": 0.525,
+        "y": 0.66
+      }
+    },
+    {
+      "id": "lab_m10_rectum_anal_l12",
+      "text": "Búi trĩ (minh họa bệnh lý)",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Trực tràng – Hậu môn",
+      "pin": {
+        "x": 0.468,
+        "y": 0.722
+      },
+      "note": "Mô hình có minh họa tổn thương bệnh lý đi kèm (loét đỏ ở trên, búi trĩ tím, ổ áp xe vàng)."
+    }
+  ]
+}

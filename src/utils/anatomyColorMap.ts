@@ -31,7 +31,8 @@ const GROUPS = {
   cecum_appendix: { groupId: 'cecum_appendix', labelVi: 'Manh tràng & Ruột thừa', hex: '#a78bfa', order: 20 },
   colon_asc: { groupId: 'colon_asc', labelVi: 'Kết tràng lên', hex: '#ec4899', order: 21 },
   colon_trans: { groupId: 'colon_trans', labelVi: 'Kết tràng ngang', hex: '#818cf8', order: 22 },
-  colon_desc: { groupId: 'colon_desc', labelVi: 'Kết tràng xuống & Xích-ma', hex: '#ea580c', order: 23 },
+  colon_desc: { groupId: 'colon_desc', labelVi: 'Kết tràng xuống & Xích ma', hex: '#ea580c', order: 23 },
+  taenia_coli: { groupId: 'taenia_coli', labelVi: 'Dải cơ dọc kết tràng', hex: '#fca5a5', order: 23.5 },
   rectum: { groupId: 'rectum', labelVi: 'Trực tràng & Hậu môn', hex: '#e11d48', order: 24 },
   peritoneum: { groupId: 'peritoneum', labelVi: 'Phúc mạc & Mạc treo', hex: '#bef264', order: 25 },
   arterial: { groupId: 'arterial', labelVi: 'Động mạch', hex: '#ef4444', order: 26 },
@@ -125,7 +126,8 @@ export function getDistinctAnatomyColor(
   if (en.includes('ascending colon')) return GROUPS.colon_asc;
   if (en.includes('transverse colon')) return GROUPS.colon_trans;
   if (/\b(rectum|rectal|anal|anus)\b/.test(en)) return GROUPS.rectum;
-  if (/\b(descending colon|sigmoid|colon|taenia|large intestine)\b/.test(en)) {
+  if (RE_TAENIA.test(en)) return GROUPS.taenia_coli;
+  if (/\b(descending colon|sigmoid|colon|large intestine)\b/.test(en)) {
     return GROUPS.colon_desc;
   }
 

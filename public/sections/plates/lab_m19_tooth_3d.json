@@ -1,0 +1,90 @@
+{
+  "plateId": "lab_m19_tooth_3d",
+  "title": "Mô hình lab 19 · Răng cối mở mặt trước",
+  "image": "sections/images/lab_m19_tooth_3d.jpg",
+  "width": 1240,
+  "height": 1586,
+  "fmaIds": [
+    "FMA7152"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 20,
+  "labels": [
+    {
+      "id": "lab_m19_tooth_3d_l1",
+      "text": "Men răng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Răng",
+      "pin": {
+        "x": 0.64,
+        "y": 0.08
+      }
+    },
+    {
+      "id": "lab_m19_tooth_3d_l2",
+      "text": "Ngà răng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Răng",
+      "pin": {
+        "x": 0.64,
+        "y": 0.17
+      }
+    },
+    {
+      "id": "lab_m19_tooth_3d_l3",
+      "text": "Buồng tủy (Tủy răng)",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Răng",
+      "pin": {
+        "x": 0.5,
+        "y": 0.3
+      },
+      "synonyms": [
+        "Tủy răng",
+        "Buồng tủy"
+      ]
+    },
+    {
+      "id": "lab_m19_tooth_3d_l4",
+      "text": "Thân răng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Răng",
+      "pin": {
+        "x": 0.24,
+        "y": 0.25
+      }
+    },
+    {
+      "id": "lab_m19_tooth_3d_l5",
+      "text": "Cổ răng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Răng",
+      "pin": {
+        "x": 0.26,
+        "y": 0.46
+      }
+    },
+    {
+      "id": "lab_m19_tooth_3d_l6",
+      "text": "Chân răng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Răng",
+      "pin": {
+        "x": 0.41,
+        "y": 0.67
+      }
+    }
+  ]
+}

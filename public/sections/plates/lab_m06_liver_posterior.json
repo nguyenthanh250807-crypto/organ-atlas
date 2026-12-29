@@ -1,0 +1,112 @@
+{
+  "plateId": "lab_m06_liver_posterior",
+  "title": "Mô hình lab 06 · Gan mặt sau (vùng trần & thùy đuôi)",
+  "image": "sections/images/lab_m06_liver_posterior.jpg",
+  "width": 1240,
+  "height": 855,
+  "fmaIds": [
+    "FMA7197"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 7,
+  "labels": [
+    {
+      "id": "lab_m06_liver_posterior_l1",
+      "text": "Vùng trần của gan",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.4,
+        "y": 0.26
+      },
+      "synonyms": [
+        "Vùng trần"
+      ]
+    },
+    {
+      "id": "lab_m06_liver_posterior_l2",
+      "text": "Tĩnh mạch chủ dưới",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.47,
+        "y": 0.445
+      },
+      "synonyms": [
+        "TM chủ dưới"
+      ],
+      "fmaId": "FMA10951"
+    },
+    {
+      "id": "lab_m06_liver_posterior_l3",
+      "text": "Dây chằng vành",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.36,
+        "y": 0.355
+      },
+      "note": "Viền trắng giới hạn vùng trần."
+    },
+    {
+      "id": "lab_m06_liver_posterior_l4",
+      "text": "Thùy đuôi",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.62,
+        "y": 0.37
+      },
+      "synonyms": [
+        "Thùy đuôi gan"
+      ],
+      "fmaId": "FMA13365"
+    },
+    {
+      "id": "lab_m06_liver_posterior_l5",
+      "text": "Dây chằng tĩnh mạch",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.65,
+        "y": 0.51
+      },
+      "synonyms": [
+        "Khe dây chằng tĩnh mạch"
+      ]
+    },
+    {
+      "id": "lab_m06_liver_posterior_l6",
+      "text": "Thùy gan trái",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.8,
+        "y": 0.34
+      }
+    },
+    {
+      "id": "lab_m06_liver_posterior_l7",
+      "text": "Thùy gan phải",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.24,
+        "y": 0.5
+      }
+    }
+  ]
+}

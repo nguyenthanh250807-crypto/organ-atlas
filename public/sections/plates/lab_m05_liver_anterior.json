@@ -1,0 +1,79 @@
+{
+  "plateId": "lab_m05_liver_anterior",
+  "title": "Mô hình lab 05 · Gan mặt hoành (mặt trước)",
+  "image": "sections/images/lab_m05_liver_anterior.jpg",
+  "width": 1240,
+  "height": 855,
+  "fmaIds": [
+    "FMA7197"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 6,
+  "labels": [
+    {
+      "id": "lab_m05_liver_anterior_l1",
+      "text": "Thùy gan phải",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.41,
+        "y": 0.56
+      },
+      "synonyms": [
+        "Thùy phải gan"
+      ],
+      "note": "Số 2 mờ in trên mặt trước mô hình.",
+      "fmaId": "FMA13362"
+    },
+    {
+      "id": "lab_m05_liver_anterior_l2",
+      "text": "Thùy gan trái",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.74,
+        "y": 0.56
+      },
+      "synonyms": [
+        "Thùy trái gan"
+      ],
+      "note": "Số 1 mờ in trên mặt trước mô hình.",
+      "fmaId": "FMA13363"
+    },
+    {
+      "id": "lab_m05_liver_anterior_l3",
+      "text": "Dây chằng liềm",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.598,
+        "y": 0.55
+      }
+    },
+    {
+      "id": "lab_m05_liver_anterior_l4",
+      "text": "Tĩnh mạch chủ dưới",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.545,
+        "y": 0.255
+      },
+      "synonyms": [
+        "IVC",
+        "TM chủ dưới"
+      ],
+      "fmaId": "FMA10951"
+    }
+  ]
+}

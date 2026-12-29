@@ -1,0 +1,211 @@
+{
+  "plateId": "lab_m11_duodenum_pancreas",
+  "title": "Mô hình lab 11 · Khối tá tụy & mạch máu lớn (TTG1)",
+  "image": "sections/images/lab_m11_duodenum_pancreas.jpg",
+  "width": 1240,
+  "height": 1586,
+  "fmaIds": [
+    "FMA7198",
+    "FMA7206"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 12,
+  "labels": [
+    {
+      "id": "lab_m11_duodenum_pancreas_l1",
+      "text": "Đầu tụy",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.335,
+        "y": 0.42
+      },
+      "note": "Số 14 in trên mô hình."
+    },
+    {
+      "id": "lab_m11_duodenum_pancreas_l2",
+      "text": "Thân tụy",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.68,
+        "y": 0.305
+      },
+      "note": "Số 15 in trên mô hình."
+    },
+    {
+      "id": "lab_m11_duodenum_pancreas_l3",
+      "text": "Đuôi tụy",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.865,
+        "y": 0.19
+      },
+      "note": "Số 16 in trên mô hình."
+    },
+    {
+      "id": "lab_m11_duodenum_pancreas_l4",
+      "text": "Ống tụy chính (Wirsung)",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.54,
+        "y": 0.385
+      },
+      "synonyms": [
+        "Ống tụy chính",
+        "Ống Wirsung"
+      ],
+      "fmaId": "FMA10419"
+    },
+    {
+      "id": "lab_m11_duodenum_pancreas_l5",
+      "text": "Mỏm móc tụy",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.34,
+        "y": 0.505
+      }
+    },
+    {
+      "id": "lab_m11_duodenum_pancreas_l6",
+      "text": "Phần trên tá tràng (D1)",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.24,
+        "y": 0.31
+      },
+      "synonyms": [
+        "Tá tràng D1"
+      ]
+    },
+    {
+      "id": "lab_m11_duodenum_pancreas_l7",
+      "text": "Phần xuống tá tràng (D2)",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Tá tụy",
+      "pin": {
+        "x": 0.2,
+        "y": 0.47
+      },
+      "synonyms": [
+        "Tá tràng D2"
+      ]
+    },
+    {
+      "id": "lab_m11_duodenum_pancreas_l8",
+      "text": "Ống mật chủ",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Gan – Mật",
+      "pin": {
+        "x": 0.285,
+        "y": 0.22
+      },
+      "fmaId": "FMA9706"
+    },
+    {
+      "id": "lab_m11_duodenum_pancreas_l9",
+      "text": "Cung ĐM tá tụy trước dưới (nhánh trước)",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Mạch máu tiêu hóa",
+      "pin": {
+        "x": 0.33,
+        "y": 0.555
+      },
+      "synonyms": [
+        "ĐM tá tụy trước dưới",
+        "ĐM tá tụy dưới"
+      ],
+      "note": "Số 23 in trên mô hình TTG1 (cung mạch trước bờ dưới đầu tụy — đối chiếu bảng số TTG1 tại phòng lab nếu cần)."
+    },
+    {
+      "id": "lab_m11_duodenum_pancreas_l10",
+      "text": "Nhánh ĐM tá tụy dưới (bờ dưới đầu tụy)",
+      "box": null,
+      "core": false,
+      "sourceGroup": "Mạch máu tiêu hóa",
+      "pin": {
+        "x": 0.46,
+        "y": 0.52
+      },
+      "synonyms": [
+        "ĐM tá tụy dưới",
+        "Nhánh sau ĐM tá tụy dưới"
+      ],
+      "note": "Số 24 in trên mô hình TTG1 (gần chỗ xuất phát từ SMA — đã sửa ghi chú tránh nhầm với ĐM tá tụy trước trên)."
+    },
+    {
+      "id": "lab_m11_duodenum_pancreas_l11",
+      "text": "ĐM mạc treo tràng trên (SMA)",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Mạch máu tiêu hóa",
+      "pin": {
+        "x": 0.435,
+        "y": 0.478
+      },
+      "synonyms": [
+        "ĐM mạc treo tràng trên"
+      ],
+      "fmaId": "FMA14749"
+    },
+    {
+      "id": "lab_m11_duodenum_pancreas_l12",
+      "text": "TM mạc treo tràng trên (SMV)",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Mạch máu tiêu hóa",
+      "pin": {
+        "x": 0.382,
+        "y": 0.47
+      },
+      "synonyms": [
+        "TM mạc treo tràng trên"
+      ]
+    },
+    {
+      "id": "lab_m11_duodenum_pancreas_l13",
+      "text": "Động mạch chủ bụng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Mạch máu tiêu hóa",
+      "pin": {
+        "x": 0.43,
+        "y": 0.735
+      },
+      "note": "Số 29 in trên mô hình.",
+      "fmaId": "FMA3789"
+    },
+    {
+      "id": "lab_m11_duodenum_pancreas_l14",
+      "text": "Tĩnh mạch chủ dưới",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Mạch máu tiêu hóa",
+      "pin": {
+        "x": 0.315,
+        "y": 0.695
+      },
+      "note": "Số 30 in trên mô hình.",
+      "fmaId": "FMA10951"
+    }
+  ]
+}

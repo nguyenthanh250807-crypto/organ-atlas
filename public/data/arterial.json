@@ -1640,10 +1640,11 @@
       "ta2Id": "4293",
       "nameEn": "ascending branch of left colic artery",
       "nameLatin": "Ramus ascendens arteriae",
-      "nameVi": "Nhánh lên động mạch đại tràng trái",
+      "nameVi": "Nhánh lên động mạch kết tràng trái",
       "aliases": [
         "ascending branch of left colic artery",
-        "ramus ascendens arteriae"
+        "ramus ascendens arteriae",
+        "Nhánh lên động mạch đại tràng trái"
       ],
       "hint": null,
       "system": "arterial",
@@ -1672,10 +1673,11 @@
       "ta2Id": "4294",
       "nameEn": "descending branch of left colic artery",
       "nameLatin": "Ramus descendens arteriae colicae sinistrae",
-      "nameVi": "Nhánh xuống động mạch đại tràng trái",
+      "nameVi": "Nhánh xuống động mạch kết tràng trái",
       "aliases": [
         "descending branch of left colic artery",
-        "ramus descendens arteriae colicae sinistrae"
+        "ramus descendens arteriae colicae sinistrae",
+        "Nhánh xuống động mạch đại tràng trái"
       ],
       "hint": null,
       "system": "arterial",
@@ -3505,9 +3507,10 @@
       "ta2Id": null,
       "nameEn": "branch of inferior branch of ileocolic artery",
       "nameLatin": null,
-      "nameVi": "Nhánh của nhánh dưới động mạch hồi đại tràng",
+      "nameVi": "Nhánh của nhánh dưới động mạch hồi kết tràng",
       "aliases": [
-        "branch of inferior branch of ileocolic artery"
+        "branch of inferior branch of ileocolic artery",
+        "Nhánh của nhánh dưới động mạch hồi đại tràng"
       ],
       "hint": null,
       "system": "arterial",
@@ -3546,7 +3549,7 @@
       "ta2Id": null,
       "nameEn": "inferior branch of ileocolic artery",
       "nameLatin": null,
-      "nameVi": "Nhánh dưới động mạch hồi đại tràng",
+      "nameVi": "Nhánh dưới động mạch hồi kết tràng",
       "aliases": [
         "inferior branch of ileocolic artery",
         "nhanh duoi dong mach hoi dai trang",
@@ -3580,7 +3583,7 @@
       "pieceCount": 6,
       "glbShard": "arterial-abdomen_pelvis.glb",
       "source": "partof",
-      "description": "Nhánh dưới động mạch hồi đại tràng (inferior branch of ileocolic artery) — cấu trúc tim hoặc mạch máu thuộc hệ tim mạch, phân nhóm động mạch chủ & nhánh hệ thống, thuộc Động mạch hồi kết tràng.",
+      "description": "Nhánh dưới động mạch hồi kết tràng (inferior branch of ileocolic artery) — cấu trúc tim hoặc mạch máu thuộc hệ tim mạch, phân nhóm động mạch chủ & nhánh hệ thống, thuộc Động mạch hồi kết tràng.",
       "descriptionSource": "RASA Human Atlas (BodyParts3D 4.0 / FMA) & TA2"
     },
     {
@@ -3589,7 +3592,7 @@
       "ta2Id": null,
       "nameEn": "ileal branch of inferior branch of ileocolic artery",
       "nameLatin": null,
-      "nameVi": "Nhánh hồi tràng của nhánh dưới động mạch hồi đại tràng",
+      "nameVi": "Nhánh hồi tràng của nhánh dưới động mạch hồi kết tràng",
       "aliases": [
         "ileal branch of inferior branch of ileocolic artery",
         "nhanh hoi trang cua nhanh duoi dong mach hoi dai trang",
@@ -3613,7 +3616,7 @@
       "pieceCount": 1,
       "glbShard": "arterial-abdomen_pelvis.glb",
       "source": "partof",
-      "description": "Nhánh hồi tràng của nhánh dưới động mạch hồi đại tràng (ileal branch of inferior branch of ileocolic artery) — cấu trúc tim hoặc mạch máu thuộc hệ tim mạch, phân nhóm động mạch chủ & nhánh hệ thống, thuộc Nhánh dưới động mạch hồi đại tràng.",
+      "description": "Nhánh hồi tràng của nhánh dưới động mạch hồi kết tràng (ileal branch of inferior branch of ileocolic artery) — cấu trúc tim hoặc mạch máu thuộc hệ tim mạch, phân nhóm động mạch chủ & nhánh hệ thống, thuộc Nhánh dưới động mạch hồi đại tràng.",
       "descriptionSource": "RASA Human Atlas (BodyParts3D 4.0 / FMA) & TA2"
     },
     {
@@ -3622,7 +3625,7 @@
       "ta2Id": null,
       "nameEn": "ascending branch of inferior branch of ileocolic artery",
       "nameLatin": null,
-      "nameVi": "Nhánh lên của nhánh dưới động mạch hồi đại tràng",
+      "nameVi": "Nhánh lên của nhánh dưới động mạch hồi kết tràng",
       "aliases": [
         "ascending branch of inferior branch of ileocolic artery",
         "nhanh len cua nhanh duoi dong mach hoi dai trang",
@@ -3646,7 +3649,7 @@
       "pieceCount": 1,
       "glbShard": "arterial-abdomen_pelvis.glb",
       "source": "partof",
-      "description": "Nhánh lên của nhánh dưới động mạch hồi đại tràng (ascending branch of inferior branch of ileocolic artery) — cấu trúc tim hoặc mạch máu thuộc hệ tim mạch, phân nhóm động mạch chủ & nhánh hệ thống, thuộc Nhánh dưới động mạch hồi đại tràng.",
+      "description": "Nhánh lên của nhánh dưới động mạch hồi kết tràng (ascending branch of inferior branch of ileocolic artery) — cấu trúc tim hoặc mạch máu thuộc hệ tim mạch, phân nhóm động mạch chủ & nhánh hệ thống, thuộc Nhánh dưới động mạch hồi đại tràng.",
       "descriptionSource": "RASA Human Atlas (BodyParts3D 4.0 / FMA) & TA2"
     },
     {
@@ -4038,9 +4041,10 @@
       "ta2Id": null,
       "nameEn": "branch of ileocolic artery",
       "nameLatin": null,
-      "nameVi": "Nhánh động mạch hồi đại tràng",
+      "nameVi": "Nhánh động mạch hồi kết tràng",
       "aliases": [
-        "branch of ileocolic artery"
+        "branch of ileocolic artery",
+        "Nhánh động mạch hồi đại tràng"
       ],
       "hint": null,
       "system": "arterial",
@@ -4989,9 +4993,10 @@
       "ta2Id": null,
       "nameEn": "trunk of branch of left colic artery",
       "nameLatin": null,
-      "nameVi": "Thân nhánh động mạch đại tràng trái",
+      "nameVi": "Thân nhánh động mạch kết tràng trái",
       "aliases": [
-        "trunk of branch of left colic artery"
+        "trunk of branch of left colic artery",
+        "Thân nhánh động mạch đại tràng trái"
       ],
       "hint": null,
       "system": "arterial",
@@ -6751,7 +6756,8 @@
         "arteria ileocolica",
         "dm hoi ket trang",
         "dong mach hoi ket trang",
-        "ileocolic artery"
+        "ileocolic artery",
+        "Động mạch hồi đại tràng"
       ],
       "hint": "Nhánh bờ phải ĐM mạc treo tràng trên đến manh tràng",
       "system": "arterial",
@@ -6830,7 +6836,8 @@
         "arteria colica media",
         "dm ket trang giua",
         "dong mach ket trang giua",
-        "middle colic artery"
+        "middle colic artery",
+        "Động mạch đại tràng giữa"
       ],
       "hint": "Tạo cung mạch song song kết tràng ngang",
       "system": "arterial",
@@ -6864,7 +6871,8 @@
         "arteria colica dextra",
         "dm ket trang phai",
         "dong mach ket trang phai",
-        "right colic artery"
+        "right colic artery",
+        "Động mạch đại tràng phải"
       ],
       "hint": "Đi đến góc phải kết tràng",
       "system": "arterial",
@@ -6898,7 +6906,8 @@
         "arteria colica sinistra",
         "dm ket trang trai",
         "dong mach ket trang trai",
-        "left colic artery"
+        "left colic artery",
+        "Động mạch đại tràng trái"
       ],
       "hint": "Nhánh ĐM mạc treo tràng dưới nối ĐM kết tràng giữa",
       "system": "arterial",
@@ -6931,7 +6940,9 @@
       "aliases": [
         "dm sigma",
         "dong mach ket trang xich ma",
-        "sigmoid artery"
+        "sigmoid artery",
+        "Động mạch đại tràng xích ma",
+        "Động mạch kết tràng sigma"
       ],
       "hint": "Nhánh ĐM mạc treo tràng dưới (2–4 nhánh)",
       "system": "arterial",
@@ -7049,7 +7060,8 @@
         "dm mac treo trang tren",
         "dong mach mac treo trang tren",
         "sma",
-        "superior mesenteric artery"
+        "superior mesenteric artery",
+        "ĐM MTTT"
       ],
       "hint": "Tách dưới ĐM thân tạng 1 cm, ngang L1",
       "system": "arterial",
@@ -7172,7 +7184,7 @@
       "ta2Id": null,
       "nameEn": "celiac artery",
       "nameLatin": null,
-      "nameVi": "Động mạch thân tạng",
+      "nameVi": "Động mạch thân tạng (chính danh)",
       "aliases": [
         "celiac artery",
         "dong mach than tang",
@@ -7248,7 +7260,7 @@
       "pieceCount": 27,
       "glbShard": "arterial-abdomen_pelvis.glb",
       "source": "partof",
-      "description": "Động mạch thân tạng (celiac artery) — cấu trúc tim hoặc mạch máu thuộc hệ tim mạch, phân nhóm động mạch chủ & nhánh hệ thống, thuộc Cây động mạch toàn thân.",
+      "description": "Động mạch thân tạng (chính danh) (celiac artery) — cấu trúc tim hoặc mạch máu thuộc hệ tim mạch, phân nhóm động mạch chủ & nhánh hệ thống, thuộc Cây động mạch toàn thân.",
       "descriptionSource": "RASA Human Atlas (BodyParts3D 4.0 / FMA) & TA2"
     },
     {
@@ -8217,11 +8229,12 @@
       "ta2Id": null,
       "nameEn": "marginal colic artery",
       "nameLatin": null,
-      "nameVi": "Động mạch viền đại tràng",
+      "nameVi": "Động mạch viền kết tràng (nhánh biên)",
       "aliases": [
         "dong mach vien dai trang",
         "marginal colic artery",
-        "động mạch viền đại tràng"
+        "động mạch viền đại tràng",
+        "Động mạch viền đại tràng (nhánh biên)"
       ],
       "hint": null,
       "system": "arterial",
@@ -8241,7 +8254,7 @@
       "pieceCount": 1,
       "glbShard": "arterial-abdomen_pelvis.glb",
       "source": "partof",
-      "description": "Động mạch viền đại tràng (marginal colic artery) — cấu trúc tim hoặc mạch máu thuộc hệ tim mạch, phân nhóm động mạch chủ & nhánh hệ thống, thuộc Nhánh dưới động mạch hồi đại tràng.",
+      "description": "Động mạch viền kết tràng (nhánh biên) (marginal colic artery) — cấu trúc tim hoặc mạch máu thuộc hệ tim mạch, phân nhóm động mạch chủ & nhánh hệ thống, thuộc Nhánh dưới động mạch hồi đại tràng.",
       "descriptionSource": "RASA Human Atlas (BodyParts3D 4.0 / FMA) & TA2"
     },
     {
@@ -19888,9 +19901,10 @@
       "ta2Id": null,
       "nameEn": "branch of medial branch of superior cerebellar artery",
       "nameLatin": null,
-      "nameVi": "Nhánh nhánh giữa động mạch tiểu não trên",
+      "nameVi": "Nhánh của nhánh giữa động mạch tiểu não trên",
       "aliases": [
-        "branch of medial branch of superior cerebellar artery"
+        "branch of medial branch of superior cerebellar artery",
+        "Nhánh nhánh giữa động mạch tiểu não trên"
       ],
       "hint": null,
       "system": "arterial",
@@ -22464,9 +22478,10 @@
       "ta2Id": null,
       "nameEn": "content of mediastinum",
       "nameLatin": null,
-      "nameVi": "Thành phần trong trung thất",
+      "nameVi": "Các cơ quan trong trung thất",
       "aliases": [
-        "content of mediastinum"
+        "content of mediastinum",
+        "Thành phần trong trung thất"
       ],
       "hint": null,
       "system": "arterial",
@@ -22871,9 +22886,10 @@
       "ta2Id": null,
       "nameEn": "content of inferior mediastinum",
       "nameLatin": null,
-      "nameVi": "Thành phần trong trung thất dưới",
+      "nameVi": "Các cơ quan trong trung thất dưới",
       "aliases": [
-        "content of inferior mediastinum"
+        "content of inferior mediastinum",
+        "Thành phần trong trung thất dưới"
       ],
       "hint": null,
       "system": "arterial",
@@ -23080,9 +23096,10 @@
       "ta2Id": null,
       "nameEn": "content of middle mediastinum",
       "nameLatin": null,
-      "nameVi": "Thành phần trong trung thất giữa",
+      "nameVi": "Các cơ quan trong trung thất giữa",
       "aliases": [
-        "content of middle mediastinum"
+        "content of middle mediastinum",
+        "Thành phần trong trung thất giữa"
       ],
       "hint": null,
       "system": "arterial",
@@ -23279,9 +23296,10 @@
       "ta2Id": null,
       "nameEn": "content of superior mediastinum",
       "nameLatin": null,
-      "nameVi": "Thành phần trong trung thất trên",
+      "nameVi": "Các cơ quan trong trung thất trên",
       "aliases": [
-        "content of superior mediastinum"
+        "content of superior mediastinum",
+        "Thành phần trong trung thất trên"
       ],
       "hint": null,
       "system": "arterial",
@@ -23510,9 +23528,10 @@
       "ta2Id": null,
       "nameEn": "content of abdomen",
       "nameLatin": null,
-      "nameVi": "Thành phần trong ổ bụng",
+      "nameVi": "Các cơ quan trong ổ bụng",
       "aliases": [
-        "content of abdomen"
+        "content of abdomen",
+        "Thành phần trong ổ bụng"
       ],
       "hint": null,
       "system": "arterial",
@@ -23865,9 +23884,10 @@
       "ta2Id": null,
       "nameEn": "pulmonary arterial trunk",
       "nameLatin": null,
-      "nameVi": "Thân động mạch phổi",
+      "nameVi": "Thân động mạch phổi (chính danh)",
       "aliases": [
-        "pulmonary arterial trunk"
+        "pulmonary arterial trunk",
+        "Thân động mạch phổi"
       ],
       "hint": null,
       "system": "arterial",
@@ -25494,9 +25514,10 @@
       "ta2Id": null,
       "nameEn": "arteria princeps pollicis",
       "nameLatin": null,
-      "nameVi": "Động mạch chính ngón cái",
+      "nameVi": "Động mạch chính ngón tay cái",
       "aliases": [
-        "arteria princeps pollicis"
+        "arteria princeps pollicis",
+        "Động mạch chính ngón cái"
       ],
       "hint": null,
       "system": "arterial",
@@ -25531,9 +25552,10 @@
       "ta2Id": null,
       "nameEn": "right arteria princeps pollicis",
       "nameLatin": null,
-      "nameVi": "Động mạch chính ngón cái phải",
+      "nameVi": "Động mạch chính ngón tay cái phải",
       "aliases": [
-        "right arteria princeps pollicis"
+        "right arteria princeps pollicis",
+        "Động mạch chính ngón cái phải"
       ],
       "hint": null,
       "system": "arterial",
@@ -25564,9 +25586,10 @@
       "ta2Id": null,
       "nameEn": "left arteria princeps pollicis",
       "nameLatin": null,
-      "nameVi": "Động mạch chính ngón cái trái",
+      "nameVi": "Động mạch chính ngón tay cái trái",
       "aliases": [
-        "left arteria princeps pollicis"
+        "left arteria princeps pollicis",
+        "Động mạch chính ngón cái trái"
       ],
       "hint": null,
       "system": "arterial",
@@ -25601,7 +25624,8 @@
       "aliases": [
         "aorta",
         "dong mach chu",
-        "động mạch chủ"
+        "động mạch chủ",
+        "ĐM chủ"
       ],
       "hint": null,
       "system": "arterial",
@@ -26702,10 +26726,11 @@
       "ta2Id": "4191",
       "nameEn": "posterior intercostal arteries",
       "nameLatin": "Arteriae intercostales posteriores",
-      "nameVi": "Động mạch gian sườn sau",
+      "nameVi": "Các động mạch gian sườn sau",
       "aliases": [
         "arteriae intercostales posteriores",
-        "posterior intercostal arteries"
+        "posterior intercostal arteries",
+        "Động mạch gian sườn sau"
       ],
       "hint": null,
       "system": "arterial",
@@ -32443,7 +32468,7 @@
       "ta2Id": null,
       "nameEn": "marginal artery of colon",
       "nameLatin": null,
-      "nameVi": "Động mạch viền đại tràng",
+      "nameVi": "Động mạch viền kết tràng",
       "aliases": [
         "dong mach vien dai trang",
         "marginal artery of colon",
@@ -32467,7 +32492,7 @@
       "pieceCount": 1,
       "glbShard": "arterial-thorax.glb",
       "source": "partof",
-      "description": "Động mạch viền đại tràng (marginal artery of colon) — cấu trúc tim hoặc mạch máu thuộc hệ tim mạch, phân nhóm động mạch chủ & nhánh hệ thống, thuộc Động mạch mạc treo tràng dưới.",
+      "description": "Động mạch viền kết tràng (marginal artery of colon) — cấu trúc tim hoặc mạch máu thuộc hệ tim mạch, phân nhóm động mạch chủ & nhánh hệ thống, thuộc Động mạch mạc treo tràng dưới.",
       "descriptionSource": "RASA Human Atlas (BodyParts3D 4.0 / FMA) & TA2"
     },
     {

@@ -288,6 +288,8 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
         nameEn: string;
         color: string;
         opacity: number;
+        description?: string;
+        descriptionSource?: string;
       }
     >
   >(new Map());
@@ -301,7 +303,13 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
   const [loadProgress, setLoadProgress] = useState<{ done: number; total: number } | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
   const [webglError, setWebglError] = useState<string | null>(null);
-  const [hoverInfo, setHoverInfo] = useState<{ label: string; x: number; y: number } | null>(null);
+  const [hoverInfo, setHoverInfo] = useState<{
+    label: string;
+    detail?: string;
+    source?: string;
+    x: number;
+    y: number;
+  } | null>(null);
   const [legendExpanded, setLegendExpanded] = useState<boolean>(true);
 
   // Auto-collapse color legend when InfoCard opens to avoid top-left overlap at 1440x900
@@ -462,7 +470,9 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
           }
         }
       }
-      const fallback = owner.get(fn)?.item ?? specific;
+      // Prefer the most specific item (e.g. Couinaud segments I–VIII, taenia coli) so distinct colors
+      // separate adjacent sub-structures clearly even in Core scope.
+      const fallback = specific ?? owner.get(fn)?.item;
       const grp = fallback ? getDistinctAnatomyColor(fallback) : null;
       if (grp) {
         dMap.set(fn, grp);
@@ -536,6 +546,9 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
 
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     renderer.setSize(host.clientWidth, host.clientHeight);
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.06;
     host.appendChild(renderer.domElement);
 
     const controls = new OrbitControls(camera, renderer.domElement);
@@ -552,15 +565,16 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
     };
     controls.addEventListener('start', stopFlight);
 
-    // Lighting
-    scene.add(new THREE.AmbientLight(0xffffff, 0.78));
-    const keyLight = new THREE.DirectionalLight(0xffffff, 1.15);
+    // Studio-balanced anatomical lighting for clearer depth on curved organs
+    scene.add(new THREE.HemisphereLight(0xf1f5f9, 0x1e293b, 0.72));
+    scene.add(new THREE.AmbientLight(0xffffff, 0.32));
+    const keyLight = new THREE.DirectionalLight(0xffffff, 1.35);
     keyLight.position.set(6, 10, 8);
     scene.add(keyLight);
-    const rimLight = new THREE.DirectionalLight(0x7dd3fc, 0.45);
+    const rimLight = new THREE.DirectionalLight(0xbae6fd, 0.52);
     rimLight.position.set(-6, 4, -8);
     scene.add(rimLight);
-    const fillLight = new THREE.DirectionalLight(0xfde68a, 0.25);
+    const fillLight = new THREE.DirectionalLight(0xfde68a, 0.28);
     fillLight.position.set(-4, -6, 6);
     scene.add(fillLight);
 
@@ -709,12 +723,16 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
             });
             const hits = raycaster.intersectObjects(suppTargets, false);
             if (hits.length > 0) {
+              const nodeName = hits[0].object.userData.suppNodeName as string | undefined;
               const lbl = hits[0].object.userData.suppLabel as string | undefined;
+              const meta = nodeName ? supplementalMetaRef.current.get(nodeName) : undefined;
               if (lbl) {
                 const hRect = host.getBoundingClientRect();
                 renderer.domElement.style.cursor = 'help';
                 setHoverInfo({
                   label: `${lbl} (Z-Anatomy)`,
+                  detail: meta?.description,
+                  source: meta?.descriptionSource,
                   x: e.clientX - hRect.left,
                   y: e.clientY - hRect.top,
                 });
@@ -1177,6 +1195,8 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
             nameEn: string;
             color: string;
             opacity: number;
+            description?: string;
+            descriptionSource?: string;
           }>;
         };
         const metaMap = new Map(metaData.items.map((it) => [it.nodeName, it]));
@@ -1813,13 +1833,23 @@ const Viewport3D = forwardRef<ViewportCameraHandle, Viewport3DProps>(function Vi
       {/* Hover tooltip */}
       {hoverInfo && (
         <div
-          className="pointer-events-none absolute z-30 max-w-[260px] rounded-md border border-slate-700 bg-slate-950/92 px-2.5 py-1 text-xs text-slate-100 shadow-lg"
+          className="pointer-events-none absolute z-30 max-w-[290px] rounded-md border border-slate-700 bg-slate-950/94 px-2.5 py-1.5 text-xs text-slate-100 shadow-lg backdrop-blur-sm"
           style={{
-            left: Math.min(hoverInfo.x + 14, (containerRef.current?.clientWidth ?? 400) - 240),
-            top: Math.max(12, hoverInfo.y - 32),
+            left: Math.min(hoverInfo.x + 14, (containerRef.current?.clientWidth ?? 400) - 260),
+            top: Math.max(12, hoverInfo.y - (hoverInfo.detail ? 72 : 32)),
           }}
         >
-          {hoverInfo.label}
+          <div className="font-semibold text-slate-50">{hoverInfo.label}</div>
+          {hoverInfo.detail && (
+            <div className="mt-1 text-[10.5px] leading-snug text-slate-300">
+              {hoverInfo.detail.length > 180
+                ? `${hoverInfo.detail.slice(0, 177)}…`
+                : hoverInfo.detail}
+            </div>
+          )}
+          {hoverInfo.source && (
+            <div className="mt-1 text-[9.5px] text-slate-400">Nguồn: {hoverInfo.source}</div>
+          )}
         </div>
       )}
     </div>

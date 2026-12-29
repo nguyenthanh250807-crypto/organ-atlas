@@ -1,0 +1,77 @@
+{
+  "plateId": "lab_m07_colon_lateral",
+  "title": "Mô hình lab 07 · Kết tràng lên, dải cơ dọc & quai ruột non",
+  "image": "sections/images/lab_m07_colon_lateral.jpg",
+  "width": 1240,
+  "height": 1586,
+  "fmaIds": [
+    "FMA14545"
+  ],
+  "system": "alimentary",
+  "category": "anatomy",
+  "atlasGroup": "lab_models",
+  "localOnly": false,
+  "license": "user-provided",
+  "attribution": "Ảnh chụp mô hình giải phẫu thực hành do người dùng cung cấp",
+  "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+  "sourcePage": 8,
+  "labels": [
+    {
+      "id": "lab_m07_colon_lateral_l1",
+      "text": "Kết tràng lên",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Ruột già",
+      "pin": {
+        "x": 0.42,
+        "y": 0.34
+      },
+      "synonyms": [
+        "Đại tràng lên"
+      ],
+      "fmaId": "FMA14545"
+    },
+    {
+      "id": "lab_m07_colon_lateral_l2",
+      "text": "Dải cơ dọc",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Ruột già",
+      "pin": {
+        "x": 0.565,
+        "y": 0.4
+      },
+      "synonyms": [
+        "3 dải cơ dọc",
+        "Taenia coli"
+      ],
+      "fmaId": "FMA15041"
+    },
+    {
+      "id": "lab_m07_colon_lateral_l3",
+      "text": "Các quai ruột non",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Ruột non",
+      "pin": {
+        "x": 0.33,
+        "y": 0.45
+      },
+      "synonyms": [
+        "Hỗng hồi tràng"
+      ]
+    },
+    {
+      "id": "lab_m07_colon_lateral_l4",
+      "text": "Manh tràng",
+      "box": null,
+      "core": true,
+      "sourceGroup": "Ruột già",
+      "pin": {
+        "x": 0.51,
+        "y": 0.68
+      },
+      "fmaId": "FMA14541"
+    }
+  ]
+}

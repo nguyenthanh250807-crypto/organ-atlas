@@ -535,11 +535,11 @@
     "overviewVi": "Ống tiêu hóa và các tuyến tiêu hóa phụ thuộc (gan, túi mật, cây đường mật, tụy, tuyến nước bọt), kèm mạch máu mạc treo và phân thùy gan.",
     "priority": 1,
     "conceptCount": 194,
-    "coreCount": 26,
+    "coreCount": 53,
     "objCount": 191,
     "ta2MatchedCount": 54,
     "viMappedCount": 194,
-    "descVerifiedCount": 170,
+    "descVerifiedCount": 172,
     "sizeMB": 0.86,
     "shards": [
       {
@@ -714,7 +714,7 @@
     "objCount": 9,
     "ta2MatchedCount": 4,
     "viMappedCount": 7,
-    "descVerifiedCount": 4,
+    "descVerifiedCount": 3,
     "sizeMB": 0.04,
     "shards": [
       {
@@ -759,7 +759,7 @@
     "objCount": 1,
     "ta2MatchedCount": 1,
     "viMappedCount": 2,
-    "descVerifiedCount": 2,
+    "descVerifiedCount": 1,
     "sizeMB": 0.0,
     "shards": [
       {

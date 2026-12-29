@@ -7735,9 +7735,10 @@
       "ta2Id": null,
       "nameEn": "right foot proper",
       "nameLatin": null,
-      "nameVi": "Bàn chân phải",
+      "nameVi": "Bàn chân phải (chính danh)",
       "aliases": [
-        "right foot proper"
+        "right foot proper",
+        "Bàn chân phải"
       ],
       "hint": null,
       "system": "skeletal",
@@ -7855,9 +7856,10 @@
       "ta2Id": null,
       "nameEn": "left foot proper",
       "nameLatin": null,
-      "nameVi": "Bàn chân trái",
+      "nameVi": "Bàn chân trái (chính danh)",
       "aliases": [
-        "left foot proper"
+        "left foot proper",
+        "Bàn chân trái"
       ],
       "hint": null,
       "system": "skeletal",
@@ -7894,9 +7896,10 @@
       "ta2Id": null,
       "nameEn": "right hand proper",
       "nameLatin": null,
-      "nameVi": "Bàn tay phải",
+      "nameVi": "Bàn tay phải (chính danh)",
       "aliases": [
-        "right hand proper"
+        "right hand proper",
+        "Bàn tay phải"
       ],
       "hint": null,
       "system": "skeletal",
@@ -8000,9 +8003,10 @@
       "ta2Id": null,
       "nameEn": "left hand proper",
       "nameLatin": null,
-      "nameVi": "Bàn tay trái",
+      "nameVi": "Bàn tay trái (chính danh)",
       "aliases": [
-        "left hand proper"
+        "left hand proper",
+        "Bàn tay trái"
       ],
       "hint": null,
       "system": "skeletal",
@@ -11595,7 +11599,7 @@
       "ta2Id": null,
       "nameEn": "right orbital content",
       "nameLatin": null,
-      "nameVi": "Thành phần trong hốc mắt phải",
+      "nameVi": "Các cấu trúc trong hốc mắt phải",
       "aliases": [
         "right orbital content",
         "thanh phan trong hoc mat phai",
@@ -11635,7 +11639,7 @@
       "pieceCount": 9,
       "glbShard": "skeletal-overview.glb",
       "source": "partof",
-      "description": "Thành phần trong hốc mắt phải (right orbital content) — xương/sụn thuộc khung xương tham chiếu, phân nhóm tổng quan hệ, thuộc Khoang hốc mắt phải.",
+      "description": "Các cấu trúc trong hốc mắt phải (right orbital content) — xương/sụn thuộc khung xương tham chiếu, phân nhóm tổng quan hệ, thuộc Khoang hốc mắt phải.",
       "descriptionSource": "RASA Human Atlas (BodyParts3D 4.0 / FMA) & TA2"
     },
     {
@@ -11644,7 +11648,7 @@
       "ta2Id": null,
       "nameEn": "left orbital content",
       "nameLatin": null,
-      "nameVi": "Thành phần trong hốc mắt trái",
+      "nameVi": "Các cấu trúc trong hốc mắt trái",
       "aliases": [
         "left orbital content",
         "thanh phan trong hoc mat trai",
@@ -11686,7 +11690,7 @@
       "pieceCount": 10,
       "glbShard": "skeletal-overview.glb",
       "source": "partof",
-      "description": "Thành phần trong hốc mắt trái (left orbital content) — xương/sụn thuộc khung xương tham chiếu, phân nhóm tổng quan hệ, thuộc Khoang hốc mắt trái.",
+      "description": "Các cấu trúc trong hốc mắt trái (left orbital content) — xương/sụn thuộc khung xương tham chiếu, phân nhóm tổng quan hệ, thuộc Khoang hốc mắt trái.",
       "descriptionSource": "RASA Human Atlas (BodyParts3D 4.0 / FMA) & TA2"
     },
     {
@@ -12017,9 +12021,10 @@
       "ta2Id": null,
       "nameEn": "skeleton of right hand proper",
       "nameLatin": null,
-      "nameVi": "Xương bàn tay phải",
+      "nameVi": "Xương bàn tay phải (chính danh)",
       "aliases": [
-        "skeleton of right hand proper"
+        "skeleton of right hand proper",
+        "Xương bàn tay phải"
       ],
       "hint": null,
       "system": "skeletal",
@@ -12056,9 +12061,10 @@
       "ta2Id": null,
       "nameEn": "skeleton of left hand proper",
       "nameLatin": null,
-      "nameVi": "Xương bàn tay trái",
+      "nameVi": "Xương bàn tay trái (chính danh)",
       "aliases": [
-        "skeleton of left hand proper"
+        "skeleton of left hand proper",
+        "Xương bàn tay trái"
       ],
       "hint": null,
       "system": "skeletal",

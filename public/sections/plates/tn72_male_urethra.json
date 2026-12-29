@@ -19,10 +19,10 @@
       "id": "tn72_male_urethra_l1",
       "text": "Niệu đạo đoạn trước tiền liệt",
       "box": {
-        "x": 0.692,
-        "y": 0.028,
-        "w": 0.292,
-        "h": 0.118
+        "x": 0.6509,
+        "y": 0.0316,
+        "w": 0.3066,
+        "h": 0.1363
       },
       "source": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 5)",
       "core": true,
@@ -35,10 +35,10 @@
       "id": "tn72_male_urethra_l2",
       "text": "Niệu đạo đoạn tiền liệt",
       "box": {
-        "x": 0.698,
-        "y": 0.382,
-        "w": 0.225,
-        "h": 0.118
+        "x": 0.6005,
+        "y": 0.3771,
+        "w": 0.2656,
+        "h": 0.1384
       },
       "source": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 5)",
       "core": true,
@@ -51,10 +51,10 @@
       "id": "tn72_male_urethra_l3",
       "text": "Niệu đạo đoạn màng",
       "box": {
-        "x": 0.618,
-        "y": 0.605,
-        "w": 0.178,
-        "h": 0.118
+        "x": 0.5391,
+        "y": 0.6539,
+        "w": 0.1852,
+        "h": 0.1385
       },
       "source": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 5)",
       "core": true,
@@ -67,10 +67,10 @@
       "id": "tn72_male_urethra_l4",
       "text": "Niệu đạo đoạn xốp",
       "box": {
-        "x": 0.245,
-        "y": 0.785,
-        "w": 0.172,
-        "h": 0.128
+        "x": 0.3535,
+        "y": 0.8299,
+        "w": 0.1565,
+        "h": 0.1406
       },
       "source": "Nguồn: Netter F.H., Atlas giải phẫu người (trích trong 7.2. HỆ TIẾT NIỆU - SINH DỤC.pdf, tr. 5)",
       "core": true,

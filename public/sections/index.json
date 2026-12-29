@@ -3636,6 +3636,367 @@
       "labelCount": 0,
       "boxedCount": 0,
       "pinnedCount": 0
+    },
+    {
+      "plateId": "lab_m01_head_salivary",
+      "title": "Mô hình lab 01 · Tuyến nước bọt mang tai, dưới hàm & cơ hầu",
+      "fmaIds": [
+        "FMA55093"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 6,
+      "boxedCount": 6,
+      "pinnedCount": 0,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m02_sagittal_head_a",
+      "title": "Mô hình lab 02 · Thiết đồ đứng dọc miệng – hầu – cơ dọc thực quản",
+      "fmaIds": [
+        "FMA7131",
+        "FMA54640"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 13,
+      "boxedCount": 13,
+      "pinnedCount": 0,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m03_sagittal_head_b",
+      "title": "Mô hình lab 03 · Thiết đồ đứng dọc miệng – lưỡi – hầu (cận cảnh)",
+      "fmaIds": [
+        "FMA54640"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 18,
+      "boxedCount": 18,
+      "pinnedCount": 0,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m04_pelvis_female",
+      "title": "Mô hình lab 04 · Thiết đồ đứng dọc chậu nữ (chỉ trực tràng & hậu môn)",
+      "fmaIds": [
+        "FMA14544"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 3,
+      "boxedCount": 3,
+      "pinnedCount": 0,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m05_liver_anterior",
+      "title": "Mô hình lab 05 · Gan mặt hoành (mặt trước)",
+      "fmaIds": [
+        "FMA7197"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 4,
+      "boxedCount": 0,
+      "pinnedCount": 4,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m06_liver_posterior",
+      "title": "Mô hình lab 06 · Gan mặt sau (vùng trần & thùy đuôi)",
+      "fmaIds": [
+        "FMA7197"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 7,
+      "boxedCount": 0,
+      "pinnedCount": 7,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m07_colon_lateral",
+      "title": "Mô hình lab 07 · Kết tràng lên, dải cơ dọc & quai ruột non",
+      "fmaIds": [
+        "FMA14545"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 4,
+      "boxedCount": 0,
+      "pinnedCount": 4,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m08_colon_posterior",
+      "title": "Mô hình lab 08 · Mặt sau khung kết tràng & mạc treo (KM7)",
+      "fmaIds": [
+        "FMA14545",
+        "FMA14546",
+        "FMA14547"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 7,
+      "boxedCount": 0,
+      "pinnedCount": 7,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m09_small_large_ant",
+      "title": "Mô hình lab 09 · Ruột non & cửa sổ mở manh tràng",
+      "fmaIds": [
+        "FMA7200",
+        "FMA14541"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 7,
+      "boxedCount": 0,
+      "pinnedCount": 7,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m10_rectum_anal",
+      "title": "Mô hình lab 10 · Thiết đồ trán trực tràng & ống hậu môn",
+      "fmaIds": [
+        "FMA14544"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 12,
+      "boxedCount": 0,
+      "pinnedCount": 12,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m11_duodenum_pancreas",
+      "title": "Mô hình lab 11 · Khối tá tụy & mạch máu lớn (TTG1)",
+      "fmaIds": [
+        "FMA7198",
+        "FMA7206"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 14,
+      "boxedCount": 0,
+      "pinnedCount": 14,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m12_stomach_pancreas_post",
+      "title": "Mô hình lab 12 · Mặt sau dạ dày, tụy & tá tràng",
+      "fmaIds": [
+        "FMA7148"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 11,
+      "boxedCount": 0,
+      "pinnedCount": 11,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m13_stomach_lesser_curve",
+      "title": "Mô hình lab 13 · Lỗ tâm vị & bờ cong vị nhỏ dạ dày",
+      "fmaIds": [
+        "FMA7148"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 5,
+      "boxedCount": 0,
+      "pinnedCount": 5,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m14_liver_visceral",
+      "title": "Mô hình lab 14 · Gan mặt tạng & cửa gan",
+      "fmaIds": [
+        "FMA7197",
+        "FMA7202"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 10,
+      "boxedCount": 0,
+      "pinnedCount": 10,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m15_stomach_external",
+      "title": "Mô hình lab 15 · Dạ dày mặt ngoài (lớp cơ & mạch bờ cong)",
+      "fmaIds": [
+        "FMA7148"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 10,
+      "boxedCount": 0,
+      "pinnedCount": 10,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m16_stomach_internal",
+      "title": "Mô hình lab 16 · Dạ dày bổ đôi (niêm mạc & môn vị)",
+      "fmaIds": [
+        "FMA7148"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 8,
+      "boxedCount": 0,
+      "pinnedCount": 8,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m17_altay_hepatobiliary",
+      "title": "Mô hình lab 17 · Thiết đồ gan – mật – tá tụy – dạ dày – lách (ALTAY MCG13.1)",
+      "fmaIds": [
+        "FMA7197",
+        "FMA7202",
+        "FMA7148"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 16,
+      "boxedCount": 0,
+      "pinnedCount": 16,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m18_pelvis_male",
+      "title": "Mô hình lab 18 · Thiết đồ đứng dọc chậu nam (chờ đối chiếu chìa khóa)",
+      "fmaIds": [
+        "FMA14544"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 3,
+      "boxedCount": 0,
+      "pinnedCount": 0,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m19_tooth_3d",
+      "title": "Mô hình lab 19 · Răng cối mở mặt trước",
+      "fmaIds": [
+        "FMA7152"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 6,
+      "boxedCount": 0,
+      "pinnedCount": 6,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m20_tooth_section",
+      "title": "Mô hình lab 20 · Răng cối cắt dọc (có số 4–7)",
+      "fmaIds": [
+        "FMA7152"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 6,
+      "boxedCount": 0,
+      "pinnedCount": 6,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m21_sagittal_head_c",
+      "title": "Mô hình lab 21 · Thiết đồ đứng dọc miệng – lưỡi – hầu (mô hình 2)",
+      "fmaIds": [
+        "FMA54640"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 9,
+      "boxedCount": 9,
+      "pinnedCount": 0,
+      "localOnly": false,
+      "license": "user-provided"
+    },
+    {
+      "plateId": "lab_m22_cecum_ileum_vessels",
+      "title": "Mô hình lab 22 · Manh tràng, kết tràng lên & ĐM hồi kết tràng (MT2)",
+      "fmaIds": [
+        "FMA14541",
+        "FMA14545"
+      ],
+      "system": "alimentary",
+      "category": "anatomy",
+      "atlasGroup": "lab_models",
+      "sourceFile": "Mô hình thực hành tiêu hóa (PDF 24 tr.)",
+      "labelCount": 7,
+      "boxedCount": 0,
+      "pinnedCount": 7,
+      "localOnly": false,
+      "license": "user-provided"
     }
   ]
 }

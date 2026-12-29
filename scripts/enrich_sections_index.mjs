@@ -52,6 +52,7 @@ const EXPLICIT_PLATE_GROUPS = {
 
 function resolveGroup(plate) {
   if (plate.atlasGroup) return plate.atlasGroup;
+  if (plate.plateId.startsWith('lab_m')) return 'lab_models';
   if (EXPLICIT_PLATE_GROUPS[plate.plateId]) return EXPLICIT_PLATE_GROUPS[plate.plateId];
   if (plate.category === 'histology') return 'histology';
   if (plate.category === 'embryology') return 'embryology';
@@ -95,7 +96,37 @@ function main() {
   }
 
   fs.writeFileSync(INDEX_PATH, `${JSON.stringify(index, null, 2)}\n`, 'utf8');
-  console.log(`ENRICHED ${index.plates.length} plates | labels=${totalLabels} | boxed=${totalBoxed} | pinned=${totalPinned}`);
+
+  // Also rebuild compact labels_index.json for instant global label search in Atlas 2D
+  const labelsRows = [];
+  for (const summary of index.plates) {
+    const pfile = path.join(PLATES_DIR, `${summary.plateId}.json`);
+    if (!fs.existsSync(pfile)) continue;
+    const plate = JSON.parse(fs.readFileSync(pfile, 'utf8'));
+    const labels = Array.isArray(plate.labels) ? plate.labels : [];
+    for (const l of labels) {
+      const hasBox = Boolean(l.box && l.box.w > 0 && l.box.h > 0);
+      const hasPin = Boolean(l.pin && typeof l.pin.x === 'number' && typeof l.pin.y === 'number');
+      const row = {
+        p: summary.plateId,
+        id: l.id,
+        t: l.text,
+        ok: hasBox || hasPin ? 1 : 0,
+      };
+      if (Array.isArray(l.synonyms) && l.synonyms.length > 0) row.s = l.synonyms;
+      if (typeof l.sourceGroup === 'string' && l.sourceGroup.trim()) row.sg = l.sourceGroup.trim();
+      if (typeof l.fmaId === 'string' && l.fmaId.trim()) row.f = l.fmaId.trim();
+      labelsRows.push(row);
+    }
+  }
+  const labelsIndexPath = path.join(SECTIONS_DIR, 'labels_index.json');
+  fs.writeFileSync(
+    labelsIndexPath,
+    JSON.stringify({ version: 1, generatedAt: new Date().toISOString(), count: labelsRows.length, labels: labelsRows }),
+    'utf8',
+  );
+
+  console.log(`ENRICHED ${index.plates.length} plates | labels=${totalLabels} | boxed=${totalBoxed} | pinned=${totalPinned} | labels_index=${labelsRows.length}`);
   console.log('Groups:', groupCounts);
 }
 

@@ -57,6 +57,20 @@ import {
   recordSectionSessionResult,
   resetPlateProgress,
 } from '../utils/sectionStorage';
+import {
+  MASK_SCOPE_OPTIONS,
+  MASK_THEME_OPTIONS,
+  getMaskColors,
+  isDarkBackgroundPlate,
+  isRecognizableLandmarkLabel,
+  loadMaskScope,
+  loadMaskTheme,
+  saveMaskScope,
+  saveMaskTheme,
+  shouldCoverBox,
+  type MaskScopeMode,
+  type MaskThemeId,
+} from '../utils/maskStyle';
 
 export interface SectionPanelProps {
   organId: string;
@@ -224,6 +238,9 @@ export default function SectionPanel({
   const [mode, setMode] = useState<SectionStudyMode>('study');
   const [isExpanded, setIsExpanded] = useState(false);
   const [showStudyOverlay, setShowStudyOverlay] = useState(true);
+  const [maskTheme, setMaskTheme] = useState<MaskThemeId>(() => loadMaskTheme());
+  const [maskScope, setMaskScope] = useState<MaskScopeMode>(() => loadMaskScope());
+  const [plateBucket, setPlateBucket] = useState<'anatomy' | 'radiology'>('anatomy');
 
   const [selectedPlateId, setSelectedPlateId] = useState<string | null>(null);
   const [loadedPlate, setLoadedPlate] = useState<SectionPlate | null>(null);
@@ -317,6 +334,27 @@ export default function SectionPanel({
     return list;
   }, [matchedResult.plates, customPlatesById, organId]);
 
+  // Separate Anatomy/Histology/Embryology plates from Radiology (CĐHA) plates in 3D InfoCard
+  const anatomySummaries = useMemo(
+    () => availableSummaries.filter((s) => s.category !== 'radiology'),
+    [availableSummaries],
+  );
+  const radiologySummaries = useMemo(
+    () => availableSummaries.filter((s) => s.category === 'radiology'),
+    [availableSummaries],
+  );
+  const activeBucketSummaries = useMemo(() => {
+    if (plateBucket === 'radiology' && radiologySummaries.length > 0) {
+      return radiologySummaries;
+    }
+    return anatomySummaries.length > 0 ? anatomySummaries : radiologySummaries;
+  }, [plateBucket, anatomySummaries, radiologySummaries]);
+
+  // Reset bucket to anatomy whenever switching organ (if anatomy plates exist)
+  useEffect(() => {
+    setPlateBucket(anatomySummaries.length > 0 ? 'anatomy' : 'radiology');
+  }, [organId, anatomySummaries.length]);
+
   // Clear transient notices only when switching organ (not when uploading updates availableSummaries)
   useEffect(() => {
     setUploadError(null);
@@ -324,19 +362,19 @@ export default function SectionPanel({
     setDeepDiveNotice(null);
   }, [organId]);
 
-  // Auto-select first matching plate when organ or available list changes
+  // Auto-select first matching plate within active bucket when organ or bucket changes
   useEffect(() => {
     setSelectedPlateId((prev) => {
-      if (prev && availableSummaries.some((s) => s.plateId === prev)) {
+      if (prev && activeBucketSummaries.some((s) => s.plateId === prev)) {
         return prev;
       }
-      return availableSummaries[0]?.plateId ?? null;
+      return activeBucketSummaries[0]?.plateId ?? null;
     });
-  }, [organId, availableSummaries]);
+  }, [organId, activeBucketSummaries]);
 
   const selectedSummary = useMemo(
-    () => availableSummaries.find((s) => s.plateId === selectedPlateId) ?? null,
-    [availableSummaries, selectedPlateId],
+    () => activeBucketSummaries.find((s) => s.plateId === selectedPlateId) ?? null,
+    [activeBucketSummaries, selectedPlateId],
   );
 
   // Lazy-load active plate JSON when selectedSummary changes
@@ -1186,19 +1224,36 @@ export default function SectionPanel({
                   let stroke = '#7DD1FF';
                   let strokeWidth = isSelected ? 2.5 : 1.5;
 
+                  const allowedByScope =
+                    mode === 'occlusion' && occlusionSubMode === 'hide-all-test-one'
+                      ? shouldCoverBox(maskScope, {
+                          isActive: isActiveTarget,
+                          isLandmark: isRecognizableLandmarkLabel(label.text),
+                        })
+                      : true;
+
                   if (mode === 'occlusion') {
+                    const maskColors = getMaskColors(maskTheme, {
+                      isActive: isActiveTarget && !isCardRevealed,
+                      isSelected,
+                      isDarkBackground: isDarkBackgroundPlate(activePlate),
+                    });
                     if (isActiveTarget && !isCardRevealed) {
-                      fill = '#ef4444';
-                      stroke = '#FCA5A5';
-                      strokeWidth = 2.6;
+                      fill = maskColors.fill;
+                      stroke = maskColors.stroke;
+                      strokeWidth = 2.4;
                     } else if (isActiveTarget && isCardRevealed) {
                       fill = 'rgba(16, 185, 129, 0.25)';
                       stroke = '#34D399';
                       strokeWidth = 2.6;
-                    } else if (!isRevealed) {
-                      fill = '#111827';
-                      stroke = isSelected ? '#7DD1FF' : '#475569';
-                      strokeWidth = isSelected ? 2.2 : 1.4;
+                    } else if (!isRevealed && allowedByScope) {
+                      fill = maskColors.fill;
+                      stroke = maskColors.stroke;
+                      strokeWidth = isSelected ? 2.0 : 1.1;
+                    } else if (!allowedByScope) {
+                      fill = 'transparent';
+                      stroke = 'transparent';
+                      strokeWidth = 0;
                     } else {
                       fill = 'rgba(16, 185, 129, 0.18)';
                       stroke = '#34D399';
@@ -2039,14 +2094,99 @@ export default function SectionPanel({
           </p>
         )}
 
+        {/* Separate Anatomy vs Radiology (CĐHA) toggle when organ has both */}
+        {anatomySummaries.length > 0 && radiologySummaries.length > 0 && (
+          <div className="grid grid-cols-2 gap-1 rounded-lg border border-slate-800 bg-slate-950/70 p-0.5">
+            <button
+              type="button"
+              onClick={() => setPlateBucket('anatomy')}
+              className={`rounded-md px-2 py-1 text-[10.5px] font-semibold transition ${
+                plateBucket === 'anatomy'
+                  ? 'bg-[#1E2024] text-[#7DD1FF] shadow'
+                  : 'text-slate-400 hover:text-slate-200'
+              }`}
+            >
+              Giải phẫu ({anatomySummaries.length})
+            </button>
+            <button
+              type="button"
+              onClick={() => setPlateBucket('radiology')}
+              className={`rounded-md px-2 py-1 text-[10.5px] font-semibold transition ${
+                plateBucket === 'radiology'
+                  ? 'bg-[#1E2024] text-amber-300 shadow'
+                  : 'text-slate-400 hover:text-slate-200'
+              }`}
+            >
+              CĐHA riêng ({radiologySummaries.length})
+            </button>
+          </div>
+        )}
+
+        {/* Mask color theme & scope switchers in Occlusion mode */}
+        {mode === 'occlusion' && (
+          <div className="space-y-1 rounded-lg border border-slate-800 bg-slate-950/70 px-2 py-1.5">
+            <div className="flex flex-wrap items-center justify-between gap-1">
+              <span className="text-[10px] font-medium text-slate-400">Chế độ che:</span>
+              <div className="flex flex-wrap items-center gap-1">
+                {MASK_SCOPE_OPTIONS.map((opt) => (
+                  <button
+                    key={opt.id}
+                    type="button"
+                    onClick={() => {
+                      setMaskScope(opt.id);
+                      saveMaskScope(opt.id);
+                    }}
+                    title={opt.title}
+                    className={`rounded px-1.5 py-0.5 text-[10px] font-medium transition ${
+                      maskScope === opt.id
+                        ? 'bg-[#7DD1FF]/20 text-[#7DD1FF] ring-1 ring-[#7DD1FF]/60'
+                        : 'text-slate-400 hover:text-slate-200'
+                    }`}
+                  >
+                    {opt.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <div className="flex flex-wrap items-center justify-between gap-1">
+              <span className="text-[10px] font-medium text-slate-400">Màu ô che:</span>
+              <div className="flex flex-wrap items-center gap-1">
+                {MASK_THEME_OPTIONS.map((opt) => (
+                  <button
+                    key={opt.id}
+                    type="button"
+                    onClick={() => {
+                      setMaskTheme(opt.id);
+                      saveMaskTheme(opt.id);
+                    }}
+                    className={`inline-flex items-center gap-1 rounded px-1.5 py-0.5 text-[10px] font-medium transition ${
+                      maskTheme === opt.id
+                        ? 'bg-slate-700 text-white ring-1 ring-[#7DD1FF]/70'
+                        : 'text-slate-400 hover:text-slate-200'
+                    }`}
+                  >
+                    <span
+                      className="h-2 w-2 rounded-sm border border-slate-500/60"
+                      style={{ backgroundColor: opt.swatch }}
+                    />
+                    <span>{opt.label}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          </div>
+        )}
+
         {/* Plate selector when multiple plates match */}
-        {availableSummaries.length > 1 && (
+        {activeBucketSummaries.length > 1 && (
           <div className="space-y-1">
             <p className="text-[10px] font-semibold uppercase tracking-wide text-slate-400">
-              Chọn tấm mặt cắt ({availableSummaries.length})
+              {plateBucket === 'radiology'
+                ? `Chọn ảnh CĐHA (${activeBucketSummaries.length})`
+                : `Chọn tấm mặt cắt (${activeBucketSummaries.length})`}
             </p>
             <div className="flex flex-wrap gap-1">
-              {availableSummaries.map((summary) => {
+              {activeBucketSummaries.map((summary) => {
                 const isSelected = summary.plateId === selectedPlateId;
                 void progressVersion;
                 const stored = getPlateProgress(summary.plateId);

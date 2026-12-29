@@ -2831,7 +2831,8 @@
       "nameLatin": "Tensor veli palatini",
       "nameVi": "Cơ căng màn khẩu cái",
       "aliases": [
-        "tensor veli palatini"
+        "tensor veli palatini",
+        "Cơ căng màng khẩu cái"
       ],
       "hint": null,
       "system": "muscular",
@@ -3577,7 +3578,8 @@
       "nameLatin": "Levator veli palatini",
       "nameVi": "Cơ nâng màn khẩu cái",
       "aliases": [
-        "levator veli palatini"
+        "levator veli palatini",
+        "Cơ nâng màng khẩu cái"
       ],
       "hint": null,
       "system": "muscular",
@@ -4563,10 +4565,11 @@
       "ta2Id": "2677",
       "nameEn": "oblique head of adductor hallucis",
       "nameLatin": "Caput obliquum adductoris hallucis",
-      "nameVi": "Đầu chéo cơ khép ngón cái",
+      "nameVi": "Đầu chéo cơ khép ngón chân cái",
       "aliases": [
         "caput obliquum adductoris hallucis",
-        "oblique head of adductor hallucis"
+        "oblique head of adductor hallucis",
+        "Đầu chéo cơ khép ngón cái"
       ],
       "hint": null,
       "system": "muscular",
@@ -4600,10 +4603,11 @@
       "ta2Id": "2527",
       "nameEn": "oblique head of adductor pollicis",
       "nameLatin": "Caput obliquum adductoris pollicis",
-      "nameVi": "Đầu chéo cơ khép ngón cái",
+      "nameVi": "Đầu chéo cơ khép ngón tay cái",
       "aliases": [
         "caput obliquum adductoris pollicis",
-        "oblique head of adductor pollicis"
+        "oblique head of adductor pollicis",
+        "Đầu chéo cơ khép ngón cái"
       ],
       "hint": null,
       "system": "muscular",
@@ -4637,9 +4641,10 @@
       "ta2Id": null,
       "nameEn": "oblique head of right adductor hallucis",
       "nameLatin": null,
-      "nameVi": "Đầu chéo cơ khép ngón cái phải",
+      "nameVi": "Đầu chéo cơ khép ngón chân cái phải",
       "aliases": [
-        "oblique head of right adductor hallucis"
+        "oblique head of right adductor hallucis",
+        "Đầu chéo cơ khép ngón cái phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -4671,9 +4676,10 @@
       "ta2Id": null,
       "nameEn": "oblique head of right adductor pollicis",
       "nameLatin": null,
-      "nameVi": "Đầu chéo cơ khép ngón cái phải",
+      "nameVi": "Đầu chéo cơ khép ngón tay cái phải",
       "aliases": [
-        "oblique head of right adductor pollicis"
+        "oblique head of right adductor pollicis",
+        "Đầu chéo cơ khép ngón cái phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -4705,9 +4711,10 @@
       "ta2Id": null,
       "nameEn": "oblique head of left adductor hallucis",
       "nameLatin": null,
-      "nameVi": "Đầu chéo cơ khép ngón cái trái",
+      "nameVi": "Đầu chéo cơ khép ngón chân cái trái",
       "aliases": [
-        "oblique head of left adductor hallucis"
+        "oblique head of left adductor hallucis",
+        "Đầu chéo cơ khép ngón cái trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -4739,9 +4746,10 @@
       "ta2Id": null,
       "nameEn": "oblique head of left adductor pollicis",
       "nameLatin": null,
-      "nameVi": "Đầu chéo cơ khép ngón cái trái",
+      "nameVi": "Đầu chéo cơ khép ngón tay cái trái",
       "aliases": [
-        "oblique head of left adductor pollicis"
+        "oblique head of left adductor pollicis",
+        "Đầu chéo cơ khép ngón cái trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -5022,9 +5030,10 @@
       "ta2Id": null,
       "nameEn": "head of flexor hallucis brevis",
       "nameLatin": null,
-      "nameVi": "Đầu cơ gấp ngón cái ngắn",
+      "nameVi": "Đầu cơ gấp ngón chân cái ngắn",
       "aliases": [
-        "head of flexor hallucis brevis"
+        "head of flexor hallucis brevis",
+        "Đầu cơ gấp ngón cái ngắn"
       ],
       "hint": null,
       "system": "muscular",
@@ -5062,9 +5071,10 @@
       "ta2Id": null,
       "nameEn": "head of adductor hallucis",
       "nameLatin": null,
-      "nameVi": "Đầu cơ khép ngón cái",
+      "nameVi": "Đầu cơ khép ngón chân cái",
       "aliases": [
-        "head of adductor hallucis"
+        "head of adductor hallucis",
+        "Đầu cơ khép ngón cái"
       ],
       "hint": null,
       "system": "muscular",
@@ -5689,10 +5699,11 @@
       "ta2Id": "2678",
       "nameEn": "transverse head of adductor hallucis",
       "nameLatin": "Caput transversum adductoris hallucis",
-      "nameVi": "Đầu ngang cơ khép ngón cái",
+      "nameVi": "Đầu ngang cơ khép ngón chân cái",
       "aliases": [
         "caput transversum adductoris hallucis",
-        "transverse head of adductor hallucis"
+        "transverse head of adductor hallucis",
+        "Đầu ngang cơ khép ngón cái"
       ],
       "hint": null,
       "system": "muscular",
@@ -5726,10 +5737,11 @@
       "ta2Id": "2528",
       "nameEn": "transverse head of adductor pollicis",
       "nameLatin": "Caput transversum adductoris pollicis",
-      "nameVi": "Đầu ngang cơ khép ngón cái",
+      "nameVi": "Đầu ngang cơ khép ngón tay cái",
       "aliases": [
         "caput transversum adductoris pollicis",
-        "transverse head of adductor pollicis"
+        "transverse head of adductor pollicis",
+        "Đầu ngang cơ khép ngón cái"
       ],
       "hint": null,
       "system": "muscular",
@@ -5763,9 +5775,10 @@
       "ta2Id": null,
       "nameEn": "transverse head of right adductor hallucis",
       "nameLatin": null,
-      "nameVi": "Đầu ngang cơ khép ngón cái phải",
+      "nameVi": "Đầu ngang cơ khép ngón chân cái phải",
       "aliases": [
-        "transverse head of right adductor hallucis"
+        "transverse head of right adductor hallucis",
+        "Đầu ngang cơ khép ngón cái phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -5797,9 +5810,10 @@
       "ta2Id": null,
       "nameEn": "transverse head of right adductor pollicis",
       "nameLatin": null,
-      "nameVi": "Đầu ngang cơ khép ngón cái phải",
+      "nameVi": "Đầu ngang cơ khép ngón tay cái phải",
       "aliases": [
-        "transverse head of right adductor pollicis"
+        "transverse head of right adductor pollicis",
+        "Đầu ngang cơ khép ngón cái phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -5831,9 +5845,10 @@
       "ta2Id": null,
       "nameEn": "transverse head of left adductor hallucis",
       "nameLatin": null,
-      "nameVi": "Đầu ngang cơ khép ngón cái trái",
+      "nameVi": "Đầu ngang cơ khép ngón chân cái trái",
       "aliases": [
-        "transverse head of left adductor hallucis"
+        "transverse head of left adductor hallucis",
+        "Đầu ngang cơ khép ngón cái trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -5865,9 +5880,10 @@
       "ta2Id": null,
       "nameEn": "transverse head of left adductor pollicis",
       "nameLatin": null,
-      "nameVi": "Đầu ngang cơ khép ngón cái trái",
+      "nameVi": "Đầu ngang cơ khép ngón tay cái trái",
       "aliases": [
-        "transverse head of left adductor pollicis"
+        "transverse head of left adductor pollicis",
+        "Đầu ngang cơ khép ngón cái trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -6004,10 +6020,11 @@
       "ta2Id": "2675",
       "nameEn": "lateral head of flexor hallucis brevis",
       "nameLatin": "Caput laterale flexoris brevis hallucis",
-      "nameVi": "Đầu ngoài cơ gấp ngón cái ngắn",
+      "nameVi": "Đầu ngoài cơ gấp ngón chân cái ngắn",
       "aliases": [
         "caput laterale flexoris brevis hallucis",
-        "lateral head of flexor hallucis brevis"
+        "lateral head of flexor hallucis brevis",
+        "Đầu ngoài cơ gấp ngón cái ngắn"
       ],
       "hint": null,
       "system": "muscular",
@@ -6041,9 +6058,10 @@
       "ta2Id": null,
       "nameEn": "lateral head of right flexor hallucis brevis",
       "nameLatin": null,
-      "nameVi": "Đầu ngoài cơ gấp ngón cái ngắn phải",
+      "nameVi": "Đầu ngoài cơ gấp ngón chân cái ngắn phải",
       "aliases": [
-        "lateral head of right flexor hallucis brevis"
+        "lateral head of right flexor hallucis brevis",
+        "Đầu ngoài cơ gấp ngón cái ngắn phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -6075,9 +6093,10 @@
       "ta2Id": null,
       "nameEn": "lateral head of left flexor hallucis brevis",
       "nameLatin": null,
-      "nameVi": "Đầu ngoài cơ gấp ngón cái ngắn trái",
+      "nameVi": "Đầu ngoài cơ gấp ngón chân cái ngắn trái",
       "aliases": [
-        "lateral head of left flexor hallucis brevis"
+        "lateral head of left flexor hallucis brevis",
+        "Đầu ngoài cơ gấp ngón cái ngắn trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -6424,10 +6443,11 @@
       "ta2Id": "2523",
       "nameEn": "superficial head of flexor pollicis brevis",
       "nameLatin": "Caput superficiale flexoris brevis pollicis",
-      "nameVi": "Đầu nông cơ gấp ngón cái ngắn",
+      "nameVi": "Đầu nông cơ gấp ngón tay cái ngắn",
       "aliases": [
         "caput superficiale flexoris brevis pollicis",
-        "superficial head of flexor pollicis brevis"
+        "superficial head of flexor pollicis brevis",
+        "Đầu nông cơ gấp ngón cái ngắn"
       ],
       "hint": null,
       "system": "muscular",
@@ -6461,9 +6481,10 @@
       "ta2Id": null,
       "nameEn": "superficial head of right flexor pollicis brevis",
       "nameLatin": null,
-      "nameVi": "Đầu nông cơ gấp ngón cái ngắn phải",
+      "nameVi": "Đầu nông cơ gấp ngón tay cái ngắn phải",
       "aliases": [
-        "superficial head of right flexor pollicis brevis"
+        "superficial head of right flexor pollicis brevis",
+        "Đầu nông cơ gấp ngón cái ngắn phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -6495,9 +6516,10 @@
       "ta2Id": null,
       "nameEn": "superficial head of left flexor pollicis brevis",
       "nameLatin": null,
-      "nameVi": "Đầu nông cơ gấp ngón cái ngắn trái",
+      "nameVi": "Đầu nông cơ gấp ngón tay cái ngắn trái",
       "aliases": [
-        "superficial head of left flexor pollicis brevis"
+        "superficial head of left flexor pollicis brevis",
+        "Đầu nông cơ gấp ngón cái ngắn trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -6634,10 +6656,11 @@
       "ta2Id": "2674",
       "nameEn": "medial head of flexor hallucis brevis",
       "nameLatin": "Caput mediale flexoris brevis hallucis",
-      "nameVi": "Đầu trong cơ gấp ngón cái ngắn",
+      "nameVi": "Đầu trong cơ gấp ngón chân cái ngắn",
       "aliases": [
         "caput mediale flexoris brevis hallucis",
-        "medial head of flexor hallucis brevis"
+        "medial head of flexor hallucis brevis",
+        "Đầu trong cơ gấp ngón cái ngắn"
       ],
       "hint": null,
       "system": "muscular",
@@ -6671,9 +6694,10 @@
       "ta2Id": null,
       "nameEn": "medial head of right flexor hallucis brevis",
       "nameLatin": null,
-      "nameVi": "Đầu trong cơ gấp ngón cái ngắn phải",
+      "nameVi": "Đầu trong cơ gấp ngón chân cái ngắn phải",
       "aliases": [
-        "medial head of right flexor hallucis brevis"
+        "medial head of right flexor hallucis brevis",
+        "Đầu trong cơ gấp ngón cái ngắn phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -6705,9 +6729,10 @@
       "ta2Id": null,
       "nameEn": "medial head of left flexor hallucis brevis",
       "nameLatin": null,
-      "nameVi": "Đầu trong cơ gấp ngón cái ngắn trái",
+      "nameVi": "Đầu trong cơ gấp ngón chân cái ngắn trái",
       "aliases": [
-        "medial head of left flexor hallucis brevis"
+        "medial head of left flexor hallucis brevis",
+        "Đầu trong cơ gấp ngón cái ngắn trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -9749,10 +9774,11 @@
       "ta2Id": "2650",
       "nameEn": "extensor hallucis longus",
       "nameLatin": "Extensor longus hallucis",
-      "nameVi": "Cơ duỗi ngón cái dài",
+      "nameVi": "Cơ duỗi ngón chân cái dài",
       "aliases": [
         "extensor hallucis longus",
-        "extensor longus hallucis"
+        "extensor longus hallucis",
+        "Cơ duỗi ngón cái dài"
       ],
       "hint": null,
       "system": "muscular",
@@ -9786,9 +9812,10 @@
       "ta2Id": null,
       "nameEn": "right extensor hallucis longus",
       "nameLatin": null,
-      "nameVi": "Cơ duỗi ngón cái dài phải",
+      "nameVi": "Cơ duỗi ngón chân cái dài phải",
       "aliases": [
-        "right extensor hallucis longus"
+        "right extensor hallucis longus",
+        "Cơ duỗi ngón cái dài phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -9820,9 +9847,10 @@
       "ta2Id": null,
       "nameEn": "left extensor hallucis longus",
       "nameLatin": null,
-      "nameVi": "Cơ duỗi ngón cái dài trái",
+      "nameVi": "Cơ duỗi ngón chân cái dài trái",
       "aliases": [
-        "left extensor hallucis longus"
+        "left extensor hallucis longus",
+        "Cơ duỗi ngón cái dài trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -9854,10 +9882,11 @@
       "ta2Id": "2670",
       "nameEn": "extensor hallucis brevis",
       "nameLatin": "Extensor brevis hallucis",
-      "nameVi": "Cơ duỗi ngón cái ngắn",
+      "nameVi": "Cơ duỗi ngón chân cái ngắn",
       "aliases": [
         "extensor brevis hallucis",
-        "extensor hallucis brevis"
+        "extensor hallucis brevis",
+        "Cơ duỗi ngón cái ngắn"
       ],
       "hint": null,
       "system": "muscular",
@@ -9891,9 +9920,10 @@
       "ta2Id": null,
       "nameEn": "right extensor hallucis brevis",
       "nameLatin": null,
-      "nameVi": "Cơ duỗi ngón cái ngắn phải",
+      "nameVi": "Cơ duỗi ngón chân cái ngắn phải",
       "aliases": [
-        "right extensor hallucis brevis"
+        "right extensor hallucis brevis",
+        "Cơ duỗi ngón cái ngắn phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -9925,9 +9955,10 @@
       "ta2Id": null,
       "nameEn": "left extensor hallucis brevis",
       "nameLatin": null,
-      "nameVi": "Cơ duỗi ngón cái ngắn trái",
+      "nameVi": "Cơ duỗi ngón chân cái ngắn trái",
       "aliases": [
-        "left extensor hallucis brevis"
+        "left extensor hallucis brevis",
+        "Cơ duỗi ngón cái ngắn trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -10063,9 +10094,10 @@
       "ta2Id": "2672",
       "nameEn": "abductor hallucis",
       "nameLatin": "Abductor hallucis",
-      "nameVi": "Cơ dạng ngón cái chân",
+      "nameVi": "Cơ dạng ngón chân cái",
       "aliases": [
-        "abductor hallucis"
+        "abductor hallucis",
+        "Cơ dạng ngón cái chân"
       ],
       "hint": null,
       "system": "muscular",
@@ -10099,9 +10131,10 @@
       "ta2Id": null,
       "nameEn": "right abductor hallucis",
       "nameLatin": null,
-      "nameVi": "Cơ dạng ngón cái chân phải",
+      "nameVi": "Cơ dạng ngón chân cái phải",
       "aliases": [
-        "right abductor hallucis"
+        "right abductor hallucis",
+        "Cơ dạng ngón cái chân phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -10133,9 +10166,10 @@
       "ta2Id": null,
       "nameEn": "left abductor hallucis",
       "nameLatin": null,
-      "nameVi": "Cơ dạng ngón cái chân trái",
+      "nameVi": "Cơ dạng ngón chân cái trái",
       "aliases": [
-        "left abductor hallucis"
+        "left abductor hallucis",
+        "Cơ dạng ngón cái chân trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -11240,10 +11274,11 @@
       "ta2Id": "2668",
       "nameEn": "flexor hallucis longus",
       "nameLatin": "Flexor longus hallucis",
-      "nameVi": "Cơ gấp ngón cái dài",
+      "nameVi": "Cơ gấp ngón chân cái dài",
       "aliases": [
         "flexor hallucis longus",
-        "flexor longus hallucis"
+        "flexor longus hallucis",
+        "Cơ gấp ngón cái dài"
       ],
       "hint": null,
       "system": "muscular",
@@ -11277,9 +11312,10 @@
       "ta2Id": null,
       "nameEn": "right flexor hallucis longus",
       "nameLatin": null,
-      "nameVi": "Cơ gấp ngón cái dài phải",
+      "nameVi": "Cơ gấp ngón chân cái dài phải",
       "aliases": [
-        "right flexor hallucis longus"
+        "right flexor hallucis longus",
+        "Cơ gấp ngón cái dài phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -11311,9 +11347,10 @@
       "ta2Id": null,
       "nameEn": "left flexor hallucis longus",
       "nameLatin": null,
-      "nameVi": "Cơ gấp ngón cái dài trái",
+      "nameVi": "Cơ gấp ngón chân cái dài trái",
       "aliases": [
-        "left flexor hallucis longus"
+        "left flexor hallucis longus",
+        "Cơ gấp ngón cái dài trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -18293,9 +18330,10 @@
       "ta2Id": null,
       "nameEn": "longissimus",
       "nameLatin": null,
-      "nameVi": "Cơ dài",
+      "nameVi": "Cơ rất dài",
       "aliases": [
-        "longissimus"
+        "longissimus",
+        "Cơ dài"
       ],
       "hint": null,
       "system": "muscular",
@@ -18337,9 +18375,10 @@
       "ta2Id": null,
       "nameEn": "longissimus cervicis",
       "nameLatin": null,
-      "nameVi": "Cơ dài cổ",
+      "nameVi": "Cơ rất dài cổ",
       "aliases": [
-        "longissimus cervicis"
+        "longissimus cervicis",
+        "Cơ dài cổ"
       ],
       "hint": null,
       "system": "muscular",
@@ -18373,9 +18412,10 @@
       "ta2Id": null,
       "nameEn": "right longissimus cervicis",
       "nameLatin": null,
-      "nameVi": "Cơ dài cổ phải",
+      "nameVi": "Cơ rất dài cổ phải",
       "aliases": [
-        "right longissimus cervicis"
+        "right longissimus cervicis",
+        "Cơ dài cổ phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -18407,9 +18447,10 @@
       "ta2Id": null,
       "nameEn": "left longissimus cervicis",
       "nameLatin": null,
-      "nameVi": "Cơ dài cổ trái",
+      "nameVi": "Cơ rất dài cổ trái",
       "aliases": [
-        "left longissimus cervicis"
+        "left longissimus cervicis",
+        "Cơ dài cổ trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -18441,9 +18482,10 @@
       "ta2Id": null,
       "nameEn": "longissimus thoracis",
       "nameLatin": null,
-      "nameVi": "Cơ dài ngực",
+      "nameVi": "Cơ rất dài ngực",
       "aliases": [
-        "longissimus thoracis"
+        "longissimus thoracis",
+        "Cơ dài ngực"
       ],
       "hint": null,
       "system": "muscular",
@@ -18477,9 +18519,10 @@
       "ta2Id": null,
       "nameEn": "right longissimus thoracis",
       "nameLatin": null,
-      "nameVi": "Cơ dài ngực phải",
+      "nameVi": "Cơ rất dài ngực phải",
       "aliases": [
-        "right longissimus thoracis"
+        "right longissimus thoracis",
+        "Cơ dài ngực phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -18511,9 +18554,10 @@
       "ta2Id": null,
       "nameEn": "left longissimus thoracis",
       "nameLatin": null,
-      "nameVi": "Cơ dài ngực trái",
+      "nameVi": "Cơ rất dài ngực trái",
       "aliases": [
-        "left longissimus thoracis"
+        "left longissimus thoracis",
+        "Cơ dài ngực trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -18545,9 +18589,10 @@
       "ta2Id": null,
       "nameEn": "longissimus capitis",
       "nameLatin": null,
-      "nameVi": "Cơ dài đầu",
+      "nameVi": "Cơ rất dài đầu",
       "aliases": [
-        "longissimus capitis"
+        "longissimus capitis",
+        "Cơ dài đầu"
       ],
       "hint": null,
       "system": "muscular",
@@ -18581,9 +18626,10 @@
       "ta2Id": null,
       "nameEn": "right longissimus capitis",
       "nameLatin": null,
-      "nameVi": "Cơ dài đầu phải",
+      "nameVi": "Cơ rất dài đầu phải",
       "aliases": [
-        "right longissimus capitis"
+        "right longissimus capitis",
+        "Cơ dài đầu phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -18615,9 +18661,10 @@
       "ta2Id": null,
       "nameEn": "left longissimus capitis",
       "nameLatin": null,
-      "nameVi": "Cơ dài đầu trái",
+      "nameVi": "Cơ rất dài đầu trái",
       "aliases": [
-        "left longissimus capitis"
+        "left longissimus capitis",
+        "Cơ dài đầu trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -22953,7 +23000,7 @@
       "ta2Id": null,
       "nameEn": "wall of inflow part of right ventricle",
       "nameLatin": null,
-      "nameVi": "Thành phần đường vào thất phải",
+      "nameVi": "Thành đường vào tâm thất phải",
       "aliases": [
         "thanh phan duong vao that phai",
         "thành phần đường vào thất phải",
@@ -22981,7 +23028,7 @@
       "pieceCount": 3,
       "glbShard": "muscular-trunk_back-2.glb",
       "source": "partof",
-      "description": "Thành phần đường vào thất phải (wall of inflow part of right ventricle) — cấu trúc tim hoặc mạch máu thuộc hệ tim mạch, phân nhóm buồng tim & van tim, thuộc Thành thất phải.",
+      "description": "Thành đường vào tâm thất phải (wall of inflow part of right ventricle) — cấu trúc tim hoặc mạch máu thuộc hệ tim mạch, phân nhóm buồng tim & van tim, thuộc Thành thất phải.",
       "descriptionSource": "RASA Human Atlas (BodyParts3D 4.0 / FMA) & TA2",
       "tags": [
         "trunk_other"
@@ -22993,9 +23040,10 @@
       "ta2Id": null,
       "nameEn": "wall of inflow part of left ventricle",
       "nameLatin": null,
-      "nameVi": "Thành phần đường vào thất trái",
+      "nameVi": "Thành đường vào tâm thất trái",
       "aliases": [
-        "wall of inflow part of left ventricle"
+        "wall of inflow part of left ventricle",
+        "Thành phần đường vào thất trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -23675,9 +23723,10 @@
       "ta2Id": null,
       "nameEn": "muscle of arm",
       "nameLatin": null,
-      "nameVi": "Cơ cánh tay",
+      "nameVi": "Nhóm cơ cánh tay",
       "aliases": [
-        "muscle of arm"
+        "muscle of arm",
+        "Cơ cánh tay"
       ],
       "hint": null,
       "system": "muscular",
@@ -24394,10 +24443,11 @@
       "ta2Id": "2516",
       "nameEn": "extensor pollicis longus",
       "nameLatin": "Extensor longus pollicis",
-      "nameVi": "Cơ duỗi ngón cái dài",
+      "nameVi": "Cơ duỗi ngón tay cái dài",
       "aliases": [
         "extensor longus pollicis",
-        "extensor pollicis longus"
+        "extensor pollicis longus",
+        "Cơ duỗi ngón cái dài"
       ],
       "hint": null,
       "system": "muscular",
@@ -24431,9 +24481,10 @@
       "ta2Id": null,
       "nameEn": "right extensor pollicis longus",
       "nameLatin": null,
-      "nameVi": "Cơ duỗi ngón cái dài phải",
+      "nameVi": "Cơ duỗi ngón tay cái dài phải",
       "aliases": [
-        "right extensor pollicis longus"
+        "right extensor pollicis longus",
+        "Cơ duỗi ngón cái dài phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -24465,9 +24516,10 @@
       "ta2Id": null,
       "nameEn": "left extensor pollicis longus",
       "nameLatin": null,
-      "nameVi": "Cơ duỗi ngón cái dài trái",
+      "nameVi": "Cơ duỗi ngón tay cái dài trái",
       "aliases": [
-        "left extensor pollicis longus"
+        "left extensor pollicis longus",
+        "Cơ duỗi ngón cái dài trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -24499,10 +24551,11 @@
       "ta2Id": "2518",
       "nameEn": "extensor pollicis brevis",
       "nameLatin": "Extensor brevis pollicis",
-      "nameVi": "Cơ duỗi ngón cái ngắn",
+      "nameVi": "Cơ duỗi ngón tay cái ngắn",
       "aliases": [
         "extensor brevis pollicis",
-        "extensor pollicis brevis"
+        "extensor pollicis brevis",
+        "Cơ duỗi ngón cái ngắn"
       ],
       "hint": null,
       "system": "muscular",
@@ -24536,9 +24589,10 @@
       "ta2Id": null,
       "nameEn": "right extensor pollicis brevis",
       "nameLatin": null,
-      "nameVi": "Cơ duỗi ngón cái ngắn phải",
+      "nameVi": "Cơ duỗi ngón tay cái ngắn phải",
       "aliases": [
-        "right extensor pollicis brevis"
+        "right extensor pollicis brevis",
+        "Cơ duỗi ngón cái ngắn phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -24570,9 +24624,10 @@
       "ta2Id": null,
       "nameEn": "left extensor pollicis brevis",
       "nameLatin": null,
-      "nameVi": "Cơ duỗi ngón cái ngắn trái",
+      "nameVi": "Cơ duỗi ngón tay cái ngắn trái",
       "aliases": [
-        "left extensor pollicis brevis"
+        "left extensor pollicis brevis",
+        "Cơ duỗi ngón cái ngắn trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -25125,10 +25180,11 @@
       "ta2Id": "2517",
       "nameEn": "abductor pollicis longus",
       "nameLatin": "Abductor longus pollicis",
-      "nameVi": "Cơ dạng ngón cái dài",
+      "nameVi": "Cơ dạng ngón tay cái dài",
       "aliases": [
         "abductor longus pollicis",
-        "abductor pollicis longus"
+        "abductor pollicis longus",
+        "Cơ dạng ngón cái dài"
       ],
       "hint": null,
       "system": "muscular",
@@ -25162,9 +25218,10 @@
       "ta2Id": null,
       "nameEn": "right abductor pollicis longus",
       "nameLatin": null,
-      "nameVi": "Cơ dạng ngón cái dài phải",
+      "nameVi": "Cơ dạng ngón tay cái dài phải",
       "aliases": [
-        "right abductor pollicis longus"
+        "right abductor pollicis longus",
+        "Cơ dạng ngón cái dài phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -25196,9 +25253,10 @@
       "ta2Id": null,
       "nameEn": "left abductor pollicis longus",
       "nameLatin": null,
-      "nameVi": "Cơ dạng ngón cái dài trái",
+      "nameVi": "Cơ dạng ngón tay cái dài trái",
       "aliases": [
-        "left abductor pollicis longus"
+        "left abductor pollicis longus",
+        "Cơ dạng ngón cái dài trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -25230,10 +25288,11 @@
       "ta2Id": "2521",
       "nameEn": "abductor pollicis brevis",
       "nameLatin": "Abductor brevis pollicis",
-      "nameVi": "Cơ dạng ngón cái ngắn",
+      "nameVi": "Cơ dạng ngón tay cái ngắn",
       "aliases": [
         "abductor brevis pollicis",
-        "abductor pollicis brevis"
+        "abductor pollicis brevis",
+        "Cơ dạng ngón cái ngắn"
       ],
       "hint": null,
       "system": "muscular",
@@ -25267,9 +25326,10 @@
       "ta2Id": null,
       "nameEn": "right abductor pollicis brevis",
       "nameLatin": null,
-      "nameVi": "Cơ dạng ngón cái ngắn phải",
+      "nameVi": "Cơ dạng ngón tay cái ngắn phải",
       "aliases": [
-        "right abductor pollicis brevis"
+        "right abductor pollicis brevis",
+        "Cơ dạng ngón cái ngắn phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -25301,9 +25361,10 @@
       "ta2Id": null,
       "nameEn": "left abductor pollicis brevis",
       "nameLatin": null,
-      "nameVi": "Cơ dạng ngón cái ngắn trái",
+      "nameVi": "Cơ dạng ngón tay cái ngắn trái",
       "aliases": [
-        "left abductor pollicis brevis"
+        "left abductor pollicis brevis",
+        "Cơ dạng ngón cái ngắn trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -25754,10 +25815,11 @@
       "ta2Id": "2492",
       "nameEn": "flexor pollicis longus",
       "nameLatin": "Flexor longus pollicis",
-      "nameVi": "Cơ gấp ngón cái dài",
+      "nameVi": "Cơ gấp ngón tay cái dài",
       "aliases": [
         "flexor longus pollicis",
-        "flexor pollicis longus"
+        "flexor pollicis longus",
+        "Cơ gấp ngón cái dài"
       ],
       "hint": null,
       "system": "muscular",
@@ -25791,9 +25853,10 @@
       "ta2Id": null,
       "nameEn": "right flexor pollicis longus",
       "nameLatin": null,
-      "nameVi": "Cơ gấp ngón cái dài phải",
+      "nameVi": "Cơ gấp ngón tay cái dài phải",
       "aliases": [
-        "right flexor pollicis longus"
+        "right flexor pollicis longus",
+        "Cơ gấp ngón cái dài phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -25825,9 +25888,10 @@
       "ta2Id": null,
       "nameEn": "left flexor pollicis longus",
       "nameLatin": null,
-      "nameVi": "Cơ gấp ngón cái dài trái",
+      "nameVi": "Cơ gấp ngón tay cái dài trái",
       "aliases": [
-        "left flexor pollicis longus"
+        "left flexor pollicis longus",
+        "Cơ gấp ngón cái dài trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -25859,10 +25923,11 @@
       "ta2Id": "2522",
       "nameEn": "flexor pollicis brevis",
       "nameLatin": "Flexor brevis pollicis",
-      "nameVi": "Cơ gấp ngón cái ngắn",
+      "nameVi": "Cơ gấp ngón tay cái ngắn",
       "aliases": [
         "flexor brevis pollicis",
-        "flexor pollicis brevis"
+        "flexor pollicis brevis",
+        "Cơ gấp ngón cái ngắn"
       ],
       "hint": null,
       "system": "muscular",
@@ -25896,9 +25961,10 @@
       "ta2Id": null,
       "nameEn": "right flexor pollicis brevis",
       "nameLatin": null,
-      "nameVi": "Cơ gấp ngón cái ngắn phải",
+      "nameVi": "Cơ gấp ngón tay cái ngắn phải",
       "aliases": [
-        "right flexor pollicis brevis"
+        "right flexor pollicis brevis",
+        "Cơ gấp ngón cái ngắn phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -25930,9 +25996,10 @@
       "ta2Id": null,
       "nameEn": "left flexor pollicis brevis",
       "nameLatin": null,
-      "nameVi": "Cơ gấp ngón cái ngắn trái",
+      "nameVi": "Cơ gấp ngón tay cái ngắn trái",
       "aliases": [
-        "left flexor pollicis brevis"
+        "left flexor pollicis brevis",
+        "Cơ gấp ngón cái ngắn trái"
       ],
       "hint": null,
       "system": "muscular",
@@ -28175,9 +28242,10 @@
       "ta2Id": null,
       "nameEn": "opponens pollicis",
       "nameLatin": null,
-      "nameVi": "Cơ đối ngón cái",
+      "nameVi": "Cơ đối ngón tay cái",
       "aliases": [
-        "opponens pollicis"
+        "opponens pollicis",
+        "Cơ đối ngón cái"
       ],
       "hint": null,
       "system": "muscular",
@@ -28211,9 +28279,10 @@
       "ta2Id": null,
       "nameEn": "right opponens pollicis",
       "nameLatin": null,
-      "nameVi": "Cơ đối ngón cái phải",
+      "nameVi": "Cơ đối ngón tay cái phải",
       "aliases": [
-        "right opponens pollicis"
+        "right opponens pollicis",
+        "Cơ đối ngón cái phải"
       ],
       "hint": null,
       "system": "muscular",
@@ -28245,9 +28314,10 @@
       "ta2Id": null,
       "nameEn": "left opponens pollicis",
       "nameLatin": null,
-      "nameVi": "Cơ đối ngón cái trái",
+      "nameVi": "Cơ đối ngón tay cái trái",
       "aliases": [
-        "left opponens pollicis"
+        "left opponens pollicis",
+        "Cơ đối ngón cái trái"
       ],
       "hint": null,
       "system": "muscular",

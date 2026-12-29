@@ -20,10 +20,10 @@
       "id": "nqq2_stomach_arteries_l1",
       "text": "Nhánh thực quản",
       "box": {
-        "x": 0.138,
-        "y": 0.025,
-        "w": 0.175,
-        "h": 0.042
+        "x": 0.1595,
+        "y": 0.0253,
+        "w": 0.1603,
+        "h": 0.0412
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 109 (PDF tr. 110, Hình 34.7)",
       "core": true,
@@ -36,10 +36,10 @@
       "id": "nqq2_stomach_arteries_l2",
       "text": "Động mạch đáy vị",
       "box": {
-        "x": 0.718,
-        "y": 0.015,
-        "w": 0.185,
-        "h": 0.042
+        "x": 0.726,
+        "y": 0.0122,
+        "w": 0.172,
+        "h": 0.0507
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 109 (PDF tr. 110, Hình 34.7)",
       "core": true,
@@ -52,10 +52,10 @@
       "id": "nqq2_stomach_arteries_l3",
       "text": "Động mạch vị trái",
       "box": {
-        "x": 0.138,
-        "y": 0.105,
-        "w": 0.178,
-        "h": 0.042
+        "x": 0.1532,
+        "y": 0.1002,
+        "w": 0.1648,
+        "h": 0.0505
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 109 (PDF tr. 110, Hình 34.7)",
       "core": true,
@@ -68,10 +68,10 @@
       "id": "nqq2_stomach_arteries_l4",
       "text": "Động mạch vị ngắn",
       "box": {
-        "x": 0.788,
-        "y": 0.168,
-        "w": 0.195,
-        "h": 0.042
+        "x": 0.7513,
+        "y": 0.2009,
+        "w": 0.1817,
+        "h": 0.0505
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 109 (PDF tr. 110, Hình 34.7)",
       "core": true,
@@ -84,10 +84,10 @@
       "id": "nqq2_stomach_arteries_l5",
       "text": "Động mạch thân tạng",
       "box": {
-        "x": 0.012,
-        "y": 0.198,
-        "w": 0.195,
-        "h": 0.042
+        "x": 0.0103,
+        "y": 0.1968,
+        "w": 0.1983,
+        "h": 0.0505
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 109 (PDF tr. 110, Hình 34.7)",
       "core": true,
@@ -100,10 +100,10 @@
       "id": "nqq2_stomach_arteries_l6",
       "text": "Động mạch gan riêng",
       "box": {
-        "x": 0.008,
-        "y": 0.255,
-        "w": 0.198,
-        "h": 0.042
+        "x": 0.0103,
+        "y": 0.2481,
+        "w": 0.1982,
+        "h": 0.0412
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 109 (PDF tr. 110, Hình 34.7)",
       "core": true,
@@ -116,10 +116,10 @@
       "id": "nqq2_stomach_arteries_l7",
       "text": "Động mạch gan chung",
       "box": {
-        "x": 0.012,
-        "y": 0.308,
-        "w": 0.205,
-        "h": 0.042
+        "x": 0.0238,
+        "y": 0.2991,
+        "w": 0.2054,
+        "h": 0.0395
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 109 (PDF tr. 110, Hình 34.7)",
       "core": true,
@@ -132,10 +132,10 @@
       "id": "nqq2_stomach_arteries_l8",
       "text": "Động mạch vị phải",
       "box": {
-        "x": 0.038,
-        "y": 0.372,
-        "w": 0.178,
-        "h": 0.042
+        "x": 0.0544,
+        "y": 0.3657,
+        "w": 0.1736,
+        "h": 0.0505
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 109 (PDF tr. 110, Hình 34.7)",
       "core": true,
@@ -148,10 +148,10 @@
       "id": "nqq2_stomach_arteries_l9",
       "text": "Động mạch lách",
       "box": {
-        "x": 0.842,
-        "y": 0.305,
-        "w": 0.135,
-        "h": 0.068
+        "x": 0.8272,
+        "y": 0.3276,
+        "w": 0.1127,
+        "h": 0.0831
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 109 (PDF tr. 110, Hình 34.7)",
       "core": true,
@@ -164,10 +164,10 @@
       "id": "nqq2_stomach_arteries_l10",
       "text": "Động mạch vị tá tràng",
       "box": {
-        "x": 0.108,
-        "y": 0.448,
-        "w": 0.112,
-        "h": 0.072
+        "x": 0.1045,
+        "y": 0.4505,
+        "w": 0.1125,
+        "h": 0.0718
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 109 (PDF tr. 110, Hình 34.7)",
       "core": true,
@@ -180,10 +180,10 @@
       "id": "nqq2_stomach_arteries_l11",
       "text": "Động mạch vị mạc nối trái",
       "box": {
-        "x": 0.742,
-        "y": 0.478,
-        "w": 0.165,
-        "h": 0.072
+        "x": 0.7206,
+        "y": 0.4964,
+        "w": 0.1345,
+        "h": 0.0718
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 109 (PDF tr. 110, Hình 34.7)",
       "core": true,
@@ -196,10 +196,10 @@
       "id": "nqq2_stomach_arteries_l12",
       "text": "Động mạch vị mạc nối phải",
       "box": {
-        "x": 0.075,
-        "y": 0.625,
-        "w": 0.155,
-        "h": 0.072
+        "x": 0.0798,
+        "y": 0.6347,
+        "w": 0.1538,
+        "h": 0.0824
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 109 (PDF tr. 110, Hình 34.7)",
       "core": true,
@@ -212,10 +212,10 @@
       "id": "nqq2_stomach_arteries_l13",
       "text": "Nhánh mạc nối",
       "box": {
-        "x": 0.735,
-        "y": 0.608,
-        "w": 0.165,
-        "h": 0.042
+        "x": 0.7206,
+        "y": 0.6018,
+        "w": 0.1468,
+        "h": 0.0412
       },
       "source": "Bài Giảng Giải Phẫu Học Tập 2 — GS. Nguyễn Quang Quyền, tr. 109 (PDF tr. 110, Hình 34.7)",
       "core": true,
