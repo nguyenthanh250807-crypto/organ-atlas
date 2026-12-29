@@ -274,7 +274,7 @@ export default function App({
 
   const panelLayout = useQuizPanelLayout();
   const [isDesktop, setIsDesktop] = useState<boolean>(() =>
-    typeof window !== 'undefined' ? window.matchMedia('(min-width: 1024px)').matches : true,
+    typeof window !== 'undefined' ? window.matchMedia('(min-width: 768px)').matches : true,
   );
   const centerSectionRef = useRef<HTMLElement | null>(null);
   const appRootRef = useRef<HTMLDivElement | null>(null);
@@ -283,7 +283,7 @@ export default function App({
 
   useEffect(() => {
     if (typeof window === 'undefined' || !window.matchMedia) return;
-    const mq = window.matchMedia('(min-width: 1024px)');
+    const mq = window.matchMedia('(min-width: 768px)');
     const sync = () => setIsDesktop(mq.matches);
     sync();
     mq.addEventListener('change', sync);
@@ -2315,7 +2315,11 @@ export default function App({
   const quizAccuracy =
     quizPoolIds.length > 0 ? Math.round((quizCorrectCount / quizPoolIds.length) * 100) : 0;
   const isQuizPanelVisible = mode !== 'study' && currentTargetItem !== null;
-  const effectiveDockMode = isDesktop ? panelLayout.dockMode : 'bottom';
+  const effectiveDockMode = isDesktop
+    ? panelLayout.dockMode
+    : panelLayout.dockMode === 'side'
+      ? 'bottom'
+      : panelLayout.dockMode;
   const quizTitle =
     mode === 'mcq'
       ? mcqKind === 'function'

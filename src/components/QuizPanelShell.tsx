@@ -163,6 +163,8 @@ export default function QuizPanelShell({
   let wrapperClass = '';
   let wrapperStyle: React.CSSProperties = {};
 
+  const maxBottomRatio = containerSize.w < 640 ? 0.46 : 0.65;
+
   if (effectiveDockMode === 'side') {
     wrapperClass =
       'relative z-20 flex h-full shrink-0 flex-col border-l border-[#3A404D] bg-[#1E2024]';
@@ -172,7 +174,7 @@ export default function QuizPanelShell({
       'relative z-20 flex w-full shrink-0 flex-col border-t border-[#3A404D] bg-[#1E2024] pb-[env(safe-area-inset-bottom)]';
     wrapperStyle = collapsed
       ? {}
-      : { height: Math.min(bottomHeight, Math.max(220, Math.round(containerSize.h * 0.46))) };
+      : { height: Math.min(bottomHeight, Math.max(220, Math.round(containerSize.h * maxBottomRatio))) };
   } else {
     wrapperClass =
       'absolute z-30 flex flex-col overflow-hidden rounded-xl border border-[#3A404D] bg-[#1E2024]/96 shadow-2xl backdrop-blur';
@@ -201,10 +203,16 @@ export default function QuizPanelShell({
           onPointerMove={handleDragMove}
           onPointerUp={endDrag}
           onPointerCancel={endDrag}
-          className={`absolute inset-y-0 -left-1 z-30 w-2 cursor-col-resize transition ${
-            activeDrag === 'side' ? 'bg-[#7DD1FF]/70' : 'hover:bg-[#7DD1FF]/40'
+          className={`group absolute inset-y-0 -left-1.5 z-30 flex w-3 cursor-col-resize touch-none items-center justify-center transition ${
+            activeDrag === 'side' ? 'bg-[#7DD1FF]/35' : 'hover:bg-[#7DD1FF]/20'
           }`}
-        />
+        >
+          <span
+            className={`h-10 w-1 rounded-full transition ${
+              activeDrag === 'side' ? 'bg-[#7DD1FF]' : 'bg-slate-500/60 group-hover:bg-[#7DD1FF]'
+            }`}
+          />
+        </div>
       )}
 
       {/* Bottom mode top resize bar */}
@@ -217,10 +225,16 @@ export default function QuizPanelShell({
           onPointerMove={handleDragMove}
           onPointerUp={endDrag}
           onPointerCancel={endDrag}
-          className={`absolute inset-x-0 -top-1 z-30 h-2 cursor-row-resize transition ${
-            activeDrag === 'bottom' ? 'bg-[#7DD1FF]/70' : 'hover:bg-[#7DD1FF]/40'
+          className={`group absolute inset-x-0 -top-1.5 z-30 flex h-3 cursor-row-resize touch-none items-center justify-center transition ${
+            activeDrag === 'bottom' ? 'bg-[#7DD1FF]/35' : 'hover:bg-[#7DD1FF]/20'
           }`}
-        />
+        >
+          <span
+            className={`h-1 w-10 rounded-full transition ${
+              activeDrag === 'bottom' ? 'bg-[#7DD1FF]' : 'bg-slate-500/60 group-hover:bg-[#7DD1FF]'
+            }`}
+          />
+        </div>
       )}
 
       {/* Header bar */}
@@ -244,35 +258,38 @@ export default function QuizPanelShell({
           className="flex shrink-0 items-center gap-1"
           onPointerDown={(e) => e.stopPropagation()}
         >
-          {/* Dock mode switcher (desktop, hidden when collapsed so close X never clips) */}
+          {/* Dock mode switcher (always visible when expanded; Cạnh shown from md+) */}
           {!collapsed && (
-            <div className="hidden items-center gap-0.5 rounded-md border border-slate-800 bg-slate-950/60 p-0.5 lg:inline-flex">
+            <div className="inline-flex items-center gap-0.5 rounded-md border border-slate-800 bg-slate-950/60 p-0.5">
               <button
                 type="button"
                 onClick={() => onChangeDockMode('side')}
                 title="Đặt khung câu hỏi ở cạnh phải (không che 3D)"
-                className={modeBtnClass(dockMode === 'side')}
+                aria-label="Đặt ở cạnh phải"
+                className={`hidden md:inline-flex ${modeBtnClass(dockMode === 'side').replace(/^inline-flex\s*/, '')}`}
               >
                 <PanelRight className="h-3 w-3" />
-                Cạnh
+                <span className="hidden sm:inline">Cạnh</span>
               </button>
               <button
                 type="button"
                 onClick={() => onChangeDockMode('bottom')}
-                title="Đặt khung câu hỏi ở phía dưới (không che 3D)"
+                title="Đặt khung câu hỏi ở phía dưới (kéo lên/xuống)"
+                aria-label="Đặt ở phía dưới"
                 className={modeBtnClass(dockMode === 'bottom')}
               >
                 <PanelBottom className="h-3 w-3" />
-                Dưới
+                <span className="hidden sm:inline">Dưới</span>
               </button>
               <button
                 type="button"
                 onClick={() => onChangeDockMode('float')}
-                title="Kéo thả & đổi kích thước tự do"
+                title="Kéo thả tự do sang ngang, lên xuống & đổi kích thước"
+                aria-label="Di chuyển tự do"
                 className={modeBtnClass(dockMode === 'float')}
               >
                 <Move className="h-3 w-3" />
-                Tự do
+                <span className="hidden sm:inline">Tự do</span>
               </button>
             </div>
           )}

@@ -391,7 +391,7 @@ export function PlateNameItWorkspace({
 
   const panelLayout = useQuizPanelLayout();
   const [isNarrowViewport, setIsNarrowViewport] = useState<boolean>(() =>
-    typeof window !== 'undefined' ? window.innerWidth < 960 : false
+    typeof window !== 'undefined' ? window.innerWidth < 768 : false
   );
 
   // Working copy of plate (editable in Editor mode)
@@ -495,7 +495,7 @@ export function PlateNameItWorkspace({
   // Viewport resize listener for responsive QuizPanelShell docking
   useEffect(() => {
     const handleResize = () => {
-      setIsNarrowViewport(window.innerWidth < 960);
+      setIsNarrowViewport(window.innerWidth < 768);
     };
     window.addEventListener('resize', handleResize);
     return () => window.removeEventListener('resize', handleResize);
@@ -551,8 +551,11 @@ export function PlateNameItWorkspace({
     }
   }, [plate, clearAdvanceTimer, refreshMastery]);
 
-  const effectiveDockMode: QuizDockMode =
-    compact || isNarrowViewport ? 'bottom' : panelLayout.dockMode;
+  const effectiveDockMode: QuizDockMode = compact
+    ? 'bottom'
+    : isNarrowViewport && panelLayout.dockMode === 'side'
+      ? 'bottom'
+      : panelLayout.dockMode;
 
   const resolvedImageSrc = useMemo(() => {
     if (localImageUrl) return localImageUrl;
